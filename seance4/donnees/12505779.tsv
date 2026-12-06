@@ -1,0 +1,214 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4470-001	2026-01-02	 AUTO-ÉCOLE  CAMARA	P08	3	Magasin
+BPF-4470-002	2026-01-03	Menuiserie Bouzid	P04	4	Magasin
+BPF-4470-003	2026-01-05	Menuiserie Bouzid	P02	1	Site web
+BPF-4470-004	2026-01-06	auto-école camara	P02	3	Magasin
+BPF-4470-005	2026-01-06	Agence Mercier Immobilier	P09	1	Site web
+BPF-4470-006	2026-01-06	 auto-école camara  	P03	4	Magasin
+BPF-4470-007	2026-01-06	laboratoire ANALYSES plus	P04	2	Téléphone
+BPF-4470-008	2026-01-07	Agence Mercier Immobilier	P01	10	Magasin
+BPF-4470-009	2026-01-08	Agence Mercier Immobilier	P08	8	Site web
+BPF-4470-010	2026-01-08	Laboratoire Analyses Plus	P04	4	Téléphone
+BPF-4470-011	2026-01-09	Laboratoire Analyses Plus	P07	1	Téléphone
+BPF-4470-012	2026-01-10	 cabinet  haddad conseil	P11	20	Téléphone
+BPF-4470-013	2026-01-12	AUTO-ÉCOLE  CAMARA  	P02	5	Site web
+BPF-4470-014	2026-01-12	laboratoire  analyses plus	P10	2	Magasin
+BPF-4470-015	2026-01-12	Menuiserie Bouzid	P07	1	Téléphone
+BPF-4470-016	2026-01-12	agence mercier immobilier	P04	1	Magasin
+BPF-4470-017	2026-01-14	Pressing Moderne	P04	6	Magasin
+BPF-4470-018	2026-01-14	traiteur saveurs d'asie	P03	3	Téléphone
+BPF-4470-019	2026-01-15	 optique rousseau  	P11	5	Site web
+BPF-4470-020	2026-01-15	Menuiserie Bouzid	P04	1	Magasin
+BPF-4470-021	2026-01-16	Pressing Moderne	P07	2	Magasin
+BPF-4470-022	2026-01-16	Librairie Folies D'encre	P05	1	Magasin
+BPF-4470-023	2026-01-17	Laboratoire Analyses Plus	P03	5	Site web
+BPF-4470-024	2026-01-17	 pressing MODERNE	P04	6	Téléphone
+BPF-4470-025	2026-01-19	AGENCE  MERCIER immobilier  	P10	5	Site web
+BPF-4470-026	2026-01-19	agence mercier immobilier  	P01	25	Téléphone
+BPF-4470-027	2026-01-21	AUTO-ÉCOLE CAMARA  	P04	3	Magasin
+BPF-4470-028	2026-01-21	agence MERCIER  IMMOBILIER  	P01	25	Magasin
+BPF-4470-029	2026-01-23	Agence Mercier Immobilier	P07	2	Magasin
+BPF-4470-030	2026-01-23	Optique Rousseau	P07	1	Téléphone
+BPF-4470-031	2026-01-26	Traiteur Saveurs D'asie	P03	4	Téléphone
+BPF-4470-032	2026-01-27	 laboratoire ANALYSES PLUS  	P07	2	Magasin
+BPF-4470-033	2026-01-30	Pressing Moderne	P11	50	Site web
+BPF-4470-034	2026-01-31	Laboratoire Analyses Plus	P04	2	Site web
+BPF-4470-035	2026-02-02	auto-école camara	P09	8	Magasin
+BPF-4470-036	2026-02-02	PRESSING MODERNE	P11	50	Magasin
+BPF-4470-037	2026-02-03	agence MERCIER IMMOBILIER	P02	2	Magasin
+BPF-4470-038	2026-02-06	Librairie Folies D'encre	P05	3	Magasin
+BPF-4470-039	2026-02-09	Pressing Moderne	P11	20	Téléphone
+BPF-4470-040	2026-02-10	Coiffure L'instant	P07	5	Magasin
+BPF-4470-041	2026-02-12	TRANSPORTS kaya	P09	4	Site web
+BPF-4470-042	2026-02-13	Cabinet Haddad Conseil	P06	3	Site web
+BPF-4470-043	2026-02-18	pressing  moderne  	P07	5	Site web
+BPF-4470-044	2026-02-18	transports kaya	P04	1	Site web
+BPF-4470-045	2026-02-20	AGENCE MERCIER  IMMOBILIER	P03	2	Magasin
+BPF-4470-046	2026-02-21	Pressing Moderne	P07	2	Site web
+BPF-4470-047	2026-02-21	Cabinet Haddad Conseil	P06	4	Téléphone
+BPF-4470-048	2026-02-21	 COIFFURE  L'INSTANT	P07	3	Site web
+BPF-4470-049	2026-02-22	Transports Kaya	P04	6	Magasin
+BPF-4470-050	2026-02-24	garage diallo  auto	P07	1	Magasin
+BPF-4470-051	2026-02-24	AGENCE  MERCIER IMMOBILIER	P01	20	Magasin
+BPF-4470-052	2026-02-26	Laboratoire Analyses Plus	P01	25	Magasin
+BPF-4470-053	2026-02-26	LABORATOIRE ANALYSES  PLUS	P03	10	Site web
+BPF-4470-054	2026-03-03	cabinet haddad CONSEIL	P05	1	Site web
+BPF-4470-055	2026-03-03	Transports Kaya	P02	2	Site web
+BPF-4470-056	2026-03-04	traiteur saveurs d'asie	P11	20	Site web
+BPF-4470-057	2026-03-04	AUTO-ÉCOLE  camara  	P09	1	Téléphone
+BPF-4470-058	2026-03-04	Cabinet Haddad Conseil	P10	5	Site web
+BPF-4470-059	2026-03-06	 MENUISERIE bouzid  	P02	5	Site web
+BPF-4470-060	2026-03-06	TRAITEUR  SAVEURS D'ASIE  	P11	10	Magasin
+BPF-4470-061	2026-03-09	AUTO-ÉCOLE CAMARA	P10	10	Magasin
+BPF-4470-062	2026-03-10	Laboratoire Analyses Plus	P10	10	Magasin
+BPF-4470-063	2026-03-11	 PRESSING MODERNE  	P10	20	Téléphone
+BPF-4470-064	2026-03-11	PRESSING MODERNE	P11	40	Magasin
+BPF-4470-065	2026-03-12	Auto-École Camara	P11	20	Magasin
+BPF-4470-066	2026-03-12	 COIFFURE L'INSTANT	P02	2	Magasin
+BPF-4470-067	2026-03-13	Menuiserie Bouzid	P02	5	Magasin
+BPF-4470-068	2026-03-13	 agence mercier immobilier  	P10	30	Site web
+BPF-4470-069	2026-03-14	Pressing Moderne	P11	50	Téléphone
+BPF-4470-070	2026-03-15	Laboratoire Analyses Plus	P11	40	Site web
+BPF-4470-071	2026-03-16	Transports Kaya	P09	2	Magasin
+BPF-4470-072	2026-03-17	pressing moderne	P11	20	Téléphone
+BPF-4470-073	2026-03-17	Laboratoire Analyses Plus	P09	8	Magasin
+BPF-4470-074	2026-03-17	AUTO-ÉCOLE  CAMARA  	P07	3	Site web
+BPF-4470-075	2026-03-17	Pressing Moderne	P07	1	Magasin
+BPF-4470-076	2026-03-17	 auto-école camara	P11	10	Site web
+BPF-4470-077	2026-03-18	Menuiserie Bouzid	P09	2	Site web
+BPF-4470-078	2026-03-19	Librairie Folies D'encre	P06	2	Magasin
+BPF-4470-079	2026-03-20	Transports Kaya	P03	3	Magasin
+BPF-4470-080	2026-03-22	AGENCE  MERCIER IMMOBILIER	P01	40	Magasin
+BPF-4470-081	2026-03-22	AGENCE MERCIER IMMOBILIER	P11	10	Magasin
+BPF-4470-082	2026-03-23	traiteur saveurs d'asie	P02	4	Magasin
+BPF-4470-083	2026-03-23	transports KAYA  	P11	20	Site web
+BPF-4470-084	2026-03-23	LABORATOIRE ANALYSES plus  	P01	20	Site web
+BPF-4470-085	2026-03-23	 TRANSPORTS KAYA  	P01	100	Téléphone
+BPF-4470-086	2026-03-23	Menuiserie Bouzid	P07	2	Site web
+BPF-4470-087	2026-03-24	agence mercier immobilier	P05	1	Site web
+BPF-4470-088	2026-03-25	Optique Rousseau	P11	20	Site web
+BPF-4470-089	2026-03-26	MENUISERIE  BOUZID	P03	10	Magasin
+BPF-4470-090	2026-03-26	 transports kaya  	P03	3	Magasin
+BPF-4470-091	2026-03-27	laboratoire analyses  plus  	P02	2	Site web
+BPF-4470-092	2026-03-28	Transports Kaya	P04	2	Site web
+BPF-4470-093	2026-03-29	 CABINET  HADDAD CONSEIL	P07	5	Magasin
+BPF-4470-094	2026-03-31	Laboratoire Analyses Plus	P07	3	Magasin
+BPF-4470-095	2026-04-01	TRANSPORTS KAYA  	P06	2	Magasin
+BPF-4470-096	2026-04-01	librairie folies d'encre	P03	10	Téléphone
+BPF-4470-097	2026-04-01	Transports Kaya	P03	10	Site web
+BPF-4470-098	2026-04-01	Auto-École Camara	P02	4	Magasin
+BPF-4470-099	2026-04-01	Cabinet Haddad Conseil	P08	1	Téléphone
+BPF-4470-100	2026-04-02	pressing MODERNE  	P06	3	Site web
+BPF-4470-101	2026-04-02	TRANSPORTS  kaya	P01	25	Magasin
+BPF-4470-102	2026-04-03	Agence Mercier Immobilier	P04	1	Magasin
+BPF-4470-103	2026-04-03	Auto-École Camara	P03	10	Magasin
+BPF-4470-104	2026-04-03	agence  mercier immobilier	P09	2	Magasin
+BPF-4470-105	2026-04-04	librairie folies d'encre	P06	2	Téléphone
+BPF-4470-106	2026-04-06	OPTIQUE  ROUSSEAU  	P10	2	Téléphone
+BPF-4470-107	2026-04-06	Menuiserie Bouzid	P11	5	Magasin
+BPF-4470-108	2026-04-10	MENUISERIE BOUZID	P06	1	Site web
+BPF-4470-109	2026-04-10	auto-école  camara	P09	1	Magasin
+BPF-4470-110	2026-04-12	LABORATOIRE ANALYSES  PLUS	P01	5	Magasin
+BPF-4470-111	2026-04-12	TRANSPORTS KAYA  	P04	1	Magasin
+BPF-4470-112	2026-04-12	agence MERCIER immobilier	P11	20	Magasin
+BPF-4470-113	2026-04-13	Agence Mercier Immobilier	P08	8	Site web
+BPF-4470-114	2026-04-13	Laboratoire Analyses Plus	P03	1	Téléphone
+BPF-4470-115	2026-04-13	 CABINET  HADDAD CONSEIL	P01	5	Téléphone
+BPF-4470-116	2026-04-14	Laboratoire Analyses Plus	P04	1	Magasin
+BPF-4470-117	2026-04-14	Optique Rousseau	P04	2	Magasin
+BPF-4470-118	2026-04-14	 PRESSING MODERNE  	P03	2	Magasin
+BPF-4470-119	2026-04-15	 AGENCE mercier IMMOBILIER  	P03	10	Magasin
+BPF-4470-120	2026-04-16	Laboratoire Analyses Plus	P11	50	Téléphone
+BPF-4470-121	2026-04-18	garage diallo auto	P05	1	Site web
+BPF-4470-122	2026-04-18	TRANSPORTS KAYA	P11	40	Site web
+BPF-4470-123	2026-04-19	Agence Mercier Immobilier	P10	20	Téléphone
+BPF-4470-124	2026-04-19	COIFFURE L'INSTANT  	P04	1	Magasin
+BPF-4470-125	2026-04-21	 menuiserie bouzid  	P04	2	Magasin
+BPF-4470-126	2026-04-22	Agence Mercier Immobilier	P06	2	Magasin
+BPF-4470-127	2026-04-23	TRANSPORTS KAYA	P07	1	Magasin
+BPF-4470-128	2026-04-23	Agence Mercier Immobilier	P06	2	Site web
+BPF-4470-129	2026-04-24	Pressing Moderne	P03	1	Magasin
+BPF-4470-130	2026-04-24	librairie FOLIES D'ENCRE  	P05	1	Magasin
+BPF-4470-131	2026-04-24	agence mercier  immobilier	P09	1	Téléphone
+BPF-4470-132	2026-04-25	Agence Mercier Immobilier	P07	3	Téléphone
+BPF-4470-133	2026-04-25	Librairie Folies D'encre	P01	10	Site web
+BPF-4470-134	2026-04-26	Laboratoire Analyses Plus	P06	2	Téléphone
+BPF-4470-135	2026-04-26	CABINET  HADDAD CONSEIL	P03	10	Site web
+BPF-4470-136	2026-04-27	Transports Kaya	P09	6	Magasin
+BPF-4470-137	2026-04-27	 AGENCE MERCIER IMMOBILIER	P09	1	Magasin
+BPF-4470-138	2026-04-29	Auto-École Camara	P07	2	Téléphone
+BPF-4470-139	2026-04-29	Auto-École Camara	P07	3	Magasin
+BPF-4470-140	2026-04-30	Coiffure L'instant	P05	1	Site web
+BPF-4470-141	2026-04-30	Laboratoire Analyses Plus	P09	8	Magasin
+BPF-4470-142	2026-05-03	 TRAITEUR saveurs d'asie  	P10	20	Magasin
+BPF-4470-143	2026-05-05	Laboratoire Analyses Plus	P06	3	Site web
+BPF-4470-144	2026-05-05	AGENCE MERCIER IMMOBILIER  	P01	5	Téléphone
+BPF-4470-145	2026-05-07	auto-école camara	P05	1	Téléphone
+BPF-4470-146	2026-05-07	Transports Kaya	P03	3	Site web
+BPF-4470-147	2026-05-07	Agence Mercier Immobilier	P11	10	Site web
+BPF-4470-148	2026-05-08	Optique Rousseau	P02	2	Site web
+BPF-4470-149	2026-05-09	Laboratoire Analyses Plus	P09	4	Téléphone
+BPF-4470-150	2026-05-09	auto-école  camara	P03	2	Site web
+BPF-4470-151	2026-05-09	Transports Kaya	P08	2	Téléphone
+BPF-4470-152	2026-05-09	AGENCE MERCIER IMMOBILIER	P02	1	Téléphone
+BPF-4470-153	2026-05-09	 auto-école CAMARA  	P06	2	Site web
+BPF-4470-154	2026-05-10	Auto-École Camara	P06	3	Magasin
+BPF-4470-155	2026-05-12	Auto-École Camara	P10	10	Magasin
+BPF-4470-156	2026-05-12	Pressing Moderne	P08	10	Téléphone
+BPF-4470-157	2026-05-13	coiffure l'instant	P11	50	Site web
+BPF-4470-158	2026-05-13	laboratoire ANALYSES  PLUS	P01	10	Magasin
+BPF-4470-159	2026-05-14	 PRESSING moderne  	P02	10	Magasin
+BPF-4470-160	2026-05-16	Laboratoire Analyses Plus	P06	2	Magasin
+BPF-4470-161	2026-05-18	 pressing moderne	P06	3	Site web
+BPF-4470-162	2026-05-19	Laboratoire Analyses Plus	P01	20	Téléphone
+BPF-4470-163	2026-05-19	Auto-École Camara	P08	5	Site web
+BPF-4470-164	2026-05-21	Auto-École Camara	P03	2	Site web
+BPF-4470-165	2026-05-22	Auto-École Camara	P06	4	Site web
+BPF-4470-166	2026-05-22	Laboratoire Analyses Plus	P08	3	Magasin
+BPF-4470-167	2026-05-22	librairie folies  d'encre  	P03	2	Site web
+BPF-4470-168	2026-05-23	Agence Mercier Immobilier	P10	5	Magasin
+BPF-4470-169	2026-05-24	Pressing Moderne	P11	20	Site web
+BPF-4470-170	2026-05-25	MENUISERIE bouzid  	P06	1	Site web
+BPF-4470-171	2026-05-25	 LABORATOIRE ANALYSES PLUS  	P03	6	Magasin
+BPF-4470-172	2026-05-26	 menuiserie bouzid	P02	10	Magasin
+BPF-4470-173	2026-05-29	Garage Diallo Auto	P09	6	Magasin
+BPF-4470-174	2026-05-29	Menuiserie Bouzid	P04	2	Magasin
+BPF-4470-175	2026-05-30	transports  kaya	P10	10	Magasin
+BPF-4470-176	2026-05-31	Laboratoire Analyses Plus	P03	3	Site web
+BPF-4470-177	2026-05-31	Auto-École Camara	P07	2	Magasin
+BPF-4470-178	2026-05-31	AUTO-ÉCOLE  CAMARA	P09	2	Site web
+BPF-4470-179	2026-06-02	Menuiserie Bouzid	P05	4	Magasin
+BPF-4470-180	2026-06-03	Auto-École Camara	P09	1	Magasin
+BPF-4470-181	2026-06-06	Transports Kaya	P10	5	Site web
+BPF-4470-182	2026-06-06	AUTO-ÉCOLE  CAMARA	P04	1	Téléphone
+BPF-4470-183	2026-06-06	Menuiserie Bouzid	P01	20	Téléphone
+BPF-4470-184	2026-06-07	MENUISERIE  bouzid  	P01	20	Téléphone
+BPF-4470-185	2026-06-08	Librairie Folies D'encre	P03	6	Téléphone
+BPF-4470-186	2026-06-10	Laboratoire Analyses Plus	P09	1	Site web
+BPF-4470-187	2026-06-10	MENUISERIE BOUZID	P01	100	Téléphone
+BPF-4470-188	2026-06-11	AGENCE MERCIER  immobilier	P03	4	Site web
+BPF-4470-189	2026-06-12	transports  kaya  	P09	2	Site web
+BPF-4470-190	2026-06-13	Laboratoire Analyses Plus	P08	10	Site web
+BPF-4470-191	2026-06-13	AGENCE MERCIER IMMOBILIER  	P06	2	Site web
+BPF-4470-192	2026-06-13	LIBRAIRIE  FOLIES D'ENCRE	P01	10	Site web
+BPF-4470-193	2026-06-13	Cabinet Haddad Conseil	P03	6	Téléphone
+BPF-4470-194	2026-06-13	menuiserie  bouzid	P04	1	Téléphone
+BPF-4470-195	2026-06-14	Agence Mercier Immobilier	P08	10	Site web
+BPF-4470-196	2026-06-15	auto-école  camara  	P03	3	Magasin
+BPF-4470-197	2026-06-17	Agence Mercier Immobilier	P03	4	Téléphone
+BPF-4470-198	2026-06-18	Menuiserie Bouzid	P07	1	Site web
+BPF-4470-199	2026-06-18	 AUTO-ÉCOLE CAMARA	P03	6	Magasin
+BPF-4470-200	2026-06-20	cabinet  haddad conseil	P08	2	Magasin
+BPF-4470-201	2026-06-20	LABORATOIRE ANALYSES PLUS	P10	20	Téléphone
+BPF-4470-202	2026-06-21	Librairie Folies D'encre	P11	5	Site web
+BPF-4470-203	2026-06-22	pressing moderne	P07	1	Téléphone
+BPF-4470-204	2026-06-23	Transports Kaya	P11	20	Magasin
+BPF-4470-205	2026-06-23	Librairie Folies D'encre	P07	1	Magasin
+BPF-4470-206	2026-06-23	Agence Mercier Immobilier	P02	10	Site web
+BPF-4470-207	2026-06-24	transports kaya	P08	5	Magasin
+BPF-4470-208	2026-06-25	Auto-École Camara	P07	2	Téléphone
+BPF-4470-209	2026-06-25	Menuiserie Bouzid	P03	10	Site web
+BPF-4470-210	2026-06-26	Librairie Folies D'encre	P06	4	Téléphone
+BPF-4470-211	2026-06-28	PRESSING  MODERNE	P07	2	Magasin
+BPF-4470-212	2026-06-29	Auto-École Camara	P09	4	Magasin
+BPF-4470-213	2026-06-29	COIFFURE L'INSTANT  	P03	5	Magasin

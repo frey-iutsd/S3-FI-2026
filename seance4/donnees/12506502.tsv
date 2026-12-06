@@ -1,0 +1,218 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3945-001	2026-01-02	bureau d'études lambert  	P09	1	Magasin
+BPF-3945-002	2026-01-04	Clinique Vétérinaire Du Canal	P08	10	Magasin
+BPF-3945-003	2026-01-04	Laboratoire Analyses Plus	P09	2	Magasin
+BPF-3945-004	2026-01-05	 HÔTEL LES tilleuls	P04	1	Téléphone
+BPF-3945-005	2026-01-05	Hôtel Les Tilleuls	P08	2	Téléphone
+BPF-3945-006	2026-01-06	BOULANGERIE LE FOURNIL	P06	3	Site web
+BPF-3945-007	2026-01-07	Coiffure L'instant	P11	10	Téléphone
+BPF-3945-008	2026-01-09	 traiteur saveurs d'asie  	P08	1	Magasin
+BPF-3945-009	2026-01-09	Boulangerie Le Fournil	P03	4	Téléphone
+BPF-3945-010	2026-01-10	COIFFURE L'INSTANT	P11	50	Magasin
+BPF-3945-011	2026-01-11	CLINIQUE VÉTÉRINAIRE DU CANAL	P09	1	Téléphone
+BPF-3945-012	2026-01-12	Bureau D'études Lambert	P07	1	Téléphone
+BPF-3945-013	2026-01-12	HÔTEL  LES TILLEULS	P10	20	Site web
+BPF-3945-014	2026-01-12	boulangerie le fournil	P06	1	Magasin
+BPF-3945-015	2026-01-15	COIFFURE L'INSTANT  	P11	20	Téléphone
+BPF-3945-016	2026-01-15	hôtel  LES TILLEULS  	P01	10	Téléphone
+BPF-3945-017	2026-01-16	Boulangerie Le Fournil	P05	1	Magasin
+BPF-3945-018	2026-01-17	Clinique Vétérinaire Du Canal	P02	10	Magasin
+BPF-3945-019	2026-01-17	Bureau D'études Lambert	P04	1	Téléphone
+BPF-3945-020	2026-01-17	HÔTEL LES TILLEULS  	P07	3	Site web
+BPF-3945-021	2026-01-18	Menuiserie Bouzid	P07	1	Site web
+BPF-3945-022	2026-01-18	coiffure  L'INSTANT	P01	40	Téléphone
+BPF-3945-023	2026-01-19	CLINIQUE VÉTÉRINAIRE DU  CANAL	P10	30	Magasin
+BPF-3945-024	2026-01-19	BUREAU D'ÉTUDES LAMBERT	P01	40	Magasin
+BPF-3945-025	2026-01-20	coiffure  l'instant  	P03	4	Magasin
+BPF-3945-026	2026-01-21	Clinique Vétérinaire Du Canal	P08	1	Magasin
+BPF-3945-027	2026-01-22	Traiteur Saveurs D'asie	P08	5	Site web
+BPF-3945-028	2026-01-22	Hôtel Les Tilleuls	P06	2	Site web
+BPF-3945-029	2026-01-25	traiteur  saveurs d'asie	P09	4	Téléphone
+BPF-3945-030	2026-01-26	laboratoire analyses  PLUS	P10	30	Magasin
+BPF-3945-031	2026-01-26	Librairie Folies D'encre	P05	2	Site web
+BPF-3945-032	2026-01-26	Coiffure L'instant	P04	6	Téléphone
+BPF-3945-033	2026-01-26	TRAITEUR  SAVEURS D'ASIE  	P10	10	Site web
+BPF-3945-034	2026-01-27	ferreira  rénovation	P10	30	Magasin
+BPF-3945-035	2026-01-28	menuiserie  bouzid	P01	100	Site web
+BPF-3945-036	2026-01-28	traiteur SAVEURS D'ASIE	P03	3	Téléphone
+BPF-3945-037	2026-01-31	AUTO-ÉCOLE CAMARA	P03	10	Site web
+BPF-3945-038	2026-01-31	MENUISERIE BOUZID	P10	2	Site web
+BPF-3945-039	2026-02-01	HÔTEL LES TILLEULS  	P06	2	Magasin
+BPF-3945-040	2026-02-01	 coiffure  l'instant  	P09	2	Téléphone
+BPF-3945-041	2026-02-03	 clinique vétérinaire du canal  	P01	5	Magasin
+BPF-3945-042	2026-02-03	 transports  kaya	P01	10	Site web
+BPF-3945-043	2026-02-03	Boulangerie Le Fournil	P06	1	Site web
+BPF-3945-044	2026-02-04	Coiffure L'instant	P01	40	Site web
+BPF-3945-045	2026-02-05	Boulangerie Le Fournil	P02	1	Magasin
+BPF-3945-046	2026-02-05	Coiffure L'instant	P01	10	Téléphone
+BPF-3945-047	2026-02-05	menuiserie bouzid	P02	10	Site web
+BPF-3945-048	2026-02-06	COIFFURE L'INSTANT  	P06	1	Magasin
+BPF-3945-049	2026-02-07	Boulangerie Le Fournil	P09	8	Magasin
+BPF-3945-050	2026-02-08	coiffure  l'instant	P07	2	Magasin
+BPF-3945-051	2026-02-08	 hôtel les  tilleuls	P09	8	Site web
+BPF-3945-052	2026-02-08	traiteur saveurs d'asie  	P01	10	Magasin
+BPF-3945-053	2026-02-09	Menuiserie Bouzid	P10	10	Magasin
+BPF-3945-054	2026-02-09	Librairie Folies D'encre	P09	8	Téléphone
+BPF-3945-055	2026-02-10	Boulangerie Le Fournil	P01	40	Magasin
+BPF-3945-056	2026-02-12	AUTO-ÉCOLE CAMARA  	P05	4	Site web
+BPF-3945-057	2026-02-13	Bureau D'études Lambert	P07	5	Magasin
+BPF-3945-058	2026-02-13	coiffure  l'instant	P08	10	Site web
+BPF-3945-059	2026-02-14	BOULANGERIE LE  FOURNIL	P07	2	Magasin
+BPF-3945-060	2026-02-14	Auto-École Camara	P10	30	Magasin
+BPF-3945-061	2026-02-15	 TRAITEUR saveurs D'ASIE  	P05	2	Téléphone
+BPF-3945-062	2026-02-16	 BOULANGERIE LE FOURNIL  	P08	3	Téléphone
+BPF-3945-063	2026-02-21	FERREIRA  RÉNOVATION	P01	10	Site web
+BPF-3945-064	2026-02-21	CLINIQUE VÉTÉRINAIRE DU  CANAL	P06	2	Téléphone
+BPF-3945-065	2026-02-23	MENUISERIE BOUZID	P10	5	Site web
+BPF-3945-066	2026-02-23	TRAITEUR  SAVEURS D'ASIE	P05	3	Magasin
+BPF-3945-067	2026-02-23	Menuiserie Bouzid	P05	2	Site web
+BPF-3945-068	2026-02-25	Coiffure L'instant	P06	1	Site web
+BPF-3945-069	2026-02-25	Hôtel Les Tilleuls	P08	5	Site web
+BPF-3945-070	2026-02-26	Traiteur Saveurs D'asie	P01	40	Site web
+BPF-3945-071	2026-02-28	boulangerie le fournil	P10	30	Téléphone
+BPF-3945-072	2026-02-28	Menuiserie Bouzid	P01	10	Site web
+BPF-3945-073	2026-02-28	Auto-École Camara	P08	2	Site web
+BPF-3945-074	2026-03-01	 HÔTEL LES TILLEULS	P07	2	Téléphone
+BPF-3945-075	2026-03-01	Clinique Vétérinaire Du Canal	P11	40	Site web
+BPF-3945-076	2026-03-02	hôtel LES TILLEULS	P08	10	Téléphone
+BPF-3945-077	2026-03-03	Menuiserie Bouzid	P07	1	Magasin
+BPF-3945-078	2026-03-04	Bureau D'études Lambert	P07	5	Site web
+BPF-3945-079	2026-03-04	Menuiserie Bouzid	P08	8	Magasin
+BPF-3945-080	2026-03-04	 auto-école camara  	P02	4	Magasin
+BPF-3945-081	2026-03-06	CLINIQUE VÉTÉRINAIRE  DU CANAL	P06	1	Magasin
+BPF-3945-082	2026-03-07	 clinique vétérinaire DU  CANAL	P01	5	Site web
+BPF-3945-083	2026-03-07	TRAITEUR SAVEURS  D'ASIE	P10	2	Site web
+BPF-3945-084	2026-03-08	 boulangerie le  fournil  	P02	5	Magasin
+BPF-3945-085	2026-03-08	MENUISERIE  BOUZID	P09	2	Téléphone
+BPF-3945-086	2026-03-08	Traiteur Saveurs D'asie	P06	3	Site web
+BPF-3945-087	2026-03-09	COIFFURE l'instant	P08	10	Site web
+BPF-3945-088	2026-03-09	 clinique vétérinaire du canal	P07	3	Magasin
+BPF-3945-089	2026-03-09	HÔTEL LES  TILLEULS	P11	40	Magasin
+BPF-3945-090	2026-03-13	 HÔTEL  LES TILLEULS	P02	10	Téléphone
+BPF-3945-091	2026-03-14	AUTO-ÉCOLE  CAMARA  	P09	6	Magasin
+BPF-3945-092	2026-03-15	 hôtel les tilleuls	P01	50	Magasin
+BPF-3945-093	2026-03-17	TRAITEUR SAVEURS D'ASIE	P10	10	Magasin
+BPF-3945-094	2026-03-18	Traiteur Saveurs D'asie	P10	2	Magasin
+BPF-3945-095	2026-03-19	BUREAU d'études LAMBERT  	P10	10	Téléphone
+BPF-3945-096	2026-03-20	Bureau D'études Lambert	P08	2	Magasin
+BPF-3945-097	2026-03-22	Coiffure L'instant	P02	3	Site web
+BPF-3945-098	2026-03-22	Coiffure L'instant	P08	3	Site web
+BPF-3945-099	2026-03-22	 AUTO-ÉCOLE camara	P06	1	Magasin
+BPF-3945-100	2026-03-23	FERREIRA  RÉNOVATION  	P02	10	Magasin
+BPF-3945-101	2026-03-24	Menuiserie Bouzid	P08	1	Téléphone
+BPF-3945-102	2026-03-25	hôtel  LES TILLEULS	P03	4	Site web
+BPF-3945-103	2026-03-25	Menuiserie Bouzid	P05	3	Téléphone
+BPF-3945-104	2026-03-26	CLINIQUE VÉTÉRINAIRE DU CANAL	P08	2	Magasin
+BPF-3945-105	2026-03-28	HÔTEL LES TILLEULS	P01	10	Téléphone
+BPF-3945-106	2026-03-29	Coiffure L'instant	P10	10	Site web
+BPF-3945-107	2026-03-29	 bureau D'ÉTUDES  LAMBERT	P08	2	Magasin
+BPF-3945-108	2026-03-31	Librairie Folies D'encre	P10	10	Magasin
+BPF-3945-109	2026-03-31	hôtel les tilleuls	P08	5	Magasin
+BPF-3945-110	2026-03-31	Traiteur Saveurs D'asie	P09	8	Site web
+BPF-3945-111	2026-04-01	 coiffure l'instant  	P08	3	Magasin
+BPF-3945-112	2026-04-02	Menuiserie Bouzid	P08	3	Magasin
+BPF-3945-113	2026-04-03	Coiffure L'instant	P10	10	Magasin
+BPF-3945-114	2026-04-04	laboratoire analyses  plus	P07	3	Site web
+BPF-3945-115	2026-04-05	Menuiserie Bouzid	P03	2	Magasin
+BPF-3945-116	2026-04-06	HÔTEL LES TILLEULS  	P07	3	Magasin
+BPF-3945-117	2026-04-06	coiffure l'instant  	P01	50	Magasin
+BPF-3945-118	2026-04-08	Clinique Vétérinaire Du Canal	P08	3	Site web
+BPF-3945-119	2026-04-08	COIFFURE  L'INSTANT	P04	2	Magasin
+BPF-3945-120	2026-04-11	HÔTEL LES TILLEULS	P06	3	Magasin
+BPF-3945-121	2026-04-12	Librairie Folies D'encre	P04	2	Magasin
+BPF-3945-122	2026-04-14	Laboratoire Analyses Plus	P05	2	Site web
+BPF-3945-123	2026-04-15	 BOULANGERIE LE FOURNIL	P05	2	Site web
+BPF-3945-124	2026-04-18	clinique VÉTÉRINAIRE du  canal  	P01	100	Site web
+BPF-3945-125	2026-04-18	MENUISERIE  BOUZID  	P09	2	Magasin
+BPF-3945-126	2026-04-19	COIFFURE L'INSTANT	P01	5	Magasin
+BPF-3945-127	2026-04-19	 CLINIQUE VÉTÉRINAIRE DU CANAL	P08	3	Téléphone
+BPF-3945-128	2026-04-20	menuiserie  BOUZID	P03	6	Site web
+BPF-3945-129	2026-04-20	Hôtel Les Tilleuls	P11	5	Magasin
+BPF-3945-130	2026-04-22	Hôtel Les Tilleuls	P10	10	Site web
+BPF-3945-131	2026-04-23	Menuiserie Bouzid	P01	5	Site web
+BPF-3945-132	2026-04-24	Laboratoire Analyses Plus	P09	2	Magasin
+BPF-3945-133	2026-04-24	Menuiserie Bouzid	P11	20	Site web
+BPF-3945-134	2026-04-25	HÔTEL LES  TILLEULS	P09	8	Magasin
+BPF-3945-135	2026-04-26	Menuiserie Bouzid	P02	1	Magasin
+BPF-3945-136	2026-04-26	Traiteur Saveurs D'asie	P03	5	Site web
+BPF-3945-137	2026-04-26	BOULANGERIE LE  FOURNIL  	P10	10	Site web
+BPF-3945-138	2026-04-27	clinique vétérinaire  du canal	P08	8	Magasin
+BPF-3945-139	2026-04-28	LABORATOIRE ANALYSES plus  	P08	5	Site web
+BPF-3945-140	2026-04-29	Boulangerie Le Fournil	P04	1	Site web
+BPF-3945-141	2026-04-29	Hôtel Les Tilleuls	P02	10	Site web
+BPF-3945-142	2026-04-30	BOULANGERIE LE FOURNIL	P08	2	Magasin
+BPF-3945-143	2026-04-30	 TRAITEUR SAVEURS  D'ASIE	P05	2	Magasin
+BPF-3945-144	2026-05-01	HÔTEL LES TILLEULS	P01	50	Site web
+BPF-3945-145	2026-05-01	boulangerie  LE fournil	P06	2	Site web
+BPF-3945-146	2026-05-03	librairie  folies d'encre	P07	2	Site web
+BPF-3945-147	2026-05-04	boulangerie le fournil	P07	1	Magasin
+BPF-3945-148	2026-05-07	Bureau D'études Lambert	P04	3	Site web
+BPF-3945-149	2026-05-08	 COIFFURE L'INSTANT  	P09	2	Magasin
+BPF-3945-150	2026-05-09	TRANSPORTS KAYA	P05	2	Site web
+BPF-3945-151	2026-05-09	HÔTEL LES TILLEULS	P09	8	Magasin
+BPF-3945-152	2026-05-10	BUREAU D'ÉTUDES LAMBERT	P04	4	Site web
+BPF-3945-153	2026-05-11	Clinique Vétérinaire Du Canal	P03	5	Magasin
+BPF-3945-154	2026-05-12	BOULANGERIE LE  FOURNIL	P08	10	Site web
+BPF-3945-155	2026-05-12	MENUISERIE BOUZID	P10	10	Site web
+BPF-3945-156	2026-05-12	Laboratoire Analyses Plus	P11	50	Magasin
+BPF-3945-157	2026-05-12	Coiffure L'instant	P04	3	Site web
+BPF-3945-158	2026-05-12	LABORATOIRE ANALYSES PLUS	P09	8	Téléphone
+BPF-3945-159	2026-05-13	menuiserie  bouzid  	P09	2	Site web
+BPF-3945-160	2026-05-13	HÔTEL LES  TILLEULS	P07	2	Magasin
+BPF-3945-161	2026-05-14	Hôtel Les Tilleuls	P10	2	Téléphone
+BPF-3945-162	2026-05-14	 MENUISERIE BOUZID  	P06	4	Site web
+BPF-3945-163	2026-05-15	 clinique vétérinaire du canal	P10	20	Site web
+BPF-3945-164	2026-05-16	Traiteur Saveurs D'asie	P08	10	Magasin
+BPF-3945-165	2026-05-17	laboratoire analyses plus	P10	20	Téléphone
+BPF-3945-166	2026-05-17	Menuiserie Bouzid	P11	50	Magasin
+BPF-3945-167	2026-05-18	Boulangerie Le Fournil	P01	40	Magasin
+BPF-3945-168	2026-05-19	 TRAITEUR  SAVEURS D'ASIE	P03	5	Téléphone
+BPF-3945-169	2026-05-20	coiffure  l'instant  	P03	2	Téléphone
+BPF-3945-170	2026-05-21	Laboratoire Analyses Plus	P01	5	Site web
+BPF-3945-171	2026-05-22	menuiserie  bouzid  	P10	2	Magasin
+BPF-3945-172	2026-05-23	laboratoire  analyses plus  	P01	50	Téléphone
+BPF-3945-173	2026-05-23	 CLINIQUE VÉTÉRINAIRE DU CANAL	P09	2	Téléphone
+BPF-3945-174	2026-05-24	coiffure  l'instant	P10	30	Magasin
+BPF-3945-175	2026-05-26	Boulangerie Le Fournil	P09	4	Site web
+BPF-3945-176	2026-05-26	ferreira  rénovation	P02	5	Téléphone
+BPF-3945-177	2026-05-26	Traiteur Saveurs D'asie	P11	40	Magasin
+BPF-3945-178	2026-05-27	HÔTEL LES  TILLEULS  	P06	1	Magasin
+BPF-3945-179	2026-05-28	Bureau D'études Lambert	P03	10	Site web
+BPF-3945-180	2026-05-28	Bureau D'études Lambert	P09	4	Téléphone
+BPF-3945-181	2026-05-29	Menuiserie Bouzid	P11	50	Téléphone
+BPF-3945-182	2026-05-30	Coiffure L'instant	P01	10	Téléphone
+BPF-3945-183	2026-05-31	clinique vétérinaire du canal	P09	6	Magasin
+BPF-3945-184	2026-05-31	CLINIQUE VÉTÉRINAIRE du canal  	P06	4	Téléphone
+BPF-3945-185	2026-06-01	 coiffure  l'instant	P08	5	Magasin
+BPF-3945-186	2026-06-02	Laboratoire Analyses Plus	P01	100	Téléphone
+BPF-3945-187	2026-06-03	BOULANGERIE LE fournil  	P10	5	Site web
+BPF-3945-188	2026-06-03	CLINIQUE VÉTÉRINAIRE DU CANAL	P03	4	Magasin
+BPF-3945-189	2026-06-05	Laboratoire Analyses Plus	P09	4	Magasin
+BPF-3945-190	2026-06-05	Menuiserie Bouzid	P03	2	Magasin
+BPF-3945-191	2026-06-05	BOULANGERIE LE FOURNIL	P05	2	Téléphone
+BPF-3945-192	2026-06-06	Clinique Vétérinaire Du Canal	P08	5	Téléphone
+BPF-3945-193	2026-06-06	Coiffure L'instant	P09	6	Magasin
+BPF-3945-194	2026-06-07	coiffure l'instant	P01	25	Magasin
+BPF-3945-195	2026-06-07	Laboratoire Analyses Plus	P10	10	Site web
+BPF-3945-196	2026-06-08	Clinique Vétérinaire Du Canal	P01	10	Site web
+BPF-3945-197	2026-06-09	boulangerie le  fournil	P06	3	Magasin
+BPF-3945-198	2026-06-10	Bureau D'études Lambert	P01	10	Magasin
+BPF-3945-199	2026-06-11	BUREAU d'études lambert	P02	3	Magasin
+BPF-3945-200	2026-06-13	Auto-École Camara	P02	4	Site web
+BPF-3945-201	2026-06-13	Hôtel Les Tilleuls	P05	1	Site web
+BPF-3945-202	2026-06-13	Coiffure L'instant	P07	2	Magasin
+BPF-3945-203	2026-06-15	Boulangerie Le Fournil	P02	5	Site web
+BPF-3945-204	2026-06-15	 hôtel  les tilleuls	P11	20	Téléphone
+BPF-3945-205	2026-06-16	bureau  d'études lambert	P10	10	Site web
+BPF-3945-206	2026-06-17	hôtel LES TILLEULS  	P08	2	Magasin
+BPF-3945-207	2026-06-17	traiteur saveurs d'asie	P08	2	Magasin
+BPF-3945-208	2026-06-18	COIFFURE L'INSTANT	P07	1	Téléphone
+BPF-3945-209	2026-06-18	auto-école camara  	P01	25	Magasin
+BPF-3945-210	2026-06-20	HÔTEL LES TILLEULS	P09	2	Site web
+BPF-3945-211	2026-06-22	coiffure l'instant	P10	5	Téléphone
+BPF-3945-212	2026-06-22	 traiteur saveurs d'asie  	P11	40	Magasin
+BPF-3945-213	2026-06-25	Laboratoire Analyses Plus	P06	2	Téléphone
+BPF-3945-214	2026-06-27	 menuiserie  bouzid  	P09	6	Magasin
+BPF-3945-215	2026-06-28	Hôtel Les Tilleuls	P09	8	Magasin
+BPF-3945-216	2026-06-30	Hôtel Les Tilleuls	P08	10	Magasin
+BPF-3945-217	2026-06-30	Laboratoire Analyses Plus	P08	2	Magasin

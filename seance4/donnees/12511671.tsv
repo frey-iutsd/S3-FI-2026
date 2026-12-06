@@ -1,0 +1,189 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6140-001	2026-01-06	Restaurant Le Saint-Do	P02	10	Magasin
+BPF-6140-002	2026-01-09	LIBRAIRIE FOLIES D'ENCRE	P08	10	Magasin
+BPF-6140-003	2026-01-11	Pressing Moderne	P02	4	Site web
+BPF-6140-004	2026-01-11	 fleurs et compagnie	P07	3	Téléphone
+BPF-6140-005	2026-01-11	FERREIRA rénovation  	P03	3	Site web
+BPF-6140-006	2026-01-13	Garage Diallo Auto	P02	2	Site web
+BPF-6140-007	2026-01-14	 RESTAURANT LE SAINT-DO  	P11	20	Téléphone
+BPF-6140-008	2026-01-15	 garage DIALLO  AUTO	P03	5	Site web
+BPF-6140-009	2026-01-17	Fleurs Et Compagnie	P11	10	Magasin
+BPF-6140-010	2026-01-17	Crèche Les Petits Pas	P10	20	Magasin
+BPF-6140-011	2026-01-19	LIBRAIRIE  FOLIES D'ENCRE	P11	20	Site web
+BPF-6140-012	2026-01-20	 menuiserie bouzid	P02	2	Site web
+BPF-6140-013	2026-01-20	Coiffure L'instant	P05	2	Magasin
+BPF-6140-014	2026-01-21	CABINET HADDAD CONSEIL	P05	2	Magasin
+BPF-6140-015	2026-01-22	 CABINET HADDAD CONSEIL	P10	2	Téléphone
+BPF-6140-016	2026-01-27	Cabinet Haddad Conseil	P01	100	Magasin
+BPF-6140-017	2026-01-29	menuiserie bouzid	P02	3	Site web
+BPF-6140-018	2026-01-29	Ferreira Rénovation	P03	5	Magasin
+BPF-6140-019	2026-01-29	traiteur saveurs d'asie	P01	10	Téléphone
+BPF-6140-020	2026-01-29	Crèche Les Petits Pas	P03	10	Téléphone
+BPF-6140-021	2026-01-30	Pressing Moderne	P04	4	Site web
+BPF-6140-022	2026-01-30	 pressing moderne	P04	1	Site web
+BPF-6140-023	2026-02-03	Menuiserie Bouzid	P08	2	Site web
+BPF-6140-024	2026-02-05	CABINET HADDAD CONSEIL  	P10	5	Site web
+BPF-6140-025	2026-02-07	 garage diallo AUTO	P02	10	Téléphone
+BPF-6140-026	2026-02-07	 CABINET HADDAD CONSEIL  	P08	3	Site web
+BPF-6140-027	2026-02-09	Librairie Folies D'encre	P04	3	Magasin
+BPF-6140-028	2026-02-09	Ferreira Rénovation	P05	4	Site web
+BPF-6140-029	2026-02-10	Pressing Moderne	P03	10	Magasin
+BPF-6140-030	2026-02-10	 MENUISERIE BOUZID	P07	1	Site web
+BPF-6140-031	2026-02-10	TRANSPORTS KAYA  	P01	20	Magasin
+BPF-6140-032	2026-02-11	COIFFURE  L'INSTANT  	P04	1	Site web
+BPF-6140-033	2026-02-14	menuiserie bouzid	P01	5	Magasin
+BPF-6140-034	2026-02-15	Librairie Folies D'encre	P08	5	Site web
+BPF-6140-035	2026-02-15	 transports kaya	P09	2	Magasin
+BPF-6140-036	2026-02-16	LIBRAIRIE FOLIES  d'encre	P05	2	Site web
+BPF-6140-037	2026-02-16	fleurs ET COMPAGNIE	P11	20	Magasin
+BPF-6140-038	2026-02-18	Ferreira Rénovation	P04	4	Site web
+BPF-6140-039	2026-02-19	Coiffure L'instant	P03	10	Magasin
+BPF-6140-040	2026-02-19	Coiffure L'instant	P04	1	Téléphone
+BPF-6140-041	2026-02-19	traiteur SAVEURS  D'ASIE	P09	4	Site web
+BPF-6140-042	2026-02-24	 crèche les  petits pas	P02	4	Site web
+BPF-6140-043	2026-02-25	cabinet haddad  conseil	P07	5	Téléphone
+BPF-6140-044	2026-02-26	FERREIRA  rénovation	P08	1	Téléphone
+BPF-6140-045	2026-02-26	FLEURS ET COMPAGNIE	P06	3	Magasin
+BPF-6140-046	2026-02-26	crèche les petits  pas	P09	8	Site web
+BPF-6140-047	2026-02-27	Transports Kaya	P01	10	Magasin
+BPF-6140-048	2026-02-27	 librairie FOLIES D'ENCRE	P08	1	Téléphone
+BPF-6140-049	2026-02-28	Cabinet Haddad Conseil	P02	3	Magasin
+BPF-6140-050	2026-03-01	Cabinet Haddad Conseil	P02	10	Téléphone
+BPF-6140-051	2026-03-01	Traiteur Saveurs D'asie	P07	5	Site web
+BPF-6140-052	2026-03-01	 GARAGE DIALLO AUTO	P02	4	Téléphone
+BPF-6140-053	2026-03-01	Cabinet Haddad Conseil	P09	1	Site web
+BPF-6140-054	2026-03-01	 RESTAURANT  LE SAINT-DO	P05	4	Site web
+BPF-6140-055	2026-03-01	ferreira rénovation  	P09	2	Magasin
+BPF-6140-056	2026-03-02	Transports Kaya	P03	5	Magasin
+BPF-6140-057	2026-03-04	Fleurs Et Compagnie	P04	1	Magasin
+BPF-6140-058	2026-03-04	Coiffure L'instant	P02	5	Magasin
+BPF-6140-059	2026-03-04	 cabinet haddad conseil	P01	10	Site web
+BPF-6140-060	2026-03-06	TRAITEUR SAVEURS D'ASIE	P11	10	Téléphone
+BPF-6140-061	2026-03-07	 CRÈCHE LES PETITS PAS	P05	1	Magasin
+BPF-6140-062	2026-03-08	Coiffure L'instant	P04	2	Magasin
+BPF-6140-063	2026-03-09	CABINET haddad  CONSEIL  	P09	6	Magasin
+BPF-6140-064	2026-03-10	PRESSING MODERNE	P02	2	Téléphone
+BPF-6140-065	2026-03-10	 PRESSING  MODERNE	P04	6	Magasin
+BPF-6140-066	2026-03-11	Ferreira Rénovation	P03	2	Magasin
+BPF-6140-067	2026-03-12	Coiffure L'instant	P08	2	Magasin
+BPF-6140-068	2026-03-13	 crèche les petits  pas	P08	3	Téléphone
+BPF-6140-069	2026-03-14	Transports Kaya	P08	2	Magasin
+BPF-6140-070	2026-03-15	 restaurant LE SAINT-DO	P03	2	Téléphone
+BPF-6140-071	2026-03-16	Traiteur Saveurs D'asie	P02	1	Site web
+BPF-6140-072	2026-03-17	CRÈCHE LES petits pas  	P11	5	Site web
+BPF-6140-073	2026-03-18	ferreira rénovation	P02	3	Site web
+BPF-6140-074	2026-03-18	 LIBRAIRIE folies d'encre  	P01	10	Magasin
+BPF-6140-075	2026-03-19	Librairie Folies D'encre	P09	8	Magasin
+BPF-6140-076	2026-03-22	Librairie Folies D'encre	P01	50	Site web
+BPF-6140-077	2026-03-22	CRÈCHE les petits PAS	P09	4	Magasin
+BPF-6140-078	2026-03-23	Fleurs Et Compagnie	P09	8	Site web
+BPF-6140-079	2026-03-24	Menuiserie Bouzid	P06	1	Téléphone
+BPF-6140-080	2026-03-24	Transports Kaya	P03	1	Site web
+BPF-6140-081	2026-03-25	Cabinet Haddad Conseil	P11	20	Magasin
+BPF-6140-082	2026-03-27	TRAITEUR SAVEURS D'ASIE	P09	2	Téléphone
+BPF-6140-083	2026-03-27	librairie folies d'encre  	P08	5	Site web
+BPF-6140-084	2026-03-28	Ferreira Rénovation	P05	1	Site web
+BPF-6140-085	2026-03-28	TRANSPORTS  KAYA	P05	3	Magasin
+BPF-6140-086	2026-03-30	LIBRAIRIE FOLIES D'ENCRE  	P10	10	Magasin
+BPF-6140-087	2026-03-31	traiteur saveurs d'asie	P02	3	Magasin
+BPF-6140-088	2026-04-02	cabinet haddad  conseil	P07	2	Téléphone
+BPF-6140-089	2026-04-02	Cabinet Haddad Conseil	P11	5	Téléphone
+BPF-6140-090	2026-04-03	 FERREIRA  RÉNOVATION	P05	1	Magasin
+BPF-6140-091	2026-04-04	crèche les petits pas	P07	5	Site web
+BPF-6140-092	2026-04-05	 RESTAURANT LE SAINT-DO	P04	1	Site web
+BPF-6140-093	2026-04-06	Ferreira Rénovation	P01	40	Magasin
+BPF-6140-094	2026-04-07	Traiteur Saveurs D'asie	P02	10	Magasin
+BPF-6140-095	2026-04-07	Traiteur Saveurs D'asie	P06	2	Téléphone
+BPF-6140-096	2026-04-07	 RESTAURANT LE SAINT-DO	P11	50	Site web
+BPF-6140-097	2026-04-08	restaurant le saint-do	P02	5	Magasin
+BPF-6140-098	2026-04-10	FLEURS ET  COMPAGNIE	P01	20	Site web
+BPF-6140-099	2026-04-11	Menuiserie Bouzid	P06	2	Magasin
+BPF-6140-100	2026-04-13	librairie  folies d'encre	P05	2	Téléphone
+BPF-6140-101	2026-04-15	 FERREIRA RÉNOVATION	P03	5	Téléphone
+BPF-6140-102	2026-04-16	 fleurs ET COMPAGNIE  	P05	2	Site web
+BPF-6140-103	2026-04-17	Transports Kaya	P02	2	Site web
+BPF-6140-104	2026-04-17	 fleurs et compagnie	P01	5	Magasin
+BPF-6140-105	2026-04-17	Garage Diallo Auto	P10	5	Magasin
+BPF-6140-106	2026-04-18	FLEURS ET compagnie  	P07	3	Téléphone
+BPF-6140-107	2026-04-19	COIFFURE L'INSTANT	P02	3	Site web
+BPF-6140-108	2026-04-20	restaurant le saint-do  	P07	3	Magasin
+BPF-6140-109	2026-04-22	Ferreira Rénovation	P11	50	Site web
+BPF-6140-110	2026-04-22	restaurant le saint-do  	P10	30	Magasin
+BPF-6140-111	2026-04-22	crèche les petits pas	P06	2	Téléphone
+BPF-6140-112	2026-04-24	Menuiserie Bouzid	P06	2	Magasin
+BPF-6140-113	2026-04-24	Librairie Folies D'encre	P11	40	Site web
+BPF-6140-114	2026-04-24	TRANSPORTS KAYA	P10	30	Magasin
+BPF-6140-115	2026-04-25	Librairie Folies D'encre	P03	3	Magasin
+BPF-6140-116	2026-04-25	 CABINET  HADDAD CONSEIL	P05	1	Téléphone
+BPF-6140-117	2026-04-26	transports kaya	P03	1	Site web
+BPF-6140-118	2026-04-28	menuiserie bouzid	P05	2	Site web
+BPF-6140-119	2026-04-28	Transports Kaya	P03	6	Site web
+BPF-6140-120	2026-04-29	Cabinet Haddad Conseil	P05	3	Téléphone
+BPF-6140-121	2026-04-30	Cabinet Haddad Conseil	P05	2	Téléphone
+BPF-6140-122	2026-05-03	restaurant le  SAINT-DO	P01	10	Magasin
+BPF-6140-123	2026-05-03	LIBRAIRIE FOLIES  D'ENCRE  	P10	30	Site web
+BPF-6140-124	2026-05-03	librairie FOLIES  D'ENCRE  	P01	50	Site web
+BPF-6140-125	2026-05-04	 fleurs ET COMPAGNIE	P08	2	Téléphone
+BPF-6140-126	2026-05-05	CRÈCHE LES PETITS PAS	P05	2	Téléphone
+BPF-6140-127	2026-05-06	Fleurs Et Compagnie	P03	2	Téléphone
+BPF-6140-128	2026-05-07	garage diallo auto	P05	2	Site web
+BPF-6140-129	2026-05-09	traiteur saveurs d'asie  	P03	4	Magasin
+BPF-6140-130	2026-05-11	Coiffure L'instant	P05	1	Site web
+BPF-6140-131	2026-05-11	 ferreira rénovation  	P06	1	Site web
+BPF-6140-132	2026-05-11	TRAITEUR SAVEURS D'ASIE	P03	4	Site web
+BPF-6140-133	2026-05-16	Librairie Folies D'encre	P07	3	Magasin
+BPF-6140-134	2026-05-16	 garage diallo auto	P02	3	Site web
+BPF-6140-135	2026-05-17	TRAITEUR  SAVEURS D'ASIE  	P05	1	Téléphone
+BPF-6140-136	2026-05-17	MENUISERIE  BOUZID	P05	2	Magasin
+BPF-6140-137	2026-05-17	Restaurant Le Saint-Do	P04	1	Site web
+BPF-6140-138	2026-05-18	 TRAITEUR  SAVEURS D'ASIE	P07	1	Téléphone
+BPF-6140-139	2026-05-18	Librairie Folies D'encre	P08	1	Magasin
+BPF-6140-140	2026-05-18	Menuiserie Bouzid	P05	3	Téléphone
+BPF-6140-141	2026-05-18	FLEURS ET compagnie	P02	2	Site web
+BPF-6140-142	2026-05-20	LIBRAIRIE FOLIES D'ENCRE  	P02	10	Site web
+BPF-6140-143	2026-05-21	Garage Diallo Auto	P02	10	Magasin
+BPF-6140-144	2026-05-23	Restaurant Le Saint-Do	P10	30	Site web
+BPF-6140-145	2026-05-23	Cabinet Haddad Conseil	P02	4	Magasin
+BPF-6140-146	2026-05-24	LIBRAIRIE folies d'encre	P02	1	Site web
+BPF-6140-147	2026-05-25	Crèche Les Petits Pas	P05	1	Site web
+BPF-6140-148	2026-05-26	Librairie Folies D'encre	P05	1	Magasin
+BPF-6140-149	2026-05-26	CRÈCHE LES PETITS PAS  	P10	10	Téléphone
+BPF-6140-150	2026-05-27	Librairie Folies D'encre	P01	10	Téléphone
+BPF-6140-151	2026-05-28	 pressing  moderne	P10	2	Site web
+BPF-6140-152	2026-05-29	ferreira rénovation  	P04	4	Magasin
+BPF-6140-153	2026-05-29	cabinet haddad conseil  	P03	3	Site web
+BPF-6140-154	2026-05-29	Restaurant Le Saint-Do	P05	3	Site web
+BPF-6140-155	2026-05-29	FLEURS ET  COMPAGNIE	P02	1	Magasin
+BPF-6140-156	2026-05-30	TRANSPORTS  KAYA	P01	10	Magasin
+BPF-6140-157	2026-06-02	 librairie folies d'encre	P03	5	Site web
+BPF-6140-158	2026-06-04	 traiteur  saveurs D'ASIE	P06	2	Site web
+BPF-6140-159	2026-06-05	Ferreira Rénovation	P01	25	Téléphone
+BPF-6140-160	2026-06-07	 librairie folies d'encre	P05	1	Téléphone
+BPF-6140-161	2026-06-07	Crèche Les Petits Pas	P07	5	Site web
+BPF-6140-162	2026-06-08	 traiteur saveurs  d'asie	P01	20	Site web
+BPF-6140-163	2026-06-08	Cabinet Haddad Conseil	P10	20	Téléphone
+BPF-6140-164	2026-06-10	Ferreira Rénovation	P10	10	Magasin
+BPF-6140-165	2026-06-12	FLEURS ET  compagnie	P08	2	Magasin
+BPF-6140-166	2026-06-13	 traiteur saveurs d'asie	P01	25	Magasin
+BPF-6140-167	2026-06-14	Librairie Folies D'encre	P04	2	Magasin
+BPF-6140-168	2026-06-14	Restaurant Le Saint-Do	P07	1	Magasin
+BPF-6140-169	2026-06-14	Ferreira Rénovation	P07	2	Site web
+BPF-6140-170	2026-06-15	transports KAYA	P01	10	Téléphone
+BPF-6140-171	2026-06-16	Restaurant Le Saint-Do	P01	10	Magasin
+BPF-6140-172	2026-06-16	FLEURS ET COMPAGNIE  	P01	10	Site web
+BPF-6140-173	2026-06-21	Menuiserie Bouzid	P04	6	Magasin
+BPF-6140-174	2026-06-21	CRÈCHE LES PETITS  PAS	P04	2	Site web
+BPF-6140-175	2026-06-23	traiteur saveurs  d'asie	P11	5	Magasin
+BPF-6140-176	2026-06-23	Cabinet Haddad Conseil	P02	1	Magasin
+BPF-6140-177	2026-06-24	TRANSPORTS KAYA	P02	1	Téléphone
+BPF-6140-178	2026-06-25	 menuiserie  bouzid	P06	3	Site web
+BPF-6140-179	2026-06-25	 menuiserie bouzid	P02	2	Site web
+BPF-6140-180	2026-06-27	FLEURS  ET COMPAGNIE	P11	20	Magasin
+BPF-6140-181	2026-06-28	Ferreira Rénovation	P07	2	Magasin
+BPF-6140-182	2026-06-28	 TRAITEUR SAVEURS D'ASIE	P07	3	Téléphone
+BPF-6140-183	2026-06-29	cabinet haddad conseil	P02	1	Magasin
+BPF-6140-184	2026-06-29	Cabinet Haddad Conseil	P01	50	Magasin
+BPF-6140-185	2026-06-29	 TRAITEUR  SAVEURS D'ASIE	P06	1	Téléphone
+BPF-6140-186	2026-06-29	Menuiserie Bouzid	P11	5	Magasin
+BPF-6140-187	2026-06-30	RESTAURANT LE  SAINT-DO	P07	2	Téléphone
+BPF-6140-188	2026-06-30	cabinet  haddad conseil	P08	10	Site web

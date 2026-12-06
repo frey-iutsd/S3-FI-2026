@@ -1,0 +1,189 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-1715-001	2026-01-02	TRAITEUR  SAVEURS D'ASIE  	P02	2	Magasin
+BPF-1715-002	2026-01-03	TRANSPORTS  KAYA	P05	2	Magasin
+BPF-1715-003	2026-01-04	Coiffure L'instant	P02	10	Téléphone
+BPF-1715-004	2026-01-06	 FLEURS ET COMPAGNIE  	P07	1	Site web
+BPF-1715-005	2026-01-06	agence MERCIER  immobilier	P06	1	Site web
+BPF-1715-006	2026-01-08	 COIFFURE  L'INSTANT  	P06	4	Magasin
+BPF-1715-007	2026-01-09	agence mercier immobilier	P10	10	Magasin
+BPF-1715-008	2026-01-09	Librairie Folies D'encre	P03	2	Téléphone
+BPF-1715-009	2026-01-09	auto-école camara	P07	1	Magasin
+BPF-1715-010	2026-01-11	 taxi plaine express	P06	4	Site web
+BPF-1715-011	2026-01-12	 CLINIQUE VÉTÉRINAIRE DU CANAL  	P11	5	Magasin
+BPF-1715-012	2026-01-14	auto-école camara	P11	10	Magasin
+BPF-1715-013	2026-01-15	TAXI PLAINE EXPRESS  	P04	1	Magasin
+BPF-1715-014	2026-01-16	coiffure l'instant	P03	4	Magasin
+BPF-1715-015	2026-01-16	Taxi Plaine Express	P02	10	Magasin
+BPF-1715-016	2026-01-18	Taxi Plaine Express	P07	1	Magasin
+BPF-1715-017	2026-01-18	fleurs et compagnie  	P11	40	Magasin
+BPF-1715-018	2026-01-18	Auto-École Camara	P01	100	Site web
+BPF-1715-019	2026-01-19	Agence Mercier Immobilier	P02	4	Téléphone
+BPF-1715-020	2026-01-19	librairie folies D'ENCRE	P07	2	Magasin
+BPF-1715-021	2026-01-20	traiteur saveurs d'asie	P05	2	Magasin
+BPF-1715-022	2026-01-21	Transports Kaya	P09	1	Site web
+BPF-1715-023	2026-01-21	coiffure l'instant	P05	2	Site web
+BPF-1715-024	2026-01-21	Librairie Folies D'encre	P08	2	Téléphone
+BPF-1715-025	2026-01-24	Pharmacie De La Basilique	P03	6	Magasin
+BPF-1715-026	2026-01-27	transports  kaya  	P04	2	Magasin
+BPF-1715-027	2026-01-28	AUTO-ÉCOLE camara	P02	2	Site web
+BPF-1715-028	2026-01-29	Épicerie Nguyen Et Fils	P07	5	Téléphone
+BPF-1715-029	2026-01-31	ÉPICERIE NGUYEN et FILS	P07	5	Téléphone
+BPF-1715-030	2026-02-01	Coiffure L'instant	P07	2	Site web
+BPF-1715-031	2026-02-01	Fleurs Et Compagnie	P10	10	Magasin
+BPF-1715-032	2026-02-02	traiteur saveurs d'asie	P06	4	Site web
+BPF-1715-033	2026-02-02	Pharmacie De La Basilique	P05	2	Magasin
+BPF-1715-034	2026-02-03	Auto-École Camara	P05	1	Magasin
+BPF-1715-035	2026-02-05	coiffure  l'instant  	P06	2	Téléphone
+BPF-1715-036	2026-02-05	Pharmacie De La Basilique	P05	2	Site web
+BPF-1715-037	2026-02-06	 coiffure l'instant	P05	4	Site web
+BPF-1715-038	2026-02-07	fleurs et compagnie	P07	2	Téléphone
+BPF-1715-039	2026-02-11	Agence Mercier Immobilier	P07	1	Magasin
+BPF-1715-040	2026-02-11	Boulangerie Le Fournil	P05	2	Téléphone
+BPF-1715-041	2026-02-11	 TAXI PLAINE express	P09	2	Magasin
+BPF-1715-042	2026-02-13	 coiffure l'instant	P04	4	Magasin
+BPF-1715-043	2026-02-13	coiffure l'instant	P08	8	Site web
+BPF-1715-044	2026-02-17	AGENCE MERCIER IMMOBILIER	P02	10	Téléphone
+BPF-1715-045	2026-02-18	pharmacie DE la BASILIQUE  	P05	2	Magasin
+BPF-1715-046	2026-02-20	COIFFURE  L'INSTANT	P02	1	Téléphone
+BPF-1715-047	2026-02-23	Pharmacie De La Basilique	P08	8	Site web
+BPF-1715-048	2026-02-24	auto-école  CAMARA  	P02	4	Téléphone
+BPF-1715-049	2026-02-26	COIFFURE  L'INSTANT  	P08	8	Magasin
+BPF-1715-050	2026-02-27	TAXI PLAINE express	P06	2	Magasin
+BPF-1715-051	2026-02-28	Boulangerie Le Fournil	P08	8	Magasin
+BPF-1715-052	2026-02-28	 FLEURS et  compagnie	P04	3	Site web
+BPF-1715-053	2026-03-02	 taxi plaine  express	P02	10	Site web
+BPF-1715-054	2026-03-04	COIFFURE L'INSTANT	P04	4	Site web
+BPF-1715-055	2026-03-05	coiffure  l'instant	P04	4	Site web
+BPF-1715-056	2026-03-06	AGENCE MERCIER IMMOBILIER  	P04	2	Site web
+BPF-1715-057	2026-03-07	Taxi Plaine Express	P04	1	Magasin
+BPF-1715-058	2026-03-07	Traiteur Saveurs D'asie	P10	5	Magasin
+BPF-1715-059	2026-03-07	Fleurs Et Compagnie	P06	4	Site web
+BPF-1715-060	2026-03-07	Auto-École Camara	P03	2	Site web
+BPF-1715-061	2026-03-09	agence mercier immobilier	P02	5	Téléphone
+BPF-1715-062	2026-03-10	épicerie nguyen et fils	P09	4	Magasin
+BPF-1715-063	2026-03-11	Épicerie Nguyen Et Fils	P04	4	Téléphone
+BPF-1715-064	2026-03-12	Pharmacie De La Basilique	P09	1	Magasin
+BPF-1715-065	2026-03-12	coiffure  l'instant	P04	6	Site web
+BPF-1715-066	2026-03-13	Traiteur Saveurs D'asie	P09	2	Site web
+BPF-1715-067	2026-03-14	Transports Kaya	P04	2	Site web
+BPF-1715-068	2026-03-14	fleurs et compagnie	P02	2	Magasin
+BPF-1715-069	2026-03-15	agence mercier immobilier	P04	2	Magasin
+BPF-1715-070	2026-03-15	épicerie nguyen et FILS  	P07	5	Téléphone
+BPF-1715-071	2026-03-18	Agence Mercier Immobilier	P11	50	Magasin
+BPF-1715-072	2026-03-18	COIFFURE l'instant	P04	1	Site web
+BPF-1715-073	2026-03-18	Coiffure L'instant	P08	5	Magasin
+BPF-1715-074	2026-03-21	 fleurs et compagnie  	P03	5	Magasin
+BPF-1715-075	2026-03-22	COIFFURE  L'INSTANT	P04	1	Téléphone
+BPF-1715-076	2026-03-22	Taxi Plaine Express	P02	4	Site web
+BPF-1715-077	2026-03-23	 PHARMACIE DE LA BASILIQUE	P03	6	Site web
+BPF-1715-078	2026-03-26	Traiteur Saveurs D'asie	P06	2	Site web
+BPF-1715-079	2026-03-26	 TRAITEUR  SAVEURS D'ASIE	P06	2	Téléphone
+BPF-1715-080	2026-03-28	épicerie nguyen et  fils	P11	40	Site web
+BPF-1715-081	2026-03-28	 traiteur saveurs  d'asie  	P10	5	Magasin
+BPF-1715-082	2026-03-31	Coiffure L'instant	P05	1	Site web
+BPF-1715-083	2026-03-31	coiffure L'INSTANT	P04	6	Téléphone
+BPF-1715-084	2026-03-31	 traiteur saveurs d'asie	P04	3	Téléphone
+BPF-1715-085	2026-04-01	FLEURS  ET compagnie	P08	8	Site web
+BPF-1715-086	2026-04-01	Auto-École Camara	P06	1	Magasin
+BPF-1715-087	2026-04-04	Transports Kaya	P05	4	Site web
+BPF-1715-088	2026-04-05	Taxi Plaine Express	P05	1	Site web
+BPF-1715-089	2026-04-05	pharmacie de LA  basilique	P05	1	Téléphone
+BPF-1715-090	2026-04-07	Fleurs Et Compagnie	P09	4	Téléphone
+BPF-1715-091	2026-04-07	pharmacie  de la basilique  	P11	50	Magasin
+BPF-1715-092	2026-04-07	Traiteur Saveurs D'asie	P04	2	Magasin
+BPF-1715-093	2026-04-08	COIFFURE L'INSTANT	P07	2	Site web
+BPF-1715-094	2026-04-08	CLINIQUE VÉTÉRINAIRE DU CANAL	P01	40	Site web
+BPF-1715-095	2026-04-10	pharmacie de la  basilique	P09	4	Magasin
+BPF-1715-096	2026-04-10	pharmacie de la basilique	P05	1	Magasin
+BPF-1715-097	2026-04-10	Traiteur Saveurs D'asie	P05	4	Magasin
+BPF-1715-098	2026-04-10	boulangerie le fournil  	P08	5	Magasin
+BPF-1715-099	2026-04-15	PHARMACIE DE LA BASILIQUE  	P09	2	Téléphone
+BPF-1715-100	2026-04-16	Fleurs Et Compagnie	P05	2	Téléphone
+BPF-1715-101	2026-04-17	 traiteur saveurs D'ASIE  	P08	10	Téléphone
+BPF-1715-102	2026-04-19	transports kaya  	P07	1	Téléphone
+BPF-1715-103	2026-04-20	Épicerie Nguyen Et Fils	P05	1	Site web
+BPF-1715-104	2026-04-21	Coiffure L'instant	P05	4	Magasin
+BPF-1715-105	2026-04-21	Transports Kaya	P06	3	Magasin
+BPF-1715-106	2026-04-22	 coiffure l'instant	P04	1	Magasin
+BPF-1715-107	2026-04-22	AGENCE MERCIER IMMOBILIER  	P09	6	Magasin
+BPF-1715-108	2026-04-22	Pharmacie De La Basilique	P10	10	Téléphone
+BPF-1715-109	2026-04-23	Fleurs Et Compagnie	P04	6	Site web
+BPF-1715-110	2026-04-26	TRAITEUR saveurs d'asie	P07	2	Magasin
+BPF-1715-111	2026-04-26	Librairie Folies D'encre	P06	1	Téléphone
+BPF-1715-112	2026-04-26	Transports Kaya	P06	2	Magasin
+BPF-1715-113	2026-04-26	agence  mercier immobilier  	P07	2	Site web
+BPF-1715-114	2026-04-26	agence mercier immobilier	P11	20	Site web
+BPF-1715-115	2026-04-29	Agence Mercier Immobilier	P06	2	Magasin
+BPF-1715-116	2026-04-29	taxi  plaine EXPRESS	P11	20	Site web
+BPF-1715-117	2026-04-30	agence MERCIER IMMOBILIER  	P05	2	Magasin
+BPF-1715-118	2026-04-30	pharmacie DE LA BASILIQUE	P06	2	Magasin
+BPF-1715-119	2026-04-30	Coiffure L'instant	P05	1	Magasin
+BPF-1715-120	2026-05-02	Fleurs Et Compagnie	P04	4	Magasin
+BPF-1715-121	2026-05-02	Fleurs Et Compagnie	P06	2	Magasin
+BPF-1715-122	2026-05-03	FLEURS ET  compagnie	P01	50	Magasin
+BPF-1715-123	2026-05-03	Agence Mercier Immobilier	P03	1	Téléphone
+BPF-1715-124	2026-05-05	fleurs  et compagnie	P05	2	Site web
+BPF-1715-125	2026-05-05	Pharmacie De La Basilique	P02	3	Magasin
+BPF-1715-126	2026-05-06	clinique VÉTÉRINAIRE DU CANAL  	P10	30	Magasin
+BPF-1715-127	2026-05-07	librairie  FOLIES D'ENCRE	P05	4	Site web
+BPF-1715-128	2026-05-07	Épicerie Nguyen Et Fils	P03	1	Magasin
+BPF-1715-129	2026-05-07	Fleurs Et Compagnie	P04	6	Site web
+BPF-1715-130	2026-05-08	LIBRAIRIE FOLIES D'ENCRE	P02	5	Site web
+BPF-1715-131	2026-05-09	AGENCE MERCIER IMMOBILIER	P05	1	Magasin
+BPF-1715-132	2026-05-09	Taxi Plaine Express	P08	5	Magasin
+BPF-1715-133	2026-05-10	FLEURS et COMPAGNIE	P06	1	Site web
+BPF-1715-134	2026-05-12	Transports Kaya	P02	2	Téléphone
+BPF-1715-135	2026-05-13	Traiteur Saveurs D'asie	P04	4	Magasin
+BPF-1715-136	2026-05-14	Fleurs Et Compagnie	P11	40	Magasin
+BPF-1715-137	2026-05-16	FLEURS ET compagnie	P02	1	Téléphone
+BPF-1715-138	2026-05-17	Taxi Plaine Express	P04	2	Magasin
+BPF-1715-139	2026-05-17	Taxi Plaine Express	P08	2	Magasin
+BPF-1715-140	2026-05-17	agence mercier  immobilier  	P09	2	Magasin
+BPF-1715-141	2026-05-18	épicerie nguyen et  fils  	P10	5	Site web
+BPF-1715-142	2026-05-19	LIBRAIRIE FOLIES D'ENCRE	P10	20	Magasin
+BPF-1715-143	2026-05-19	 LIBRAIRIE FOLIES D'ENCRE  	P08	10	Site web
+BPF-1715-144	2026-05-19	agence mercier immobilier	P07	3	Magasin
+BPF-1715-145	2026-05-20	librairie  FOLIES d'encre	P04	2	Site web
+BPF-1715-146	2026-05-21	Fleurs Et Compagnie	P07	1	Site web
+BPF-1715-147	2026-05-21	Transports Kaya	P10	10	Magasin
+BPF-1715-148	2026-05-21	épicerie nguyen et  fils	P08	5	Magasin
+BPF-1715-149	2026-05-26	auto-école camara	P09	2	Magasin
+BPF-1715-150	2026-05-27	Coiffure L'instant	P06	3	Site web
+BPF-1715-151	2026-05-28	agence  mercier IMMOBILIER	P09	1	Téléphone
+BPF-1715-152	2026-05-28	Taxi Plaine Express	P05	2	Site web
+BPF-1715-153	2026-05-28	Transports Kaya	P05	1	Site web
+BPF-1715-154	2026-05-29	auto-école  camara	P06	2	Site web
+BPF-1715-155	2026-05-29	 librairie folies  d'encre	P07	3	Site web
+BPF-1715-156	2026-05-30	LIBRAIRIE  FOLIES D'ENCRE  	P07	2	Magasin
+BPF-1715-157	2026-05-31	épicerie nguyen et fils  	P06	2	Site web
+BPF-1715-158	2026-06-02	Épicerie Nguyen Et Fils	P11	20	Magasin
+BPF-1715-159	2026-06-03	Fleurs Et Compagnie	P06	2	Magasin
+BPF-1715-160	2026-06-03	 coiffure  l'instant	P10	10	Site web
+BPF-1715-161	2026-06-03	Agence Mercier Immobilier	P05	2	Magasin
+BPF-1715-162	2026-06-04	ÉPICERIE  NGUYEN et fils	P11	20	Magasin
+BPF-1715-163	2026-06-05	Pharmacie De La Basilique	P07	1	Site web
+BPF-1715-164	2026-06-05	 taxi plaine  express	P02	2	Site web
+BPF-1715-165	2026-06-06	Traiteur Saveurs D'asie	P10	10	Téléphone
+BPF-1715-166	2026-06-06	Agence Mercier Immobilier	P06	2	Magasin
+BPF-1715-167	2026-06-08	TRAITEUR SAVEURS D'ASIE  	P09	2	Magasin
+BPF-1715-168	2026-06-08	Fleurs Et Compagnie	P06	2	Site web
+BPF-1715-169	2026-06-09	BOULANGERIE LE FOURNIL  	P10	10	Site web
+BPF-1715-170	2026-06-10	LIBRAIRIE FOLIES  D'ENCRE	P07	5	Téléphone
+BPF-1715-171	2026-06-11	Transports Kaya	P09	1	Magasin
+BPF-1715-172	2026-06-11	Coiffure L'instant	P07	1	Téléphone
+BPF-1715-173	2026-06-12	Épicerie Nguyen Et Fils	P05	1	Site web
+BPF-1715-174	2026-06-12	 épicerie nguyen et fils	P08	8	Site web
+BPF-1715-175	2026-06-14	BOULANGERIE LE  FOURNIL  	P05	2	Téléphone
+BPF-1715-176	2026-06-15	Auto-École Camara	P09	2	Magasin
+BPF-1715-177	2026-06-16	Librairie Folies D'encre	P05	2	Téléphone
+BPF-1715-178	2026-06-22	taxi plaine  express	P10	2	Magasin
+BPF-1715-179	2026-06-23	Librairie Folies D'encre	P05	1	Téléphone
+BPF-1715-180	2026-06-23	Clinique Vétérinaire Du Canal	P11	50	Téléphone
+BPF-1715-181	2026-06-24	Agence Mercier Immobilier	P08	10	Magasin
+BPF-1715-182	2026-06-27	 librairie folies d'encre	P02	2	Magasin
+BPF-1715-183	2026-06-27	Clinique Vétérinaire Du Canal	P05	4	Magasin
+BPF-1715-184	2026-06-28	pharmacie de  la basilique	P04	6	Magasin
+BPF-1715-185	2026-06-28	 boulangerie  le fournil	P08	2	Site web
+BPF-1715-186	2026-06-28	LIBRAIRIE FOLIES D'ENCRE	P08	5	Site web
+BPF-1715-187	2026-06-30	Boulangerie Le Fournil	P01	50	Magasin
+BPF-1715-188	2026-06-30	 librairie  folies d'encre	P07	1	Magasin

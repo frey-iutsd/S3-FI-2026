@@ -1,0 +1,209 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8715-001	2026-01-02	Hôtel Les Tilleuls	P10	20	Téléphone
+BPF-8715-002	2026-01-03	AGENCE mercier IMMOBILIER	P04	3	Téléphone
+BPF-8715-003	2026-01-03	Pharmacie De La Basilique	P08	8	Téléphone
+BPF-8715-004	2026-01-05	Garage Diallo Auto	P08	8	Téléphone
+BPF-8715-005	2026-01-06	 garage  diallo auto	P11	50	Site web
+BPF-8715-006	2026-01-06	optique  rousseau	P02	4	Magasin
+BPF-8715-007	2026-01-07	 garage diallo auto	P11	50	Site web
+BPF-8715-008	2026-01-09	Crèche Les Petits Pas	P10	10	Site web
+BPF-8715-009	2026-01-11	AUTO-ÉCOLE  CAMARA	P06	3	Magasin
+BPF-8715-010	2026-01-12	Bureau D'études Lambert	P10	20	Magasin
+BPF-8715-011	2026-01-12	 HÔTEL LES TILLEULS	P11	20	Magasin
+BPF-8715-012	2026-01-12	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-8715-013	2026-01-12	Garage Diallo Auto	P02	10	Téléphone
+BPF-8715-014	2026-01-13	AUTO-ÉCOLE CAMARA	P09	2	Magasin
+BPF-8715-015	2026-01-15	 OPTIQUE  ROUSSEAU	P03	6	Site web
+BPF-8715-016	2026-01-15	 CRÈCHE les PETITS PAS	P10	5	Magasin
+BPF-8715-017	2026-01-16	Auto-École Camara	P11	5	Site web
+BPF-8715-018	2026-01-18	Pharmacie De La Basilique	P11	20	Site web
+BPF-8715-019	2026-01-19	Bureau D'études Lambert	P02	10	Site web
+BPF-8715-020	2026-01-19	HÔTEL les tilleuls	P03	1	Téléphone
+BPF-8715-021	2026-01-20	Laboratoire Analyses Plus	P10	5	Site web
+BPF-8715-022	2026-01-21	CRÈCHE LES PETITS  PAS	P03	4	Site web
+BPF-8715-023	2026-01-22	 PHARMACIE de la BASILIQUE	P02	5	Magasin
+BPF-8715-024	2026-01-23	Hôtel Les Tilleuls	P03	5	Magasin
+BPF-8715-025	2026-01-26	HÔTEL LES TILLEULS	P03	1	Site web
+BPF-8715-026	2026-01-27	Optique Rousseau	P02	3	Magasin
+BPF-8715-027	2026-01-28	GARAGE DIALLO  AUTO	P02	2	Magasin
+BPF-8715-028	2026-01-28	Bureau D'études Lambert	P10	2	Magasin
+BPF-8715-029	2026-01-29	Optique Rousseau	P11	50	Site web
+BPF-8715-030	2026-01-29	Optique Rousseau	P06	3	Téléphone
+BPF-8715-031	2026-01-30	menuiserie bouzid	P10	5	Site web
+BPF-8715-032	2026-01-30	 LABORATOIRE ANALYSES PLUS	P03	4	Magasin
+BPF-8715-033	2026-02-02	Menuiserie Bouzid	P07	5	Magasin
+BPF-8715-034	2026-02-02	Bureau D'études Lambert	P02	2	Magasin
+BPF-8715-035	2026-02-02	Auto-École Camara	P10	30	Site web
+BPF-8715-036	2026-02-04	Crèche Les Petits Pas	P10	2	Magasin
+BPF-8715-037	2026-02-04	Restaurant Le Saint-Do	P08	10	Site web
+BPF-8715-038	2026-02-05	agence mercier  immobilier	P04	2	Site web
+BPF-8715-039	2026-02-05	 CRÈCHE LES PETITS  PAS  	P11	40	Magasin
+BPF-8715-040	2026-02-05	Optique Rousseau	P02	4	Téléphone
+BPF-8715-041	2026-02-08	Agence Mercier Immobilier	P02	10	Téléphone
+BPF-8715-042	2026-02-10	pharmacie de la basilique	P03	5	Magasin
+BPF-8715-043	2026-02-11	Hôtel Les Tilleuls	P03	2	Site web
+BPF-8715-044	2026-02-13	Crèche Les Petits Pas	P01	5	Site web
+BPF-8715-045	2026-02-14	Auto-École Camara	P02	2	Magasin
+BPF-8715-046	2026-02-15	 AGENCE  MERCIER immobilier	P03	6	Magasin
+BPF-8715-047	2026-02-18	Épicerie Nguyen Et Fils	P04	1	Magasin
+BPF-8715-048	2026-02-19	AGENCE MERCIER  IMMOBILIER  	P03	1	Site web
+BPF-8715-049	2026-02-19	Pharmacie De La Basilique	P02	4	Site web
+BPF-8715-050	2026-02-19	Bureau D'études Lambert	P05	4	Site web
+BPF-8715-051	2026-02-19	Restaurant Le Saint-Do	P11	50	Site web
+BPF-8715-052	2026-02-23	Auto-École Camara	P01	5	Téléphone
+BPF-8715-053	2026-02-23	Garage Diallo Auto	P02	5	Site web
+BPF-8715-054	2026-02-24	Crèche Les Petits Pas	P11	10	Magasin
+BPF-8715-055	2026-02-24	garage diallo auto	P09	2	Site web
+BPF-8715-056	2026-02-24	Optique Rousseau	P02	2	Site web
+BPF-8715-057	2026-02-25	Auto-École Camara	P03	2	Site web
+BPF-8715-058	2026-02-25	 GARAGE diallo AUTO	P08	1	Magasin
+BPF-8715-059	2026-02-26	Hôtel Les Tilleuls	P03	10	Magasin
+BPF-8715-060	2026-02-27	Restaurant Le Saint-Do	P06	1	Téléphone
+BPF-8715-061	2026-02-27	Optique Rousseau	P07	1	Magasin
+BPF-8715-062	2026-02-28	épicerie nguyen et fils  	P03	6	Téléphone
+BPF-8715-063	2026-03-01	Menuiserie Bouzid	P09	2	Magasin
+BPF-8715-064	2026-03-02	Crèche Les Petits Pas	P11	20	Téléphone
+BPF-8715-065	2026-03-02	RESTAURANT le  SAINT-DO	P02	3	Téléphone
+BPF-8715-066	2026-03-02	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-8715-067	2026-03-03	 LABORATOIRE analyses plus	P11	20	Magasin
+BPF-8715-068	2026-03-03	 optique rousseau	P05	1	Magasin
+BPF-8715-069	2026-03-04	AUTO-ÉCOLE CAMARA  	P03	1	Magasin
+BPF-8715-070	2026-03-04	Garage Diallo Auto	P11	40	Magasin
+BPF-8715-071	2026-03-04	garage DIALLO AUTO  	P11	40	Magasin
+BPF-8715-072	2026-03-06	Agence Mercier Immobilier	P02	3	Téléphone
+BPF-8715-073	2026-03-06	hôtel les  tilleuls  	P10	2	Site web
+BPF-8715-074	2026-03-07	Bureau D'études Lambert	P01	5	Magasin
+BPF-8715-075	2026-03-07	 agence mercier IMMOBILIER  	P07	2	Site web
+BPF-8715-076	2026-03-09	Garage Diallo Auto	P08	2	Site web
+BPF-8715-077	2026-03-09	AGENCE MERCIER IMMOBILIER	P03	6	Site web
+BPF-8715-078	2026-03-10	Crèche Les Petits Pas	P05	4	Téléphone
+BPF-8715-079	2026-03-10	laboratoire analyses  plus	P09	2	Magasin
+BPF-8715-080	2026-03-11	 optique rousseau  	P03	6	Magasin
+BPF-8715-081	2026-03-12	 bureau D'ÉTUDES LAMBERT	P06	2	Magasin
+BPF-8715-082	2026-03-14	Pharmacie De La Basilique	P09	8	Magasin
+BPF-8715-083	2026-03-14	Bureau D'études Lambert	P04	1	Magasin
+BPF-8715-084	2026-03-15	Laboratoire Analyses Plus	P02	2	Téléphone
+BPF-8715-085	2026-03-16	Garage Diallo Auto	P03	3	Site web
+BPF-8715-086	2026-03-17	PHARMACIE  de la basilique	P11	5	Magasin
+BPF-8715-087	2026-03-19	Garage Diallo Auto	P06	4	Magasin
+BPF-8715-088	2026-03-20	Optique Rousseau	P03	1	Magasin
+BPF-8715-089	2026-03-20	Hôtel Les Tilleuls	P10	10	Téléphone
+BPF-8715-090	2026-03-20	GARAGE DIALLO AUTO	P09	2	Magasin
+BPF-8715-091	2026-03-22	pharmacie de la basilique	P05	2	Magasin
+BPF-8715-092	2026-03-23	Bureau D'études Lambert	P02	2	Site web
+BPF-8715-093	2026-03-24	hôtel les tilleuls	P05	3	Site web
+BPF-8715-094	2026-03-24	 AGENCE MERCIER IMMOBILIER	P08	2	Site web
+BPF-8715-095	2026-03-25	Garage Diallo Auto	P03	3	Magasin
+BPF-8715-096	2026-03-25	CRÈCHE LES PETITS PAS  	P02	2	Magasin
+BPF-8715-097	2026-03-25	Hôtel Les Tilleuls	P08	2	Magasin
+BPF-8715-098	2026-03-26	Agence Mercier Immobilier	P07	1	Magasin
+BPF-8715-099	2026-03-26	Garage Diallo Auto	P05	2	Site web
+BPF-8715-100	2026-03-26	Restaurant Le Saint-Do	P01	100	Site web
+BPF-8715-101	2026-03-27	laboratoire analyses  plus	P02	2	Magasin
+BPF-8715-102	2026-03-28	 épicerie nguyen ET  fils	P06	2	Magasin
+BPF-8715-103	2026-03-29	Bureau D'études Lambert	P10	2	Téléphone
+BPF-8715-104	2026-03-30	Crèche Les Petits Pas	P10	30	Téléphone
+BPF-8715-105	2026-03-30	Agence Mercier Immobilier	P10	10	Site web
+BPF-8715-106	2026-04-01	HÔTEL les  tilleuls	P01	100	Site web
+BPF-8715-107	2026-04-01	optique rousseau	P02	2	Magasin
+BPF-8715-108	2026-04-01	Garage Diallo Auto	P01	10	Téléphone
+BPF-8715-109	2026-04-03	Crèche Les Petits Pas	P02	2	Téléphone
+BPF-8715-110	2026-04-03	agence mercier  immobilier  	P02	2	Magasin
+BPF-8715-111	2026-04-03	 GARAGE DIALLO AUTO	P11	10	Téléphone
+BPF-8715-112	2026-04-04	Garage Diallo Auto	P10	30	Magasin
+BPF-8715-113	2026-04-05	 agence  MERCIER IMMOBILIER  	P04	1	Magasin
+BPF-8715-114	2026-04-05	Optique Rousseau	P09	2	Site web
+BPF-8715-115	2026-04-07	Restaurant Le Saint-Do	P11	50	Site web
+BPF-8715-116	2026-04-07	Crèche Les Petits Pas	P07	3	Magasin
+BPF-8715-117	2026-04-07	Bureau D'études Lambert	P09	2	Site web
+BPF-8715-118	2026-04-07	pharmacie de la  basilique  	P06	2	Magasin
+BPF-8715-119	2026-04-08	Garage Diallo Auto	P01	25	Magasin
+BPF-8715-120	2026-04-08	Auto-École Camara	P03	5	Site web
+BPF-8715-121	2026-04-08	Laboratoire Analyses Plus	P10	20	Magasin
+BPF-8715-122	2026-04-10	crèche les petits pas	P03	5	Site web
+BPF-8715-123	2026-04-10	Crèche Les Petits Pas	P03	4	Magasin
+BPF-8715-124	2026-04-10	Auto-École Camara	P08	10	Site web
+BPF-8715-125	2026-04-10	Hôtel Les Tilleuls	P02	10	Magasin
+BPF-8715-126	2026-04-12	Bureau D'études Lambert	P11	50	Magasin
+BPF-8715-127	2026-04-13	Auto-École Camara	P06	1	Magasin
+BPF-8715-128	2026-04-14	Crèche Les Petits Pas	P03	10	Magasin
+BPF-8715-129	2026-04-14	Hôtel Les Tilleuls	P09	4	Magasin
+BPF-8715-130	2026-04-16	CRÈCHE les PETITS pas	P05	1	Magasin
+BPF-8715-131	2026-04-17	BUREAU  D'ÉTUDES LAMBERT	P09	1	Site web
+BPF-8715-132	2026-04-19	Crèche Les Petits Pas	P06	2	Site web
+BPF-8715-133	2026-04-20	PHARMACIE DE LA BASILIQUE  	P10	10	Site web
+BPF-8715-134	2026-04-22	 garage  diallo auto	P03	3	Site web
+BPF-8715-135	2026-04-23	ÉPICERIE NGUYEN  ET FILS	P03	2	Site web
+BPF-8715-136	2026-04-24	Pharmacie De La Basilique	P09	6	Magasin
+BPF-8715-137	2026-04-24	Bureau D'études Lambert	P05	1	Site web
+BPF-8715-138	2026-04-25	auto-école camara	P09	4	Magasin
+BPF-8715-139	2026-04-25	Pharmacie De La Basilique	P05	1	Téléphone
+BPF-8715-140	2026-04-25	agence  mercier immobilier  	P02	3	Magasin
+BPF-8715-141	2026-04-26	Bureau D'études Lambert	P10	5	Magasin
+BPF-8715-142	2026-04-27	Auto-École Camara	P08	3	Téléphone
+BPF-8715-143	2026-04-27	Optique Rousseau	P03	1	Site web
+BPF-8715-144	2026-04-28	garage diallo  auto	P10	5	Site web
+BPF-8715-145	2026-04-28	Agence Mercier Immobilier	P03	4	Magasin
+BPF-8715-146	2026-04-29	Bureau D'études Lambert	P09	8	Site web
+BPF-8715-147	2026-04-29	Hôtel Les Tilleuls	P03	1	Téléphone
+BPF-8715-148	2026-04-30	CRÈCHE LES PETITS PAS	P09	4	Magasin
+BPF-8715-149	2026-04-30	bureau D'ÉTUDES LAMBERT  	P03	4	Site web
+BPF-8715-150	2026-05-01	AUTO-ÉCOLE camara	P01	10	Téléphone
+BPF-8715-151	2026-05-03	auto-école  camara	P01	40	Téléphone
+BPF-8715-152	2026-05-03	Agence Mercier Immobilier	P05	1	Téléphone
+BPF-8715-153	2026-05-03	Garage Diallo Auto	P08	1	Magasin
+BPF-8715-154	2026-05-04	 CRÈCHE  LES PETITS PAS	P02	2	Téléphone
+BPF-8715-155	2026-05-06	 BUREAU D'ÉTUDES LAMBERT	P03	2	Magasin
+BPF-8715-156	2026-05-09	Agence Mercier Immobilier	P01	40	Site web
+BPF-8715-157	2026-05-10	HÔTEL LES TILLEULS	P06	1	Site web
+BPF-8715-158	2026-05-10	Optique Rousseau	P02	5	Site web
+BPF-8715-159	2026-05-10	Menuiserie Bouzid	P09	2	Téléphone
+BPF-8715-160	2026-05-10	Menuiserie Bouzid	P09	2	Magasin
+BPF-8715-161	2026-05-13	Pharmacie De La Basilique	P08	3	Site web
+BPF-8715-162	2026-05-14	optique  rousseau	P08	3	Magasin
+BPF-8715-163	2026-05-14	RESTAURANT LE SAINT-DO	P02	4	Magasin
+BPF-8715-164	2026-05-15	Restaurant Le Saint-Do	P11	40	Magasin
+BPF-8715-165	2026-05-16	pharmacie de la  basilique	P11	20	Site web
+BPF-8715-166	2026-05-17	hôtel  les tilleuls	P10	10	Magasin
+BPF-8715-167	2026-05-20	épicerie nguyen et fils  	P10	30	Téléphone
+BPF-8715-168	2026-05-21	Restaurant Le Saint-Do	P11	40	Magasin
+BPF-8715-169	2026-05-21	Auto-École Camara	P06	1	Magasin
+BPF-8715-170	2026-05-21	Optique Rousseau	P03	10	Téléphone
+BPF-8715-171	2026-05-22	AUTO-ÉCOLE CAMARA  	P10	5	Magasin
+BPF-8715-172	2026-05-23	auto-école  camara  	P09	1	Site web
+BPF-8715-173	2026-05-23	optique  rousseau	P11	20	Site web
+BPF-8715-174	2026-05-24	 pharmacie de la basilique	P10	10	Site web
+BPF-8715-175	2026-05-24	hôtel les  tilleuls  	P11	10	Site web
+BPF-8715-176	2026-05-24	Garage Diallo Auto	P03	1	Téléphone
+BPF-8715-177	2026-05-25	Hôtel Les Tilleuls	P10	30	Magasin
+BPF-8715-178	2026-05-25	Agence Mercier Immobilier	P11	50	Magasin
+BPF-8715-179	2026-05-28	 optique ROUSSEAU	P11	40	Magasin
+BPF-8715-180	2026-05-28	HÔTEL  LES TILLEULS  	P02	1	Téléphone
+BPF-8715-181	2026-05-29	Optique Rousseau	P02	10	Téléphone
+BPF-8715-182	2026-05-31	pharmacie de LA basilique	P05	2	Site web
+BPF-8715-183	2026-06-01	Garage Diallo Auto	P10	10	Téléphone
+BPF-8715-184	2026-06-02	Bureau D'études Lambert	P01	10	Site web
+BPF-8715-185	2026-06-04	 AGENCE MERCIER  IMMOBILIER  	P02	2	Téléphone
+BPF-8715-186	2026-06-04	crèche les petits pas	P03	5	Site web
+BPF-8715-187	2026-06-05	BUREAU D'ÉTUDES lambert	P08	8	Site web
+BPF-8715-188	2026-06-06	agence MERCIER IMMOBILIER	P02	3	Téléphone
+BPF-8715-189	2026-06-06	Laboratoire Analyses Plus	P02	5	Site web
+BPF-8715-190	2026-06-06	 pharmacie de la basilique	P03	4	Site web
+BPF-8715-191	2026-06-07	crèche les  petits pas	P06	1	Site web
+BPF-8715-192	2026-06-07	AUTO-ÉCOLE  CAMARA	P05	4	Téléphone
+BPF-8715-193	2026-06-09	Restaurant Le Saint-Do	P10	10	Site web
+BPF-8715-194	2026-06-09	 épicerie nguyen et fils	P02	10	Téléphone
+BPF-8715-195	2026-06-10	BUREAU D'ÉTUDES LAMBERT	P06	2	Magasin
+BPF-8715-196	2026-06-13	CRÈCHE  LES PETITS pas	P07	1	Magasin
+BPF-8715-197	2026-06-13	 OPTIQUE ROUSSEAU	P01	50	Site web
+BPF-8715-198	2026-06-16	garage DIALLO  AUTO	P10	10	Site web
+BPF-8715-199	2026-06-17	 OPTIQUE  ROUSSEAU  	P07	3	Magasin
+BPF-8715-200	2026-06-18	Bureau D'études Lambert	P02	4	Magasin
+BPF-8715-201	2026-06-19	optique  rousseau  	P02	5	Magasin
+BPF-8715-202	2026-06-19	Auto-École Camara	P02	4	Magasin
+BPF-8715-203	2026-06-19	agence mercier immobilier  	P03	6	Magasin
+BPF-8715-204	2026-06-22	 OPTIQUE ROUSSEAU	P02	2	Site web
+BPF-8715-205	2026-06-26	Optique Rousseau	P05	2	Site web
+BPF-8715-206	2026-06-27	bureau d'études LAMBERT  	P11	40	Magasin
+BPF-8715-207	2026-06-28	Menuiserie Bouzid	P03	5	Site web
+BPF-8715-208	2026-06-29	Laboratoire Analyses Plus	P05	1	Magasin

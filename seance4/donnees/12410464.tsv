@@ -1,0 +1,212 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-5555-001	2026-01-04	Laboratoire Analyses Plus	P10	10	Site web
+BPF-5555-002	2026-01-06	Hôtel Les Tilleuls	P09	8	Magasin
+BPF-5555-003	2026-01-06	Librairie Folies D'encre	P07	2	Site web
+BPF-5555-004	2026-01-10	 menuiserie bouzid  	P09	4	Site web
+BPF-5555-005	2026-01-10	Pressing Moderne	P07	2	Magasin
+BPF-5555-006	2026-01-11	Cabinet Haddad Conseil	P11	50	Téléphone
+BPF-5555-007	2026-01-11	Restaurant Le Saint-Do	P04	1	Magasin
+BPF-5555-008	2026-01-12	librairie  folies d'encre	P08	3	Magasin
+BPF-5555-009	2026-01-13	crèche  les petits PAS	P11	50	Site web
+BPF-5555-010	2026-01-13	Pressing Moderne	P07	2	Magasin
+BPF-5555-011	2026-01-13	garage diallo auto	P04	4	Site web
+BPF-5555-012	2026-01-14	Laboratoire Analyses Plus	P04	3	Magasin
+BPF-5555-013	2026-01-15	Garage Diallo Auto	P05	3	Magasin
+BPF-5555-014	2026-01-15	restaurant le saint-do	P11	40	Site web
+BPF-5555-015	2026-01-16	Crèche Les Petits Pas	P01	5	Magasin
+BPF-5555-016	2026-01-17	Ferreira Rénovation	P08	2	Magasin
+BPF-5555-017	2026-01-18	 COIFFURE  L'INSTANT	P04	2	Magasin
+BPF-5555-018	2026-01-18	AGENCE MERCIER  IMMOBILIER	P01	25	Site web
+BPF-5555-019	2026-01-21	 CABINET  haddad CONSEIL	P04	1	Magasin
+BPF-5555-020	2026-01-22	 restaurant  LE SAINT-DO  	P09	1	Site web
+BPF-5555-021	2026-01-22	Crèche Les Petits Pas	P05	1	Magasin
+BPF-5555-022	2026-01-22	librairie FOLIES d'encre	P10	5	Site web
+BPF-5555-023	2026-01-23	Agence Mercier Immobilier	P06	2	Téléphone
+BPF-5555-024	2026-01-23	ferreira  rénovation	P07	3	Site web
+BPF-5555-025	2026-01-23	Pressing Moderne	P08	8	Magasin
+BPF-5555-026	2026-01-25	Cabinet Haddad Conseil	P04	1	Site web
+BPF-5555-027	2026-01-26	 crèche les  petits pas	P09	4	Magasin
+BPF-5555-028	2026-01-31	Hôtel Les Tilleuls	P07	1	Téléphone
+BPF-5555-029	2026-02-01	hôtel les tilleuls	P05	2	Site web
+BPF-5555-030	2026-02-02	RESTAURANT LE SAINT-DO	P02	2	Magasin
+BPF-5555-031	2026-02-05	hôtel LES tilleuls  	P08	10	Magasin
+BPF-5555-032	2026-02-05	Librairie Folies D'encre	P02	2	Site web
+BPF-5555-033	2026-02-06	 pressing moderne	P01	10	Magasin
+BPF-5555-034	2026-02-07	crèche les PETITS pas	P10	20	Magasin
+BPF-5555-035	2026-02-07	Librairie Folies D'encre	P03	5	Magasin
+BPF-5555-036	2026-02-08	laboratoire analyses  PLUS	P04	6	Téléphone
+BPF-5555-037	2026-02-10	Laboratoire Analyses Plus	P03	1	Magasin
+BPF-5555-038	2026-02-10	Menuiserie Bouzid	P10	10	Magasin
+BPF-5555-039	2026-02-11	 librairie folies d'encre  	P10	20	Téléphone
+BPF-5555-040	2026-02-12	Cabinet Haddad Conseil	P05	4	Magasin
+BPF-5555-041	2026-02-12	laboratoire analyses  plus  	P07	5	Site web
+BPF-5555-042	2026-02-12	Pressing Moderne	P11	20	Magasin
+BPF-5555-043	2026-02-13	LABORATOIRE  ANALYSES PLUS  	P07	2	Magasin
+BPF-5555-044	2026-02-13	 AGENCE MERCIER IMMOBILIER	P04	6	Site web
+BPF-5555-045	2026-02-14	Pressing Moderne	P11	40	Téléphone
+BPF-5555-046	2026-02-14	librairie folies  d'encre  	P08	2	Téléphone
+BPF-5555-047	2026-02-15	Librairie Folies D'encre	P11	5	Magasin
+BPF-5555-048	2026-02-15	laboratoire  analyses plus	P10	10	Magasin
+BPF-5555-049	2026-02-15	ferreira  rénovation	P02	4	Site web
+BPF-5555-050	2026-02-15	 restaurant le saint-do	P11	10	Magasin
+BPF-5555-051	2026-02-16	Agence Mercier Immobilier	P04	1	Site web
+BPF-5555-052	2026-02-16	hôtel les tilleuls	P01	100	Téléphone
+BPF-5555-053	2026-02-17	HÔTEL LES TILLEULS	P07	2	Magasin
+BPF-5555-054	2026-02-19	 cabinet haddad conseil  	P04	6	Magasin
+BPF-5555-055	2026-02-19	crèche les petits pas  	P02	3	Site web
+BPF-5555-056	2026-02-19	LIBRAIRIE FOLIES D'ENCRE	P11	5	Site web
+BPF-5555-057	2026-02-19	Pressing Moderne	P03	3	Magasin
+BPF-5555-058	2026-02-19	cabinet haddad conseil  	P06	2	Site web
+BPF-5555-059	2026-02-22	Agence Mercier Immobilier	P02	5	Site web
+BPF-5555-060	2026-02-25	Pressing Moderne	P01	25	Téléphone
+BPF-5555-061	2026-02-25	 CRÈCHE  LES PETITS PAS  	P06	4	Magasin
+BPF-5555-062	2026-02-25	Menuiserie Bouzid	P04	2	Téléphone
+BPF-5555-063	2026-02-26	COIFFURE  L'INSTANT  	P01	100	Téléphone
+BPF-5555-064	2026-02-26	Garage Diallo Auto	P11	50	Site web
+BPF-5555-065	2026-03-01	 restaurant le  saint-do	P04	1	Téléphone
+BPF-5555-066	2026-03-03	 menuiserie bouzid  	P05	4	Magasin
+BPF-5555-067	2026-03-04	Cabinet Haddad Conseil	P11	40	Magasin
+BPF-5555-068	2026-03-05	librairie  folies D'ENCRE  	P03	2	Magasin
+BPF-5555-069	2026-03-05	Hôtel Les Tilleuls	P11	10	Magasin
+BPF-5555-070	2026-03-05	Hôtel Les Tilleuls	P09	4	Magasin
+BPF-5555-071	2026-03-05	Ferreira Rénovation	P07	2	Magasin
+BPF-5555-072	2026-03-06	CRÈCHE LES PETITS PAS	P05	1	Site web
+BPF-5555-073	2026-03-06	Librairie Folies D'encre	P01	25	Site web
+BPF-5555-074	2026-03-08	HÔTEL LES TILLEULS	P09	1	Magasin
+BPF-5555-075	2026-03-10	HÔTEL LES TILLEULS	P04	3	Magasin
+BPF-5555-076	2026-03-12	Crèche Les Petits Pas	P05	1	Magasin
+BPF-5555-077	2026-03-14	menuiserie  bouzid	P09	2	Magasin
+BPF-5555-078	2026-03-14	librairie folies  d'encre	P10	5	Téléphone
+BPF-5555-079	2026-03-15	Librairie Folies D'encre	P01	25	Magasin
+BPF-5555-080	2026-03-16	Pressing Moderne	P10	10	Site web
+BPF-5555-081	2026-03-17	Agence Mercier Immobilier	P01	5	Site web
+BPF-5555-082	2026-03-18	RESTAURANT LE  saint-do	P05	4	Magasin
+BPF-5555-083	2026-03-18	MENUISERIE  BOUZID  	P03	6	Magasin
+BPF-5555-084	2026-03-19	 agence mercier immobilier	P05	1	Site web
+BPF-5555-085	2026-03-21	LABORATOIRE  ANALYSES PLUS  	P07	2	Site web
+BPF-5555-086	2026-03-22	hôtel les tilleuls	P09	2	Site web
+BPF-5555-087	2026-03-23	CRÈCHE LES PETITS  PAS	P11	20	Magasin
+BPF-5555-088	2026-03-24	FERREIRA RÉNOVATION	P09	1	Site web
+BPF-5555-089	2026-03-26	LABORATOIRE ANALYSES PLUS	P03	2	Téléphone
+BPF-5555-090	2026-03-26	Laboratoire Analyses Plus	P09	2	Site web
+BPF-5555-091	2026-03-27	PRESSING MODERNE	P05	1	Site web
+BPF-5555-092	2026-03-28	Cabinet Haddad Conseil	P02	10	Magasin
+BPF-5555-093	2026-03-28	Garage Diallo Auto	P09	8	Magasin
+BPF-5555-094	2026-03-28	Librairie Folies D'encre	P08	2	Magasin
+BPF-5555-095	2026-03-29	Laboratoire Analyses Plus	P10	5	Site web
+BPF-5555-096	2026-03-29	PRESSING moderne	P09	1	Site web
+BPF-5555-097	2026-03-29	 librairie  FOLIES d'encre	P10	5	Magasin
+BPF-5555-098	2026-03-30	 AGENCE MERCIER  IMMOBILIER	P07	2	Magasin
+BPF-5555-099	2026-03-31	Laboratoire Analyses Plus	P02	1	Téléphone
+BPF-5555-100	2026-03-31	LIBRAIRIE FOLIES D'ENCRE	P06	4	Magasin
+BPF-5555-101	2026-03-31	Crèche Les Petits Pas	P02	5	Magasin
+BPF-5555-102	2026-04-01	Crèche Les Petits Pas	P05	1	Site web
+BPF-5555-103	2026-04-01	GARAGE  DIALLO AUTO  	P05	1	Site web
+BPF-5555-104	2026-04-01	FERREIRA  RÉNOVATION	P05	3	Téléphone
+BPF-5555-105	2026-04-02	 librairie folies d'encre	P02	5	Téléphone
+BPF-5555-106	2026-04-03	 PRESSING MODERNE	P08	2	Site web
+BPF-5555-107	2026-04-04	Crèche Les Petits Pas	P11	50	Site web
+BPF-5555-108	2026-04-04	restaurant le  saint-do	P01	100	Site web
+BPF-5555-109	2026-04-04	Librairie Folies D'encre	P05	1	Site web
+BPF-5555-110	2026-04-04	Librairie Folies D'encre	P10	2	Téléphone
+BPF-5555-111	2026-04-07	librairie folies d'encre  	P09	4	Magasin
+BPF-5555-112	2026-04-07	Menuiserie Bouzid	P11	10	Magasin
+BPF-5555-113	2026-04-08	CRÈCHE LES petits pas	P06	1	Magasin
+BPF-5555-114	2026-04-09	garage diallo auto	P05	3	Magasin
+BPF-5555-115	2026-04-10	Cabinet Haddad Conseil	P02	2	Magasin
+BPF-5555-116	2026-04-10	Librairie Folies D'encre	P04	4	Site web
+BPF-5555-117	2026-04-10	CABINET HADDAD  CONSEIL	P05	3	Magasin
+BPF-5555-118	2026-04-11	Crèche Les Petits Pas	P11	20	Site web
+BPF-5555-119	2026-04-11	Librairie Folies D'encre	P02	2	Magasin
+BPF-5555-120	2026-04-12	AGENCE MERCIER IMMOBILIER	P10	30	Magasin
+BPF-5555-121	2026-04-13	LABORATOIRE  ANALYSES PLUS	P11	10	Magasin
+BPF-5555-122	2026-04-13	AGENCE mercier IMMOBILIER	P05	1	Magasin
+BPF-5555-123	2026-04-15	Cabinet Haddad Conseil	P02	3	Site web
+BPF-5555-124	2026-04-15	 CRÈCHE LES PETITS PAS	P02	2	Magasin
+BPF-5555-125	2026-04-16	Cabinet Haddad Conseil	P08	2	Téléphone
+BPF-5555-126	2026-04-16	Garage Diallo Auto	P11	20	Site web
+BPF-5555-127	2026-04-18	 RESTAURANT LE  SAINT-DO  	P03	6	Site web
+BPF-5555-128	2026-04-18	Agence Mercier Immobilier	P06	1	Magasin
+BPF-5555-129	2026-04-20	Laboratoire Analyses Plus	P10	20	Site web
+BPF-5555-130	2026-04-22	Laboratoire Analyses Plus	P02	1	Téléphone
+BPF-5555-131	2026-04-24	librairie folies d'encre	P05	1	Magasin
+BPF-5555-132	2026-04-28	CRÈCHE LES PETITS  PAS	P05	1	Site web
+BPF-5555-133	2026-04-28	CRÈCHE LES PETITS PAS	P03	2	Magasin
+BPF-5555-134	2026-04-28	Cabinet Haddad Conseil	P02	4	Site web
+BPF-5555-135	2026-04-29	Agence Mercier Immobilier	P07	3	Téléphone
+BPF-5555-136	2026-04-29	librairie folies d'encre  	P04	2	Site web
+BPF-5555-137	2026-05-02	 pressing moderne  	P05	4	Magasin
+BPF-5555-138	2026-05-02	Pressing Moderne	P06	4	Site web
+BPF-5555-139	2026-05-03	Laboratoire Analyses Plus	P09	4	Site web
+BPF-5555-140	2026-05-03	 garage diallo auto  	P11	50	Magasin
+BPF-5555-141	2026-05-04	coiffure l'instant	P10	10	Magasin
+BPF-5555-142	2026-05-04	Crèche Les Petits Pas	P06	1	Téléphone
+BPF-5555-143	2026-05-05	hôtel les tilleuls  	P02	2	Téléphone
+BPF-5555-144	2026-05-05	Crèche Les Petits Pas	P06	2	Magasin
+BPF-5555-145	2026-05-06	crèche les petits pas	P05	1	Magasin
+BPF-5555-146	2026-05-06	Pressing Moderne	P06	2	Magasin
+BPF-5555-147	2026-05-07	laboratoire analyses plus	P05	3	Magasin
+BPF-5555-148	2026-05-08	MENUISERIE  BOUZID	P01	20	Magasin
+BPF-5555-149	2026-05-08	 AGENCE MERCIER IMMOBILIER	P08	3	Téléphone
+BPF-5555-150	2026-05-11	crèche les  petits pas	P02	2	Site web
+BPF-5555-151	2026-05-13	menuiserie bouzid  	P04	2	Magasin
+BPF-5555-152	2026-05-13	Restaurant Le Saint-Do	P11	20	Téléphone
+BPF-5555-153	2026-05-15	agence mercier immobilier	P05	4	Site web
+BPF-5555-154	2026-05-16	 agence mercier immobilier	P02	2	Site web
+BPF-5555-155	2026-05-16	Agence Mercier Immobilier	P07	3	Magasin
+BPF-5555-156	2026-05-16	AGENCE MERCIER  IMMOBILIER	P05	2	Site web
+BPF-5555-157	2026-05-17	LABORATOIRE ANALYSES PLUS	P02	3	Magasin
+BPF-5555-158	2026-05-17	Cabinet Haddad Conseil	P04	1	Magasin
+BPF-5555-159	2026-05-19	Pressing Moderne	P04	3	Site web
+BPF-5555-160	2026-05-20	Ferreira Rénovation	P08	2	Site web
+BPF-5555-161	2026-05-20	cabinet haddad CONSEIL  	P10	2	Téléphone
+BPF-5555-162	2026-05-21	 hôtel LES tilleuls	P08	8	Site web
+BPF-5555-163	2026-05-22	PRESSING MODERNE	P05	4	Site web
+BPF-5555-164	2026-05-23	Agence Mercier Immobilier	P10	5	Site web
+BPF-5555-165	2026-05-24	Librairie Folies D'encre	P03	3	Magasin
+BPF-5555-166	2026-05-25	hôtel les  tilleuls  	P02	10	Magasin
+BPF-5555-167	2026-05-26	 laboratoire ANALYSES PLUS  	P10	30	Site web
+BPF-5555-168	2026-05-27	 AGENCE mercier immobilier  	P05	3	Site web
+BPF-5555-169	2026-05-28	Librairie Folies D'encre	P02	1	Site web
+BPF-5555-170	2026-05-28	Pressing Moderne	P02	1	Téléphone
+BPF-5555-171	2026-05-29	CRÈCHE les PETITS pas	P07	2	Magasin
+BPF-5555-172	2026-05-30	AGENCE  MERCIER IMMOBILIER  	P03	3	Téléphone
+BPF-5555-173	2026-06-03	Laboratoire Analyses Plus	P06	1	Téléphone
+BPF-5555-174	2026-06-03	garage diallo  auto  	P05	1	Site web
+BPF-5555-175	2026-06-03	Laboratoire Analyses Plus	P10	20	Téléphone
+BPF-5555-176	2026-06-04	Menuiserie Bouzid	P11	20	Téléphone
+BPF-5555-177	2026-06-05	Ferreira Rénovation	P05	1	Magasin
+BPF-5555-178	2026-06-06	Crèche Les Petits Pas	P10	20	Magasin
+BPF-5555-179	2026-06-06	 cabinet  haddad conseil  	P10	30	Site web
+BPF-5555-180	2026-06-07	Coiffure L'instant	P11	5	Téléphone
+BPF-5555-181	2026-06-07	Agence Mercier Immobilier	P02	2	Magasin
+BPF-5555-182	2026-06-08	Ferreira Rénovation	P04	2	Magasin
+BPF-5555-183	2026-06-08	 restaurant  le saint-do  	P02	5	Site web
+BPF-5555-184	2026-06-09	Crèche Les Petits Pas	P05	1	Magasin
+BPF-5555-185	2026-06-12	Garage Diallo Auto	P01	25	Site web
+BPF-5555-186	2026-06-12	Crèche Les Petits Pas	P11	40	Magasin
+BPF-5555-187	2026-06-13	Agence Mercier Immobilier	P04	2	Site web
+BPF-5555-188	2026-06-14	 hôtel les tilleuls	P07	5	Site web
+BPF-5555-189	2026-06-14	LABORATOIRE ANALYSES  plus	P02	4	Téléphone
+BPF-5555-190	2026-06-14	Pressing Moderne	P02	10	Magasin
+BPF-5555-191	2026-06-15	ferreira  rénovation	P11	20	Site web
+BPF-5555-192	2026-06-17	 cabinet haddad conseil	P02	2	Magasin
+BPF-5555-193	2026-06-18	LABORATOIRE ANALYSES  PLUS	P02	3	Téléphone
+BPF-5555-194	2026-06-19	Crèche Les Petits Pas	P01	20	Magasin
+BPF-5555-195	2026-06-20	Menuiserie Bouzid	P03	2	Site web
+BPF-5555-196	2026-06-20	 MENUISERIE BOUZID	P02	10	Magasin
+BPF-5555-197	2026-06-21	Garage Diallo Auto	P04	2	Magasin
+BPF-5555-198	2026-06-22	cabinet haddad  conseil	P01	100	Magasin
+BPF-5555-199	2026-06-22	Agence Mercier Immobilier	P04	4	Téléphone
+BPF-5555-200	2026-06-23	Librairie Folies D'encre	P08	2	Site web
+BPF-5555-201	2026-06-23	 RESTAURANT LE SAINT-DO	P09	2	Téléphone
+BPF-5555-202	2026-06-24	AGENCE MERCIER IMMOBILIER	P02	4	Magasin
+BPF-5555-203	2026-06-24	PRESSING  moderne	P08	2	Site web
+BPF-5555-204	2026-06-24	FERREIRA  RÉNOVATION	P04	4	Site web
+BPF-5555-205	2026-06-27	Crèche Les Petits Pas	P11	50	Magasin
+BPF-5555-206	2026-06-28	 LABORATOIRE ANALYSES  PLUS	P08	10	Magasin
+BPF-5555-207	2026-06-29	CRÈCHE  LES PETITS PAS	P11	40	Magasin
+BPF-5555-208	2026-06-29	Hôtel Les Tilleuls	P03	2	Magasin
+BPF-5555-209	2026-06-29	Librairie Folies D'encre	P10	30	Téléphone
+BPF-5555-210	2026-06-29	 CRÈCHE LES PETITS PAS  	P08	3	Magasin
+BPF-5555-211	2026-06-30	librairie folies  d'encre  	P01	50	Téléphone

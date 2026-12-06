@@ -1,0 +1,206 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4514-001	2026-01-02	Clinique Vétérinaire Du Canal	P06	2	Téléphone
+BPF-4514-002	2026-01-02	Boulangerie Le Fournil	P03	10	Magasin
+BPF-4514-003	2026-01-04	CABINET HADDAD CONSEIL  	P11	5	Téléphone
+BPF-4514-004	2026-01-06	TAXI plaine  express	P05	4	Magasin
+BPF-4514-005	2026-01-07	CRÈCHE LES PETITS PAS	P03	4	Magasin
+BPF-4514-006	2026-01-07	 CRÈCHE LES PETITS PAS	P07	2	Site web
+BPF-4514-007	2026-01-07	IMPRIMERIE du STADE	P06	2	Magasin
+BPF-4514-008	2026-01-08	 OPTIQUE  ROUSSEAU	P06	4	Site web
+BPF-4514-009	2026-01-08	Restaurant Le Saint-Do	P07	2	Magasin
+BPF-4514-010	2026-01-09	 OPTIQUE ROUSSEAU	P05	4	Site web
+BPF-4514-011	2026-01-11	clinique vétérinaire du  canal	P05	2	Site web
+BPF-4514-012	2026-01-13	Taxi Plaine Express	P05	1	Site web
+BPF-4514-013	2026-01-13	restaurant le saint-do	P04	4	Site web
+BPF-4514-014	2026-01-14	BOULANGERIE  LE FOURNIL	P07	1	Magasin
+BPF-4514-015	2026-01-15	IMPRIMERIE du stade	P07	5	Site web
+BPF-4514-016	2026-01-15	Crèche Les Petits Pas	P09	1	Site web
+BPF-4514-017	2026-01-16	Laboratoire Analyses Plus	P09	6	Magasin
+BPF-4514-018	2026-01-17	Bureau D'études Lambert	P05	4	Site web
+BPF-4514-019	2026-01-17	OPTIQUE ROUSSEAU	P05	1	Téléphone
+BPF-4514-020	2026-01-17	restaurant le saint-do	P02	4	Site web
+BPF-4514-021	2026-01-18	laboratoire analyses plus  	P06	1	Téléphone
+BPF-4514-022	2026-01-20	BOULANGERIE LE FOURNIL	P11	10	Magasin
+BPF-4514-023	2026-01-21	HÔTEL LES tilleuls	P08	5	Magasin
+BPF-4514-024	2026-01-22	Crèche Les Petits Pas	P01	5	Magasin
+BPF-4514-025	2026-01-23	 imprimerie DU STADE	P03	2	Magasin
+BPF-4514-026	2026-01-24	 BOULANGERIE le FOURNIL	P04	2	Magasin
+BPF-4514-027	2026-01-24	Restaurant Le Saint-Do	P07	2	Site web
+BPF-4514-028	2026-01-25	Taxi Plaine Express	P05	2	Magasin
+BPF-4514-029	2026-01-26	RESTAURANT LE SAINT-DO	P04	6	Site web
+BPF-4514-030	2026-01-26	 OPTIQUE ROUSSEAU	P08	10	Site web
+BPF-4514-031	2026-01-27	Laboratoire Analyses Plus	P05	1	Magasin
+BPF-4514-032	2026-01-27	Restaurant Le Saint-Do	P01	100	Téléphone
+BPF-4514-033	2026-01-27	optique ROUSSEAU	P02	2	Site web
+BPF-4514-034	2026-01-28	Taxi Plaine Express	P06	2	Magasin
+BPF-4514-035	2026-02-01	Imprimerie Du Stade	P02	3	Magasin
+BPF-4514-036	2026-02-01	imprimerie  du stade	P08	10	Site web
+BPF-4514-037	2026-02-02	Laboratoire Analyses Plus	P07	1	Magasin
+BPF-4514-038	2026-02-02	 boulangerie le FOURNIL	P08	10	Site web
+BPF-4514-039	2026-02-02	Taxi Plaine Express	P03	10	Site web
+BPF-4514-040	2026-02-03	optique rousseau  	P07	1	Site web
+BPF-4514-041	2026-02-05	IMPRIMERIE  DU STADE  	P01	50	Site web
+BPF-4514-042	2026-02-08	Pressing Moderne	P10	20	Magasin
+BPF-4514-043	2026-02-09	Optique Rousseau	P05	2	Magasin
+BPF-4514-044	2026-02-10	optique  rousseau	P10	10	Magasin
+BPF-4514-045	2026-02-11	Taxi Plaine Express	P05	4	Site web
+BPF-4514-046	2026-02-13	Clinique Vétérinaire Du Canal	P05	1	Magasin
+BPF-4514-047	2026-02-13	Imprimerie Du Stade	P08	8	Magasin
+BPF-4514-048	2026-02-14	laboratoire analyses  plus  	P05	2	Téléphone
+BPF-4514-049	2026-02-17	imprimerie  du stade	P11	40	Magasin
+BPF-4514-050	2026-02-17	 LABORATOIRE  ANALYSES PLUS	P03	6	Site web
+BPF-4514-051	2026-02-19	LABORATOIRE ANALYSES PLUS	P05	1	Magasin
+BPF-4514-052	2026-02-19	bureau D'ÉTUDES LAMBERT	P11	40	Site web
+BPF-4514-053	2026-02-19	LABORATOIRE ANALYSES PLUS  	P07	5	Site web
+BPF-4514-054	2026-02-19	 taxi PLAINE express	P05	1	Téléphone
+BPF-4514-055	2026-02-21	optique rousseau	P07	2	Site web
+BPF-4514-056	2026-02-26	Optique Rousseau	P04	3	Téléphone
+BPF-4514-057	2026-02-26	HÔTEL LES TILLEULS	P11	5	Magasin
+BPF-4514-058	2026-02-26	optique  rousseau	P08	10	Téléphone
+BPF-4514-059	2026-02-26	imprimerie du stade	P07	2	Magasin
+BPF-4514-060	2026-02-27	 laboratoire analyses plus	P10	30	Site web
+BPF-4514-061	2026-03-01	Taxi Plaine Express	P06	1	Site web
+BPF-4514-062	2026-03-01	imprimerie du stade	P08	5	Magasin
+BPF-4514-063	2026-03-01	optique rousseau  	P07	5	Site web
+BPF-4514-064	2026-03-02	laboratoire ANALYSES plus	P06	3	Téléphone
+BPF-4514-065	2026-03-04	Hôtel Les Tilleuls	P04	1	Téléphone
+BPF-4514-066	2026-03-05	 CRÈCHE LES PETITS PAS	P03	5	Site web
+BPF-4514-067	2026-03-05	Crèche Les Petits Pas	P06	1	Site web
+BPF-4514-068	2026-03-05	Optique Rousseau	P04	2	Magasin
+BPF-4514-069	2026-03-06	imprimerie du  stade	P05	1	Magasin
+BPF-4514-070	2026-03-07	Restaurant Le Saint-Do	P08	5	Site web
+BPF-4514-071	2026-03-08	Boulangerie Le Fournil	P01	20	Magasin
+BPF-4514-072	2026-03-09	Taxi Plaine Express	P10	10	Magasin
+BPF-4514-073	2026-03-11	Clinique Vétérinaire Du Canal	P02	4	Site web
+BPF-4514-074	2026-03-12	 BOULANGERIE LE FOURNIL	P07	5	Site web
+BPF-4514-075	2026-03-13	 TAXI PLAINE EXPRESS  	P07	1	Téléphone
+BPF-4514-076	2026-03-14	Imprimerie Du Stade	P03	6	Magasin
+BPF-4514-077	2026-03-14	 RESTAURANT LE SAINT-DO  	P06	3	Téléphone
+BPF-4514-078	2026-03-14	 TAXI  plaine express	P01	20	Magasin
+BPF-4514-079	2026-03-16	Hôtel Les Tilleuls	P01	20	Magasin
+BPF-4514-080	2026-03-16	Taxi Plaine Express	P02	4	Magasin
+BPF-4514-081	2026-03-18	TAXI  PLAINE EXPRESS	P09	1	Magasin
+BPF-4514-082	2026-03-20	Pressing Moderne	P08	2	Magasin
+BPF-4514-083	2026-03-20	Optique Rousseau	P02	1	Magasin
+BPF-4514-084	2026-03-21	Taxi Plaine Express	P01	100	Téléphone
+BPF-4514-085	2026-03-22	Optique Rousseau	P07	2	Magasin
+BPF-4514-086	2026-03-22	HÔTEL LES TILLEULS  	P11	20	Magasin
+BPF-4514-087	2026-03-23	 laboratoire analyses plus	P11	10	Site web
+BPF-4514-088	2026-03-24	BOULANGERIE LE FOURNIL	P03	5	Site web
+BPF-4514-089	2026-03-26	bureau  d'études lambert	P10	10	Site web
+BPF-4514-090	2026-03-26	crèche les petits pas	P03	10	Site web
+BPF-4514-091	2026-03-26	Taxi Plaine Express	P07	5	Magasin
+BPF-4514-092	2026-03-27	laboratoire analyses plus  	P01	100	Site web
+BPF-4514-093	2026-03-27	Boulangerie Le Fournil	P02	4	Magasin
+BPF-4514-094	2026-03-31	laboratoire  analyses plus  	P07	2	Site web
+BPF-4514-095	2026-03-31	Laboratoire Analyses Plus	P08	3	Magasin
+BPF-4514-096	2026-04-01	Hôtel Les Tilleuls	P05	3	Magasin
+BPF-4514-097	2026-04-05	Laboratoire Analyses Plus	P05	3	Magasin
+BPF-4514-098	2026-04-05	Hôtel Les Tilleuls	P11	5	Magasin
+BPF-4514-099	2026-04-05	TAXI  PLAINE EXPRESS	P05	1	Magasin
+BPF-4514-100	2026-04-06	BUREAU D'ÉTUDES LAMBERT  	P05	1	Site web
+BPF-4514-101	2026-04-07	Pressing Moderne	P10	10	Magasin
+BPF-4514-102	2026-04-08	Taxi Plaine Express	P08	5	Magasin
+BPF-4514-103	2026-04-09	taxi plaine  express  	P11	50	Site web
+BPF-4514-104	2026-04-10	optique rousseau  	P02	2	Site web
+BPF-4514-105	2026-04-11	Restaurant Le Saint-Do	P01	25	Site web
+BPF-4514-106	2026-04-11	LABORATOIRE ANALYSES  plus	P02	4	Magasin
+BPF-4514-107	2026-04-12	OPTIQUE  ROUSSEAU	P06	2	Site web
+BPF-4514-108	2026-04-13	crèche  LES petits pas	P08	10	Magasin
+BPF-4514-109	2026-04-16	restaurant le saint-do	P11	10	Téléphone
+BPF-4514-110	2026-04-17	Taxi Plaine Express	P08	3	Magasin
+BPF-4514-111	2026-04-17	Crèche Les Petits Pas	P06	1	Site web
+BPF-4514-112	2026-04-18	imprimerie du stade  	P06	3	Téléphone
+BPF-4514-113	2026-04-19	Bureau D'études Lambert	P04	1	Magasin
+BPF-4514-114	2026-04-20	clinique  vétérinaire du canal	P05	1	Téléphone
+BPF-4514-115	2026-04-21	optique  rousseau  	P03	3	Magasin
+BPF-4514-116	2026-04-21	Optique Rousseau	P05	2	Téléphone
+BPF-4514-117	2026-04-24	imprimerie du stade	P07	5	Magasin
+BPF-4514-118	2026-04-25	bureau d'études lambert  	P01	20	Magasin
+BPF-4514-119	2026-04-26	boulangerie le fournil	P07	3	Site web
+BPF-4514-120	2026-04-27	Taxi Plaine Express	P01	50	Magasin
+BPF-4514-121	2026-04-27	Pressing Moderne	P04	1	Téléphone
+BPF-4514-122	2026-04-28	 boulangerie le fournil  	P09	2	Magasin
+BPF-4514-123	2026-04-30	CRÈCHE LES PETITS PAS	P08	1	Magasin
+BPF-4514-124	2026-04-30	IMPRIMERIE du STADE	P01	10	Site web
+BPF-4514-125	2026-04-30	BUREAU D'ÉTUDES LAMBERT  	P08	5	Magasin
+BPF-4514-126	2026-05-01	crèche les petits pas	P06	3	Téléphone
+BPF-4514-127	2026-05-02	Restaurant Le Saint-Do	P07	1	Magasin
+BPF-4514-128	2026-05-03	Hôtel Les Tilleuls	P01	10	Magasin
+BPF-4514-129	2026-05-04	Laboratoire Analyses Plus	P01	5	Site web
+BPF-4514-130	2026-05-05	 optique rousseau  	P04	4	Magasin
+BPF-4514-131	2026-05-05	Cabinet Haddad Conseil	P02	3	Site web
+BPF-4514-132	2026-05-06	 laboratoire ANALYSES  plus	P11	20	Téléphone
+BPF-4514-133	2026-05-06	cabinet haddad conseil	P08	2	Magasin
+BPF-4514-134	2026-05-06	OPTIQUE  ROUSSEAU  	P02	2	Site web
+BPF-4514-135	2026-05-08	 OPTIQUE ROUSSEAU	P11	40	Magasin
+BPF-4514-136	2026-05-09	Crèche Les Petits Pas	P08	2	Magasin
+BPF-4514-137	2026-05-10	boulangerie le fournil  	P11	50	Téléphone
+BPF-4514-138	2026-05-10	 taxi PLAINE  express	P05	1	Site web
+BPF-4514-139	2026-05-12	Optique Rousseau	P08	3	Magasin
+BPF-4514-140	2026-05-12	Taxi Plaine Express	P07	1	Site web
+BPF-4514-141	2026-05-13	Optique Rousseau	P06	4	Magasin
+BPF-4514-142	2026-05-13	 RESTAURANT  le SAINT-DO  	P07	5	Site web
+BPF-4514-143	2026-05-14	 laboratoire analyses plus	P07	1	Site web
+BPF-4514-144	2026-05-15	Optique Rousseau	P05	4	Site web
+BPF-4514-145	2026-05-16	Hôtel Les Tilleuls	P06	2	Téléphone
+BPF-4514-146	2026-05-18	LABORATOIRE ANALYSES PLUS	P01	100	Téléphone
+BPF-4514-147	2026-05-18	CRÈCHE LES PETITS PAS	P07	2	Site web
+BPF-4514-148	2026-05-18	Crèche Les Petits Pas	P03	10	Téléphone
+BPF-4514-149	2026-05-19	taxi plaine express	P06	1	Site web
+BPF-4514-150	2026-05-19	BOULANGERIE LE FOURNIL	P06	2	Magasin
+BPF-4514-151	2026-05-19	Laboratoire Analyses Plus	P03	2	Site web
+BPF-4514-152	2026-05-20	 LABORATOIRE analyses  PLUS  	P10	10	Site web
+BPF-4514-153	2026-05-20	Cabinet Haddad Conseil	P05	1	Téléphone
+BPF-4514-154	2026-05-20	Imprimerie Du Stade	P06	2	Magasin
+BPF-4514-155	2026-05-21	Crèche Les Petits Pas	P04	6	Site web
+BPF-4514-156	2026-05-21	 OPTIQUE ROUSSEAU	P08	2	Site web
+BPF-4514-157	2026-05-22	 LABORATOIRE ANALYSES PLUS  	P07	5	Magasin
+BPF-4514-158	2026-05-23	 CRÈCHE les petits pas	P01	10	Site web
+BPF-4514-159	2026-05-23	restaurant le saint-do	P01	10	Magasin
+BPF-4514-160	2026-05-24	BOULANGERIE LE  FOURNIL  	P06	4	Téléphone
+BPF-4514-161	2026-05-24	 laboratoire analyses plus	P07	1	Téléphone
+BPF-4514-162	2026-05-25	OPTIQUE ROUSSEAU	P08	2	Site web
+BPF-4514-163	2026-05-25	Laboratoire Analyses Plus	P03	10	Magasin
+BPF-4514-164	2026-05-25	Cabinet Haddad Conseil	P08	5	Téléphone
+BPF-4514-165	2026-05-25	Crèche Les Petits Pas	P08	2	Site web
+BPF-4514-166	2026-05-27	Optique Rousseau	P06	4	Site web
+BPF-4514-167	2026-05-27	 cabinet haddad conseil	P03	10	Magasin
+BPF-4514-168	2026-05-28	Laboratoire Analyses Plus	P01	50	Site web
+BPF-4514-169	2026-05-28	 taxi PLAINE EXPRESS	P06	3	Site web
+BPF-4514-170	2026-05-29	Clinique Vétérinaire Du Canal	P06	4	Magasin
+BPF-4514-171	2026-05-30	 clinique VÉTÉRINAIRE  du canal	P09	8	Magasin
+BPF-4514-172	2026-05-30	Optique Rousseau	P04	2	Magasin
+BPF-4514-173	2026-05-30	Boulangerie Le Fournil	P02	1	Site web
+BPF-4514-174	2026-05-31	LABORATOIRE ANALYSES plus	P06	3	Magasin
+BPF-4514-175	2026-06-01	Imprimerie Du Stade	P11	50	Site web
+BPF-4514-176	2026-06-01	Optique Rousseau	P05	2	Téléphone
+BPF-4514-177	2026-06-03	Imprimerie Du Stade	P05	2	Site web
+BPF-4514-178	2026-06-03	CRÈCHE LES PETITS PAS  	P07	2	Téléphone
+BPF-4514-179	2026-06-05	Laboratoire Analyses Plus	P02	1	Magasin
+BPF-4514-180	2026-06-07	LABORATOIRE analyses  PLUS	P05	1	Magasin
+BPF-4514-181	2026-06-07	Taxi Plaine Express	P05	3	Magasin
+BPF-4514-182	2026-06-08	 LABORATOIRE ANALYSES PLUS  	P08	8	Magasin
+BPF-4514-183	2026-06-09	Optique Rousseau	P05	3	Magasin
+BPF-4514-184	2026-06-09	HÔTEL  LES TILLEULS  	P02	3	Téléphone
+BPF-4514-185	2026-06-10	 restaurant le saint-do	P05	3	Magasin
+BPF-4514-186	2026-06-10	clinique vétérinaire du  canal  	P03	3	Site web
+BPF-4514-187	2026-06-10	 restaurant le  saint-do  	P02	1	Site web
+BPF-4514-188	2026-06-10	IMPRIMERIE  DU STADE	P11	40	Magasin
+BPF-4514-189	2026-06-11	Optique Rousseau	P10	5	Magasin
+BPF-4514-190	2026-06-12	BOULANGERIE LE FOURNIL	P01	100	Téléphone
+BPF-4514-191	2026-06-13	Pressing Moderne	P08	2	Magasin
+BPF-4514-192	2026-06-13	Boulangerie Le Fournil	P03	6	Magasin
+BPF-4514-193	2026-06-14	 laboratoire analyses plus	P07	2	Site web
+BPF-4514-194	2026-06-14	Imprimerie Du Stade	P04	2	Magasin
+BPF-4514-195	2026-06-15	Taxi Plaine Express	P11	5	Magasin
+BPF-4514-196	2026-06-17	Imprimerie Du Stade	P08	10	Magasin
+BPF-4514-197	2026-06-17	Taxi Plaine Express	P10	30	Site web
+BPF-4514-198	2026-06-19	laboratoire analyses  plus  	P11	40	Site web
+BPF-4514-199	2026-06-20	TAXI  PLAINE EXPRESS	P06	1	Téléphone
+BPF-4514-200	2026-06-20	Boulangerie Le Fournil	P02	1	Magasin
+BPF-4514-201	2026-06-20	OPTIQUE  ROUSSEAU  	P11	20	Magasin
+BPF-4514-202	2026-06-22	 BUREAU D'ÉTUDES LAMBERT  	P10	20	Magasin
+BPF-4514-203	2026-06-25	CLINIQUE VÉTÉRINAIRE DU CANAL	P07	5	Magasin
+BPF-4514-204	2026-06-27	TAXI plaine EXPRESS  	P03	10	Téléphone
+BPF-4514-205	2026-06-27	 boulangerie le fournil	P08	8	Magasin

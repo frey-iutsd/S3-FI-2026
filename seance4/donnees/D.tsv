@@ -1,0 +1,198 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2771-001	2026-01-05	Boulangerie Le Fournil	P11	5	Magasin
+BPF-2771-002	2026-01-07	 hôtel les tilleuls	P11	10	Magasin
+BPF-2771-003	2026-01-07	FERREIRA  RÉNOVATION	P11	5	Magasin
+BPF-2771-004	2026-01-08	GARAGE diallo auto	P01	5	Magasin
+BPF-2771-005	2026-01-08	Menuiserie Bouzid	P11	20	Téléphone
+BPF-2771-006	2026-01-10	Hôtel Les Tilleuls	P07	5	Site web
+BPF-2771-007	2026-01-10	Auto-École Camara	P10	10	Site web
+BPF-2771-008	2026-01-10	 TRANSPORTS  KAYA  	P02	4	Magasin
+BPF-2771-009	2026-01-11	Crèche Les Petits Pas	P08	5	Magasin
+BPF-2771-010	2026-01-14	Laboratoire Analyses Plus	P01	25	Magasin
+BPF-2771-011	2026-01-15	Menuiserie Bouzid	P07	3	Site web
+BPF-2771-012	2026-01-16	Crèche Les Petits Pas	P10	2	Téléphone
+BPF-2771-013	2026-01-16	 clinique vétérinaire du canal	P07	2	Téléphone
+BPF-2771-014	2026-01-19	Hôtel Les Tilleuls	P10	10	Site web
+BPF-2771-015	2026-01-19	Laboratoire Analyses Plus	P07	5	Magasin
+BPF-2771-016	2026-01-20	Laboratoire Analyses Plus	P09	4	Téléphone
+BPF-2771-017	2026-01-22	Boulangerie Le Fournil	P06	2	Magasin
+BPF-2771-018	2026-01-22	HÔTEL LES tilleuls	P02	10	Magasin
+BPF-2771-019	2026-01-22	TRANSPORTS  KAYA	P01	10	Téléphone
+BPF-2771-020	2026-01-23	laboratoire analyses  plus	P03	3	Site web
+BPF-2771-021	2026-01-24	Boulangerie Le Fournil	P01	100	Site web
+BPF-2771-022	2026-01-25	clinique vétérinaire du canal	P02	3	Magasin
+BPF-2771-023	2026-01-25	Laboratoire Analyses Plus	P08	10	Téléphone
+BPF-2771-024	2026-01-27	 GARAGE diallo auto	P09	2	Magasin
+BPF-2771-025	2026-01-28	menuiserie bouzid  	P03	3	Site web
+BPF-2771-026	2026-01-29	hôtel  les TILLEULS  	P06	4	Magasin
+BPF-2771-027	2026-02-01	Crèche Les Petits Pas	P01	100	Téléphone
+BPF-2771-028	2026-02-02	 clinique vétérinaire du canal	P01	100	Site web
+BPF-2771-029	2026-02-02	 laboratoire  ANALYSES plus  	P03	10	Site web
+BPF-2771-030	2026-02-02	ferreira rénovation	P07	3	Magasin
+BPF-2771-031	2026-02-03	Menuiserie Bouzid	P10	10	Magasin
+BPF-2771-032	2026-02-04	Auto-École Camara	P01	25	Téléphone
+BPF-2771-033	2026-02-04	Boulangerie Le Fournil	P05	1	Site web
+BPF-2771-034	2026-02-05	Crèche Les Petits Pas	P07	5	Magasin
+BPF-2771-035	2026-02-06	 BOULANGERIE le fournil	P09	4	Magasin
+BPF-2771-036	2026-02-06	TRANSPORTS  KAYA  	P09	2	Téléphone
+BPF-2771-037	2026-02-07	 BOULANGERIE  LE FOURNIL  	P11	20	Téléphone
+BPF-2771-038	2026-02-07	transports  kaya  	P03	6	Magasin
+BPF-2771-039	2026-02-10	 TRANSPORTS KAYA	P11	50	Magasin
+BPF-2771-040	2026-02-10	ferreira rénovation	P11	5	Site web
+BPF-2771-041	2026-02-11	Auto-École Camara	P08	10	Magasin
+BPF-2771-042	2026-02-12	Clinique Vétérinaire Du Canal	P02	10	Site web
+BPF-2771-043	2026-02-12	TRAITEUR SAVEURS  D'ASIE  	P02	10	Téléphone
+BPF-2771-044	2026-02-12	hôtel les tilleuls	P03	2	Magasin
+BPF-2771-045	2026-02-12	GARAGE diallo AUTO  	P08	2	Magasin
+BPF-2771-046	2026-02-15	laboratoire analyses plus	P11	40	Site web
+BPF-2771-047	2026-02-15	Boulangerie Le Fournil	P07	1	Magasin
+BPF-2771-048	2026-02-18	 HÔTEL LES TILLEULS	P10	10	Magasin
+BPF-2771-049	2026-02-20	Ferreira Rénovation	P08	5	Téléphone
+BPF-2771-050	2026-02-20	Clinique Vétérinaire Du Canal	P04	1	Site web
+BPF-2771-051	2026-02-20	 BOULANGERIE LE FOURNIL	P02	5	Site web
+BPF-2771-052	2026-02-21	 crèche les petits pas	P07	2	Magasin
+BPF-2771-053	2026-02-22	laboratoire  analyses plus	P03	6	Téléphone
+BPF-2771-054	2026-02-23	Boulangerie Le Fournil	P07	3	Magasin
+BPF-2771-055	2026-02-24	BOULANGERIE LE FOURNIL	P01	100	Magasin
+BPF-2771-056	2026-02-25	Laboratoire Analyses Plus	P06	2	Site web
+BPF-2771-057	2026-02-26	GARAGE DIALLO  AUTO  	P05	4	Téléphone
+BPF-2771-058	2026-02-26	Boulangerie Le Fournil	P03	5	Magasin
+BPF-2771-059	2026-02-27	Hôtel Les Tilleuls	P02	10	Magasin
+BPF-2771-060	2026-02-27	 traiteur saveurs D'ASIE  	P07	1	Magasin
+BPF-2771-061	2026-02-27	Laboratoire Analyses Plus	P03	10	Magasin
+BPF-2771-062	2026-02-28	 CRÈCHE les PETITS pas  	P05	4	Magasin
+BPF-2771-063	2026-03-01	boulangerie  le fournil	P10	10	Téléphone
+BPF-2771-064	2026-03-01	FERREIRA RÉNOVATION  	P11	40	Magasin
+BPF-2771-065	2026-03-02	Garage Diallo Auto	P06	1	Magasin
+BPF-2771-066	2026-03-03	Menuiserie Bouzid	P08	8	Magasin
+BPF-2771-067	2026-03-03	Clinique Vétérinaire Du Canal	P11	50	Magasin
+BPF-2771-068	2026-03-05	Laboratoire Analyses Plus	P04	4	Site web
+BPF-2771-069	2026-03-05	Auto-École Camara	P03	4	Téléphone
+BPF-2771-070	2026-03-05	Auto-École Camara	P02	5	Magasin
+BPF-2771-071	2026-03-07	boulangerie LE FOURNIL	P07	2	Site web
+BPF-2771-072	2026-03-07	Auto-École Camara	P06	1	Site web
+BPF-2771-073	2026-03-09	GARAGE DIALLO auto	P02	2	Magasin
+BPF-2771-074	2026-03-09	Clinique Vétérinaire Du Canal	P01	5	Magasin
+BPF-2771-075	2026-03-11	Traiteur Saveurs D'asie	P08	1	Magasin
+BPF-2771-076	2026-03-12	TRANSPORTS KAYA	P11	20	Site web
+BPF-2771-077	2026-03-13	Laboratoire Analyses Plus	P05	4	Magasin
+BPF-2771-078	2026-03-14	Laboratoire Analyses Plus	P10	10	Magasin
+BPF-2771-079	2026-03-14	Traiteur Saveurs D'asie	P05	3	Magasin
+BPF-2771-080	2026-03-15	Hôtel Les Tilleuls	P09	1	Magasin
+BPF-2771-081	2026-03-16	Transports Kaya	P11	20	Magasin
+BPF-2771-082	2026-03-16	Menuiserie Bouzid	P01	10	Magasin
+BPF-2771-083	2026-03-16	LABORATOIRE ANALYSES PLUS  	P01	5	Téléphone
+BPF-2771-084	2026-03-16	Auto-École Camara	P05	1	Site web
+BPF-2771-085	2026-03-19	Crèche Les Petits Pas	P01	10	Téléphone
+BPF-2771-086	2026-03-20	TRANSPORTS KAYA  	P08	2	Site web
+BPF-2771-087	2026-03-21	transports  kaya  	P05	2	Site web
+BPF-2771-088	2026-03-21	boulangerie le  FOURNIL	P01	20	Magasin
+BPF-2771-089	2026-03-21	Traiteur Saveurs D'asie	P11	20	Magasin
+BPF-2771-090	2026-03-23	 CLINIQUE vétérinaire DU CANAL	P10	20	Magasin
+BPF-2771-091	2026-03-23	crèche les PETITS pas	P09	6	Magasin
+BPF-2771-092	2026-03-25	CLINIQUE  VÉTÉRINAIRE du canal	P04	3	Magasin
+BPF-2771-093	2026-03-27	Boulangerie Le Fournil	P04	4	Téléphone
+BPF-2771-094	2026-03-27	 TRAITEUR SAVEURS  D'ASIE	P10	10	Magasin
+BPF-2771-095	2026-03-27	Boulangerie Le Fournil	P09	2	Magasin
+BPF-2771-096	2026-03-28	Laboratoire Analyses Plus	P03	1	Magasin
+BPF-2771-097	2026-03-28	 garage diallo auto	P09	6	Magasin
+BPF-2771-098	2026-03-29	 menuiserie  bouzid	P09	1	Magasin
+BPF-2771-099	2026-04-01	transports  KAYA	P05	4	Téléphone
+BPF-2771-100	2026-04-01	MENUISERIE  bouzid	P11	50	Magasin
+BPF-2771-101	2026-04-01	MENUISERIE  bouzid	P02	2	Magasin
+BPF-2771-102	2026-04-02	Crèche Les Petits Pas	P07	1	Magasin
+BPF-2771-103	2026-04-03	Clinique Vétérinaire Du Canal	P11	10	Téléphone
+BPF-2771-104	2026-04-04	boulangerie le fournil	P08	1	Magasin
+BPF-2771-105	2026-04-05	AUTO-ÉCOLE CAMARA	P02	5	Magasin
+BPF-2771-106	2026-04-07	LABORATOIRE ANALYSES  PLUS	P06	2	Magasin
+BPF-2771-107	2026-04-12	Laboratoire Analyses Plus	P06	2	Magasin
+BPF-2771-108	2026-04-13	transports kaya	P01	50	Téléphone
+BPF-2771-109	2026-04-14	Laboratoire Analyses Plus	P02	10	Magasin
+BPF-2771-110	2026-04-14	Transports Kaya	P02	10	Site web
+BPF-2771-111	2026-04-14	Boulangerie Le Fournil	P07	1	Magasin
+BPF-2771-112	2026-04-14	 auto-école  camara  	P03	2	Site web
+BPF-2771-113	2026-04-15	Ferreira Rénovation	P04	4	Magasin
+BPF-2771-114	2026-04-16	Auto-École Camara	P03	4	Magasin
+BPF-2771-115	2026-04-16	TRANSPORTS  KAYA	P02	5	Magasin
+BPF-2771-116	2026-04-16	 crèche  les petits pas  	P11	5	Magasin
+BPF-2771-117	2026-04-16	LABORATOIRE ANALYSES PLUS  	P09	4	Magasin
+BPF-2771-118	2026-04-17	menuiserie bouzid	P03	5	Site web
+BPF-2771-119	2026-04-18	Ferreira Rénovation	P04	2	Téléphone
+BPF-2771-120	2026-04-19	CLINIQUE  VÉTÉRINAIRE DU CANAL	P08	3	Site web
+BPF-2771-121	2026-04-20	Garage Diallo Auto	P07	1	Site web
+BPF-2771-122	2026-04-21	Transports Kaya	P02	2	Magasin
+BPF-2771-123	2026-04-23	 FERREIRA  RÉNOVATION	P11	50	Site web
+BPF-2771-124	2026-04-23	TRAITEUR SAVEURS D'ASIE  	P07	5	Téléphone
+BPF-2771-125	2026-04-26	laboratoire analyses plus	P10	10	Téléphone
+BPF-2771-126	2026-04-27	laboratoire analyses plus  	P08	3	Magasin
+BPF-2771-127	2026-04-28	Menuiserie Bouzid	P03	10	Magasin
+BPF-2771-128	2026-04-30	boulangerie le fournil  	P11	50	Magasin
+BPF-2771-129	2026-04-30	menuiserie bouzid	P03	3	Téléphone
+BPF-2771-130	2026-05-02	AUTO-ÉCOLE CAMARA	P09	1	Magasin
+BPF-2771-131	2026-05-05	BOULANGERIE LE FOURNIL	P01	20	Magasin
+BPF-2771-132	2026-05-06	clinique  vétérinaire du canal  	P11	40	Téléphone
+BPF-2771-133	2026-05-07	Hôtel Les Tilleuls	P02	2	Téléphone
+BPF-2771-134	2026-05-08	Clinique Vétérinaire Du Canal	P10	5	Téléphone
+BPF-2771-135	2026-05-08	Laboratoire Analyses Plus	P01	5	Téléphone
+BPF-2771-136	2026-05-09	 TRANSPORTS  KAYA	P08	5	Téléphone
+BPF-2771-137	2026-05-10	Menuiserie Bouzid	P08	5	Site web
+BPF-2771-138	2026-05-12	clinique vétérinaire du canal	P08	8	Site web
+BPF-2771-139	2026-05-13	Menuiserie Bouzid	P07	2	Magasin
+BPF-2771-140	2026-05-13	Boulangerie Le Fournil	P04	4	Magasin
+BPF-2771-141	2026-05-14	Laboratoire Analyses Plus	P10	5	Magasin
+BPF-2771-142	2026-05-16	boulangerie le  fournil	P10	10	Magasin
+BPF-2771-143	2026-05-17	transports kaya	P01	10	Magasin
+BPF-2771-144	2026-05-17	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-2771-145	2026-05-23	MENUISERIE  BOUZID	P01	10	Magasin
+BPF-2771-146	2026-05-24	 traiteur SAVEURS D'ASIE  	P07	1	Magasin
+BPF-2771-147	2026-05-26	traiteur saveurs d'asie	P08	2	Magasin
+BPF-2771-148	2026-05-27	Laboratoire Analyses Plus	P10	10	Site web
+BPF-2771-149	2026-05-28	Auto-École Camara	P01	20	Site web
+BPF-2771-150	2026-05-29	Laboratoire Analyses Plus	P08	5	Magasin
+BPF-2771-151	2026-05-29	Boulangerie Le Fournil	P11	5	Site web
+BPF-2771-152	2026-05-29	garage DIALLO  auto	P07	1	Téléphone
+BPF-2771-153	2026-05-30	Ferreira Rénovation	P11	20	Téléphone
+BPF-2771-154	2026-05-31	Clinique Vétérinaire Du Canal	P09	8	Téléphone
+BPF-2771-155	2026-06-01	 MENUISERIE BOUZID	P10	10	Site web
+BPF-2771-156	2026-06-02	Hôtel Les Tilleuls	P10	5	Site web
+BPF-2771-157	2026-06-03	Laboratoire Analyses Plus	P11	10	Site web
+BPF-2771-158	2026-06-03	LABORATOIRE ANALYSES PLUS	P08	3	Site web
+BPF-2771-159	2026-06-04	Auto-École Camara	P01	20	Magasin
+BPF-2771-160	2026-06-04	clinique vétérinaire DU CANAL	P11	40	Téléphone
+BPF-2771-161	2026-06-04	CRÈCHE  LES PETITS PAS  	P05	4	Site web
+BPF-2771-162	2026-06-05	Menuiserie Bouzid	P10	20	Site web
+BPF-2771-163	2026-06-07	Auto-École Camara	P10	10	Magasin
+BPF-2771-164	2026-06-07	boulangerie le fournil	P01	5	Magasin
+BPF-2771-165	2026-06-07	Laboratoire Analyses Plus	P08	5	Magasin
+BPF-2771-166	2026-06-09	Boulangerie Le Fournil	P08	3	Site web
+BPF-2771-167	2026-06-11	Transports Kaya	P02	3	Site web
+BPF-2771-168	2026-06-11	 BOULANGERIE LE FOURNIL	P02	3	Téléphone
+BPF-2771-169	2026-06-11	FERREIRA RÉNOVATION	P06	4	Téléphone
+BPF-2771-170	2026-06-12	BOULANGERIE LE FOURNIL  	P08	8	Magasin
+BPF-2771-171	2026-06-12	boulangerie  le FOURNIL	P05	1	Magasin
+BPF-2771-172	2026-06-14	 transports kaya  	P11	20	Site web
+BPF-2771-173	2026-06-16	ferreira rénovation	P08	2	Magasin
+BPF-2771-174	2026-06-17	FLEURS  et compagnie	P01	50	Site web
+BPF-2771-175	2026-06-17	Clinique Vétérinaire Du Canal	P05	4	Magasin
+BPF-2771-176	2026-06-18	boulangerie le  fournil  	P08	10	Site web
+BPF-2771-177	2026-06-18	BOULANGERIE  LE FOURNIL  	P03	10	Site web
+BPF-2771-178	2026-06-18	GARAGE  DIALLO AUTO  	P05	1	Magasin
+BPF-2771-179	2026-06-19	Garage Diallo Auto	P09	8	Magasin
+BPF-2771-180	2026-06-20	boulangerie  le fournil  	P11	5	Magasin
+BPF-2771-181	2026-06-20	Ferreira Rénovation	P01	10	Magasin
+BPF-2771-182	2026-06-22	Auto-École Camara	P08	2	Magasin
+BPF-2771-183	2026-06-22	CLINIQUE VÉTÉRINAIRE DU canal	P10	30	Site web
+BPF-2771-184	2026-06-22	Fleurs Et Compagnie	P06	2	Site web
+BPF-2771-185	2026-06-23	Traiteur Saveurs D'asie	P01	25	Magasin
+BPF-2771-186	2026-06-24	Laboratoire Analyses Plus	P02	3	Magasin
+BPF-2771-187	2026-06-24	crèche les petits pas  	P08	8	Magasin
+BPF-2771-188	2026-06-25	LABORATOIRE analyses  plus	P07	5	Magasin
+BPF-2771-189	2026-06-25	Traiteur Saveurs D'asie	P02	3	Magasin
+BPF-2771-190	2026-06-28	Garage Diallo Auto	P08	1	Téléphone
+BPF-2771-191	2026-06-28	FERREIRA RÉNOVATION  	P09	6	Site web
+BPF-2771-192	2026-06-28	LABORATOIRE analyses plus	P11	5	Magasin
+BPF-2771-193	2026-06-29	BOULANGERIE  LE FOURNIL  	P08	2	Site web
+BPF-2771-194	2026-06-29	TRAITEUR SAVEURS D'ASIE  	P09	6	Magasin
+BPF-2771-195	2026-06-29	auto-école  CAMARA	P04	1	Magasin
+BPF-2771-196	2026-06-30	Fleurs Et Compagnie	P01	5	Site web
+BPF-2771-197	2026-06-30	traiteur saveurs d'asie	P11	5	Site web

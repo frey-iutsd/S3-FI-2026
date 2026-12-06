@@ -1,0 +1,184 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6105-001	2026-01-02	 fleurs et compagnie  	P07	1	Site web
+BPF-6105-002	2026-01-02	Menuiserie Bouzid	P10	5	Magasin
+BPF-6105-003	2026-01-02	OPTIQUE ROUSSEAU	P10	5	Téléphone
+BPF-6105-004	2026-01-04	Auto-École Camara	P11	20	Magasin
+BPF-6105-005	2026-01-05	AUTO-ÉCOLE CAMARA  	P08	1	Magasin
+BPF-6105-006	2026-01-07	MENUISERIE BOUZID  	P11	20	Site web
+BPF-6105-007	2026-01-08	GARAGE  DIALLO AUTO	P03	3	Site web
+BPF-6105-008	2026-01-08	Menuiserie Bouzid	P09	8	Site web
+BPF-6105-009	2026-01-09	Bureau D'études Lambert	P03	10	Site web
+BPF-6105-010	2026-01-11	crèche les petits pas	P09	2	Magasin
+BPF-6105-011	2026-01-12	Librairie Folies D'encre	P04	1	Téléphone
+BPF-6105-012	2026-01-13	Optique Rousseau	P08	2	Site web
+BPF-6105-013	2026-01-14	Optique Rousseau	P10	10	Magasin
+BPF-6105-014	2026-01-14	Auto-École Camara	P11	40	Magasin
+BPF-6105-015	2026-01-15	Ferreira Rénovation	P04	4	Téléphone
+BPF-6105-016	2026-01-16	Auto-École Camara	P11	40	Magasin
+BPF-6105-017	2026-01-16	 transports  kaya	P11	20	Magasin
+BPF-6105-018	2026-01-17	TRANSPORTS  kaya	P11	50	Magasin
+BPF-6105-019	2026-01-18	Crèche Les Petits Pas	P03	2	Magasin
+BPF-6105-020	2026-01-18	Agence Mercier Immobilier	P03	1	Site web
+BPF-6105-021	2026-01-19	 OPTIQUE ROUSSEAU	P03	2	Magasin
+BPF-6105-022	2026-01-20	crèche les  petits pas	P10	10	Magasin
+BPF-6105-023	2026-01-20	Librairie Folies D'encre	P10	5	Téléphone
+BPF-6105-024	2026-01-20	Fleurs Et Compagnie	P10	20	Téléphone
+BPF-6105-025	2026-01-22	 FERREIRA RÉNOVATION	P03	10	Magasin
+BPF-6105-026	2026-01-22	Garage Diallo Auto	P11	5	Site web
+BPF-6105-027	2026-01-25	Fleurs Et Compagnie	P11	40	Magasin
+BPF-6105-028	2026-01-25	bureau D'ÉTUDES lambert	P09	6	Magasin
+BPF-6105-029	2026-01-27	auto-école camara	P10	20	Magasin
+BPF-6105-030	2026-01-28	AUTO-ÉCOLE CAMARA	P11	10	Téléphone
+BPF-6105-031	2026-01-28	Agence Mercier Immobilier	P09	2	Site web
+BPF-6105-032	2026-01-29	Bureau D'études Lambert	P04	2	Magasin
+BPF-6105-033	2026-01-30	épicerie nguyen et FILS	P11	10	Magasin
+BPF-6105-034	2026-02-01	ÉPICERIE NGUYEN ET FILS  	P09	1	Téléphone
+BPF-6105-035	2026-02-01	 BUREAU D'ÉTUDES LAMBERT  	P07	1	Magasin
+BPF-6105-036	2026-02-04	 MENUISERIE  BOUZID  	P04	3	Téléphone
+BPF-6105-037	2026-02-04	Menuiserie Bouzid	P02	1	Site web
+BPF-6105-038	2026-02-06	Menuiserie Bouzid	P08	2	Site web
+BPF-6105-039	2026-02-08	Ferreira Rénovation	P10	10	Téléphone
+BPF-6105-040	2026-02-09	 épicerie nguyen et fils	P05	1	Magasin
+BPF-6105-041	2026-02-09	Garage Diallo Auto	P06	2	Magasin
+BPF-6105-042	2026-02-10	menuiserie  BOUZID  	P11	10	Téléphone
+BPF-6105-043	2026-02-10	garage diallo  auto	P03	2	Site web
+BPF-6105-044	2026-02-10	Menuiserie Bouzid	P09	2	Magasin
+BPF-6105-045	2026-02-11	bureau  D'ÉTUDES lambert	P10	5	Site web
+BPF-6105-046	2026-02-11	 CRÈCHE les PETITS  PAS  	P06	3	Magasin
+BPF-6105-047	2026-02-12	Ferreira Rénovation	P11	20	Magasin
+BPF-6105-048	2026-02-14	Fleurs Et Compagnie	P02	2	Site web
+BPF-6105-049	2026-02-14	 AUTO-ÉCOLE CAMARA  	P10	10	Magasin
+BPF-6105-050	2026-02-17	LIBRAIRIE FOLIES D'ENCRE  	P05	2	Téléphone
+BPF-6105-051	2026-02-18	Transports Kaya	P02	10	Magasin
+BPF-6105-052	2026-02-18	Transports Kaya	P02	5	Magasin
+BPF-6105-053	2026-02-22	FLEURS ET COMPAGNIE	P08	10	Magasin
+BPF-6105-054	2026-02-25	OPTIQUE  ROUSSEAU	P09	6	Magasin
+BPF-6105-055	2026-02-26	Menuiserie Bouzid	P11	50	Site web
+BPF-6105-056	2026-02-26	Menuiserie Bouzid	P04	6	Magasin
+BPF-6105-057	2026-02-28	Garage Diallo Auto	P11	50	Téléphone
+BPF-6105-058	2026-02-28	MENUISERIE  bouzid	P03	4	Magasin
+BPF-6105-059	2026-03-01	garage diallo auto	P02	1	Téléphone
+BPF-6105-060	2026-03-05	optique rousseau	P10	10	Site web
+BPF-6105-061	2026-03-07	AUTO-ÉCOLE CAMARA	P11	10	Site web
+BPF-6105-062	2026-03-08	Ferreira Rénovation	P09	1	Magasin
+BPF-6105-063	2026-03-09	Fleurs Et Compagnie	P11	5	Magasin
+BPF-6105-064	2026-03-10	FERREIRA rénovation	P08	3	Magasin
+BPF-6105-065	2026-03-11	ÉPICERIE NGUYEN  ET FILS	P04	4	Téléphone
+BPF-6105-066	2026-03-11	 agence mercier immobilier  	P11	50	Site web
+BPF-6105-067	2026-03-12	 OPTIQUE  rousseau	P11	5	Magasin
+BPF-6105-068	2026-03-12	Menuiserie Bouzid	P06	3	Site web
+BPF-6105-069	2026-03-12	Optique Rousseau	P10	20	Magasin
+BPF-6105-070	2026-03-12	Agence Mercier Immobilier	P06	1	Téléphone
+BPF-6105-071	2026-03-13	Crèche Les Petits Pas	P06	1	Téléphone
+BPF-6105-072	2026-03-16	 TRANSPORTS  KAYA	P11	20	Site web
+BPF-6105-073	2026-03-17	Optique Rousseau	P03	3	Site web
+BPF-6105-074	2026-03-18	AUTO-ÉCOLE CAMARA	P11	5	Magasin
+BPF-6105-075	2026-03-19	LIBRAIRIE FOLIES D'ENCRE	P09	4	Site web
+BPF-6105-076	2026-03-19	ÉPICERIE NGUYEN ET FILS  	P09	1	Téléphone
+BPF-6105-077	2026-03-20	ferreira rénovation	P09	6	Magasin
+BPF-6105-078	2026-03-23	Garage Diallo Auto	P09	2	Téléphone
+BPF-6105-079	2026-03-23	Librairie Folies D'encre	P09	2	Téléphone
+BPF-6105-080	2026-03-23	Garage Diallo Auto	P06	2	Magasin
+BPF-6105-081	2026-03-24	Menuiserie Bouzid	P05	1	Site web
+BPF-6105-082	2026-03-25	Garage Diallo Auto	P08	8	Magasin
+BPF-6105-083	2026-03-27	Librairie Folies D'encre	P11	40	Téléphone
+BPF-6105-084	2026-03-28	 FERREIRA  RÉNOVATION  	P09	1	Magasin
+BPF-6105-085	2026-03-29	 OPTIQUE ROUSSEAU	P06	4	Site web
+BPF-6105-086	2026-03-29	auto-école camara  	P06	3	Magasin
+BPF-6105-087	2026-03-30	Agence Mercier Immobilier	P09	4	Magasin
+BPF-6105-088	2026-03-31	auto-école camara  	P08	8	Site web
+BPF-6105-089	2026-04-01	AUTO-ÉCOLE  camara	P05	1	Magasin
+BPF-6105-090	2026-04-03	menuiserie bouzid  	P06	1	Site web
+BPF-6105-091	2026-04-07	Garage Diallo Auto	P06	1	Magasin
+BPF-6105-092	2026-04-08	 épicerie nguyen ET FILS	P06	3	Téléphone
+BPF-6105-093	2026-04-08	OPTIQUE ROUSSEAU	P10	10	Magasin
+BPF-6105-094	2026-04-09	crèche les petits PAS	P02	1	Site web
+BPF-6105-095	2026-04-09	FLEURS  ET COMPAGNIE	P03	3	Magasin
+BPF-6105-096	2026-04-10	ferreira  rénovation	P11	10	Site web
+BPF-6105-097	2026-04-10	fleurs  et compagnie	P03	10	Site web
+BPF-6105-098	2026-04-10	Ferreira Rénovation	P09	2	Magasin
+BPF-6105-099	2026-04-10	FLEURS et compagnie  	P09	6	Magasin
+BPF-6105-100	2026-04-10	FLEURS  ET COMPAGNIE	P04	2	Téléphone
+BPF-6105-101	2026-04-10	 épicerie nguyen et  fils	P01	5	Magasin
+BPF-6105-102	2026-04-12	menuiserie bouzid	P10	20	Site web
+BPF-6105-103	2026-04-12	Ferreira Rénovation	P11	50	Téléphone
+BPF-6105-104	2026-04-12	ÉPICERIE NGUYEN ET FILS  	P03	6	Téléphone
+BPF-6105-105	2026-04-14	Optique Rousseau	P02	3	Magasin
+BPF-6105-106	2026-04-16	Librairie Folies D'encre	P10	10	Magasin
+BPF-6105-107	2026-04-16	Fleurs Et Compagnie	P09	2	Magasin
+BPF-6105-108	2026-04-16	 AGENCE MERCIER IMMOBILIER	P05	2	Site web
+BPF-6105-109	2026-04-17	Menuiserie Bouzid	P07	5	Site web
+BPF-6105-110	2026-04-18	menuiserie bouzid	P04	4	Téléphone
+BPF-6105-111	2026-04-19	menuiserie BOUZID	P11	5	Magasin
+BPF-6105-112	2026-04-23	Optique Rousseau	P04	1	Téléphone
+BPF-6105-113	2026-04-23	Fleurs Et Compagnie	P08	1	Magasin
+BPF-6105-114	2026-04-25	Épicerie Nguyen Et Fils	P09	6	Magasin
+BPF-6105-115	2026-04-25	agence MERCIER IMMOBILIER	P03	5	Magasin
+BPF-6105-116	2026-04-25	Transports Kaya	P11	10	Téléphone
+BPF-6105-117	2026-04-28	Garage Diallo Auto	P02	2	Téléphone
+BPF-6105-118	2026-04-28	Garage Diallo Auto	P07	3	Site web
+BPF-6105-119	2026-04-29	 fleurs et  compagnie	P11	20	Magasin
+BPF-6105-120	2026-04-30	épicerie  NGUYEN et FILS	P11	10	Téléphone
+BPF-6105-121	2026-05-01	optique rousseau  	P07	1	Site web
+BPF-6105-122	2026-05-03	fleurs  et compagnie	P08	3	Site web
+BPF-6105-123	2026-05-04	 garage diallo  auto	P06	4	Magasin
+BPF-6105-124	2026-05-07	crèche  les petits pas  	P06	3	Magasin
+BPF-6105-125	2026-05-07	Ferreira Rénovation	P11	10	Téléphone
+BPF-6105-126	2026-05-07	agence mercier immobilier  	P10	5	Magasin
+BPF-6105-127	2026-05-07	 LIBRAIRIE FOLIES D'ENCRE	P09	2	Magasin
+BPF-6105-128	2026-05-09	librairie folies d'encre	P09	8	Téléphone
+BPF-6105-129	2026-05-09	 agence mercier immobilier  	P08	10	Téléphone
+BPF-6105-130	2026-05-11	menuiserie BOUZID	P06	4	Téléphone
+BPF-6105-131	2026-05-11	Fleurs Et Compagnie	P08	3	Magasin
+BPF-6105-132	2026-05-11	Agence Mercier Immobilier	P03	6	Téléphone
+BPF-6105-133	2026-05-12	Garage Diallo Auto	P03	6	Site web
+BPF-6105-134	2026-05-14	FLEURS ET COMPAGNIE	P11	40	Magasin
+BPF-6105-135	2026-05-15	Garage Diallo Auto	P10	10	Site web
+BPF-6105-136	2026-05-15	 FLEURS ET  COMPAGNIE	P11	50	Magasin
+BPF-6105-137	2026-05-16	 garage diallo auto	P04	6	Site web
+BPF-6105-138	2026-05-17	Épicerie Nguyen Et Fils	P11	10	Magasin
+BPF-6105-139	2026-05-18	fleurs  et compagnie  	P11	5	Site web
+BPF-6105-140	2026-05-18	Optique Rousseau	P11	20	Magasin
+BPF-6105-141	2026-05-22	Transports Kaya	P03	2	Site web
+BPF-6105-142	2026-05-23	ÉPICERIE NGUYEN ET FILS  	P11	20	Site web
+BPF-6105-143	2026-05-23	Garage Diallo Auto	P01	20	Site web
+BPF-6105-144	2026-05-25	AUTO-ÉCOLE CAMARA	P11	5	Site web
+BPF-6105-145	2026-05-25	Ferreira Rénovation	P02	2	Magasin
+BPF-6105-146	2026-05-26	Garage Diallo Auto	P07	2	Magasin
+BPF-6105-147	2026-05-28	TRANSPORTS  kaya	P10	10	Site web
+BPF-6105-148	2026-05-28	Épicerie Nguyen Et Fils	P03	1	Téléphone
+BPF-6105-149	2026-05-29	fleurs  et compagnie	P08	2	Téléphone
+BPF-6105-150	2026-05-30	 garage diallo auto	P06	4	Magasin
+BPF-6105-151	2026-05-31	 TRANSPORTS KAYA	P06	4	Site web
+BPF-6105-152	2026-06-01	Librairie Folies D'encre	P01	20	Site web
+BPF-6105-153	2026-06-03	MENUISERIE  BOUZID	P03	6	Site web
+BPF-6105-154	2026-06-04	Librairie Folies D'encre	P03	4	Magasin
+BPF-6105-155	2026-06-05	Agence Mercier Immobilier	P04	2	Magasin
+BPF-6105-156	2026-06-05	MENUISERIE BOUZID	P03	10	Site web
+BPF-6105-157	2026-06-06	Fleurs Et Compagnie	P11	20	Magasin
+BPF-6105-158	2026-06-06	TRANSPORTS  kaya	P01	5	Magasin
+BPF-6105-159	2026-06-09	Garage Diallo Auto	P04	3	Magasin
+BPF-6105-160	2026-06-11	Ferreira Rénovation	P02	5	Site web
+BPF-6105-161	2026-06-12	bureau  d'études lambert  	P11	40	Magasin
+BPF-6105-162	2026-06-12	Menuiserie Bouzid	P11	10	Téléphone
+BPF-6105-163	2026-06-13	 FERREIRA rénovation	P01	50	Téléphone
+BPF-6105-164	2026-06-14	Épicerie Nguyen Et Fils	P09	2	Magasin
+BPF-6105-165	2026-06-15	ÉPICERIE NGUYEN ET FILS  	P08	3	Magasin
+BPF-6105-166	2026-06-16	Garage Diallo Auto	P10	2	Site web
+BPF-6105-167	2026-06-17	FLEURS  ET compagnie	P06	2	Téléphone
+BPF-6105-168	2026-06-18	 MENUISERIE BOUZID	P06	3	Site web
+BPF-6105-169	2026-06-19	 MENUISERIE  BOUZID	P08	3	Magasin
+BPF-6105-170	2026-06-20	menuiserie bouzid	P06	3	Site web
+BPF-6105-171	2026-06-20	optique rousseau	P10	10	Site web
+BPF-6105-172	2026-06-20	crèche  les petits pas  	P06	1	Magasin
+BPF-6105-173	2026-06-21	 garage diallo  auto	P11	50	Site web
+BPF-6105-174	2026-06-21	Optique Rousseau	P11	20	Site web
+BPF-6105-175	2026-06-22	Librairie Folies D'encre	P09	2	Téléphone
+BPF-6105-176	2026-06-24	CRÈCHE LES PETITS PAS  	P01	100	Téléphone
+BPF-6105-177	2026-06-26	Librairie Folies D'encre	P11	10	Magasin
+BPF-6105-178	2026-06-26	épicerie nguyen et fils	P11	10	Téléphone
+BPF-6105-179	2026-06-26	FLEURS  ET COMPAGNIE	P06	1	Site web
+BPF-6105-180	2026-06-26	FERREIRA rénovation	P01	10	Magasin
+BPF-6105-181	2026-06-28	Agence Mercier Immobilier	P11	50	Site web
+BPF-6105-182	2026-06-29	menuiserie bouzid	P06	4	Téléphone
+BPF-6105-183	2026-06-29	MENUISERIE  BOUZID	P11	10	Site web

@@ -1,0 +1,215 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2104-001	2026-01-03	auto-école camara  	P04	1	Magasin
+BPF-2104-002	2026-01-04	Pressing Moderne	P10	10	Téléphone
+BPF-2104-003	2026-01-05	Auto-École Camara	P09	2	Site web
+BPF-2104-004	2026-01-08	PRESSING MODERNE  	P08	5	Magasin
+BPF-2104-005	2026-01-08	Coiffure L'instant	P10	20	Téléphone
+BPF-2104-006	2026-01-08	Auto-École Camara	P01	25	Magasin
+BPF-2104-007	2026-01-09	Pharmacie De La Basilique	P11	5	Site web
+BPF-2104-008	2026-01-09	PHARMACIE DE LA BASILIQUE	P09	2	Site web
+BPF-2104-009	2026-01-09	 AUTO-ÉCOLE  CAMARA  	P11	40	Site web
+BPF-2104-010	2026-01-10	Laboratoire Analyses Plus	P10	30	Magasin
+BPF-2104-011	2026-01-10	 pressing  moderne	P06	3	Magasin
+BPF-2104-012	2026-01-10	Coiffure L'instant	P09	6	Magasin
+BPF-2104-013	2026-01-11	PRESSING MODERNE	P04	4	Magasin
+BPF-2104-014	2026-01-11	 menuiserie  bouzid	P02	2	Magasin
+BPF-2104-015	2026-01-12	LABORATOIRE ANALYSES PLUS	P09	1	Magasin
+BPF-2104-016	2026-01-13	HÔTEL LES TILLEULS	P03	10	Magasin
+BPF-2104-017	2026-01-16	Fleurs Et Compagnie	P07	1	Magasin
+BPF-2104-018	2026-01-16	Optique Rousseau	P11	5	Magasin
+BPF-2104-019	2026-01-19	Clinique Vétérinaire Du Canal	P08	10	Site web
+BPF-2104-020	2026-01-19	Coiffure L'instant	P09	4	Magasin
+BPF-2104-021	2026-01-20	 MENUISERIE  bouzid	P04	2	Site web
+BPF-2104-022	2026-01-20	Librairie Folies D'encre	P03	5	Magasin
+BPF-2104-023	2026-01-21	Pressing Moderne	P09	2	Site web
+BPF-2104-024	2026-01-22	laboratoire analyses  plus	P11	20	Magasin
+BPF-2104-025	2026-01-22	 pressing  moderne	P03	2	Téléphone
+BPF-2104-026	2026-01-25	Hôtel Les Tilleuls	P09	6	Site web
+BPF-2104-027	2026-01-25	 fleurs et  compagnie  	P11	5	Magasin
+BPF-2104-028	2026-01-25	clinique vétérinaire du canal  	P03	3	Site web
+BPF-2104-029	2026-01-25	Pharmacie De La Basilique	P05	4	Magasin
+BPF-2104-030	2026-01-27	 MENUISERIE  BOUZID	P07	1	Magasin
+BPF-2104-031	2026-01-27	COIFFURE l'instant  	P08	1	Magasin
+BPF-2104-032	2026-01-28	MENUISERIE BOUZID  	P02	10	Site web
+BPF-2104-033	2026-01-28	Fleurs Et Compagnie	P01	10	Magasin
+BPF-2104-034	2026-01-29	clinique VÉTÉRINAIRE DU canal	P10	2	Site web
+BPF-2104-035	2026-01-30	optique rousseau  	P01	5	Site web
+BPF-2104-036	2026-01-30	Optique Rousseau	P03	6	Magasin
+BPF-2104-037	2026-02-01	 COIFFURE L'INSTANT  	P03	2	Téléphone
+BPF-2104-038	2026-02-02	Pharmacie De La Basilique	P03	2	Magasin
+BPF-2104-039	2026-02-02	laboratoire analyses plus  	P10	10	Magasin
+BPF-2104-040	2026-02-03	Pharmacie De La Basilique	P10	2	Magasin
+BPF-2104-041	2026-02-04	fleurs et compagnie  	P11	5	Site web
+BPF-2104-042	2026-02-05	Librairie Folies D'encre	P10	10	Magasin
+BPF-2104-043	2026-02-05	MENUISERIE  BOUZID  	P05	2	Site web
+BPF-2104-044	2026-02-05	MENUISERIE  BOUZID	P01	40	Magasin
+BPF-2104-045	2026-02-05	menuiserie  BOUZID	P01	10	Magasin
+BPF-2104-046	2026-02-06	Pharmacie De La Basilique	P05	1	Magasin
+BPF-2104-047	2026-02-07	 AUTO-ÉCOLE CAMARA	P09	8	Site web
+BPF-2104-048	2026-02-07	PRESSING moderne	P07	1	Site web
+BPF-2104-049	2026-02-07	Librairie Folies D'encre	P09	2	Magasin
+BPF-2104-050	2026-02-08	 pressing MODERNE  	P04	2	Magasin
+BPF-2104-051	2026-02-09	hôtel les tilleuls  	P09	2	Site web
+BPF-2104-052	2026-02-09	Menuiserie Bouzid	P04	2	Magasin
+BPF-2104-053	2026-02-09	Transports Kaya	P02	10	Site web
+BPF-2104-054	2026-02-09	Fleurs Et Compagnie	P06	4	Site web
+BPF-2104-055	2026-02-09	Librairie Folies D'encre	P07	1	Magasin
+BPF-2104-056	2026-02-10	Librairie Folies D'encre	P02	5	Site web
+BPF-2104-057	2026-02-11	Optique Rousseau	P03	1	Magasin
+BPF-2104-058	2026-02-12	PRESSING MODERNE  	P06	1	Magasin
+BPF-2104-059	2026-02-13	LABORATOIRE  ANALYSES PLUS  	P01	10	Téléphone
+BPF-2104-060	2026-02-14	PRESSING MODERNE	P05	2	Site web
+BPF-2104-061	2026-02-15	transports  KAYA	P04	2	Site web
+BPF-2104-062	2026-02-17	OPTIQUE  ROUSSEAU	P01	25	Magasin
+BPF-2104-063	2026-02-17	 optique  rousseau	P11	40	Magasin
+BPF-2104-064	2026-02-18	COIFFURE L'INSTANT	P01	40	Site web
+BPF-2104-065	2026-02-21	librairie folies d'encre  	P03	6	Site web
+BPF-2104-066	2026-02-21	hôtel les TILLEULS	P07	1	Site web
+BPF-2104-067	2026-02-21	 CLINIQUE vétérinaire DU  CANAL	P05	2	Site web
+BPF-2104-068	2026-02-21	auto-école camara  	P01	50	Magasin
+BPF-2104-069	2026-02-23	Coiffure L'instant	P07	2	Magasin
+BPF-2104-070	2026-02-24	Clinique Vétérinaire Du Canal	P05	3	Site web
+BPF-2104-071	2026-02-24	Menuiserie Bouzid	P10	30	Téléphone
+BPF-2104-072	2026-02-26	Laboratoire Analyses Plus	P07	1	Site web
+BPF-2104-073	2026-02-26	auto-école camara	P05	1	Magasin
+BPF-2104-074	2026-02-27	 hôtel LES tilleuls	P02	10	Site web
+BPF-2104-075	2026-02-27	Transports Kaya	P10	5	Téléphone
+BPF-2104-076	2026-02-28	Clinique Vétérinaire Du Canal	P09	8	Site web
+BPF-2104-077	2026-02-28	LABORATOIRE  analyses plus	P02	2	Magasin
+BPF-2104-078	2026-02-28	transports  kaya	P01	10	Magasin
+BPF-2104-079	2026-03-01	Coiffure L'instant	P07	3	Site web
+BPF-2104-080	2026-03-01	Clinique Vétérinaire Du Canal	P01	10	Magasin
+BPF-2104-081	2026-03-02	FLEURS et COMPAGNIE	P01	25	Site web
+BPF-2104-082	2026-03-03	 COIFFURE L'INSTANT  	P02	5	Téléphone
+BPF-2104-083	2026-03-04	Menuiserie Bouzid	P10	2	Magasin
+BPF-2104-084	2026-03-06	 LABORATOIRE ANALYSES plus	P11	20	Téléphone
+BPF-2104-085	2026-03-06	Pressing Moderne	P07	5	Site web
+BPF-2104-086	2026-03-09	 librairie folies d'encre	P05	1	Site web
+BPF-2104-087	2026-03-12	LABORATOIRE ANALYSES PLUS	P01	40	Téléphone
+BPF-2104-088	2026-03-16	 AUTO-ÉCOLE CAMARA  	P03	4	Magasin
+BPF-2104-089	2026-03-19	 COIFFURE  L'INSTANT  	P01	40	Téléphone
+BPF-2104-090	2026-03-20	Auto-École Camara	P09	8	Site web
+BPF-2104-091	2026-03-21	Transports Kaya	P05	1	Site web
+BPF-2104-092	2026-03-22	 LABORATOIRE ANALYSES PLUS	P05	2	Site web
+BPF-2104-093	2026-03-23	 HÔTEL LES TILLEULS	P01	10	Site web
+BPF-2104-094	2026-03-24	 COIFFURE  L'INSTANT	P11	5	Magasin
+BPF-2104-095	2026-03-24	Fleurs Et Compagnie	P03	5	Magasin
+BPF-2104-096	2026-03-25	HÔTEL LES TILLEULS  	P05	4	Magasin
+BPF-2104-097	2026-03-26	Clinique Vétérinaire Du Canal	P07	2	Magasin
+BPF-2104-098	2026-03-26	HÔTEL LES  TILLEULS	P05	3	Magasin
+BPF-2104-099	2026-03-26	CLINIQUE VÉTÉRINAIRE DU CANAL  	P06	2	Site web
+BPF-2104-100	2026-03-28	pharmacie  de la basilique	P10	2	Téléphone
+BPF-2104-101	2026-03-28	 clinique vétérinaire  du canal	P07	1	Magasin
+BPF-2104-102	2026-03-29	 coiffure l'instant  	P02	10	Site web
+BPF-2104-103	2026-03-30	laboratoire analyses plus	P10	10	Magasin
+BPF-2104-104	2026-03-31	Menuiserie Bouzid	P03	10	Site web
+BPF-2104-105	2026-03-31	Laboratoire Analyses Plus	P04	4	Site web
+BPF-2104-106	2026-03-31	Transports Kaya	P03	5	Magasin
+BPF-2104-107	2026-03-31	Coiffure L'instant	P04	3	Site web
+BPF-2104-108	2026-04-01	 laboratoire ANALYSES  plus	P05	1	Téléphone
+BPF-2104-109	2026-04-03	Menuiserie Bouzid	P07	5	Site web
+BPF-2104-110	2026-04-03	 coiffure l'instant	P11	5	Site web
+BPF-2104-111	2026-04-04	 COIFFURE L'INSTANT	P05	1	Site web
+BPF-2104-112	2026-04-04	FLEURS  ET COMPAGNIE	P06	2	Magasin
+BPF-2104-113	2026-04-05	Laboratoire Analyses Plus	P05	2	Site web
+BPF-2104-114	2026-04-05	 LIBRAIRIE FOLIES  D'ENCRE  	P05	1	Site web
+BPF-2104-115	2026-04-05	Transports Kaya	P02	2	Magasin
+BPF-2104-116	2026-04-06	pharmacie de la basilique	P05	4	Téléphone
+BPF-2104-117	2026-04-06	 FLEURS ET compagnie	P11	10	Téléphone
+BPF-2104-118	2026-04-06	AUTO-ÉCOLE  CAMARA  	P06	2	Magasin
+BPF-2104-119	2026-04-09	Coiffure L'instant	P03	10	Site web
+BPF-2104-120	2026-04-10	 librairie FOLIES D'ENCRE	P10	2	Magasin
+BPF-2104-121	2026-04-10	Coiffure L'instant	P04	3	Magasin
+BPF-2104-122	2026-04-10	FLEURS ET compagnie	P11	20	Site web
+BPF-2104-123	2026-04-12	MENUISERIE  BOUZID  	P11	20	Site web
+BPF-2104-124	2026-04-12	coiffure l'instant	P10	30	Téléphone
+BPF-2104-125	2026-04-14	Transports Kaya	P02	4	Magasin
+BPF-2104-126	2026-04-14	AUTO-ÉCOLE CAMARA  	P03	1	Magasin
+BPF-2104-127	2026-04-16	FLEURS ET COMPAGNIE	P09	1	Téléphone
+BPF-2104-128	2026-04-16	Pharmacie De La Basilique	P04	2	Magasin
+BPF-2104-129	2026-04-17	Laboratoire Analyses Plus	P01	50	Site web
+BPF-2104-130	2026-04-18	Optique Rousseau	P06	3	Magasin
+BPF-2104-131	2026-04-18	menuiserie bouzid	P02	10	Magasin
+BPF-2104-132	2026-04-19	Clinique Vétérinaire Du Canal	P05	2	Magasin
+BPF-2104-133	2026-04-21	Librairie Folies D'encre	P04	1	Magasin
+BPF-2104-134	2026-04-21	HÔTEL LES  TILLEULS	P09	8	Site web
+BPF-2104-135	2026-04-23	menuiserie  bouzid	P01	100	Magasin
+BPF-2104-136	2026-04-23	Laboratoire Analyses Plus	P07	1	Téléphone
+BPF-2104-137	2026-04-23	Pharmacie De La Basilique	P07	2	Site web
+BPF-2104-138	2026-04-24	Laboratoire Analyses Plus	P11	50	Site web
+BPF-2104-139	2026-04-24	pharmacie de la basilique  	P10	10	Site web
+BPF-2104-140	2026-04-24	Clinique Vétérinaire Du Canal	P02	4	Magasin
+BPF-2104-141	2026-04-25	Fleurs Et Compagnie	P09	1	Magasin
+BPF-2104-142	2026-04-26	 CLINIQUE vétérinaire DU canal	P09	4	Téléphone
+BPF-2104-143	2026-04-26	 auto-école camara  	P10	20	Site web
+BPF-2104-144	2026-05-01	Transports Kaya	P05	2	Téléphone
+BPF-2104-145	2026-05-02	 AUTO-ÉCOLE CAMARA	P05	1	Site web
+BPF-2104-146	2026-05-04	CLINIQUE  VÉTÉRINAIRE DU CANAL  	P03	10	Site web
+BPF-2104-147	2026-05-05	menuiserie bouzid	P11	5	Site web
+BPF-2104-148	2026-05-05	Laboratoire Analyses Plus	P07	1	Site web
+BPF-2104-149	2026-05-06	 librairie folies d'encre  	P05	2	Magasin
+BPF-2104-150	2026-05-07	Librairie Folies D'encre	P03	10	Magasin
+BPF-2104-151	2026-05-07	 transports kaya  	P04	6	Magasin
+BPF-2104-152	2026-05-09	PHARMACIE DE LA BASILIQUE	P10	2	Site web
+BPF-2104-153	2026-05-09	Laboratoire Analyses Plus	P07	1	Site web
+BPF-2104-154	2026-05-10	COIFFURE L'INSTANT  	P11	5	Magasin
+BPF-2104-155	2026-05-12	Pharmacie De La Basilique	P08	5	Téléphone
+BPF-2104-156	2026-05-12	Transports Kaya	P09	8	Téléphone
+BPF-2104-157	2026-05-12	fleurs  ET compagnie	P05	1	Site web
+BPF-2104-158	2026-05-16	HÔTEL LES TILLEULS  	P05	3	Magasin
+BPF-2104-159	2026-05-18	Pharmacie De La Basilique	P07	5	Magasin
+BPF-2104-160	2026-05-19	Fleurs Et Compagnie	P05	3	Téléphone
+BPF-2104-161	2026-05-19	 optique  ROUSSEAU	P03	4	Magasin
+BPF-2104-162	2026-05-19	CLINIQUE VÉTÉRINAIRE du canal	P09	6	Site web
+BPF-2104-163	2026-05-19	Coiffure L'instant	P03	5	Site web
+BPF-2104-164	2026-05-19	Fleurs Et Compagnie	P07	3	Site web
+BPF-2104-165	2026-05-19	Coiffure L'instant	P04	4	Magasin
+BPF-2104-166	2026-05-20	 LABORATOIRE ANALYSES PLUS	P07	5	Magasin
+BPF-2104-167	2026-05-21	hôtel les tilleuls	P07	3	Téléphone
+BPF-2104-168	2026-05-21	Fleurs Et Compagnie	P08	2	Magasin
+BPF-2104-169	2026-05-21	menuiserie  bouzid	P09	2	Magasin
+BPF-2104-170	2026-05-22	Coiffure L'instant	P02	2	Magasin
+BPF-2104-171	2026-05-23	Librairie Folies D'encre	P03	3	Site web
+BPF-2104-172	2026-05-24	Librairie Folies D'encre	P10	20	Site web
+BPF-2104-173	2026-05-26	COIFFURE  L'INSTANT  	P08	2	Magasin
+BPF-2104-174	2026-05-27	 COIFFURE L'INSTANT	P03	2	Magasin
+BPF-2104-175	2026-06-01	librairie folies d'encre	P10	10	Magasin
+BPF-2104-176	2026-06-01	Menuiserie Bouzid	P10	20	Téléphone
+BPF-2104-177	2026-06-01	Menuiserie Bouzid	P01	10	Site web
+BPF-2104-178	2026-06-01	Fleurs Et Compagnie	P02	2	Téléphone
+BPF-2104-179	2026-06-02	Clinique Vétérinaire Du Canal	P02	2	Téléphone
+BPF-2104-180	2026-06-02	LABORATOIRE ANALYSES PLUS	P11	20	Magasin
+BPF-2104-181	2026-06-04	menuiserie bouzid	P09	2	Site web
+BPF-2104-182	2026-06-04	Menuiserie Bouzid	P05	2	Site web
+BPF-2104-183	2026-06-04	Menuiserie Bouzid	P03	6	Téléphone
+BPF-2104-184	2026-06-06	Pharmacie De La Basilique	P11	20	Magasin
+BPF-2104-185	2026-06-06	HÔTEL LES TILLEULS  	P09	8	Site web
+BPF-2104-186	2026-06-07	Librairie Folies D'encre	P03	6	Site web
+BPF-2104-187	2026-06-08	MENUISERIE BOUZID	P07	1	Magasin
+BPF-2104-188	2026-06-10	Pressing Moderne	P10	5	Téléphone
+BPF-2104-189	2026-06-10	Hôtel Les Tilleuls	P09	2	Site web
+BPF-2104-190	2026-06-10	LABORATOIRE ANALYSES PLUS  	P03	1	Magasin
+BPF-2104-191	2026-06-11	Pressing Moderne	P03	1	Magasin
+BPF-2104-192	2026-06-12	Menuiserie Bouzid	P08	10	Site web
+BPF-2104-193	2026-06-13	Pharmacie De La Basilique	P02	2	Téléphone
+BPF-2104-194	2026-06-13	COIFFURE L'INSTANT	P02	3	Site web
+BPF-2104-195	2026-06-13	 fleurs  et compagnie	P10	10	Site web
+BPF-2104-196	2026-06-13	Fleurs Et Compagnie	P11	20	Magasin
+BPF-2104-197	2026-06-14	LABORATOIRE  ANALYSES PLUS	P07	2	Téléphone
+BPF-2104-198	2026-06-14	Hôtel Les Tilleuls	P10	10	Magasin
+BPF-2104-199	2026-06-15	Optique Rousseau	P01	5	Magasin
+BPF-2104-200	2026-06-15	coiffure  L'INSTANT  	P08	8	Site web
+BPF-2104-201	2026-06-17	Librairie Folies D'encre	P06	1	Téléphone
+BPF-2104-202	2026-06-19	Pharmacie De La Basilique	P02	2	Téléphone
+BPF-2104-203	2026-06-22	coiffure  l'instant	P01	25	Magasin
+BPF-2104-204	2026-06-23	Coiffure L'instant	P07	1	Site web
+BPF-2104-205	2026-06-24	 FLEURS  ET COMPAGNIE	P04	2	Magasin
+BPF-2104-206	2026-06-24	 librairie folies d'encre	P11	20	Magasin
+BPF-2104-207	2026-06-25	Laboratoire Analyses Plus	P11	20	Site web
+BPF-2104-208	2026-06-26	HÔTEL  LES TILLEULS	P08	3	Magasin
+BPF-2104-209	2026-06-26	 pharmacie de LA BASILIQUE	P01	10	Site web
+BPF-2104-210	2026-06-26	menuiserie  bouzid  	P07	3	Site web
+BPF-2104-211	2026-06-26	Pharmacie De La Basilique	P05	1	Magasin
+BPF-2104-212	2026-06-27	 librairie folies D'ENCRE	P03	6	Magasin
+BPF-2104-213	2026-06-27	menuiserie bouzid	P09	6	Site web
+BPF-2104-214	2026-06-30	Menuiserie Bouzid	P04	6	Site web

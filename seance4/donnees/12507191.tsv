@@ -1,0 +1,215 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-7696-001	2026-01-02	Crèche Les Petits Pas	P04	6	Magasin
+BPF-7696-002	2026-01-02	pressing  MODERNE	P10	10	Magasin
+BPF-7696-003	2026-01-02	Restaurant Le Saint-Do	P02	2	Site web
+BPF-7696-004	2026-01-03	TRAITEUR SAVEURS D'ASIE	P06	4	Site web
+BPF-7696-005	2026-01-03	imprimerie  du stade	P01	5	Site web
+BPF-7696-006	2026-01-04	bureau d'études lambert  	P04	3	Site web
+BPF-7696-007	2026-01-04	CRÈCHE les PETITS  pas	P10	10	Téléphone
+BPF-7696-008	2026-01-05	Menuiserie Bouzid	P04	1	Magasin
+BPF-7696-009	2026-01-07	 MENUISERIE bouzid	P08	8	Site web
+BPF-7696-010	2026-01-07	MENUISERIE  BOUZID  	P11	10	Site web
+BPF-7696-011	2026-01-08	pressing moderne	P04	1	Téléphone
+BPF-7696-012	2026-01-10	Menuiserie Bouzid	P06	4	Site web
+BPF-7696-013	2026-01-11	Restaurant Le Saint-Do	P07	1	Site web
+BPF-7696-014	2026-01-11	Librairie Folies D'encre	P03	2	Magasin
+BPF-7696-015	2026-01-12	 crèche les PETITS PAS  	P08	8	Magasin
+BPF-7696-016	2026-01-13	optique rousseau	P10	20	Magasin
+BPF-7696-017	2026-01-15	Librairie Folies D'encre	P06	2	Site web
+BPF-7696-018	2026-01-15	BUREAU d'études LAMBERT	P09	8	Magasin
+BPF-7696-019	2026-01-17	Bureau D'études Lambert	P01	40	Magasin
+BPF-7696-020	2026-01-19	Pressing Moderne	P07	1	Site web
+BPF-7696-021	2026-01-20	MENUISERIE BOUZID  	P04	1	Téléphone
+BPF-7696-022	2026-01-20	librairie folies d'encre	P06	2	Téléphone
+BPF-7696-023	2026-01-20	crèche LES petits  pas	P09	1	Magasin
+BPF-7696-024	2026-01-23	Optique Rousseau	P08	2	Site web
+BPF-7696-025	2026-01-23	RESTAURANT  LE SAINT-DO	P08	8	Magasin
+BPF-7696-026	2026-01-23	RESTAURANT LE SAINT-DO	P11	5	Téléphone
+BPF-7696-027	2026-01-25	OPTIQUE rousseau	P03	1	Magasin
+BPF-7696-028	2026-01-26	Imprimerie Du Stade	P09	2	Site web
+BPF-7696-029	2026-01-27	Bureau D'études Lambert	P05	4	Site web
+BPF-7696-030	2026-01-29	Menuiserie Bouzid	P06	1	Magasin
+BPF-7696-031	2026-01-30	traiteur saveurs  d'asie	P03	1	Magasin
+BPF-7696-032	2026-01-31	crèche les petits pas	P09	1	Site web
+BPF-7696-033	2026-02-01	Librairie Folies D'encre	P07	1	Magasin
+BPF-7696-034	2026-02-02	Menuiserie Bouzid	P09	1	Site web
+BPF-7696-035	2026-02-03	 librairie FOLIES d'encre	P01	100	Site web
+BPF-7696-036	2026-02-04	IMPRIMERIE  DU STADE	P07	1	Site web
+BPF-7696-037	2026-02-04	Bureau D'études Lambert	P09	2	Site web
+BPF-7696-038	2026-02-05	Transports Kaya	P11	10	Téléphone
+BPF-7696-039	2026-02-08	Optique Rousseau	P05	2	Magasin
+BPF-7696-040	2026-02-09	crèche les petits pas	P04	2	Site web
+BPF-7696-041	2026-02-11	 LABORATOIRE ANALYSES PLUS	P08	5	Magasin
+BPF-7696-042	2026-02-11	librairie folies d'encre	P09	8	Magasin
+BPF-7696-043	2026-02-11	transports kaya	P04	4	Site web
+BPF-7696-044	2026-02-12	 TRANSPORTS kaya	P10	5	Téléphone
+BPF-7696-045	2026-02-13	Traiteur Saveurs D'asie	P08	10	Téléphone
+BPF-7696-046	2026-02-13	bureau d'études lambert  	P04	1	Site web
+BPF-7696-047	2026-02-14	IMPRIMERIE DU STADE	P04	3	Téléphone
+BPF-7696-048	2026-02-15	Crèche Les Petits Pas	P04	4	Téléphone
+BPF-7696-049	2026-02-17	LIBRAIRIE FOLIES d'encre  	P09	2	Magasin
+BPF-7696-050	2026-02-17	Librairie Folies D'encre	P01	25	Magasin
+BPF-7696-051	2026-02-17	 traiteur  saveurs d'asie	P10	5	Site web
+BPF-7696-052	2026-02-18	Laboratoire Analyses Plus	P02	5	Site web
+BPF-7696-053	2026-02-18	IMPRIMERIE DU stade	P03	3	Téléphone
+BPF-7696-054	2026-02-18	 traiteur saveurs d'asie  	P07	1	Magasin
+BPF-7696-055	2026-02-18	Bureau D'études Lambert	P07	1	Magasin
+BPF-7696-056	2026-02-19	transports  kaya	P07	2	Site web
+BPF-7696-057	2026-02-21	 IMPRIMERIE DU STADE	P07	1	Magasin
+BPF-7696-058	2026-02-23	 imprimerie  du stade	P02	4	Magasin
+BPF-7696-059	2026-02-24	 MENUISERIE  BOUZID	P09	8	Magasin
+BPF-7696-060	2026-02-26	MENUISERIE  BOUZID	P04	1	Magasin
+BPF-7696-061	2026-02-27	ferreira  rénovation	P04	1	Magasin
+BPF-7696-062	2026-02-28	transports kaya	P09	4	Magasin
+BPF-7696-063	2026-03-02	optique rousseau	P07	5	Magasin
+BPF-7696-064	2026-03-03	laboratoire analyses PLUS	P10	10	Site web
+BPF-7696-065	2026-03-03	Optique Rousseau	P03	10	Site web
+BPF-7696-066	2026-03-03	Menuiserie Bouzid	P05	3	Site web
+BPF-7696-067	2026-03-03	LIBRAIRIE FOLIES D'ENCRE	P06	3	Site web
+BPF-7696-068	2026-03-03	 MENUISERIE  BOUZID	P06	4	Magasin
+BPF-7696-069	2026-03-05	Traiteur Saveurs D'asie	P06	4	Magasin
+BPF-7696-070	2026-03-05	 BUREAU D'ÉTUDES LAMBERT	P04	1	Magasin
+BPF-7696-071	2026-03-05	Menuiserie Bouzid	P06	2	Téléphone
+BPF-7696-072	2026-03-06	IMPRIMERIE du  STADE  	P06	3	Magasin
+BPF-7696-073	2026-03-06	Transports Kaya	P04	2	Magasin
+BPF-7696-074	2026-03-07	Restaurant Le Saint-Do	P07	5	Magasin
+BPF-7696-075	2026-03-08	traiteur saveurs  d'asie	P04	2	Magasin
+BPF-7696-076	2026-03-08	traiteur SAVEURS  D'ASIE	P05	2	Magasin
+BPF-7696-077	2026-03-09	Optique Rousseau	P07	2	Magasin
+BPF-7696-078	2026-03-10	Traiteur Saveurs D'asie	P01	10	Site web
+BPF-7696-079	2026-03-10	bureau d'études lambert  	P03	10	Magasin
+BPF-7696-080	2026-03-11	Ferreira Rénovation	P07	1	Magasin
+BPF-7696-081	2026-03-11	Bureau D'études Lambert	P08	5	Magasin
+BPF-7696-082	2026-03-11	traiteur SAVEURS  d'asie	P10	2	Magasin
+BPF-7696-083	2026-03-12	Imprimerie Du Stade	P10	30	Téléphone
+BPF-7696-084	2026-03-14	Bureau D'études Lambert	P06	1	Site web
+BPF-7696-085	2026-03-14	librairie folies  D'ENCRE  	P09	8	Site web
+BPF-7696-086	2026-03-15	 crèche les PETITS pas	P02	5	Magasin
+BPF-7696-087	2026-03-15	Menuiserie Bouzid	P04	2	Téléphone
+BPF-7696-088	2026-03-16	RESTAURANT LE saint-do	P08	10	Magasin
+BPF-7696-089	2026-03-16	Optique Rousseau	P03	5	Site web
+BPF-7696-090	2026-03-16	bureau d'études  lambert	P05	1	Magasin
+BPF-7696-091	2026-03-18	BUREAU  D'ÉTUDES LAMBERT	P05	1	Site web
+BPF-7696-092	2026-03-18	MENUISERIE BOUZID	P08	5	Site web
+BPF-7696-093	2026-03-20	Crèche Les Petits Pas	P01	50	Magasin
+BPF-7696-094	2026-03-20	Menuiserie Bouzid	P04	2	Site web
+BPF-7696-095	2026-03-20	Librairie Folies D'encre	P07	1	Téléphone
+BPF-7696-096	2026-03-20	LIBRAIRIE FOLIES D'ENCRE  	P05	2	Magasin
+BPF-7696-097	2026-03-21	IMPRIMERIE DU STADE	P07	2	Site web
+BPF-7696-098	2026-03-22	 librairie folies d'encre  	P07	1	Téléphone
+BPF-7696-099	2026-03-23	 laboratoire analyses plus  	P04	3	Téléphone
+BPF-7696-100	2026-03-24	 LABORATOIRE  ANALYSES PLUS	P03	10	Site web
+BPF-7696-101	2026-03-25	Restaurant Le Saint-Do	P07	5	Magasin
+BPF-7696-102	2026-03-25	TRANSPORTS  KAYA  	P07	1	Site web
+BPF-7696-103	2026-03-26	Optique Rousseau	P09	6	Magasin
+BPF-7696-104	2026-03-26	Imprimerie Du Stade	P07	2	Magasin
+BPF-7696-105	2026-03-28	librairie FOLIES  D'ENCRE	P11	40	Téléphone
+BPF-7696-106	2026-03-28	 TRAITEUR SAVEURS D'ASIE  	P01	50	Site web
+BPF-7696-107	2026-03-30	optique  rousseau	P06	4	Magasin
+BPF-7696-108	2026-03-30	Librairie Folies D'encre	P03	6	Site web
+BPF-7696-109	2026-03-31	menuiserie bouzid	P10	2	Téléphone
+BPF-7696-110	2026-04-02	Crèche Les Petits Pas	P11	20	Site web
+BPF-7696-111	2026-04-02	LABORATOIRE ANALYSES PLUS  	P07	1	Téléphone
+BPF-7696-112	2026-04-04	 MENUISERIE BOUZID	P07	2	Téléphone
+BPF-7696-113	2026-04-04	Traiteur Saveurs D'asie	P08	5	Magasin
+BPF-7696-114	2026-04-05	Transports Kaya	P03	3	Magasin
+BPF-7696-115	2026-04-06	bureau d'études lambert	P06	1	Magasin
+BPF-7696-116	2026-04-06	menuiserie bouzid	P06	1	Magasin
+BPF-7696-117	2026-04-06	Crèche Les Petits Pas	P05	1	Téléphone
+BPF-7696-118	2026-04-06	 CRÈCHE  LES PETITS PAS  	P10	10	Téléphone
+BPF-7696-119	2026-04-06	Imprimerie Du Stade	P07	1	Magasin
+BPF-7696-120	2026-04-07	Librairie Folies D'encre	P07	1	Site web
+BPF-7696-121	2026-04-07	 TRAITEUR SAVEURS  D'ASIE	P02	2	Site web
+BPF-7696-122	2026-04-08	Menuiserie Bouzid	P11	10	Magasin
+BPF-7696-123	2026-04-09	Menuiserie Bouzid	P05	2	Site web
+BPF-7696-124	2026-04-09	TRAITEUR saveurs d'asie	P08	5	Magasin
+BPF-7696-125	2026-04-12	 LABORATOIRE analyses PLUS	P05	1	Téléphone
+BPF-7696-126	2026-04-14	Restaurant Le Saint-Do	P01	10	Magasin
+BPF-7696-127	2026-04-15	Bureau D'études Lambert	P02	10	Magasin
+BPF-7696-128	2026-04-15	librairie folies  D'ENCRE	P09	1	Magasin
+BPF-7696-129	2026-04-16	Menuiserie Bouzid	P03	1	Magasin
+BPF-7696-130	2026-04-16	LIBRAIRIE FOLIES D'ENCRE	P02	2	Site web
+BPF-7696-131	2026-04-16	Bureau D'études Lambert	P04	4	Téléphone
+BPF-7696-132	2026-04-17	Librairie Folies D'encre	P05	2	Site web
+BPF-7696-133	2026-04-17	 librairie folies d'encre  	P02	2	Magasin
+BPF-7696-134	2026-04-17	Restaurant Le Saint-Do	P11	20	Téléphone
+BPF-7696-135	2026-04-18	Traiteur Saveurs D'asie	P07	3	Téléphone
+BPF-7696-136	2026-04-20	 menuiserie bouzid	P03	2	Magasin
+BPF-7696-137	2026-04-20	BUREAU D'ÉTUDES  LAMBERT	P06	2	Magasin
+BPF-7696-138	2026-04-20	IMPRIMERIE DU STADE	P10	10	Magasin
+BPF-7696-139	2026-04-24	Pressing Moderne	P01	50	Magasin
+BPF-7696-140	2026-04-25	Restaurant Le Saint-Do	P02	2	Site web
+BPF-7696-141	2026-04-25	bureau d'études lambert	P06	4	Magasin
+BPF-7696-142	2026-04-26	bureau d'études lambert	P04	3	Magasin
+BPF-7696-143	2026-04-26	 imprimerie du stade	P02	2	Site web
+BPF-7696-144	2026-04-27	Traiteur Saveurs D'asie	P06	4	Magasin
+BPF-7696-145	2026-04-28	Crèche Les Petits Pas	P07	1	Site web
+BPF-7696-146	2026-04-28	Imprimerie Du Stade	P01	50	Téléphone
+BPF-7696-147	2026-04-29	Menuiserie Bouzid	P10	2	Site web
+BPF-7696-148	2026-04-29	optique ROUSSEAU	P08	3	Magasin
+BPF-7696-149	2026-05-01	Traiteur Saveurs D'asie	P04	3	Magasin
+BPF-7696-150	2026-05-02	Imprimerie Du Stade	P04	1	Magasin
+BPF-7696-151	2026-05-03	 BUREAU D'ÉTUDES LAMBERT	P08	5	Téléphone
+BPF-7696-152	2026-05-03	Optique Rousseau	P11	20	Site web
+BPF-7696-153	2026-05-07	Restaurant Le Saint-Do	P08	10	Magasin
+BPF-7696-154	2026-05-08	CRÈCHE LES  PETITS PAS	P09	2	Site web
+BPF-7696-155	2026-05-10	traiteur saveurs  d'asie  	P08	5	Site web
+BPF-7696-156	2026-05-11	Menuiserie Bouzid	P11	40	Site web
+BPF-7696-157	2026-05-11	librairie folies  d'encre	P05	2	Site web
+BPF-7696-158	2026-05-12	LIBRAIRIE FOLIES  D'ENCRE	P05	4	Téléphone
+BPF-7696-159	2026-05-12	 traiteur  saveurs d'asie	P04	2	Magasin
+BPF-7696-160	2026-05-12	imprimerie du stade  	P06	1	Magasin
+BPF-7696-161	2026-05-13	Ferreira Rénovation	P09	2	Téléphone
+BPF-7696-162	2026-05-15	Crèche Les Petits Pas	P04	2	Magasin
+BPF-7696-163	2026-05-18	Menuiserie Bouzid	P06	4	Magasin
+BPF-7696-164	2026-05-18	crèche LES petits pas	P10	20	Site web
+BPF-7696-165	2026-05-19	ferreira rénovation	P05	2	Magasin
+BPF-7696-166	2026-05-20	Librairie Folies D'encre	P04	2	Site web
+BPF-7696-167	2026-05-21	menuiserie  BOUZID	P06	1	Magasin
+BPF-7696-168	2026-05-23	 RESTAURANT LE  SAINT-DO	P05	1	Téléphone
+BPF-7696-169	2026-05-24	Crèche Les Petits Pas	P09	2	Magasin
+BPF-7696-170	2026-05-24	Librairie Folies D'encre	P08	2	Site web
+BPF-7696-171	2026-05-24	Transports Kaya	P03	3	Magasin
+BPF-7696-172	2026-05-25	Ferreira Rénovation	P06	2	Magasin
+BPF-7696-173	2026-05-25	Librairie Folies D'encre	P09	2	Site web
+BPF-7696-174	2026-05-27	Restaurant Le Saint-Do	P05	2	Téléphone
+BPF-7696-175	2026-05-28	Traiteur Saveurs D'asie	P07	5	Magasin
+BPF-7696-176	2026-05-29	 imprimerie du stade	P05	4	Téléphone
+BPF-7696-177	2026-05-29	LIBRAIRIE FOLIES d'encre	P10	10	Téléphone
+BPF-7696-178	2026-05-29	BUREAU  D'ÉTUDES LAMBERT	P10	5	Téléphone
+BPF-7696-179	2026-05-30	restaurant le saint-do  	P06	4	Site web
+BPF-7696-180	2026-05-31	 menuiserie  BOUZID	P03	10	Téléphone
+BPF-7696-181	2026-05-31	BUREAU D'ÉTUDES LAMBERT	P06	4	Téléphone
+BPF-7696-182	2026-06-01	 OPTIQUE ROUSSEAU	P10	30	Magasin
+BPF-7696-183	2026-06-02	Optique Rousseau	P04	4	Site web
+BPF-7696-184	2026-06-04	RESTAURANT  LE SAINT-DO  	P04	1	Site web
+BPF-7696-185	2026-06-04	Pressing Moderne	P04	3	Magasin
+BPF-7696-186	2026-06-04	TRANSPORTS  KAYA	P05	1	Site web
+BPF-7696-187	2026-06-05	pressing moderne  	P05	4	Magasin
+BPF-7696-188	2026-06-06	ferreira rénovation	P09	6	Magasin
+BPF-7696-189	2026-06-07	Traiteur Saveurs D'asie	P03	3	Magasin
+BPF-7696-190	2026-06-08	BUREAU D'ÉTUDES lambert  	P04	2	Téléphone
+BPF-7696-191	2026-06-08	Restaurant Le Saint-Do	P05	2	Magasin
+BPF-7696-192	2026-06-09	Crèche Les Petits Pas	P04	1	Site web
+BPF-7696-193	2026-06-10	Transports Kaya	P01	20	Téléphone
+BPF-7696-194	2026-06-13	TRAITEUR SAVEURS  D'ASIE	P09	4	Magasin
+BPF-7696-195	2026-06-15	Librairie Folies D'encre	P01	10	Téléphone
+BPF-7696-196	2026-06-16	librairie  folies d'encre	P06	1	Magasin
+BPF-7696-197	2026-06-16	 PRESSING MODERNE	P05	3	Téléphone
+BPF-7696-198	2026-06-16	 TRANSPORTS KAYA  	P06	2	Magasin
+BPF-7696-199	2026-06-17	CRÈCHE LES PETITS PAS	P09	1	Magasin
+BPF-7696-200	2026-06-17	traiteur saveurs  d'asie	P10	30	Magasin
+BPF-7696-201	2026-06-17	 librairie  folies d'encre	P04	3	Téléphone
+BPF-7696-202	2026-06-20	CRÈCHE LES PETITS PAS  	P01	10	Téléphone
+BPF-7696-203	2026-06-20	TRANSPORTS  KAYA  	P11	20	Site web
+BPF-7696-204	2026-06-22	Restaurant Le Saint-Do	P04	3	Site web
+BPF-7696-205	2026-06-23	Traiteur Saveurs D'asie	P06	1	Magasin
+BPF-7696-206	2026-06-24	FERREIRA  RÉNOVATION	P08	2	Site web
+BPF-7696-207	2026-06-24	pressing  moderne	P07	2	Magasin
+BPF-7696-208	2026-06-25	menuiserie  bouzid	P03	5	Magasin
+BPF-7696-209	2026-06-25	Imprimerie Du Stade	P07	2	Magasin
+BPF-7696-210	2026-06-26	Restaurant Le Saint-Do	P03	1	Site web
+BPF-7696-211	2026-06-28	Crèche Les Petits Pas	P03	5	Magasin
+BPF-7696-212	2026-06-29	traiteur saveurs d'asie	P01	20	Site web
+BPF-7696-213	2026-06-30	 TRAITEUR SAVEURS D'ASIE	P04	4	Site web
+BPF-7696-214	2026-06-30	Bureau D'études Lambert	P05	2	Téléphone

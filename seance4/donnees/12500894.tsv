@@ -1,0 +1,212 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2534-001	2026-01-02	Restaurant Le Saint-Do	P07	3	Magasin
+BPF-2534-002	2026-01-02	pressing  moderne	P01	50	Magasin
+BPF-2534-003	2026-01-02	Restaurant Le Saint-Do	P07	2	Téléphone
+BPF-2534-004	2026-01-03	Restaurant Le Saint-Do	P11	50	Magasin
+BPF-2534-005	2026-01-03	agence MERCIER immobilier  	P11	40	Magasin
+BPF-2534-006	2026-01-04	Cabinet Haddad Conseil	P10	30	Téléphone
+BPF-2534-007	2026-01-04	imprimerie du stade  	P04	1	Site web
+BPF-2534-008	2026-01-04	cabinet  haddad conseil	P08	1	Site web
+BPF-2534-009	2026-01-04	ferreira  rénovation	P01	100	Magasin
+BPF-2534-010	2026-01-06	 TAXI PLAINE EXPRESS  	P01	10	Site web
+BPF-2534-011	2026-01-07	Librairie Folies D'encre	P07	3	Magasin
+BPF-2534-012	2026-01-08	 FERREIRA  RÉNOVATION  	P07	2	Magasin
+BPF-2534-013	2026-01-09	ferreira rénovation  	P05	2	Magasin
+BPF-2534-014	2026-01-10	RESTAURANT le  SAINT-DO  	P09	4	Magasin
+BPF-2534-015	2026-01-10	FLEURS ET  COMPAGNIE	P02	4	Magasin
+BPF-2534-016	2026-01-12	taxi  plaine express	P06	2	Site web
+BPF-2534-017	2026-01-15	restaurant le  saint-do	P01	25	Site web
+BPF-2534-018	2026-01-15	FERREIRA  RÉNOVATION	P08	5	Magasin
+BPF-2534-019	2026-01-16	FERREIRA RÉNOVATION	P04	1	Site web
+BPF-2534-020	2026-01-16	ferreira  RÉNOVATION	P05	3	Magasin
+BPF-2534-021	2026-01-18	 fleurs et compagnie	P06	1	Site web
+BPF-2534-022	2026-01-18	Boulangerie Le Fournil	P01	50	Site web
+BPF-2534-023	2026-01-19	RESTAURANT LE SAINT-DO	P04	1	Site web
+BPF-2534-024	2026-01-20	Restaurant Le Saint-Do	P03	10	Site web
+BPF-2534-025	2026-01-21	 RESTAURANT le SAINT-DO	P02	5	Magasin
+BPF-2534-026	2026-01-21	 fleurs et  compagnie  	P09	8	Magasin
+BPF-2534-027	2026-01-22	boulangerie le fournil	P11	40	Site web
+BPF-2534-028	2026-01-22	Restaurant Le Saint-Do	P05	2	Site web
+BPF-2534-029	2026-01-22	Imprimerie Du Stade	P11	5	Magasin
+BPF-2534-030	2026-01-23	ferreira  rénovation	P01	10	Téléphone
+BPF-2534-031	2026-01-23	 agence mercier immobilier	P01	50	Téléphone
+BPF-2534-032	2026-01-24	FLEURS ET COMPAGNIE  	P11	40	Téléphone
+BPF-2534-033	2026-01-24	Librairie Folies D'encre	P05	4	Site web
+BPF-2534-034	2026-01-25	 cabinet haddad conseil	P01	50	Téléphone
+BPF-2534-035	2026-01-28	Fleurs Et Compagnie	P01	10	Magasin
+BPF-2534-036	2026-01-29	Imprimerie Du Stade	P06	1	Téléphone
+BPF-2534-037	2026-01-29	Librairie Folies D'encre	P04	6	Magasin
+BPF-2534-038	2026-01-30	 AGENCE MERCIER IMMOBILIER  	P11	20	Magasin
+BPF-2534-039	2026-01-31	Imprimerie Du Stade	P03	10	Site web
+BPF-2534-040	2026-01-31	IMPRIMERIE  DU STADE	P03	5	Site web
+BPF-2534-041	2026-02-01	Ferreira Rénovation	P04	4	Site web
+BPF-2534-042	2026-02-01	agence MERCIER  IMMOBILIER	P06	4	Site web
+BPF-2534-043	2026-02-02	AGENCE MERCIER IMMOBILIER  	P07	5	Site web
+BPF-2534-044	2026-02-02	ferreira rénovation	P02	2	Site web
+BPF-2534-045	2026-02-02	Imprimerie Du Stade	P08	5	Site web
+BPF-2534-046	2026-02-03	boulangerie LE  FOURNIL  	P10	10	Site web
+BPF-2534-047	2026-02-05	boulangerie LE  FOURNIL  	P05	3	Magasin
+BPF-2534-048	2026-02-09	imprimerie  du stade	P10	10	Site web
+BPF-2534-049	2026-02-13	Laboratoire Analyses Plus	P09	6	Magasin
+BPF-2534-050	2026-02-14	librairie FOLIES  D'ENCRE	P10	5	Magasin
+BPF-2534-051	2026-02-14	Agence Mercier Immobilier	P10	10	Magasin
+BPF-2534-052	2026-02-16	laboratoire analyses plus	P08	8	Site web
+BPF-2534-053	2026-02-19	Taxi Plaine Express	P04	1	Site web
+BPF-2534-054	2026-02-19	 restaurant le saint-do  	P03	4	Magasin
+BPF-2534-055	2026-02-20	AGENCE MERCIER  IMMOBILIER	P01	5	Téléphone
+BPF-2534-056	2026-02-20	cabinet haddad conseil	P10	20	Site web
+BPF-2534-057	2026-02-20	Agence Mercier Immobilier	P08	8	Magasin
+BPF-2534-058	2026-02-21	Cabinet Haddad Conseil	P01	100	Site web
+BPF-2534-059	2026-02-22	BOULANGERIE LE FOURNIL	P08	3	Magasin
+BPF-2534-060	2026-02-22	Boulangerie Le Fournil	P08	3	Magasin
+BPF-2534-061	2026-02-25	Librairie Folies D'encre	P04	1	Site web
+BPF-2534-062	2026-02-26	ferreira  rénovation	P08	2	Magasin
+BPF-2534-063	2026-02-26	imprimerie du stade	P01	25	Magasin
+BPF-2534-064	2026-02-27	Pressing Moderne	P06	1	Téléphone
+BPF-2534-065	2026-02-28	imprimerie DU STADE  	P05	1	Magasin
+BPF-2534-066	2026-03-01	FERREIRA RÉNOVATION	P03	2	Magasin
+BPF-2534-067	2026-03-01	 FERREIRA rénovation	P05	2	Téléphone
+BPF-2534-068	2026-03-01	Pressing Moderne	P09	6	Téléphone
+BPF-2534-069	2026-03-01	laboratoire analyses plus	P02	5	Site web
+BPF-2534-070	2026-03-02	restaurant le  saint-do	P08	8	Téléphone
+BPF-2534-071	2026-03-02	AGENCE MERCIER immobilier	P11	20	Site web
+BPF-2534-072	2026-03-04	Cabinet Haddad Conseil	P03	1	Magasin
+BPF-2534-073	2026-03-05	 boulangerie le fournil	P08	2	Téléphone
+BPF-2534-074	2026-03-06	Imprimerie Du Stade	P10	5	Site web
+BPF-2534-075	2026-03-06	 FERREIRA  RÉNOVATION	P08	3	Site web
+BPF-2534-076	2026-03-08	Agence Mercier Immobilier	P01	25	Site web
+BPF-2534-077	2026-03-08	 boulangerie  le fournil  	P03	10	Téléphone
+BPF-2534-078	2026-03-09	TRANSPORTS kaya	P11	10	Magasin
+BPF-2534-079	2026-03-09	 restaurant LE saint-do	P01	5	Site web
+BPF-2534-080	2026-03-11	boulangerie le fournil  	P01	20	Téléphone
+BPF-2534-081	2026-03-12	Ferreira Rénovation	P10	2	Site web
+BPF-2534-082	2026-03-13	Cabinet Haddad Conseil	P04	1	Site web
+BPF-2534-083	2026-03-14	imprimerie du stade	P10	30	Site web
+BPF-2534-084	2026-03-14	BOULANGERIE LE FOURNIL	P05	1	Téléphone
+BPF-2534-085	2026-03-14	 TAXI PLAINE EXPRESS  	P07	1	Magasin
+BPF-2534-086	2026-03-15	Imprimerie Du Stade	P10	10	Magasin
+BPF-2534-087	2026-03-15	Transports Kaya	P06	1	Téléphone
+BPF-2534-088	2026-03-15	Pressing Moderne	P04	1	Site web
+BPF-2534-089	2026-03-18	Ferreira Rénovation	P03	10	Téléphone
+BPF-2534-090	2026-03-19	Taxi Plaine Express	P01	10	Site web
+BPF-2534-091	2026-03-19	restaurant le saint-do  	P01	20	Site web
+BPF-2534-092	2026-03-20	fleurs  et compagnie	P06	4	Site web
+BPF-2534-093	2026-03-20	 FERREIRA  RÉNOVATION  	P10	2	Magasin
+BPF-2534-094	2026-03-21	Laboratoire Analyses Plus	P09	2	Magasin
+BPF-2534-095	2026-03-21	AGENCE MERCIER IMMOBILIER	P03	5	Magasin
+BPF-2534-096	2026-03-21	FERREIRA RÉNOVATION	P01	25	Magasin
+BPF-2534-097	2026-03-21	Imprimerie Du Stade	P08	1	Magasin
+BPF-2534-098	2026-03-21	 AGENCE MERCIER IMMOBILIER	P03	6	Magasin
+BPF-2534-099	2026-03-22	 AGENCE  MERCIER IMMOBILIER	P10	2	Téléphone
+BPF-2534-100	2026-03-25	Cabinet Haddad Conseil	P07	2	Magasin
+BPF-2534-101	2026-03-25	Boulangerie Le Fournil	P03	2	Site web
+BPF-2534-102	2026-03-25	BOULANGERIE le  FOURNIL	P02	2	Magasin
+BPF-2534-103	2026-03-28	 taxi plaine express	P04	3	Site web
+BPF-2534-104	2026-03-28	Cabinet Haddad Conseil	P10	5	Site web
+BPF-2534-105	2026-03-28	IMPRIMERIE DU stade  	P10	2	Magasin
+BPF-2534-106	2026-03-28	Fleurs Et Compagnie	P07	2	Magasin
+BPF-2534-107	2026-03-29	 restaurant le saint-do	P10	10	Site web
+BPF-2534-108	2026-03-30	TAXI PLAINE EXPRESS  	P03	4	Magasin
+BPF-2534-109	2026-04-01	Transports Kaya	P11	5	Site web
+BPF-2534-110	2026-04-02	Agence Mercier Immobilier	P08	1	Magasin
+BPF-2534-111	2026-04-02	 restaurant LE  saint-do	P04	1	Magasin
+BPF-2534-112	2026-04-02	taxi PLAINE  EXPRESS	P09	2	Site web
+BPF-2534-113	2026-04-06	cabinet HADDAD CONSEIL	P09	1	Site web
+BPF-2534-114	2026-04-06	 fleurs  et compagnie  	P05	2	Magasin
+BPF-2534-115	2026-04-06	Agence Mercier Immobilier	P01	20	Site web
+BPF-2534-116	2026-04-06	TAXI  PLAINE EXPRESS  	P10	10	Site web
+BPF-2534-117	2026-04-06	Agence Mercier Immobilier	P04	6	Site web
+BPF-2534-118	2026-04-06	Fleurs Et Compagnie	P01	100	Magasin
+BPF-2534-119	2026-04-07	Boulangerie Le Fournil	P07	2	Site web
+BPF-2534-120	2026-04-08	Pressing Moderne	P04	6	Site web
+BPF-2534-121	2026-04-09	Taxi Plaine Express	P03	3	Magasin
+BPF-2534-122	2026-04-09	Imprimerie Du Stade	P08	10	Site web
+BPF-2534-123	2026-04-09	laboratoire analyses plus	P10	5	Magasin
+BPF-2534-124	2026-04-12	Ferreira Rénovation	P10	10	Site web
+BPF-2534-125	2026-04-12	Ferreira Rénovation	P01	10	Téléphone
+BPF-2534-126	2026-04-12	Boulangerie Le Fournil	P08	2	Magasin
+BPF-2534-127	2026-04-12	 pressing moderne	P02	2	Magasin
+BPF-2534-128	2026-04-13	Cabinet Haddad Conseil	P01	10	Téléphone
+BPF-2534-129	2026-04-13	AGENCE MERCIER immobilier	P09	4	Site web
+BPF-2534-130	2026-04-14	agence mercier  immobilier  	P01	20	Site web
+BPF-2534-131	2026-04-15	Taxi Plaine Express	P10	10	Site web
+BPF-2534-132	2026-04-16	TRANSPORTS KAYA	P04	1	Site web
+BPF-2534-133	2026-04-18	CABINET HADDAD CONSEIL	P04	1	Magasin
+BPF-2534-134	2026-04-20	Agence Mercier Immobilier	P01	20	Site web
+BPF-2534-135	2026-04-21	Transports Kaya	P03	1	Téléphone
+BPF-2534-136	2026-04-21	 boulangerie le  fournil	P09	6	Magasin
+BPF-2534-137	2026-04-23	Boulangerie Le Fournil	P03	6	Site web
+BPF-2534-138	2026-04-23	TAXI PLAINE EXPRESS	P03	1	Magasin
+BPF-2534-139	2026-04-23	LABORATOIRE analyses PLUS  	P05	2	Magasin
+BPF-2534-140	2026-04-23	 boulangerie LE FOURNIL  	P09	8	Site web
+BPF-2534-141	2026-04-26	TRANSPORTS KAYA	P09	8	Site web
+BPF-2534-142	2026-04-26	FLEURS ET compagnie	P01	25	Site web
+BPF-2534-143	2026-04-27	laboratoire ANALYSES PLUS  	P07	5	Site web
+BPF-2534-144	2026-04-28	Restaurant Le Saint-Do	P07	3	Site web
+BPF-2534-145	2026-04-28	 AGENCE  mercier IMMOBILIER	P04	4	Magasin
+BPF-2534-146	2026-04-29	Agence Mercier Immobilier	P01	100	Site web
+BPF-2534-147	2026-05-01	Transports Kaya	P10	5	Site web
+BPF-2534-148	2026-05-02	CABINET  HADDAD CONSEIL	P01	25	Magasin
+BPF-2534-149	2026-05-03	 LIBRAIRIE FOLIES D'ENCRE	P10	2	Téléphone
+BPF-2534-150	2026-05-04	TAXI PLAINE EXPRESS  	P08	2	Magasin
+BPF-2534-151	2026-05-04	Imprimerie Du Stade	P01	50	Magasin
+BPF-2534-152	2026-05-06	Cabinet Haddad Conseil	P10	5	Téléphone
+BPF-2534-153	2026-05-06	Taxi Plaine Express	P01	10	Site web
+BPF-2534-154	2026-05-06	Imprimerie Du Stade	P08	2	Magasin
+BPF-2534-155	2026-05-07	imprimerie du  stade	P09	2	Site web
+BPF-2534-156	2026-05-08	Agence Mercier Immobilier	P03	3	Magasin
+BPF-2534-157	2026-05-09	boulangerie LE  fournil	P10	2	Téléphone
+BPF-2534-158	2026-05-10	laboratoire analyses plus	P04	1	Site web
+BPF-2534-159	2026-05-11	Transports Kaya	P01	10	Site web
+BPF-2534-160	2026-05-11	Cabinet Haddad Conseil	P07	2	Site web
+BPF-2534-161	2026-05-11	agence MERCIER immobilier  	P09	6	Site web
+BPF-2534-162	2026-05-13	Librairie Folies D'encre	P07	3	Site web
+BPF-2534-163	2026-05-15	Agence Mercier Immobilier	P01	10	Magasin
+BPF-2534-164	2026-05-17	Boulangerie Le Fournil	P01	25	Site web
+BPF-2534-165	2026-05-17	LABORATOIRE analyses plus	P08	2	Site web
+BPF-2534-166	2026-05-17	Boulangerie Le Fournil	P11	40	Téléphone
+BPF-2534-167	2026-05-20	 taxi PLAINE express	P09	6	Site web
+BPF-2534-168	2026-05-24	FLEURS ET COMPAGNIE	P01	5	Site web
+BPF-2534-169	2026-05-25	imprimerie DU STADE	P10	5	Téléphone
+BPF-2534-170	2026-05-25	Boulangerie Le Fournil	P01	10	Magasin
+BPF-2534-171	2026-05-25	Fleurs Et Compagnie	P07	1	Magasin
+BPF-2534-172	2026-05-25	Fleurs Et Compagnie	P01	10	Site web
+BPF-2534-173	2026-05-25	 LABORATOIRE ANALYSES PLUS	P10	10	Téléphone
+BPF-2534-174	2026-05-26	Imprimerie Du Stade	P01	40	Magasin
+BPF-2534-175	2026-05-27	agence mercier  immobilier	P09	1	Magasin
+BPF-2534-176	2026-05-27	AGENCE MERCIER IMMOBILIER	P01	40	Magasin
+BPF-2534-177	2026-05-28	FLEURS ET compagnie	P09	6	Magasin
+BPF-2534-178	2026-05-28	Agence Mercier Immobilier	P08	1	Téléphone
+BPF-2534-179	2026-05-29	restaurant le saint-do	P09	2	Téléphone
+BPF-2534-180	2026-05-29	Taxi Plaine Express	P11	20	Téléphone
+BPF-2534-181	2026-05-30	 LIBRAIRIE folies D'ENCRE	P04	6	Magasin
+BPF-2534-182	2026-05-31	ferreira  rénovation  	P05	4	Magasin
+BPF-2534-183	2026-06-03	RESTAURANT le  saint-do	P01	10	Site web
+BPF-2534-184	2026-06-03	ferreira  rénovation  	P10	5	Site web
+BPF-2534-185	2026-06-03	Taxi Plaine Express	P03	4	Site web
+BPF-2534-186	2026-06-05	Restaurant Le Saint-Do	P02	2	Site web
+BPF-2534-187	2026-06-07	 BOULANGERIE LE FOURNIL  	P09	4	Magasin
+BPF-2534-188	2026-06-08	 taxi plaine express	P07	2	Site web
+BPF-2534-189	2026-06-08	Transports Kaya	P01	100	Magasin
+BPF-2534-190	2026-06-10	Ferreira Rénovation	P03	4	Site web
+BPF-2534-191	2026-06-13	Restaurant Le Saint-Do	P11	5	Téléphone
+BPF-2534-192	2026-06-13	Imprimerie Du Stade	P10	30	Magasin
+BPF-2534-193	2026-06-16	Imprimerie Du Stade	P03	4	Magasin
+BPF-2534-194	2026-06-17	Librairie Folies D'encre	P05	1	Site web
+BPF-2534-195	2026-06-18	IMPRIMERIE du stade  	P06	1	Magasin
+BPF-2534-196	2026-06-18	boulangerie  le fournil  	P08	5	Site web
+BPF-2534-197	2026-06-19	Boulangerie Le Fournil	P03	2	Magasin
+BPF-2534-198	2026-06-19	 FERREIRA RÉNOVATION  	P03	1	Magasin
+BPF-2534-199	2026-06-19	 ferreira  RÉNOVATION  	P02	10	Magasin
+BPF-2534-200	2026-06-20	Agence Mercier Immobilier	P05	2	Magasin
+BPF-2534-201	2026-06-20	ferreira  rénovation	P04	2	Magasin
+BPF-2534-202	2026-06-20	Restaurant Le Saint-Do	P05	2	Magasin
+BPF-2534-203	2026-06-21	 imprimerie DU STADE	P10	30	Téléphone
+BPF-2534-204	2026-06-22	Cabinet Haddad Conseil	P02	4	Magasin
+BPF-2534-205	2026-06-23	 CABINET HADDAD  CONSEIL	P01	20	Magasin
+BPF-2534-206	2026-06-24	Agence Mercier Immobilier	P03	6	Téléphone
+BPF-2534-207	2026-06-25	 laboratoire analyses plus	P09	1	Site web
+BPF-2534-208	2026-06-26	LABORATOIRE  ANALYSES PLUS	P01	50	Site web
+BPF-2534-209	2026-06-28	 cabinet haddad conseil  	P03	10	Site web
+BPF-2534-210	2026-06-29	AGENCE MERCIER  IMMOBILIER  	P05	1	Site web
+BPF-2534-211	2026-06-30	imprimerie du STADE  	P03	10	Magasin

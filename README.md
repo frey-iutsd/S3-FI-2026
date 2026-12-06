@@ -10,3 +10,4 @@ Le classeur à remettre est distribué par le devoir Teams de la séance : trava
 | [1](seance1/) | mer. 4 nov. 2026 | Remise en route et premiers tableaux |
 | [2](seance2/) | mer. 18 nov. 2026 | Rechercher et relier des tableaux (classeur `seance2-info1.xlsx` ou `seance2-info2.xlsx` selon votre groupe) |
 | [3](seance3/) | mer. 2 déc. 2026 | Importer et nettoyer des données — votre fichier : [`seance3/donnees/<votre numéro>.tsv`](seance3/donnees/) |
+| [4](seance4/) | mer. 9 déc. 2026 | Tableaux croisés dynamiques (séance notée) — votre fichier : [`seance4/donnees/<votre numéro>.tsv`](seance4/donnees/) |

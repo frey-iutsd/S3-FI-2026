@@ -1,0 +1,206 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-1970-001	2026-01-02	TRAITEUR SAVEURS D'ASIE	P01	5	Magasin
+BPF-1970-002	2026-01-02	 TRAITEUR SAVEURS D'ASIE  	P03	5	Téléphone
+BPF-1970-003	2026-01-03	Coiffure L'instant	P04	6	Magasin
+BPF-1970-004	2026-01-03	restaurant LE saint-do	P07	3	Magasin
+BPF-1970-005	2026-01-05	 cabinet haddad conseil	P07	1	Magasin
+BPF-1970-006	2026-01-07	Agence Mercier Immobilier	P05	1	Site web
+BPF-1970-007	2026-01-07	 TRAITEUR  saveurs D'ASIE	P08	5	Magasin
+BPF-1970-008	2026-01-07	Ferreira Rénovation	P09	8	Site web
+BPF-1970-009	2026-01-15	Librairie Folies D'encre	P04	4	Magasin
+BPF-1970-010	2026-01-17	COIFFURE L'INSTANT  	P08	2	Magasin
+BPF-1970-011	2026-01-17	 auto-école  camara  	P03	2	Magasin
+BPF-1970-012	2026-01-19	Coiffure L'instant	P10	10	Site web
+BPF-1970-013	2026-01-19	Restaurant Le Saint-Do	P04	2	Site web
+BPF-1970-014	2026-01-20	 PHARMACIE DE LA BASILIQUE  	P11	50	Magasin
+BPF-1970-015	2026-01-20	Traiteur Saveurs D'asie	P07	2	Site web
+BPF-1970-016	2026-01-22	Agence Mercier Immobilier	P09	2	Téléphone
+BPF-1970-017	2026-01-22	boulangerie le fournil	P05	4	Site web
+BPF-1970-018	2026-01-23	restaurant le saint-do	P03	4	Site web
+BPF-1970-019	2026-01-25	Fleurs Et Compagnie	P04	2	Magasin
+BPF-1970-020	2026-01-25	 agence mercier  immobilier	P02	10	Magasin
+BPF-1970-021	2026-01-28	boulangerie  LE fournil	P06	2	Magasin
+BPF-1970-022	2026-01-29	TRAITEUR SAVEURS  D'ASIE	P03	10	Magasin
+BPF-1970-023	2026-01-29	agence mercier immobilier	P05	1	Site web
+BPF-1970-024	2026-01-31	Boulangerie Le Fournil	P03	1	Téléphone
+BPF-1970-025	2026-02-01	TRAITEUR SAVEURS D'ASIE	P05	2	Site web
+BPF-1970-026	2026-02-02	auto-école  camara  	P04	1	Site web
+BPF-1970-027	2026-02-02	Fleurs Et Compagnie	P10	30	Téléphone
+BPF-1970-028	2026-02-03	hôtel les tilleuls	P08	3	Téléphone
+BPF-1970-029	2026-02-04	Restaurant Le Saint-Do	P06	1	Site web
+BPF-1970-030	2026-02-04	Traiteur Saveurs D'asie	P09	4	Téléphone
+BPF-1970-031	2026-02-05	Traiteur Saveurs D'asie	P01	20	Site web
+BPF-1970-032	2026-02-06	ferreira  rénovation  	P04	2	Magasin
+BPF-1970-033	2026-02-06	Auto-École Camara	P04	2	Téléphone
+BPF-1970-034	2026-02-07	Pharmacie De La Basilique	P03	4	Site web
+BPF-1970-035	2026-02-08	 BOULANGERIE LE  FOURNIL	P03	3	Site web
+BPF-1970-036	2026-02-09	BOULANGERIE LE FOURNIL  	P08	8	Magasin
+BPF-1970-037	2026-02-09	Cabinet Haddad Conseil	P01	100	Magasin
+BPF-1970-038	2026-02-10	Hôtel Les Tilleuls	P07	2	Magasin
+BPF-1970-039	2026-02-12	HÔTEL  LES TILLEULS	P10	10	Magasin
+BPF-1970-040	2026-02-12	AGENCE  MERCIER immobilier	P03	3	Magasin
+BPF-1970-041	2026-02-13	Auto-École Camara	P02	5	Magasin
+BPF-1970-042	2026-02-13	fleurs  et COMPAGNIE	P09	2	Téléphone
+BPF-1970-043	2026-02-14	Boulangerie Le Fournil	P09	2	Magasin
+BPF-1970-044	2026-02-14	Cabinet Haddad Conseil	P05	2	Magasin
+BPF-1970-045	2026-02-14	 librairie folies d'encre	P06	4	Téléphone
+BPF-1970-046	2026-02-14	Restaurant Le Saint-Do	P09	8	Site web
+BPF-1970-047	2026-02-14	traiteur saveurs d'asie  	P04	1	Site web
+BPF-1970-048	2026-02-14	 traiteur saveurs d'asie  	P02	5	Magasin
+BPF-1970-049	2026-02-15	Boulangerie Le Fournil	P04	2	Site web
+BPF-1970-050	2026-02-15	 librairie folies d'encre  	P09	6	Site web
+BPF-1970-051	2026-02-16	Coiffure L'instant	P11	5	Téléphone
+BPF-1970-052	2026-02-16	 hôtel  les tilleuls  	P03	1	Site web
+BPF-1970-053	2026-02-18	traiteur saveurs D'ASIE  	P01	10	Magasin
+BPF-1970-054	2026-02-19	 hôtel les tilleuls	P03	3	Magasin
+BPF-1970-055	2026-02-19	librairie folies  d'encre  	P05	2	Magasin
+BPF-1970-056	2026-02-21	Auto-École Camara	P02	2	Site web
+BPF-1970-057	2026-02-25	Librairie Folies D'encre	P06	2	Magasin
+BPF-1970-058	2026-02-25	fleurs et compagnie  	P11	10	Site web
+BPF-1970-059	2026-02-25	 ferreira RÉNOVATION	P05	1	Site web
+BPF-1970-060	2026-02-25	restaurant le saint-do  	P11	20	Téléphone
+BPF-1970-061	2026-02-26	Hôtel Les Tilleuls	P01	25	Magasin
+BPF-1970-062	2026-02-26	Pharmacie De La Basilique	P03	3	Magasin
+BPF-1970-063	2026-02-27	Auto-École Camara	P09	2	Site web
+BPF-1970-064	2026-02-27	Restaurant Le Saint-Do	P06	2	Magasin
+BPF-1970-065	2026-02-28	 RESTAURANT LE SAINT-DO	P04	6	Téléphone
+BPF-1970-066	2026-03-01	RESTAURANT LE  SAINT-DO	P04	6	Téléphone
+BPF-1970-067	2026-03-02	traiteur saveurs  d'asie	P05	1	Site web
+BPF-1970-068	2026-03-06	agence mercier immobilier	P11	20	Magasin
+BPF-1970-069	2026-03-06	restaurant LE saint-do	P09	2	Site web
+BPF-1970-070	2026-03-06	BOULANGERIE LE  FOURNIL	P05	4	Téléphone
+BPF-1970-071	2026-03-07	Agence Mercier Immobilier	P10	10	Site web
+BPF-1970-072	2026-03-08	restaurant LE SAINT-DO	P05	3	Magasin
+BPF-1970-073	2026-03-09	Pharmacie De La Basilique	P10	10	Magasin
+BPF-1970-074	2026-03-10	Hôtel Les Tilleuls	P07	5	Téléphone
+BPF-1970-075	2026-03-13	FERREIRA  RÉNOVATION  	P07	1	Magasin
+BPF-1970-076	2026-03-13	Cabinet Haddad Conseil	P10	20	Téléphone
+BPF-1970-077	2026-03-15	fleurs et compagnie	P01	50	Magasin
+BPF-1970-078	2026-03-16	agence mercier immobilier	P07	1	Téléphone
+BPF-1970-079	2026-03-16	Agence Mercier Immobilier	P04	3	Téléphone
+BPF-1970-080	2026-03-16	PHARMACIE DE LA BASILIQUE  	P08	10	Téléphone
+BPF-1970-081	2026-03-17	Boulangerie Le Fournil	P11	50	Magasin
+BPF-1970-082	2026-03-17	restaurant le saint-do	P03	3	Magasin
+BPF-1970-083	2026-03-18	RESTAURANT LE SAINT-DO	P04	2	Téléphone
+BPF-1970-084	2026-03-18	AUTO-ÉCOLE  CAMARA	P05	2	Téléphone
+BPF-1970-085	2026-03-19	 hôtel LES  tilleuls	P06	1	Magasin
+BPF-1970-086	2026-03-20	Agence Mercier Immobilier	P11	20	Magasin
+BPF-1970-087	2026-03-20	Hôtel Les Tilleuls	P11	10	Magasin
+BPF-1970-088	2026-03-21	agence  mercier immobilier	P05	3	Site web
+BPF-1970-089	2026-03-22	 pharmacie de la basilique	P04	3	Site web
+BPF-1970-090	2026-03-23	Boulangerie Le Fournil	P03	2	Magasin
+BPF-1970-091	2026-03-23	Auto-École Camara	P01	20	Magasin
+BPF-1970-092	2026-03-25	boulangerie  le fournil	P04	2	Magasin
+BPF-1970-093	2026-03-25	pharmacie de la basilique  	P06	2	Magasin
+BPF-1970-094	2026-03-25	HÔTEL  LES TILLEULS	P02	2	Site web
+BPF-1970-095	2026-03-27	 restaurant  LE saint-do	P08	8	Magasin
+BPF-1970-096	2026-03-27	Librairie Folies D'encre	P10	20	Magasin
+BPF-1970-097	2026-03-28	Coiffure L'instant	P07	2	Magasin
+BPF-1970-098	2026-03-28	agence mercier immobilier	P04	4	Magasin
+BPF-1970-099	2026-03-28	Ferreira Rénovation	P06	4	Magasin
+BPF-1970-100	2026-03-28	 RESTAURANT LE SAINT-DO	P05	1	Site web
+BPF-1970-101	2026-03-29	Cabinet Haddad Conseil	P05	2	Magasin
+BPF-1970-102	2026-04-02	Auto-École Camara	P07	3	Site web
+BPF-1970-103	2026-04-03	Coiffure L'instant	P02	4	Magasin
+BPF-1970-104	2026-04-04	 LIBRAIRIE FOLIES D'ENCRE  	P01	5	Magasin
+BPF-1970-105	2026-04-06	Restaurant Le Saint-Do	P11	10	Magasin
+BPF-1970-106	2026-04-06	 TRAITEUR SAVEURS D'ASIE	P02	3	Magasin
+BPF-1970-107	2026-04-07	Pharmacie De La Basilique	P02	2	Site web
+BPF-1970-108	2026-04-10	Librairie Folies D'encre	P06	1	Site web
+BPF-1970-109	2026-04-10	hôtel les tilleuls	P10	10	Magasin
+BPF-1970-110	2026-04-10	Pharmacie De La Basilique	P02	2	Magasin
+BPF-1970-111	2026-04-11	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-1970-112	2026-04-11	 ferreira  rénovation	P08	8	Site web
+BPF-1970-113	2026-04-13	Restaurant Le Saint-Do	P01	5	Magasin
+BPF-1970-114	2026-04-15	 AGENCE MERCIER  IMMOBILIER  	P10	5	Magasin
+BPF-1970-115	2026-04-16	AGENCE MERCIER IMMOBILIER  	P05	1	Téléphone
+BPF-1970-116	2026-04-17	 LIBRAIRIE FOLIES D'ENCRE	P07	3	Magasin
+BPF-1970-117	2026-04-18	HÔTEL les  TILLEULS  	P08	2	Magasin
+BPF-1970-118	2026-04-20	Agence Mercier Immobilier	P05	1	Site web
+BPF-1970-119	2026-04-20	agence mercier  immobilier	P11	5	Site web
+BPF-1970-120	2026-04-20	Agence Mercier Immobilier	P04	6	Site web
+BPF-1970-121	2026-04-22	Librairie Folies D'encre	P06	4	Site web
+BPF-1970-122	2026-04-22	FLEURS ET  COMPAGNIE	P03	10	Téléphone
+BPF-1970-123	2026-04-22	 LIBRAIRIE FOLIES D'ENCRE	P07	1	Site web
+BPF-1970-124	2026-04-23	ferreira  rénovation  	P06	2	Téléphone
+BPF-1970-125	2026-04-24	 LIBRAIRIE  FOLIES D'ENCRE	P04	4	Téléphone
+BPF-1970-126	2026-04-25	cabinet haddad conseil	P05	4	Magasin
+BPF-1970-127	2026-04-25	pharmacie de la basilique	P10	2	Site web
+BPF-1970-128	2026-04-26	Coiffure L'instant	P05	2	Site web
+BPF-1970-129	2026-04-26	RESTAURANT LE SAINT-DO	P11	20	Magasin
+BPF-1970-130	2026-04-26	cabinet haddad conseil	P03	10	Magasin
+BPF-1970-131	2026-04-29	 hôtel les  tilleuls  	P11	5	Site web
+BPF-1970-132	2026-04-29	Boulangerie Le Fournil	P04	2	Magasin
+BPF-1970-133	2026-05-01	Ferreira Rénovation	P03	2	Site web
+BPF-1970-134	2026-05-02	Agence Mercier Immobilier	P01	5	Magasin
+BPF-1970-135	2026-05-02	Fleurs Et Compagnie	P06	1	Téléphone
+BPF-1970-136	2026-05-04	auto-école  camara	P10	5	Téléphone
+BPF-1970-137	2026-05-05	agence mercier immobilier	P08	1	Téléphone
+BPF-1970-138	2026-05-05	 auto-école camara	P11	40	Magasin
+BPF-1970-139	2026-05-06	traiteur saveurs d'asie  	P04	2	Magasin
+BPF-1970-140	2026-05-08	Auto-École Camara	P09	1	Magasin
+BPF-1970-141	2026-05-08	boulangerie le  fournil	P11	50	Site web
+BPF-1970-142	2026-05-08	BOULANGERIE  LE FOURNIL  	P03	5	Magasin
+BPF-1970-143	2026-05-09	 hôtel  les tilleuls  	P10	10	Site web
+BPF-1970-144	2026-05-10	Auto-École Camara	P02	4	Magasin
+BPF-1970-145	2026-05-10	Fleurs Et Compagnie	P05	2	Magasin
+BPF-1970-146	2026-05-10	Librairie Folies D'encre	P01	40	Magasin
+BPF-1970-147	2026-05-11	librairie FOLIES D'ENCRE  	P11	50	Magasin
+BPF-1970-148	2026-05-12	Restaurant Le Saint-Do	P03	1	Magasin
+BPF-1970-149	2026-05-14	Pharmacie De La Basilique	P05	1	Téléphone
+BPF-1970-150	2026-05-14	Agence Mercier Immobilier	P05	1	Site web
+BPF-1970-151	2026-05-14	Traiteur Saveurs D'asie	P09	2	Magasin
+BPF-1970-152	2026-05-15	 restaurant le saint-do	P09	8	Téléphone
+BPF-1970-153	2026-05-15	 BOULANGERIE LE FOURNIL	P11	20	Magasin
+BPF-1970-154	2026-05-15	Hôtel Les Tilleuls	P08	8	Magasin
+BPF-1970-155	2026-05-17	 HÔTEL  les TILLEULS	P03	3	Site web
+BPF-1970-156	2026-05-19	FERREIRA rénovation	P01	40	Magasin
+BPF-1970-157	2026-05-20	 traiteur saveurs  d'asie	P02	3	Site web
+BPF-1970-158	2026-05-20	Librairie Folies D'encre	P11	10	Site web
+BPF-1970-159	2026-05-22	pharmacie de la basilique  	P07	2	Site web
+BPF-1970-160	2026-05-23	FLEURS et compagnie	P11	20	Magasin
+BPF-1970-161	2026-05-23	ferreira  rénovation  	P07	2	Magasin
+BPF-1970-162	2026-05-24	cabinet HADDAD CONSEIL	P09	2	Magasin
+BPF-1970-163	2026-05-25	Hôtel Les Tilleuls	P04	6	Site web
+BPF-1970-164	2026-05-25	FERREIRA rénovation	P07	5	Site web
+BPF-1970-165	2026-05-25	Restaurant Le Saint-Do	P09	6	Site web
+BPF-1970-166	2026-05-25	Boulangerie Le Fournil	P05	2	Site web
+BPF-1970-167	2026-05-27	Restaurant Le Saint-Do	P09	8	Magasin
+BPF-1970-168	2026-05-30	 boulangerie le fournil	P01	10	Magasin
+BPF-1970-169	2026-05-30	Auto-École Camara	P06	2	Magasin
+BPF-1970-170	2026-05-30	Hôtel Les Tilleuls	P08	1	Téléphone
+BPF-1970-171	2026-06-01	CABINET HADDAD  CONSEIL	P05	3	Téléphone
+BPF-1970-172	2026-06-01	 librairie FOLIES D'ENCRE  	P08	10	Magasin
+BPF-1970-173	2026-06-02	fleurs et  compagnie  	P02	1	Magasin
+BPF-1970-174	2026-06-04	Agence Mercier Immobilier	P05	2	Magasin
+BPF-1970-175	2026-06-05	ferreira RÉNOVATION	P03	3	Site web
+BPF-1970-176	2026-06-07	Restaurant Le Saint-Do	P04	1	Téléphone
+BPF-1970-177	2026-06-09	RESTAURANT LE  SAINT-DO	P09	4	Magasin
+BPF-1970-178	2026-06-09	fleurs et compagnie	P05	4	Site web
+BPF-1970-179	2026-06-09	Cabinet Haddad Conseil	P07	1	Magasin
+BPF-1970-180	2026-06-09	Agence Mercier Immobilier	P04	4	Site web
+BPF-1970-181	2026-06-10	 ferreira rénovation	P05	2	Site web
+BPF-1970-182	2026-06-10	Ferreira Rénovation	P04	6	Magasin
+BPF-1970-183	2026-06-11	Fleurs Et Compagnie	P10	20	Téléphone
+BPF-1970-184	2026-06-12	Hôtel Les Tilleuls	P01	20	Téléphone
+BPF-1970-185	2026-06-12	Hôtel Les Tilleuls	P08	10	Magasin
+BPF-1970-186	2026-06-13	Librairie Folies D'encre	P07	1	Magasin
+BPF-1970-187	2026-06-15	boulangerie le  fournil	P02	3	Site web
+BPF-1970-188	2026-06-15	librairie FOLIES d'encre	P08	3	Magasin
+BPF-1970-189	2026-06-17	pharmacie de  LA basilique	P09	1	Magasin
+BPF-1970-190	2026-06-17	Cabinet Haddad Conseil	P01	5	Site web
+BPF-1970-191	2026-06-17	LIBRAIRIE FOLIES D'ENCRE	P04	2	Magasin
+BPF-1970-192	2026-06-18	 traiteur saveurs  d'asie	P10	10	Site web
+BPF-1970-193	2026-06-19	restaurant LE saint-do  	P09	4	Téléphone
+BPF-1970-194	2026-06-20	librairie folies  d'encre  	P04	6	Magasin
+BPF-1970-195	2026-06-20	Boulangerie Le Fournil	P07	5	Magasin
+BPF-1970-196	2026-06-21	librairie folies d'encre  	P07	2	Téléphone
+BPF-1970-197	2026-06-22	BOULANGERIE LE FOURNIL  	P04	3	Magasin
+BPF-1970-198	2026-06-22	agence mercier  immobilier	P11	50	Téléphone
+BPF-1970-199	2026-06-22	Agence Mercier Immobilier	P01	40	Magasin
+BPF-1970-200	2026-06-24	Cabinet Haddad Conseil	P07	3	Site web
+BPF-1970-201	2026-06-25	 BOULANGERIE LE FOURNIL  	P06	1	Magasin
+BPF-1970-202	2026-06-26	Boulangerie Le Fournil	P01	100	Site web
+BPF-1970-203	2026-06-28	Restaurant Le Saint-Do	P10	30	Téléphone
+BPF-1970-204	2026-06-28	Boulangerie Le Fournil	P04	2	Magasin
+BPF-1970-205	2026-06-30	Restaurant Le Saint-Do	P05	1	Téléphone

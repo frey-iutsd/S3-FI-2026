@@ -1,0 +1,196 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4919-001	2026-01-02	Épicerie Nguyen Et Fils	P05	1	Magasin
+BPF-4919-002	2026-01-03	garage diallo  auto	P07	5	Magasin
+BPF-4919-003	2026-01-05	épicerie NGUYEN ET  FILS	P11	5	Téléphone
+BPF-4919-004	2026-01-05	BUREAU D'ÉTUDES LAMBERT	P08	8	Magasin
+BPF-4919-005	2026-01-08	hôtel les tilleuls	P07	1	Magasin
+BPF-4919-006	2026-01-08	FERREIRA  RÉNOVATION  	P04	1	Magasin
+BPF-4919-007	2026-01-09	Garage Diallo Auto	P02	4	Magasin
+BPF-4919-008	2026-01-10	GARAGE  DIALLO AUTO	P11	50	Téléphone
+BPF-4919-009	2026-01-11	PHARMACIE DE  LA BASILIQUE	P08	1	Téléphone
+BPF-4919-010	2026-01-11	Taxi Plaine Express	P01	5	Magasin
+BPF-4919-011	2026-01-12	Fleurs Et Compagnie	P11	5	Site web
+BPF-4919-012	2026-01-13	 cabinet  haddad CONSEIL	P11	5	Site web
+BPF-4919-013	2026-01-14	Épicerie Nguyen Et Fils	P01	25	Téléphone
+BPF-4919-014	2026-01-15	Fleurs Et Compagnie	P06	3	Magasin
+BPF-4919-015	2026-01-15	bureau d'études lambert	P05	2	Site web
+BPF-4919-016	2026-01-16	GARAGE diallo  auto	P06	3	Site web
+BPF-4919-017	2026-01-17	Pharmacie De La Basilique	P05	3	Magasin
+BPF-4919-018	2026-01-17	PHARMACIE DE LA basilique	P04	4	Magasin
+BPF-4919-019	2026-01-17	Ferreira Rénovation	P01	25	Site web
+BPF-4919-020	2026-01-18	 IMPRIMERIE DU STADE	P07	2	Magasin
+BPF-4919-021	2026-01-19	 TAXI PLAINE EXPRESS  	P01	50	Site web
+BPF-4919-022	2026-01-20	épicerie nguyen  et fils	P05	1	Magasin
+BPF-4919-023	2026-01-21	bureau d'études  lambert  	P02	2	Site web
+BPF-4919-024	2026-01-21	GARAGE diallo AUTO	P04	4	Site web
+BPF-4919-025	2026-01-22	Ferreira Rénovation	P04	4	Magasin
+BPF-4919-026	2026-01-25	Épicerie Nguyen Et Fils	P01	50	Site web
+BPF-4919-027	2026-01-25	Imprimerie Du Stade	P09	2	Site web
+BPF-4919-028	2026-01-25	TAXI  PLAINE EXPRESS	P01	25	Site web
+BPF-4919-029	2026-01-28	ferreira rénovation  	P10	5	Téléphone
+BPF-4919-030	2026-01-28	Pressing Moderne	P11	40	Magasin
+BPF-4919-031	2026-01-28	 pharmacie  de la basilique	P04	1	Site web
+BPF-4919-032	2026-01-29	taxi plaine  express	P05	1	Magasin
+BPF-4919-033	2026-01-31	PHARMACIE de  LA BASILIQUE	P06	2	Magasin
+BPF-4919-034	2026-01-31	Ferreira Rénovation	P05	1	Magasin
+BPF-4919-035	2026-02-01	Ferreira Rénovation	P09	8	Site web
+BPF-4919-036	2026-02-02	 pressing  moderne  	P06	2	Téléphone
+BPF-4919-037	2026-02-04	cabinet HADDAD  conseil	P10	20	Site web
+BPF-4919-038	2026-02-06	Pressing Moderne	P04	2	Magasin
+BPF-4919-039	2026-02-06	pharmacie de LA  BASILIQUE  	P02	5	Site web
+BPF-4919-040	2026-02-10	Ferreira Rénovation	P02	3	Site web
+BPF-4919-041	2026-02-11	cabinet haddad conseil	P01	100	Site web
+BPF-4919-042	2026-02-11	garage diallo auto	P05	3	Magasin
+BPF-4919-043	2026-02-13	Taxi Plaine Express	P10	30	Site web
+BPF-4919-044	2026-02-13	Cabinet Haddad Conseil	P04	4	Téléphone
+BPF-4919-045	2026-02-14	TAXI  PLAINE express  	P04	6	Magasin
+BPF-4919-046	2026-02-14	ÉPICERIE nguyen  ET fils	P11	20	Site web
+BPF-4919-047	2026-02-15	GARAGE diallo auto	P08	8	Magasin
+BPF-4919-048	2026-02-17	Fleurs Et Compagnie	P01	25	Magasin
+BPF-4919-049	2026-02-20	TAXI PLAINE EXPRESS	P11	10	Téléphone
+BPF-4919-050	2026-02-20	Bureau D'études Lambert	P06	1	Téléphone
+BPF-4919-051	2026-02-20	Imprimerie Du Stade	P04	3	Site web
+BPF-4919-052	2026-02-20	CABINET HADDAD CONSEIL	P07	1	Magasin
+BPF-4919-053	2026-02-20	Taxi Plaine Express	P06	2	Site web
+BPF-4919-054	2026-02-22	Épicerie Nguyen Et Fils	P06	1	Téléphone
+BPF-4919-055	2026-02-26	Cabinet Haddad Conseil	P09	2	Magasin
+BPF-4919-056	2026-02-27	Fleurs Et Compagnie	P06	2	Magasin
+BPF-4919-057	2026-02-28	Cabinet Haddad Conseil	P07	2	Site web
+BPF-4919-058	2026-03-03	 taxi plaine  express	P07	2	Magasin
+BPF-4919-059	2026-03-04	Pharmacie De La Basilique	P03	2	Magasin
+BPF-4919-060	2026-03-07	Épicerie Nguyen Et Fils	P06	3	Magasin
+BPF-4919-061	2026-03-08	garage diallo AUTO	P03	2	Magasin
+BPF-4919-062	2026-03-09	pharmacie  DE la basilique	P02	10	Site web
+BPF-4919-063	2026-03-09	TAXI PLAINE express	P08	8	Magasin
+BPF-4919-064	2026-03-09	Pharmacie De La Basilique	P01	50	Magasin
+BPF-4919-065	2026-03-11	Pharmacie De La Basilique	P09	6	Site web
+BPF-4919-066	2026-03-11	 PHARMACIE de LA BASILIQUE	P06	1	Magasin
+BPF-4919-067	2026-03-11	imprimerie DU stade  	P03	1	Site web
+BPF-4919-068	2026-03-12	Épicerie Nguyen Et Fils	P09	1	Magasin
+BPF-4919-069	2026-03-12	PHARMACIE DE LA BASILIQUE	P02	1	Magasin
+BPF-4919-070	2026-03-12	Cabinet Haddad Conseil	P07	2	Magasin
+BPF-4919-071	2026-03-12	taxi plaine express	P06	3	Site web
+BPF-4919-072	2026-03-14	CABINET haddad conseil  	P02	1	Magasin
+BPF-4919-073	2026-03-15	CABINET HADDAD  conseil  	P09	2	Téléphone
+BPF-4919-074	2026-03-15	Taxi Plaine Express	P09	1	Site web
+BPF-4919-075	2026-03-16	épicerie NGUYEN  et FILS	P09	2	Magasin
+BPF-4919-076	2026-03-20	Taxi Plaine Express	P07	3	Site web
+BPF-4919-077	2026-03-22	Fleurs Et Compagnie	P01	5	Magasin
+BPF-4919-078	2026-03-25	FLEURS ET COMPAGNIE	P05	1	Magasin
+BPF-4919-079	2026-03-25	ferreira  rénovation	P09	2	Téléphone
+BPF-4919-080	2026-03-27	Fleurs Et Compagnie	P11	10	Site web
+BPF-4919-081	2026-03-30	Fleurs Et Compagnie	P01	10	Site web
+BPF-4919-082	2026-04-01	Pressing Moderne	P07	2	Site web
+BPF-4919-083	2026-04-02	 TAXI PLAINE EXPRESS	P11	10	Téléphone
+BPF-4919-084	2026-04-02	Bureau D'études Lambert	P06	1	Magasin
+BPF-4919-085	2026-04-02	ÉPICERIE NGUYEN ET FILS  	P06	2	Magasin
+BPF-4919-086	2026-04-04	fleurs  et compagnie	P04	1	Magasin
+BPF-4919-087	2026-04-06	ÉPICERIE  NGUYEN ET FILS  	P10	20	Téléphone
+BPF-4919-088	2026-04-06	Ferreira Rénovation	P06	1	Magasin
+BPF-4919-089	2026-04-07	TAXI PLAINE EXPRESS  	P01	10	Site web
+BPF-4919-090	2026-04-08	IMPRIMERIE DU  STADE	P09	4	Magasin
+BPF-4919-091	2026-04-08	 ÉPICERIE NGUYEN  et fils	P06	4	Téléphone
+BPF-4919-092	2026-04-08	Bureau D'études Lambert	P05	3	Téléphone
+BPF-4919-093	2026-04-08	FERREIRA  RÉNOVATION  	P04	2	Magasin
+BPF-4919-094	2026-04-09	Ferreira Rénovation	P02	2	Magasin
+BPF-4919-095	2026-04-10	Pharmacie De La Basilique	P07	5	Magasin
+BPF-4919-096	2026-04-13	taxi  plaine express	P11	5	Magasin
+BPF-4919-097	2026-04-13	Imprimerie Du Stade	P09	8	Magasin
+BPF-4919-098	2026-04-14	Hôtel Les Tilleuls	P06	1	Magasin
+BPF-4919-099	2026-04-15	FLEURS ET COMPAGNIE	P07	1	Téléphone
+BPF-4919-100	2026-04-16	 fleurs et  compagnie	P01	100	Site web
+BPF-4919-101	2026-04-17	fleurs et compagnie	P02	1	Site web
+BPF-4919-102	2026-04-18	épicerie nguyen et fils	P10	2	Site web
+BPF-4919-103	2026-04-18	Épicerie Nguyen Et Fils	P07	1	Site web
+BPF-4919-104	2026-04-19	 IMPRIMERIE DU STADE	P08	2	Magasin
+BPF-4919-105	2026-04-20	bureau d'études lambert  	P04	6	Magasin
+BPF-4919-106	2026-04-21	Cabinet Haddad Conseil	P06	1	Magasin
+BPF-4919-107	2026-04-22	Taxi Plaine Express	P09	6	Site web
+BPF-4919-108	2026-04-23	Ferreira Rénovation	P01	40	Téléphone
+BPF-4919-109	2026-04-24	Cabinet Haddad Conseil	P05	2	Site web
+BPF-4919-110	2026-04-24	Fleurs Et Compagnie	P07	1	Site web
+BPF-4919-111	2026-04-24	ÉPICERIE NGUYEN ET FILS	P09	6	Magasin
+BPF-4919-112	2026-04-26	épicerie nguyen et FILS	P09	1	Magasin
+BPF-4919-113	2026-04-28	Taxi Plaine Express	P07	3	Téléphone
+BPF-4919-114	2026-04-29	Fleurs Et Compagnie	P10	5	Magasin
+BPF-4919-115	2026-04-30	 cabinet haddad conseil	P07	2	Site web
+BPF-4919-116	2026-05-01	Garage Diallo Auto	P02	5	Magasin
+BPF-4919-117	2026-05-01	GARAGE DIALLO auto	P05	1	Site web
+BPF-4919-118	2026-05-02	ferreira RÉNOVATION	P06	1	Téléphone
+BPF-4919-119	2026-05-04	TAXI PLAINE EXPRESS	P11	5	Magasin
+BPF-4919-120	2026-05-04	 FERREIRA  RÉNOVATION	P06	1	Site web
+BPF-4919-121	2026-05-05	 GARAGE DIALLO AUTO  	P01	25	Téléphone
+BPF-4919-122	2026-05-06	Fleurs Et Compagnie	P02	3	Site web
+BPF-4919-123	2026-05-06	Taxi Plaine Express	P05	2	Site web
+BPF-4919-124	2026-05-06	 FERREIRA RÉNOVATION	P08	1	Magasin
+BPF-4919-125	2026-05-07	Taxi Plaine Express	P07	5	Site web
+BPF-4919-126	2026-05-07	Imprimerie Du Stade	P06	1	Magasin
+BPF-4919-127	2026-05-08	imprimerie du  stade	P09	8	Magasin
+BPF-4919-128	2026-05-10	 CABINET haddad  conseil  	P01	10	Magasin
+BPF-4919-129	2026-05-10	Bureau D'études Lambert	P09	1	Magasin
+BPF-4919-130	2026-05-11	cabinet  haddad conseil  	P03	6	Magasin
+BPF-4919-131	2026-05-13	ÉPICERIE NGUYEN ET FILS  	P08	2	Site web
+BPF-4919-132	2026-05-13	 garage diallo auto	P06	2	Site web
+BPF-4919-133	2026-05-14	Imprimerie Du Stade	P06	1	Magasin
+BPF-4919-134	2026-05-15	cabinet haddad conseil	P07	3	Magasin
+BPF-4919-135	2026-05-15	TAXI PLAINE express  	P03	5	Magasin
+BPF-4919-136	2026-05-15	 TAXI plaine express	P03	1	Téléphone
+BPF-4919-137	2026-05-17	Épicerie Nguyen Et Fils	P05	1	Téléphone
+BPF-4919-138	2026-05-19	TAXI plaine EXPRESS	P01	50	Magasin
+BPF-4919-139	2026-05-19	CABINET HADDAD CONSEIL  	P08	10	Magasin
+BPF-4919-140	2026-05-19	Fleurs Et Compagnie	P04	2	Magasin
+BPF-4919-141	2026-05-22	ferreira rénovation  	P11	20	Magasin
+BPF-4919-142	2026-05-22	épicerie nguyen  et fils	P01	10	Site web
+BPF-4919-143	2026-05-23	taxi plaine express  	P05	2	Magasin
+BPF-4919-144	2026-05-26	Bureau D'études Lambert	P11	40	Magasin
+BPF-4919-145	2026-05-27	 PHARMACIE  DE LA BASILIQUE	P10	10	Téléphone
+BPF-4919-146	2026-05-27	pharmacie de LA basilique  	P09	1	Site web
+BPF-4919-147	2026-05-27	CABINET HADDAD CONSEIL	P07	3	Magasin
+BPF-4919-148	2026-05-27	BUREAU  d'études lambert  	P07	1	Site web
+BPF-4919-149	2026-05-27	bureau d'études  lambert	P01	25	Téléphone
+BPF-4919-150	2026-05-29	fleurs et  compagnie  	P03	5	Téléphone
+BPF-4919-151	2026-05-29	TAXI plaine EXPRESS	P08	5	Magasin
+BPF-4919-152	2026-05-30	BUREAU D'ÉTUDES LAMBERT	P11	10	Magasin
+BPF-4919-153	2026-06-01	Épicerie Nguyen Et Fils	P11	40	Magasin
+BPF-4919-154	2026-06-02	ÉPICERIE NGUYEN et  fils	P11	40	Site web
+BPF-4919-155	2026-06-02	 CABINET HADDAD CONSEIL  	P11	40	Magasin
+BPF-4919-156	2026-06-02	Taxi Plaine Express	P01	10	Magasin
+BPF-4919-157	2026-06-03	ÉPICERIE NGUYEN ET FILS	P04	4	Magasin
+BPF-4919-158	2026-06-03	ferreira rénovation	P10	5	Site web
+BPF-4919-159	2026-06-03	Ferreira Rénovation	P01	50	Téléphone
+BPF-4919-160	2026-06-03	BUREAU D'ÉTUDES LAMBERT	P07	2	Magasin
+BPF-4919-161	2026-06-04	BUREAU D'ÉTUDES  LAMBERT	P07	1	Magasin
+BPF-4919-162	2026-06-05	 IMPRIMERIE du stade	P02	2	Magasin
+BPF-4919-163	2026-06-06	Épicerie Nguyen Et Fils	P01	40	Magasin
+BPF-4919-164	2026-06-07	FLEURS ET COMPAGNIE	P06	2	Site web
+BPF-4919-165	2026-06-07	fleurs et compagnie  	P07	5	Site web
+BPF-4919-166	2026-06-08	 pharmacie de LA BASILIQUE	P09	2	Site web
+BPF-4919-167	2026-06-09	épicerie  nguyen et fils	P09	1	Téléphone
+BPF-4919-168	2026-06-09	Fleurs Et Compagnie	P06	3	Magasin
+BPF-4919-169	2026-06-09	BUREAU D'ÉTUDES LAMBERT  	P07	3	Magasin
+BPF-4919-170	2026-06-10	Bureau D'études Lambert	P07	5	Magasin
+BPF-4919-171	2026-06-10	Pharmacie De La Basilique	P06	4	Magasin
+BPF-4919-172	2026-06-11	Fleurs Et Compagnie	P04	1	Magasin
+BPF-4919-173	2026-06-11	 CABINET HADDAD  CONSEIL	P10	2	Magasin
+BPF-4919-174	2026-06-12	CABINET  haddad conseil  	P06	2	Magasin
+BPF-4919-175	2026-06-13	FLEURS et compagnie	P04	6	Magasin
+BPF-4919-176	2026-06-13	cabinet haddad conseil	P01	5	Magasin
+BPF-4919-177	2026-06-13	Imprimerie Du Stade	P06	1	Magasin
+BPF-4919-178	2026-06-13	GARAGE  diallo AUTO  	P06	2	Magasin
+BPF-4919-179	2026-06-15	ÉPICERIE NGUYEN ET FILS  	P02	10	Téléphone
+BPF-4919-180	2026-06-16	OPTIQUE ROUSSEAU	P06	4	Site web
+BPF-4919-181	2026-06-17	hôtel les tilleuls	P01	10	Magasin
+BPF-4919-182	2026-06-18	Épicerie Nguyen Et Fils	P03	2	Magasin
+BPF-4919-183	2026-06-19	Taxi Plaine Express	P02	5	Magasin
+BPF-4919-184	2026-06-20	imprimerie du  stade	P04	2	Téléphone
+BPF-4919-185	2026-06-20	Imprimerie Du Stade	P08	2	Magasin
+BPF-4919-186	2026-06-21	PHARMACIE DE LA BASILIQUE	P01	10	Téléphone
+BPF-4919-187	2026-06-21	Épicerie Nguyen Et Fils	P09	1	Magasin
+BPF-4919-188	2026-06-22	Fleurs Et Compagnie	P05	2	Site web
+BPF-4919-189	2026-06-24	taxi plaine express  	P11	10	Magasin
+BPF-4919-190	2026-06-24	 garage DIALLO auto	P11	40	Magasin
+BPF-4919-191	2026-06-26	pressing MODERNE	P11	40	Magasin
+BPF-4919-192	2026-06-28	TAXI  PLAINE EXPRESS  	P11	20	Magasin
+BPF-4919-193	2026-06-29	Épicerie Nguyen Et Fils	P05	2	Site web
+BPF-4919-194	2026-06-30	Pressing Moderne	P05	3	Magasin
+BPF-4919-195	2026-06-30	Pressing Moderne	P07	5	Site web

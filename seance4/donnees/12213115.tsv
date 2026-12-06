@@ -1,0 +1,194 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8200-001	2026-01-02	Taxi Plaine Express	P10	30	Téléphone
+BPF-8200-002	2026-01-03	pressing moderne  	P08	3	Magasin
+BPF-8200-003	2026-01-04	Pressing Moderne	P09	1	Site web
+BPF-8200-004	2026-01-05	BOULANGERIE  le fournil  	P09	1	Magasin
+BPF-8200-005	2026-01-05	Clinique Vétérinaire Du Canal	P09	2	Téléphone
+BPF-8200-006	2026-01-05	TAXI PLAINE EXPRESS	P04	1	Site web
+BPF-8200-007	2026-01-06	CLINIQUE VÉTÉRINAIRE DU CANAL	P03	1	Site web
+BPF-8200-008	2026-01-06	Taxi Plaine Express	P05	4	Site web
+BPF-8200-009	2026-01-09	PRESSING  MODERNE  	P07	2	Téléphone
+BPF-8200-010	2026-01-09	Pharmacie De La Basilique	P07	3	Site web
+BPF-8200-011	2026-01-11	 clinique vétérinaire du canal	P05	2	Magasin
+BPF-8200-012	2026-01-11	Pharmacie De La Basilique	P09	4	Magasin
+BPF-8200-013	2026-01-13	 CRÈCHE LES PETITS PAS  	P08	10	Magasin
+BPF-8200-014	2026-01-14	Pressing Moderne	P01	25	Site web
+BPF-8200-015	2026-01-19	agence mercier IMMOBILIER	P07	1	Magasin
+BPF-8200-016	2026-01-19	pressing  MODERNE	P10	30	Magasin
+BPF-8200-017	2026-01-20	Fleurs Et Compagnie	P03	5	Site web
+BPF-8200-018	2026-01-20	MENUISERIE  bouzid	P05	1	Magasin
+BPF-8200-019	2026-01-21	 agence  mercier immobilier  	P08	3	Magasin
+BPF-8200-020	2026-01-22	boulangerie  le fournil  	P09	2	Magasin
+BPF-8200-021	2026-01-22	Crèche Les Petits Pas	P04	1	Téléphone
+BPF-8200-022	2026-01-22	PRESSING MODERNE	P04	1	Site web
+BPF-8200-023	2026-01-23	BOULANGERIE  LE FOURNIL	P04	4	Magasin
+BPF-8200-024	2026-01-23	Cabinet Haddad Conseil	P09	2	Site web
+BPF-8200-025	2026-01-23	 LABORATOIRE analyses plus  	P04	2	Site web
+BPF-8200-026	2026-01-24	Boulangerie Le Fournil	P07	1	Site web
+BPF-8200-027	2026-01-26	laboratoire  analyses plus  	P02	4	Site web
+BPF-8200-028	2026-01-30	FLEURS ET COMPAGNIE	P10	2	Site web
+BPF-8200-029	2026-01-30	fleurs et  compagnie  	P04	2	Magasin
+BPF-8200-030	2026-02-01	Laboratoire Analyses Plus	P10	10	Magasin
+BPF-8200-031	2026-02-01	Clinique Vétérinaire Du Canal	P07	2	Magasin
+BPF-8200-032	2026-02-03	 BOULANGERIE LE FOURNIL	P05	1	Magasin
+BPF-8200-033	2026-02-04	clinique VÉTÉRINAIRE DU  CANAL  	P03	3	Site web
+BPF-8200-034	2026-02-06	boulangerie  le fournil	P04	1	Téléphone
+BPF-8200-035	2026-02-06	 fleurs  et compagnie	P04	3	Téléphone
+BPF-8200-036	2026-02-08	LABORATOIRE ANALYSES PLUS	P03	6	Magasin
+BPF-8200-037	2026-02-08	Clinique Vétérinaire Du Canal	P08	5	Magasin
+BPF-8200-038	2026-02-12	crèche les petits pas	P06	2	Site web
+BPF-8200-039	2026-02-12	Transports Kaya	P03	6	Site web
+BPF-8200-040	2026-02-14	taxi plaine express	P11	20	Site web
+BPF-8200-041	2026-02-15	CRÈCHE LES PETITS PAS	P06	1	Site web
+BPF-8200-042	2026-02-16	FLEURS  ET COMPAGNIE	P09	2	Magasin
+BPF-8200-043	2026-02-16	Clinique Vétérinaire Du Canal	P01	40	Site web
+BPF-8200-044	2026-02-17	Boulangerie Le Fournil	P03	10	Téléphone
+BPF-8200-045	2026-02-17	pressing  moderne  	P11	20	Magasin
+BPF-8200-046	2026-02-19	CLINIQUE VÉTÉRINAIRE DU  CANAL  	P04	2	Téléphone
+BPF-8200-047	2026-02-22	Crèche Les Petits Pas	P11	5	Magasin
+BPF-8200-048	2026-02-24	Crèche Les Petits Pas	P05	3	Magasin
+BPF-8200-049	2026-02-24	pressing  moderne	P01	10	Site web
+BPF-8200-050	2026-02-25	 fleurs  ET COMPAGNIE	P09	2	Téléphone
+BPF-8200-051	2026-02-25	CABINET HADDAD CONSEIL	P01	100	Téléphone
+BPF-8200-052	2026-02-26	boulangerie  le fournil	P05	2	Magasin
+BPF-8200-053	2026-02-28	BOULANGERIE LE  FOURNIL	P06	1	Site web
+BPF-8200-054	2026-03-01	Pharmacie De La Basilique	P08	10	Magasin
+BPF-8200-055	2026-03-01	pharmacie  de la basilique	P07	1	Magasin
+BPF-8200-056	2026-03-02	crèche LES PETITS PAS	P11	20	Magasin
+BPF-8200-057	2026-03-02	fleurs et  compagnie	P07	3	Magasin
+BPF-8200-058	2026-03-02	Crèche Les Petits Pas	P04	2	Téléphone
+BPF-8200-059	2026-03-04	 pressing moderne	P09	6	Site web
+BPF-8200-060	2026-03-04	Fleurs Et Compagnie	P01	25	Magasin
+BPF-8200-061	2026-03-05	 agence MERCIER immobilier	P10	10	Magasin
+BPF-8200-062	2026-03-05	Agence Mercier Immobilier	P11	10	Site web
+BPF-8200-063	2026-03-06	Transports Kaya	P01	10	Magasin
+BPF-8200-064	2026-03-08	Menuiserie Bouzid	P10	2	Site web
+BPF-8200-065	2026-03-08	Fleurs Et Compagnie	P01	25	Magasin
+BPF-8200-066	2026-03-10	clinique  vétérinaire DU CANAL	P07	2	Magasin
+BPF-8200-067	2026-03-11	AGENCE MERCIER IMMOBILIER	P03	4	Magasin
+BPF-8200-068	2026-03-11	menuiserie  BOUZID	P03	4	Site web
+BPF-8200-069	2026-03-12	Cabinet Haddad Conseil	P10	5	Magasin
+BPF-8200-070	2026-03-12	Pressing Moderne	P02	3	Magasin
+BPF-8200-071	2026-03-13	 BOULANGERIE le FOURNIL	P02	1	Site web
+BPF-8200-072	2026-03-16	Menuiserie Bouzid	P03	5	Magasin
+BPF-8200-073	2026-03-16	 AGENCE MERCIER IMMOBILIER	P03	4	Magasin
+BPF-8200-074	2026-03-16	Transports Kaya	P11	20	Téléphone
+BPF-8200-075	2026-03-18	Fleurs Et Compagnie	P06	1	Téléphone
+BPF-8200-076	2026-03-18	Menuiserie Bouzid	P04	1	Magasin
+BPF-8200-077	2026-03-19	BOULANGERIE LE FOURNIL	P07	1	Site web
+BPF-8200-078	2026-03-20	boulangerie le fournil  	P07	2	Site web
+BPF-8200-079	2026-03-25	clinique vétérinaire du  canal	P08	2	Site web
+BPF-8200-080	2026-03-26	 FLEURS ET COMPAGNIE	P01	10	Téléphone
+BPF-8200-081	2026-03-27	 laboratoire analyses  plus	P04	4	Magasin
+BPF-8200-082	2026-03-27	BOULANGERIE LE  FOURNIL	P03	4	Site web
+BPF-8200-083	2026-03-28	TRANSPORTS KAYA  	P01	10	Téléphone
+BPF-8200-084	2026-03-28	 menuiserie  BOUZID	P10	10	Magasin
+BPF-8200-085	2026-03-29	Transports Kaya	P11	10	Téléphone
+BPF-8200-086	2026-03-31	Taxi Plaine Express	P01	50	Magasin
+BPF-8200-087	2026-04-02	FLEURS ET COMPAGNIE  	P09	1	Magasin
+BPF-8200-088	2026-04-02	Crèche Les Petits Pas	P01	5	Site web
+BPF-8200-089	2026-04-05	laboratoire analyses  PLUS	P02	4	Magasin
+BPF-8200-090	2026-04-06	Menuiserie Bouzid	P09	4	Site web
+BPF-8200-091	2026-04-06	Transports Kaya	P10	10	Magasin
+BPF-8200-092	2026-04-07	Cabinet Haddad Conseil	P08	3	Magasin
+BPF-8200-093	2026-04-08	crèche les petits pas	P02	3	Téléphone
+BPF-8200-094	2026-04-14	Clinique Vétérinaire Du Canal	P06	4	Magasin
+BPF-8200-095	2026-04-14	pressing moderne	P09	2	Téléphone
+BPF-8200-096	2026-04-15	PHARMACIE DE LA BASILIQUE	P06	2	Téléphone
+BPF-8200-097	2026-04-17	agence mercier IMMOBILIER  	P07	2	Téléphone
+BPF-8200-098	2026-04-17	Taxi Plaine Express	P08	8	Site web
+BPF-8200-099	2026-04-17	PRESSING MODERNE	P04	3	Magasin
+BPF-8200-100	2026-04-17	Pressing Moderne	P03	2	Magasin
+BPF-8200-101	2026-04-18	Agence Mercier Immobilier	P01	10	Site web
+BPF-8200-102	2026-04-18	FLEURS ET COMPAGNIE	P09	2	Magasin
+BPF-8200-103	2026-04-19	CLINIQUE VÉTÉRINAIRE DU CANAL  	P04	1	Site web
+BPF-8200-104	2026-04-19	boulangerie le fournil	P05	2	Magasin
+BPF-8200-105	2026-04-24	TAXI  PLAINE EXPRESS  	P09	2	Téléphone
+BPF-8200-106	2026-04-24	Cabinet Haddad Conseil	P06	3	Magasin
+BPF-8200-107	2026-04-24	Agence Mercier Immobilier	P10	5	Site web
+BPF-8200-108	2026-04-25	pharmacie de la basilique	P08	3	Téléphone
+BPF-8200-109	2026-04-25	fleurs et compagnie  	P06	1	Magasin
+BPF-8200-110	2026-04-26	MENUISERIE BOUZID  	P07	1	Site web
+BPF-8200-111	2026-04-26	Fleurs Et Compagnie	P09	8	Site web
+BPF-8200-112	2026-04-26	 PHARMACIE  DE LA BASILIQUE  	P07	1	Téléphone
+BPF-8200-113	2026-04-27	Boulangerie Le Fournil	P06	1	Téléphone
+BPF-8200-114	2026-04-27	Fleurs Et Compagnie	P08	2	Téléphone
+BPF-8200-115	2026-05-01	BOULANGERIE LE  FOURNIL	P08	8	Site web
+BPF-8200-116	2026-05-01	Clinique Vétérinaire Du Canal	P06	4	Magasin
+BPF-8200-117	2026-05-01	fleurs et compagnie  	P06	4	Magasin
+BPF-8200-118	2026-05-02	Boulangerie Le Fournil	P07	3	Magasin
+BPF-8200-119	2026-05-03	 pharmacie  de la basilique  	P02	10	Magasin
+BPF-8200-120	2026-05-03	cabinet HADDAD CONSEIL	P08	2	Téléphone
+BPF-8200-121	2026-05-04	Laboratoire Analyses Plus	P11	40	Téléphone
+BPF-8200-122	2026-05-04	Pressing Moderne	P04	1	Magasin
+BPF-8200-123	2026-05-06	Menuiserie Bouzid	P09	6	Site web
+BPF-8200-124	2026-05-06	laboratoire analyses plus	P04	2	Site web
+BPF-8200-125	2026-05-06	 menuiserie bouzid	P08	2	Magasin
+BPF-8200-126	2026-05-06	CRÈCHE LES petits pas  	P09	2	Téléphone
+BPF-8200-127	2026-05-07	Pressing Moderne	P01	40	Magasin
+BPF-8200-128	2026-05-07	Pressing Moderne	P06	4	Magasin
+BPF-8200-129	2026-05-07	Fleurs Et Compagnie	P01	25	Magasin
+BPF-8200-130	2026-05-08	Transports Kaya	P10	20	Téléphone
+BPF-8200-131	2026-05-08	Fleurs Et Compagnie	P09	6	Magasin
+BPF-8200-132	2026-05-11	MENUISERIE BOUZID	P08	1	Magasin
+BPF-8200-133	2026-05-11	MENUISERIE  BOUZID	P01	5	Magasin
+BPF-8200-134	2026-05-11	Agence Mercier Immobilier	P09	8	Magasin
+BPF-8200-135	2026-05-15	 crèche  les petits pas	P04	2	Magasin
+BPF-8200-136	2026-05-15	Boulangerie Le Fournil	P04	2	Téléphone
+BPF-8200-137	2026-05-17	pharmacie de la basilique  	P03	1	Magasin
+BPF-8200-138	2026-05-17	agence  mercier immobilier	P01	10	Site web
+BPF-8200-139	2026-05-21	Pressing Moderne	P02	3	Magasin
+BPF-8200-140	2026-05-23	fleurs  et compagnie	P09	6	Téléphone
+BPF-8200-141	2026-05-23	 AGENCE MERCIER IMMOBILIER  	P04	6	Magasin
+BPF-8200-142	2026-05-24	Clinique Vétérinaire Du Canal	P09	2	Magasin
+BPF-8200-143	2026-05-25	crèche les petits pas  	P08	8	Magasin
+BPF-8200-144	2026-05-25	 LABORATOIRE ANALYSES  PLUS  	P08	1	Magasin
+BPF-8200-145	2026-05-26	FLEURS ET COMPAGNIE  	P08	3	Site web
+BPF-8200-146	2026-05-27	cabinet haddad  conseil	P11	5	Site web
+BPF-8200-147	2026-05-27	 pharmacie de  la basilique  	P04	4	Site web
+BPF-8200-148	2026-05-28	 MENUISERIE BOUZID	P09	4	Site web
+BPF-8200-149	2026-05-29	pressing  MODERNE	P04	2	Magasin
+BPF-8200-150	2026-05-29	Pharmacie De La Basilique	P08	5	Site web
+BPF-8200-151	2026-05-30	PRESSING  MODERNE	P09	6	Magasin
+BPF-8200-152	2026-05-31	Fleurs Et Compagnie	P04	1	Magasin
+BPF-8200-153	2026-05-31	laboratoire  analyses plus  	P04	2	Magasin
+BPF-8200-154	2026-05-31	 BOULANGERIE  LE FOURNIL  	P06	4	Site web
+BPF-8200-155	2026-06-03	Menuiserie Bouzid	P11	10	Magasin
+BPF-8200-156	2026-06-04	CABINET HADDAD CONSEIL  	P07	1	Site web
+BPF-8200-157	2026-06-04	Taxi Plaine Express	P10	5	Magasin
+BPF-8200-158	2026-06-06	menuiserie bouzid	P09	8	Site web
+BPF-8200-159	2026-06-06	Menuiserie Bouzid	P01	5	Magasin
+BPF-8200-160	2026-06-07	CRÈCHE  LES PETITS PAS  	P10	30	Site web
+BPF-8200-161	2026-06-07	agence mercier IMMOBILIER  	P01	100	Site web
+BPF-8200-162	2026-06-07	Agence Mercier Immobilier	P09	6	Site web
+BPF-8200-163	2026-06-07	BOULANGERIE le  FOURNIL	P11	50	Site web
+BPF-8200-164	2026-06-08	 TAXI PLAINE EXPRESS	P03	10	Magasin
+BPF-8200-165	2026-06-08	Crèche Les Petits Pas	P06	2	Magasin
+BPF-8200-166	2026-06-10	Pharmacie De La Basilique	P09	8	Magasin
+BPF-8200-167	2026-06-11	Pressing Moderne	P10	10	Magasin
+BPF-8200-168	2026-06-11	CRÈCHE LES PETITS PAS	P08	2	Magasin
+BPF-8200-169	2026-06-11	Taxi Plaine Express	P05	1	Téléphone
+BPF-8200-170	2026-06-12	Pharmacie De La Basilique	P01	100	Site web
+BPF-8200-171	2026-06-14	PHARMACIE DE  LA BASILIQUE	P02	2	Magasin
+BPF-8200-172	2026-06-15	PHARMACIE DE LA BASILIQUE	P08	10	Téléphone
+BPF-8200-173	2026-06-16	Crèche Les Petits Pas	P04	2	Téléphone
+BPF-8200-174	2026-06-17	Menuiserie Bouzid	P10	5	Magasin
+BPF-8200-175	2026-06-17	Agence Mercier Immobilier	P10	10	Site web
+BPF-8200-176	2026-06-18	Crèche Les Petits Pas	P10	30	Site web
+BPF-8200-177	2026-06-18	Agence Mercier Immobilier	P07	2	Téléphone
+BPF-8200-178	2026-06-18	 fleurs et  compagnie	P07	3	Magasin
+BPF-8200-179	2026-06-18	FLEURS et compagnie	P10	30	Magasin
+BPF-8200-180	2026-06-18	Pressing Moderne	P05	1	Site web
+BPF-8200-181	2026-06-19	Transports Kaya	P06	3	Magasin
+BPF-8200-182	2026-06-21	Menuiserie Bouzid	P10	2	Magasin
+BPF-8200-183	2026-06-22	PRESSING moderne	P07	1	Magasin
+BPF-8200-184	2026-06-23	BOULANGERIE LE  FOURNIL	P01	5	Magasin
+BPF-8200-185	2026-06-26	Pharmacie De La Basilique	P03	2	Site web
+BPF-8200-186	2026-06-26	CLINIQUE VÉTÉRINAIRE DU CANAL	P07	5	Magasin
+BPF-8200-187	2026-06-27	Boulangerie Le Fournil	P02	1	Magasin
+BPF-8200-188	2026-06-27	Menuiserie Bouzid	P08	1	Magasin
+BPF-8200-189	2026-06-28	 agence mercier  IMMOBILIER	P03	5	Téléphone
+BPF-8200-190	2026-06-28	CLINIQUE VÉTÉRINAIRE DU CANAL  	P03	2	Magasin
+BPF-8200-191	2026-06-29	Pressing Moderne	P05	2	Site web
+BPF-8200-192	2026-06-29	AGENCE  MERCIER IMMOBILIER  	P03	10	Magasin
+BPF-8200-193	2026-06-30	Menuiserie Bouzid	P01	100	Téléphone

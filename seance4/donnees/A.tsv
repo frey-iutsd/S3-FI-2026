@@ -1,0 +1,188 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6060-001	2026-01-02	boulangerie le fournil	P11	5	Site web
+BPF-6060-002	2026-01-02	Pharmacie De La Basilique	P06	2	Magasin
+BPF-6060-003	2026-01-02	coiffure  l'instant  	P09	2	Site web
+BPF-6060-004	2026-01-03	 coiffure L'INSTANT	P04	2	Site web
+BPF-6060-005	2026-01-04	coiffure l'instant	P05	3	Téléphone
+BPF-6060-006	2026-01-04	Pressing Moderne	P03	2	Téléphone
+BPF-6060-007	2026-01-04	laboratoire analyses plus	P11	20	Magasin
+BPF-6060-008	2026-01-08	laboratoire analyses plus	P10	10	Site web
+BPF-6060-009	2026-01-08	Transports Kaya	P01	5	Site web
+BPF-6060-010	2026-01-08	Coiffure L'instant	P03	2	Magasin
+BPF-6060-011	2026-01-09	Imprimerie Du Stade	P04	1	Site web
+BPF-6060-012	2026-01-10	Pressing Moderne	P10	10	Magasin
+BPF-6060-013	2026-01-10	Pressing Moderne	P04	1	Magasin
+BPF-6060-014	2026-01-12	 PRESSING  MODERNE  	P06	4	Téléphone
+BPF-6060-015	2026-01-12	garage diallo AUTO	P01	100	Téléphone
+BPF-6060-016	2026-01-14	boulangerie le  fournil	P04	6	Site web
+BPF-6060-017	2026-01-15	 COIFFURE  L'INSTANT	P10	20	Site web
+BPF-6060-018	2026-01-15	Auto-École Camara	P10	10	Magasin
+BPF-6060-019	2026-01-16	Restaurant Le Saint-Do	P01	100	Téléphone
+BPF-6060-020	2026-01-17	RESTAURANT LE SAINT-DO  	P09	6	Site web
+BPF-6060-021	2026-01-17	transports  kaya  	P04	4	Magasin
+BPF-6060-022	2026-01-18	Clinique Vétérinaire Du Canal	P11	20	Magasin
+BPF-6060-023	2026-01-24	coiffure l'instant	P10	5	Magasin
+BPF-6060-024	2026-01-24	Pressing Moderne	P01	20	Magasin
+BPF-6060-025	2026-01-25	IMPRIMERIE DU STADE  	P11	40	Magasin
+BPF-6060-026	2026-01-25	COIFFURE  l'instant	P02	1	Site web
+BPF-6060-027	2026-01-26	RESTAURANT le  SAINT-DO	P10	10	Magasin
+BPF-6060-028	2026-01-27	Restaurant Le Saint-Do	P11	20	Magasin
+BPF-6060-029	2026-01-30	Pressing Moderne	P08	5	Magasin
+BPF-6060-030	2026-01-31	boulangerie le  fournil	P10	20	Magasin
+BPF-6060-031	2026-02-01	pharmacie de la BASILIQUE  	P10	10	Magasin
+BPF-6060-032	2026-02-01	Transports Kaya	P04	1	Téléphone
+BPF-6060-033	2026-02-02	 PHARMACIE DE LA BASILIQUE	P08	2	Magasin
+BPF-6060-034	2026-02-02	Imprimerie Du Stade	P02	5	Téléphone
+BPF-6060-035	2026-02-04	BOULANGERIE LE  FOURNIL	P02	10	Site web
+BPF-6060-036	2026-02-05	 laboratoire analyses plus	P06	2	Site web
+BPF-6060-037	2026-02-06	Pharmacie De La Basilique	P10	2	Magasin
+BPF-6060-038	2026-02-06	RESTAURANT LE  SAINT-DO	P03	3	Magasin
+BPF-6060-039	2026-02-07	Pharmacie De La Basilique	P02	2	Magasin
+BPF-6060-040	2026-02-07	 IMPRIMERIE DU stade	P01	20	Site web
+BPF-6060-041	2026-02-10	 transports kaya	P01	100	Site web
+BPF-6060-042	2026-02-14	Restaurant Le Saint-Do	P09	1	Téléphone
+BPF-6060-043	2026-02-17	Coiffure L'instant	P10	30	Site web
+BPF-6060-044	2026-02-18	Coiffure L'instant	P02	10	Magasin
+BPF-6060-045	2026-02-18	Transports Kaya	P01	50	Site web
+BPF-6060-046	2026-02-18	Fleurs Et Compagnie	P01	10	Site web
+BPF-6060-047	2026-02-19	 IMPRIMERIE DU STADE	P11	10	Site web
+BPF-6060-048	2026-02-23	Pressing Moderne	P08	8	Magasin
+BPF-6060-049	2026-02-23	 RESTAURANT le  SAINT-DO	P07	5	Magasin
+BPF-6060-050	2026-02-24	LABORATOIRE ANALYSES  PLUS	P07	2	Magasin
+BPF-6060-051	2026-02-25	Coiffure L'instant	P06	3	Magasin
+BPF-6060-052	2026-02-25	Laboratoire Analyses Plus	P10	20	Téléphone
+BPF-6060-053	2026-02-25	boulangerie  le fournil	P07	5	Site web
+BPF-6060-054	2026-02-26	pressing  MODERNE	P10	10	Site web
+BPF-6060-055	2026-02-26	RESTAURANT LE SAINT-DO	P08	1	Magasin
+BPF-6060-056	2026-02-27	coiffure  l'instant	P04	2	Magasin
+BPF-6060-057	2026-02-27	Pressing Moderne	P02	3	Magasin
+BPF-6060-058	2026-02-28	pharmacie DE LA BASILIQUE	P11	10	Magasin
+BPF-6060-059	2026-03-01	Transports Kaya	P07	1	Site web
+BPF-6060-060	2026-03-02	 transports  kaya  	P02	1	Magasin
+BPF-6060-061	2026-03-02	coiffure l'instant	P11	20	Magasin
+BPF-6060-062	2026-03-03	Laboratoire Analyses Plus	P11	5	Magasin
+BPF-6060-063	2026-03-04	 RESTAURANT LE  SAINT-DO	P04	4	Téléphone
+BPF-6060-064	2026-03-04	Boulangerie Le Fournil	P09	8	Téléphone
+BPF-6060-065	2026-03-05	 auto-école camara  	P09	6	Magasin
+BPF-6060-066	2026-03-05	 AUTO-ÉCOLE  CAMARA	P11	5	Magasin
+BPF-6060-067	2026-03-05	Restaurant Le Saint-Do	P06	3	Magasin
+BPF-6060-068	2026-03-06	Auto-École Camara	P07	5	Téléphone
+BPF-6060-069	2026-03-07	pressing  moderne	P11	50	Site web
+BPF-6060-070	2026-03-08	 LABORATOIRE  ANALYSES PLUS	P09	6	Magasin
+BPF-6060-071	2026-03-08	auto-école camara  	P11	40	Site web
+BPF-6060-072	2026-03-10	 transports kaya	P02	4	Site web
+BPF-6060-073	2026-03-10	LABORATOIRE ANALYSES PLUS	P10	10	Magasin
+BPF-6060-074	2026-03-10	 auto-école CAMARA	P10	10	Téléphone
+BPF-6060-075	2026-03-11	 pressing moderne  	P07	2	Site web
+BPF-6060-076	2026-03-11	 PHARMACIE DE  LA BASILIQUE  	P03	3	Magasin
+BPF-6060-077	2026-03-12	restaurant le saint-do	P07	2	Site web
+BPF-6060-078	2026-03-14	garage diallo auto  	P11	40	Site web
+BPF-6060-079	2026-03-17	Restaurant Le Saint-Do	P10	5	Site web
+BPF-6060-080	2026-03-20	COIFFURE  L'INSTANT	P01	50	Magasin
+BPF-6060-081	2026-03-22	 transports kaya	P02	5	Téléphone
+BPF-6060-082	2026-03-23	 garage diallo  AUTO  	P02	4	Site web
+BPF-6060-083	2026-03-24	RESTAURANT LE  SAINT-DO	P06	3	Magasin
+BPF-6060-084	2026-03-26	COIFFURE l'instant	P08	2	Magasin
+BPF-6060-085	2026-03-26	Coiffure L'instant	P02	3	Magasin
+BPF-6060-086	2026-03-27	 PHARMACIE DE LA BASILIQUE	P01	50	Magasin
+BPF-6060-087	2026-03-27	Coiffure L'instant	P10	2	Magasin
+BPF-6060-088	2026-03-27	PRESSING  moderne	P04	2	Magasin
+BPF-6060-089	2026-03-27	Transports Kaya	P05	3	Site web
+BPF-6060-090	2026-03-28	PRESSING MODERNE  	P11	40	Téléphone
+BPF-6060-091	2026-03-28	TRANSPORTS KAYA	P06	3	Site web
+BPF-6060-092	2026-03-29	Auto-École Camara	P01	5	Site web
+BPF-6060-093	2026-03-31	Boulangerie Le Fournil	P09	2	Site web
+BPF-6060-094	2026-03-31	 PRESSING  MODERNE	P02	10	Magasin
+BPF-6060-095	2026-04-01	Pressing Moderne	P10	10	Magasin
+BPF-6060-096	2026-04-01	 coiffure L'INSTANT	P11	40	Magasin
+BPF-6060-097	2026-04-01	LABORATOIRE ANALYSES  PLUS  	P02	10	Téléphone
+BPF-6060-098	2026-04-02	Pressing Moderne	P02	10	Magasin
+BPF-6060-099	2026-04-04	Auto-École Camara	P03	2	Magasin
+BPF-6060-100	2026-04-05	laboratoire ANALYSES  PLUS	P04	3	Téléphone
+BPF-6060-101	2026-04-08	PHARMACIE DE LA BASILIQUE  	P02	5	Magasin
+BPF-6060-102	2026-04-09	coiffure  L'INSTANT	P08	1	Téléphone
+BPF-6060-103	2026-04-09	BOULANGERIE LE FOURNIL	P10	30	Site web
+BPF-6060-104	2026-04-10	Pressing Moderne	P02	2	Site web
+BPF-6060-105	2026-04-12	boulangerie le fournil	P07	2	Site web
+BPF-6060-106	2026-04-15	Pharmacie De La Basilique	P03	5	Magasin
+BPF-6060-107	2026-04-16	Imprimerie Du Stade	P06	1	Site web
+BPF-6060-108	2026-04-17	auto-école  camara  	P09	2	Site web
+BPF-6060-109	2026-04-17	Boulangerie Le Fournil	P01	10	Magasin
+BPF-6060-110	2026-04-19	restaurant LE  SAINT-DO	P01	50	Site web
+BPF-6060-111	2026-04-20	Imprimerie Du Stade	P06	2	Magasin
+BPF-6060-112	2026-04-21	Restaurant Le Saint-Do	P09	1	Magasin
+BPF-6060-113	2026-04-22	 transports kaya	P06	3	Magasin
+BPF-6060-114	2026-04-22	 AUTO-ÉCOLE CAMARA	P01	50	Site web
+BPF-6060-115	2026-04-22	pharmacie de la basilique	P11	20	Téléphone
+BPF-6060-116	2026-04-23	boulangerie  le fournil	P07	2	Magasin
+BPF-6060-117	2026-04-23	Boulangerie Le Fournil	P07	1	Site web
+BPF-6060-118	2026-04-24	Fleurs Et Compagnie	P08	10	Magasin
+BPF-6060-119	2026-04-24	 auto-école camara	P04	2	Magasin
+BPF-6060-120	2026-04-26	transports kaya	P09	8	Site web
+BPF-6060-121	2026-04-26	Auto-École Camara	P11	50	Téléphone
+BPF-6060-122	2026-04-26	Coiffure L'instant	P07	3	Magasin
+BPF-6060-123	2026-04-27	imprimerie du stade	P02	4	Magasin
+BPF-6060-124	2026-04-27	FLEURS ET COMPAGNIE  	P02	10	Site web
+BPF-6060-125	2026-04-28	Coiffure L'instant	P10	10	Téléphone
+BPF-6060-126	2026-04-28	LABORATOIRE ANALYSES  PLUS	P10	5	Site web
+BPF-6060-127	2026-04-30	transports kaya	P02	1	Magasin
+BPF-6060-128	2026-04-30	Pressing Moderne	P09	2	Téléphone
+BPF-6060-129	2026-05-01	 BOULANGERIE  LE FOURNIL	P06	4	Téléphone
+BPF-6060-130	2026-05-01	Imprimerie Du Stade	P03	6	Magasin
+BPF-6060-131	2026-05-01	PRESSING MODERNE  	P07	2	Magasin
+BPF-6060-132	2026-05-03	Imprimerie Du Stade	P02	4	Site web
+BPF-6060-133	2026-05-04	 pressing moderne  	P02	10	Site web
+BPF-6060-134	2026-05-05	 transports kaya	P09	4	Site web
+BPF-6060-135	2026-05-06	AUTO-ÉCOLE  CAMARA  	P02	2	Magasin
+BPF-6060-136	2026-05-06	Coiffure L'instant	P03	4	Téléphone
+BPF-6060-137	2026-05-08	Fleurs Et Compagnie	P02	1	Téléphone
+BPF-6060-138	2026-05-08	Transports Kaya	P02	2	Site web
+BPF-6060-139	2026-05-09	auto-école camara	P03	1	Site web
+BPF-6060-140	2026-05-09	Auto-École Camara	P01	5	Magasin
+BPF-6060-141	2026-05-10	 fleurs et compagnie	P07	5	Magasin
+BPF-6060-142	2026-05-11	laboratoire analyses plus  	P02	2	Magasin
+BPF-6060-143	2026-05-14	Imprimerie Du Stade	P02	5	Site web
+BPF-6060-144	2026-05-15	Pharmacie De La Basilique	P10	2	Magasin
+BPF-6060-145	2026-05-16	Laboratoire Analyses Plus	P01	5	Magasin
+BPF-6060-146	2026-05-17	GARAGE  DIALLO AUTO	P11	40	Magasin
+BPF-6060-147	2026-05-18	Laboratoire Analyses Plus	P03	3	Site web
+BPF-6060-148	2026-05-20	Coiffure L'instant	P01	20	Magasin
+BPF-6060-149	2026-05-23	Laboratoire Analyses Plus	P01	20	Téléphone
+BPF-6060-150	2026-05-24	Imprimerie Du Stade	P02	4	Téléphone
+BPF-6060-151	2026-05-25	pressing  moderne  	P09	2	Magasin
+BPF-6060-152	2026-05-25	Laboratoire Analyses Plus	P06	3	Magasin
+BPF-6060-153	2026-05-25	Coiffure L'instant	P04	2	Téléphone
+BPF-6060-154	2026-05-27	PHARMACIE de LA BASILIQUE	P04	2	Site web
+BPF-6060-155	2026-05-28	fleurs  et compagnie	P07	5	Site web
+BPF-6060-156	2026-06-02	Clinique Vétérinaire Du Canal	P08	8	Magasin
+BPF-6060-157	2026-06-05	Restaurant Le Saint-Do	P02	10	Magasin
+BPF-6060-158	2026-06-05	 LABORATOIRE ANALYSES  PLUS	P01	5	Site web
+BPF-6060-159	2026-06-05	Boulangerie Le Fournil	P07	2	Site web
+BPF-6060-160	2026-06-05	garage diallo auto	P09	2	Magasin
+BPF-6060-161	2026-06-05	Pharmacie De La Basilique	P10	30	Téléphone
+BPF-6060-162	2026-06-06	Boulangerie Le Fournil	P07	2	Magasin
+BPF-6060-163	2026-06-07	 auto-école  camara	P02	3	Téléphone
+BPF-6060-164	2026-06-07	Pressing Moderne	P11	20	Site web
+BPF-6060-165	2026-06-08	COIFFURE  L'INSTANT	P09	2	Magasin
+BPF-6060-166	2026-06-09	Transports Kaya	P03	3	Magasin
+BPF-6060-167	2026-06-10	TRANSPORTS KAYA	P03	4	Site web
+BPF-6060-168	2026-06-10	auto-école  camara	P07	5	Site web
+BPF-6060-169	2026-06-11	boulangerie  le fournil	P06	2	Magasin
+BPF-6060-170	2026-06-12	Boulangerie Le Fournil	P06	1	Site web
+BPF-6060-171	2026-06-13	Clinique Vétérinaire Du Canal	P06	2	Site web
+BPF-6060-172	2026-06-14	FLEURS  et compagnie	P10	20	Magasin
+BPF-6060-173	2026-06-16	 pressing moderne	P02	2	Site web
+BPF-6060-174	2026-06-17	Auto-École Camara	P09	1	Magasin
+BPF-6060-175	2026-06-18	Laboratoire Analyses Plus	P11	5	Magasin
+BPF-6060-176	2026-06-18	TRANSPORTS  KAYA  	P02	1	Site web
+BPF-6060-177	2026-06-18	Laboratoire Analyses Plus	P09	1	Site web
+BPF-6060-178	2026-06-19	Transports Kaya	P01	20	Site web
+BPF-6060-179	2026-06-19	PHARMACIE DE LA basilique  	P07	3	Téléphone
+BPF-6060-180	2026-06-21	coiffure  l'instant  	P04	1	Magasin
+BPF-6060-181	2026-06-24	 BOULANGERIE LE fournil  	P03	2	Téléphone
+BPF-6060-182	2026-06-26	PHARMACIE DE LA BASILIQUE	P09	4	Téléphone
+BPF-6060-183	2026-06-27	Auto-École Camara	P10	10	Site web
+BPF-6060-184	2026-06-28	Auto-École Camara	P03	4	Magasin
+BPF-6060-185	2026-06-29	Garage Diallo Auto	P07	5	Magasin
+BPF-6060-186	2026-06-29	imprimerie du stade	P02	3	Magasin
+BPF-6060-187	2026-06-30	Laboratoire Analyses Plus	P05	2	Site web

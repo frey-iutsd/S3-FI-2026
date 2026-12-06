@@ -1,0 +1,184 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2527-001	2026-01-02	laboratoire analyses plus	P01	40	Site web
+BPF-2527-002	2026-01-03	 optique rousseau	P10	10	Site web
+BPF-2527-003	2026-01-05	Laboratoire Analyses Plus	P04	2	Site web
+BPF-2527-004	2026-01-07	Laboratoire Analyses Plus	P03	5	Site web
+BPF-2527-005	2026-01-07	 BOULANGERIE LE FOURNIL	P01	10	Magasin
+BPF-2527-006	2026-01-09	Taxi Plaine Express	P03	4	Site web
+BPF-2527-007	2026-01-09	Taxi Plaine Express	P06	2	Magasin
+BPF-2527-008	2026-01-09	Librairie Folies D'encre	P03	10	Site web
+BPF-2527-009	2026-01-10	Transports Kaya	P10	10	Site web
+BPF-2527-010	2026-01-11	Restaurant Le Saint-Do	P06	4	Téléphone
+BPF-2527-011	2026-01-12	ferreira rénovation	P07	1	Magasin
+BPF-2527-012	2026-01-13	restaurant le saint-do	P01	50	Magasin
+BPF-2527-013	2026-01-14	Ferreira Rénovation	P04	1	Magasin
+BPF-2527-014	2026-01-14	Ferreira Rénovation	P10	10	Site web
+BPF-2527-015	2026-01-17	 auto-école camara	P08	2	Magasin
+BPF-2527-016	2026-01-18	Crèche Les Petits Pas	P10	30	Site web
+BPF-2527-017	2026-01-18	Ferreira Rénovation	P10	10	Téléphone
+BPF-2527-018	2026-01-20	Laboratoire Analyses Plus	P11	10	Téléphone
+BPF-2527-019	2026-01-21	 CLINIQUE VÉTÉRINAIRE DU  CANAL	P05	1	Téléphone
+BPF-2527-020	2026-01-22	Ferreira Rénovation	P11	40	Magasin
+BPF-2527-021	2026-01-22	Pressing Moderne	P05	1	Site web
+BPF-2527-022	2026-01-23	Optique Rousseau	P06	4	Téléphone
+BPF-2527-023	2026-01-24	taxi  plaine express	P11	50	Magasin
+BPF-2527-024	2026-01-24	Taxi Plaine Express	P03	4	Magasin
+BPF-2527-025	2026-01-30	transports kaya	P10	5	Téléphone
+BPF-2527-026	2026-02-02	Pressing Moderne	P07	2	Site web
+BPF-2527-027	2026-02-03	Restaurant Le Saint-Do	P11	20	Magasin
+BPF-2527-028	2026-02-03	Optique Rousseau	P07	1	Magasin
+BPF-2527-029	2026-02-03	CLINIQUE  VÉTÉRINAIRE DU CANAL  	P03	2	Magasin
+BPF-2527-030	2026-02-04	Transports Kaya	P05	4	Magasin
+BPF-2527-031	2026-02-05	laboratoire analyses  plus  	P10	2	Magasin
+BPF-2527-032	2026-02-06	Transports Kaya	P04	4	Magasin
+BPF-2527-033	2026-02-07	 BOULANGERIE LE fournil	P04	4	Magasin
+BPF-2527-034	2026-02-07	 optique rousseau	P11	10	Téléphone
+BPF-2527-035	2026-02-08	Ferreira Rénovation	P11	10	Magasin
+BPF-2527-036	2026-02-08	ferreira  RÉNOVATION  	P06	2	Magasin
+BPF-2527-037	2026-02-09	Taxi Plaine Express	P11	50	Téléphone
+BPF-2527-038	2026-02-11	Ferreira Rénovation	P07	1	Magasin
+BPF-2527-039	2026-02-13	TRANSPORTS KAYA	P11	5	Magasin
+BPF-2527-040	2026-02-13	TAXI PLAINE express	P11	20	Magasin
+BPF-2527-041	2026-02-13	optique  rousseau	P11	40	Téléphone
+BPF-2527-042	2026-02-14	 transports  kaya	P09	1	Site web
+BPF-2527-043	2026-02-14	Laboratoire Analyses Plus	P03	5	Magasin
+BPF-2527-044	2026-02-15	Pressing Moderne	P09	4	Site web
+BPF-2527-045	2026-02-18	OPTIQUE  ROUSSEAU	P06	2	Téléphone
+BPF-2527-046	2026-02-18	TRANSPORTS  KAYA	P09	8	Site web
+BPF-2527-047	2026-02-19	laboratoire analyses  PLUS  	P08	3	Site web
+BPF-2527-048	2026-02-20	Librairie Folies D'encre	P11	10	Site web
+BPF-2527-049	2026-02-20	TAXI PLAINE EXPRESS  	P05	2	Magasin
+BPF-2527-050	2026-02-21	Pressing Moderne	P04	6	Magasin
+BPF-2527-051	2026-02-22	Taxi Plaine Express	P11	5	Téléphone
+BPF-2527-052	2026-02-22	TAXI plaine EXPRESS  	P08	3	Site web
+BPF-2527-053	2026-02-23	Laboratoire Analyses Plus	P05	1	Site web
+BPF-2527-054	2026-02-23	Laboratoire Analyses Plus	P01	100	Magasin
+BPF-2527-055	2026-02-26	Taxi Plaine Express	P10	10	Site web
+BPF-2527-056	2026-03-05	 laboratoire ANALYSES plus	P01	25	Site web
+BPF-2527-057	2026-03-05	Ferreira Rénovation	P07	1	Site web
+BPF-2527-058	2026-03-06	Taxi Plaine Express	P01	10	Magasin
+BPF-2527-059	2026-03-07	 optique  rousseau	P09	6	Site web
+BPF-2527-060	2026-03-08	 transports  KAYA	P09	4	Téléphone
+BPF-2527-061	2026-03-08	pressing  moderne  	P03	10	Téléphone
+BPF-2527-062	2026-03-09	 restaurant LE saint-do	P03	4	Site web
+BPF-2527-063	2026-03-10	optique  rousseau  	P01	100	Téléphone
+BPF-2527-064	2026-03-11	Laboratoire Analyses Plus	P05	2	Site web
+BPF-2527-065	2026-03-12	Ferreira Rénovation	P09	4	Magasin
+BPF-2527-066	2026-03-12	 LIBRAIRIE FOLIES D'ENCRE	P05	4	Téléphone
+BPF-2527-067	2026-03-13	Transports Kaya	P05	1	Site web
+BPF-2527-068	2026-03-14	Taxi Plaine Express	P01	25	Magasin
+BPF-2527-069	2026-03-14	 restaurant le saint-do	P09	2	Site web
+BPF-2527-070	2026-03-14	Boulangerie Le Fournil	P04	2	Site web
+BPF-2527-071	2026-03-14	PRESSING MODERNE	P03	1	Site web
+BPF-2527-072	2026-03-15	ferreira  rénovation	P04	3	Magasin
+BPF-2527-073	2026-03-17	transports kaya	P11	5	Site web
+BPF-2527-074	2026-03-18	LABORATOIRE analyses plus  	P05	1	Site web
+BPF-2527-075	2026-03-19	 CRÈCHE LES petits pas  	P09	4	Magasin
+BPF-2527-076	2026-03-20	Pressing Moderne	P09	1	Magasin
+BPF-2527-077	2026-03-20	Laboratoire Analyses Plus	P10	30	Site web
+BPF-2527-078	2026-03-21	 crèche LES petits PAS	P04	3	Site web
+BPF-2527-079	2026-03-21	Restaurant Le Saint-Do	P09	6	Magasin
+BPF-2527-080	2026-03-22	Taxi Plaine Express	P09	6	Magasin
+BPF-2527-081	2026-03-23	Ferreira Rénovation	P08	2	Magasin
+BPF-2527-082	2026-03-24	Pressing Moderne	P11	10	Téléphone
+BPF-2527-083	2026-03-26	Ferreira Rénovation	P06	3	Magasin
+BPF-2527-084	2026-03-26	Pressing Moderne	P05	2	Site web
+BPF-2527-085	2026-03-26	Pressing Moderne	P06	4	Site web
+BPF-2527-086	2026-03-28	Pressing Moderne	P08	1	Site web
+BPF-2527-087	2026-03-29	Auto-École Camara	P11	10	Magasin
+BPF-2527-088	2026-03-29	Taxi Plaine Express	P03	4	Site web
+BPF-2527-089	2026-03-30	OPTIQUE ROUSSEAU	P11	10	Magasin
+BPF-2527-090	2026-03-30	taxi  plaine express	P02	3	Magasin
+BPF-2527-091	2026-03-30	 PRESSING MODERNE  	P10	10	Magasin
+BPF-2527-092	2026-04-01	 PRESSING MODERNE	P01	25	Site web
+BPF-2527-093	2026-04-02	Optique Rousseau	P03	6	Magasin
+BPF-2527-094	2026-04-02	Ferreira Rénovation	P05	3	Téléphone
+BPF-2527-095	2026-04-04	CRÈCHE LES petits pas  	P05	1	Magasin
+BPF-2527-096	2026-04-04	optique  ROUSSEAU	P11	20	Magasin
+BPF-2527-097	2026-04-04	transports kaya  	P06	4	Téléphone
+BPF-2527-098	2026-04-05	 laboratoire analyses plus	P10	2	Site web
+BPF-2527-099	2026-04-05	Restaurant Le Saint-Do	P10	2	Site web
+BPF-2527-100	2026-04-05	Ferreira Rénovation	P07	2	Site web
+BPF-2527-101	2026-04-05	pressing MODERNE	P04	1	Magasin
+BPF-2527-102	2026-04-06	boulangerie le fournil	P03	2	Téléphone
+BPF-2527-103	2026-04-06	CLINIQUE VÉTÉRINAIRE DU CANAL  	P05	1	Magasin
+BPF-2527-104	2026-04-09	restaurant LE  SAINT-DO	P09	1	Magasin
+BPF-2527-105	2026-04-09	LABORATOIRE ANALYSES PLUS	P11	20	Magasin
+BPF-2527-106	2026-04-09	Librairie Folies D'encre	P11	10	Site web
+BPF-2527-107	2026-04-11	TAXI PLAINE EXPRESS	P03	4	Site web
+BPF-2527-108	2026-04-12	Pressing Moderne	P05	1	Site web
+BPF-2527-109	2026-04-13	 taxi PLAINE express	P05	1	Magasin
+BPF-2527-110	2026-04-14	 LIBRAIRIE folies D'ENCRE	P03	4	Magasin
+BPF-2527-111	2026-04-15	transports  kaya	P04	6	Magasin
+BPF-2527-112	2026-04-16	transports kaya	P01	10	Téléphone
+BPF-2527-113	2026-04-19	crèche  les PETITS PAS  	P03	4	Site web
+BPF-2527-114	2026-04-20	CLINIQUE vétérinaire du CANAL	P06	2	Magasin
+BPF-2527-115	2026-04-20	TAXI PLAINE EXPRESS	P03	3	Magasin
+BPF-2527-116	2026-04-21	boulangerie le fournil	P01	50	Magasin
+BPF-2527-117	2026-04-25	Librairie Folies D'encre	P03	4	Site web
+BPF-2527-118	2026-04-26	RESTAURANT LE saint-do	P10	10	Magasin
+BPF-2527-119	2026-04-26	Transports Kaya	P06	3	Téléphone
+BPF-2527-120	2026-04-26	FERREIRA rénovation  	P09	6	Téléphone
+BPF-2527-121	2026-04-26	ferreira rénovation  	P09	4	Magasin
+BPF-2527-122	2026-04-26	Optique Rousseau	P09	2	Site web
+BPF-2527-123	2026-04-27	clinique  vétérinaire du canal	P09	1	Site web
+BPF-2527-124	2026-04-27	Librairie Folies D'encre	P08	2	Site web
+BPF-2527-125	2026-05-01	boulangerie le fournil  	P02	3	Magasin
+BPF-2527-126	2026-05-02	LABORATOIRE ANALYSES  PLUS	P05	1	Téléphone
+BPF-2527-127	2026-05-03	Optique Rousseau	P08	1	Magasin
+BPF-2527-128	2026-05-04	Auto-École Camara	P10	5	Téléphone
+BPF-2527-129	2026-05-05	Clinique Vétérinaire Du Canal	P07	2	Site web
+BPF-2527-130	2026-05-05	taxi plaine EXPRESS  	P11	20	Magasin
+BPF-2527-131	2026-05-05	PRESSING  MODERNE  	P03	5	Site web
+BPF-2527-132	2026-05-06	Transports Kaya	P05	1	Magasin
+BPF-2527-133	2026-05-06	laboratoire analyses  plus  	P01	100	Site web
+BPF-2527-134	2026-05-08	restaurant  le saint-do  	P11	20	Site web
+BPF-2527-135	2026-05-08	Taxi Plaine Express	P10	5	Téléphone
+BPF-2527-136	2026-05-08	Optique Rousseau	P03	10	Magasin
+BPF-2527-137	2026-05-10	Restaurant Le Saint-Do	P01	40	Magasin
+BPF-2527-138	2026-05-11	Laboratoire Analyses Plus	P09	4	Téléphone
+BPF-2527-139	2026-05-12	Ferreira Rénovation	P07	1	Téléphone
+BPF-2527-140	2026-05-14	ferreira RÉNOVATION	P03	3	Site web
+BPF-2527-141	2026-05-14	Clinique Vétérinaire Du Canal	P04	6	Téléphone
+BPF-2527-142	2026-05-16	Taxi Plaine Express	P11	20	Magasin
+BPF-2527-143	2026-05-16	TAXI PLAINE EXPRESS  	P11	5	Site web
+BPF-2527-144	2026-05-18	 ferreira  rénovation	P11	20	Magasin
+BPF-2527-145	2026-05-19	ferreira  rénovation  	P02	10	Site web
+BPF-2527-146	2026-05-19	PRESSING MODERNE  	P07	2	Magasin
+BPF-2527-147	2026-05-20	Restaurant Le Saint-Do	P11	20	Site web
+BPF-2527-148	2026-05-22	restaurant le  SAINT-DO  	P06	1	Site web
+BPF-2527-149	2026-05-24	Laboratoire Analyses Plus	P04	4	Magasin
+BPF-2527-150	2026-05-25	optique ROUSSEAU	P04	6	Magasin
+BPF-2527-151	2026-05-27	 OPTIQUE  ROUSSEAU	P01	5	Site web
+BPF-2527-152	2026-05-29	taxi plaine express	P08	1	Magasin
+BPF-2527-153	2026-05-30	Laboratoire Analyses Plus	P04	6	Site web
+BPF-2527-154	2026-06-02	TAXI PLAINE EXPRESS	P09	2	Magasin
+BPF-2527-155	2026-06-02	Transports Kaya	P03	6	Site web
+BPF-2527-156	2026-06-02	clinique  vétérinaire du canal	P09	4	Magasin
+BPF-2527-157	2026-06-02	Laboratoire Analyses Plus	P09	4	Téléphone
+BPF-2527-158	2026-06-04	 TRANSPORTS  KAYA	P09	2	Magasin
+BPF-2527-159	2026-06-04	 boulangerie le fournil  	P06	1	Téléphone
+BPF-2527-160	2026-06-05	PRESSING  MODERNE	P03	10	Magasin
+BPF-2527-161	2026-06-05	LABORATOIRE ANALYSES PLUS	P07	2	Magasin
+BPF-2527-162	2026-06-06	Taxi Plaine Express	P03	3	Site web
+BPF-2527-163	2026-06-08	RESTAURANT  LE SAINT-DO	P01	5	Site web
+BPF-2527-164	2026-06-09	CLINIQUE VÉTÉRINAIRE DU CANAL  	P11	20	Magasin
+BPF-2527-165	2026-06-12	ferreira rénovation	P03	10	Magasin
+BPF-2527-166	2026-06-13	laboratoire analyses  plus	P01	40	Téléphone
+BPF-2527-167	2026-06-13	Laboratoire Analyses Plus	P08	5	Site web
+BPF-2527-168	2026-06-14	ferreira  rénovation  	P09	1	Magasin
+BPF-2527-169	2026-06-14	Ferreira Rénovation	P07	1	Site web
+BPF-2527-170	2026-06-17	 crèche les  petits pas  	P03	10	Site web
+BPF-2527-171	2026-06-21	Ferreira Rénovation	P02	1	Magasin
+BPF-2527-172	2026-06-23	 taxi plaine express	P08	8	Magasin
+BPF-2527-173	2026-06-23	 TAXI PLAINE  EXPRESS	P05	1	Magasin
+BPF-2527-174	2026-06-23	LIBRAIRIE FOLIES D'ENCRE	P11	40	Site web
+BPF-2527-175	2026-06-24	Taxi Plaine Express	P10	30	Site web
+BPF-2527-176	2026-06-25	FERREIRA RÉNOVATION	P03	1	Magasin
+BPF-2527-177	2026-06-25	Restaurant Le Saint-Do	P01	100	Téléphone
+BPF-2527-178	2026-06-26	 FERREIRA  rénovation	P06	2	Site web
+BPF-2527-179	2026-06-27	 laboratoire analyses plus	P03	1	Magasin
+BPF-2527-180	2026-06-28	Librairie Folies D'encre	P01	10	Magasin
+BPF-2527-181	2026-06-28	CRÈCHE LES PETITS PAS  	P11	50	Téléphone
+BPF-2527-182	2026-06-29	Optique Rousseau	P11	50	Téléphone
+BPF-2527-183	2026-06-30	 AUTO-ÉCOLE CAMARA	P08	3	Magasin

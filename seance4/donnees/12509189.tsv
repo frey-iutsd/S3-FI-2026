@@ -1,0 +1,208 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4418-001	2026-01-02	IMPRIMERIE DU stade  	P06	4	Magasin
+BPF-4418-002	2026-01-02	RESTAURANT LE SAINT-DO	P02	5	Site web
+BPF-4418-003	2026-01-02	PHARMACIE DE LA BASILIQUE	P05	1	Magasin
+BPF-4418-004	2026-01-03	 restaurant le saint-do	P07	2	Site web
+BPF-4418-005	2026-01-05	FERREIRA  RÉNOVATION	P10	10	Site web
+BPF-4418-006	2026-01-06	 pharmacie DE la  basilique	P03	2	Téléphone
+BPF-4418-007	2026-01-07	Agence Mercier Immobilier	P06	4	Magasin
+BPF-4418-008	2026-01-07	fleurs  et compagnie	P03	10	Site web
+BPF-4418-009	2026-01-07	HÔTEL LES  TILLEULS	P03	10	Magasin
+BPF-4418-010	2026-01-08	HÔTEL LES TILLEULS	P11	50	Site web
+BPF-4418-011	2026-01-09	 RESTAURANT  LE SAINT-DO	P11	50	Magasin
+BPF-4418-012	2026-01-11	Auto-École Camara	P10	30	Site web
+BPF-4418-013	2026-01-12	bureau d'études  lambert	P10	2	Site web
+BPF-4418-014	2026-01-13	restaurant le saint-do  	P04	3	Site web
+BPF-4418-015	2026-01-15	bureau d'études lambert	P04	3	Téléphone
+BPF-4418-016	2026-01-16	 agence MERCIER IMMOBILIER  	P04	1	Magasin
+BPF-4418-017	2026-01-16	 TRAITEUR SAVEURS D'ASIE	P03	6	Téléphone
+BPF-4418-018	2026-01-16	AUTO-ÉCOLE  CAMARA	P02	3	Téléphone
+BPF-4418-019	2026-01-17	Fleurs Et Compagnie	P06	3	Site web
+BPF-4418-020	2026-01-18	 RESTAURANT LE SAINT-DO  	P05	4	Magasin
+BPF-4418-021	2026-01-18	Bureau D'études Lambert	P10	5	Magasin
+BPF-4418-022	2026-01-19	Traiteur Saveurs D'asie	P02	2	Magasin
+BPF-4418-023	2026-01-19	Restaurant Le Saint-Do	P04	3	Magasin
+BPF-4418-024	2026-01-20	 AGENCE MERCIER IMMOBILIER	P11	50	Magasin
+BPF-4418-025	2026-01-20	Restaurant Le Saint-Do	P04	1	Téléphone
+BPF-4418-026	2026-01-20	ferreira rénovation	P02	2	Téléphone
+BPF-4418-027	2026-01-21	Pharmacie De La Basilique	P09	2	Site web
+BPF-4418-028	2026-01-21	HÔTEL LES  TILLEULS	P06	3	Site web
+BPF-4418-029	2026-01-22	PHARMACIE DE LA BASILIQUE  	P10	30	Téléphone
+BPF-4418-030	2026-01-22	Ferreira Rénovation	P02	3	Téléphone
+BPF-4418-031	2026-01-23	FLEURS ET compagnie	P06	2	Téléphone
+BPF-4418-032	2026-01-24	 restaurant le SAINT-DO	P04	6	Site web
+BPF-4418-033	2026-01-24	Hôtel Les Tilleuls	P08	10	Site web
+BPF-4418-034	2026-01-25	agence MERCIER IMMOBILIER	P05	1	Magasin
+BPF-4418-035	2026-01-25	Coiffure L'instant	P04	6	Téléphone
+BPF-4418-036	2026-01-26	Auto-École Camara	P09	1	Site web
+BPF-4418-037	2026-01-27	Auto-École Camara	P03	6	Magasin
+BPF-4418-038	2026-01-27	Bureau D'études Lambert	P02	1	Site web
+BPF-4418-039	2026-01-31	Bureau D'études Lambert	P07	1	Magasin
+BPF-4418-040	2026-02-01	FLEURS et  compagnie	P04	2	Téléphone
+BPF-4418-041	2026-02-03	PHARMACIE DE LA BASILIQUE  	P05	1	Magasin
+BPF-4418-042	2026-02-03	Fleurs Et Compagnie	P01	25	Téléphone
+BPF-4418-043	2026-02-06	AUTO-ÉCOLE CAMARA	P02	5	Site web
+BPF-4418-044	2026-02-07	 RESTAURANT LE saint-do	P06	1	Magasin
+BPF-4418-045	2026-02-07	Coiffure L'instant	P08	3	Téléphone
+BPF-4418-046	2026-02-08	 ferreira rénovation	P09	8	Magasin
+BPF-4418-047	2026-02-09	FERREIRA RÉNOVATION	P09	2	Magasin
+BPF-4418-048	2026-02-09	bureau d'études  lambert  	P07	5	Site web
+BPF-4418-049	2026-02-10	agence mercier  immobilier	P08	10	Magasin
+BPF-4418-050	2026-02-13	 ferreira rénovation	P09	2	Magasin
+BPF-4418-051	2026-02-13	 hôtel les  tilleuls	P08	2	Magasin
+BPF-4418-052	2026-02-15	TRAITEUR  saveurs D'ASIE  	P02	2	Magasin
+BPF-4418-053	2026-02-15	 garage diallo auto	P03	5	Téléphone
+BPF-4418-054	2026-02-19	Coiffure L'instant	P11	50	Site web
+BPF-4418-055	2026-02-19	Traiteur Saveurs D'asie	P04	4	Téléphone
+BPF-4418-056	2026-02-20	TRAITEUR  SAVEURS D'ASIE  	P09	2	Magasin
+BPF-4418-057	2026-02-21	Auto-École Camara	P03	5	Téléphone
+BPF-4418-058	2026-02-21	GARAGE  diallo auto  	P08	1	Magasin
+BPF-4418-059	2026-02-21	 AUTO-ÉCOLE  CAMARA	P05	1	Téléphone
+BPF-4418-060	2026-02-21	Pharmacie De La Basilique	P09	8	Site web
+BPF-4418-061	2026-02-23	 RESTAURANT LE SAINT-DO  	P04	2	Site web
+BPF-4418-062	2026-02-26	 RESTAURANT LE SAINT-DO	P06	2	Téléphone
+BPF-4418-063	2026-03-01	 RESTAURANT LE SAINT-DO	P05	2	Magasin
+BPF-4418-064	2026-03-01	Ferreira Rénovation	P07	2	Site web
+BPF-4418-065	2026-03-04	 traiteur  saveurs d'asie  	P09	2	Magasin
+BPF-4418-066	2026-03-04	TRAITEUR  saveurs D'ASIE  	P03	10	Téléphone
+BPF-4418-067	2026-03-04	Ferreira Rénovation	P02	5	Magasin
+BPF-4418-068	2026-03-04	Hôtel Les Tilleuls	P04	6	Site web
+BPF-4418-069	2026-03-05	 restaurant LE SAINT-DO  	P06	2	Téléphone
+BPF-4418-070	2026-03-06	 coiffure  l'instant	P02	2	Magasin
+BPF-4418-071	2026-03-07	 imprimerie du stade	P08	2	Site web
+BPF-4418-072	2026-03-07	Traiteur Saveurs D'asie	P08	3	Téléphone
+BPF-4418-073	2026-03-08	Garage Diallo Auto	P11	10	Magasin
+BPF-4418-074	2026-03-08	Hôtel Les Tilleuls	P01	100	Site web
+BPF-4418-075	2026-03-09	Restaurant Le Saint-Do	P03	10	Site web
+BPF-4418-076	2026-03-13	Coiffure L'instant	P01	5	Site web
+BPF-4418-077	2026-03-14	 IMPRIMERIE DU  STADE	P08	2	Magasin
+BPF-4418-078	2026-03-15	Traiteur Saveurs D'asie	P08	2	Site web
+BPF-4418-079	2026-03-16	 PHARMACIE  DE LA BASILIQUE	P10	10	Magasin
+BPF-4418-080	2026-03-16	fleurs  et compagnie	P07	2	Magasin
+BPF-4418-081	2026-03-16	auto-école camara	P04	6	Site web
+BPF-4418-082	2026-03-17	ferreira  rénovation	P02	3	Site web
+BPF-4418-083	2026-03-19	IMPRIMERIE DU STADE	P08	3	Site web
+BPF-4418-084	2026-03-20	IMPRIMERIE du stade  	P08	3	Site web
+BPF-4418-085	2026-03-20	 HÔTEL LES  TILLEULS	P07	2	Magasin
+BPF-4418-086	2026-03-21	Agence Mercier Immobilier	P06	2	Téléphone
+BPF-4418-087	2026-03-22	RESTAURANT  LE SAINT-DO	P03	1	Site web
+BPF-4418-088	2026-03-23	 restaurant  le saint-do	P06	2	Site web
+BPF-4418-089	2026-03-24	Coiffure L'instant	P03	4	Magasin
+BPF-4418-090	2026-03-24	 agence mercier immobilier	P09	2	Téléphone
+BPF-4418-091	2026-03-26	Coiffure L'instant	P11	20	Site web
+BPF-4418-092	2026-03-26	Restaurant Le Saint-Do	P07	2	Site web
+BPF-4418-093	2026-03-26	FERREIRA RÉNOVATION	P11	20	Téléphone
+BPF-4418-094	2026-03-27	FERREIRA RÉNOVATION	P06	4	Magasin
+BPF-4418-095	2026-03-28	Auto-École Camara	P02	4	Site web
+BPF-4418-096	2026-03-28	restaurant LE  SAINT-DO	P03	6	Magasin
+BPF-4418-097	2026-03-29	Fleurs Et Compagnie	P08	2	Téléphone
+BPF-4418-098	2026-03-29	 garage diallo auto  	P10	10	Magasin
+BPF-4418-099	2026-03-29	RESTAURANT le saint-do  	P01	50	Site web
+BPF-4418-100	2026-04-01	Bureau D'études Lambert	P09	2	Site web
+BPF-4418-101	2026-04-02	 fleurs ET  compagnie  	P03	1	Site web
+BPF-4418-102	2026-04-03	 COIFFURE  L'INSTANT  	P07	3	Site web
+BPF-4418-103	2026-04-03	RESTAURANT LE SAINT-DO	P03	3	Site web
+BPF-4418-104	2026-04-03	Ferreira Rénovation	P01	10	Site web
+BPF-4418-105	2026-04-03	Bureau D'études Lambert	P02	2	Site web
+BPF-4418-106	2026-04-04	Ferreira Rénovation	P04	1	Téléphone
+BPF-4418-107	2026-04-05	Traiteur Saveurs D'asie	P05	1	Magasin
+BPF-4418-108	2026-04-05	bureau d'études lambert	P02	2	Site web
+BPF-4418-109	2026-04-06	Traiteur Saveurs D'asie	P03	10	Magasin
+BPF-4418-110	2026-04-08	garage DIALLO auto	P08	10	Magasin
+BPF-4418-111	2026-04-08	BUREAU D'ÉTUDES  LAMBERT	P02	10	Téléphone
+BPF-4418-112	2026-04-09	traiteur saveurs D'ASIE	P04	2	Téléphone
+BPF-4418-113	2026-04-10	 bureau d'études lambert  	P11	20	Site web
+BPF-4418-114	2026-04-10	GARAGE DIALLO AUTO	P01	10	Magasin
+BPF-4418-115	2026-04-10	Imprimerie Du Stade	P09	1	Magasin
+BPF-4418-116	2026-04-11	PHARMACIE DE la basilique  	P03	1	Téléphone
+BPF-4418-117	2026-04-11	Restaurant Le Saint-Do	P09	6	Site web
+BPF-4418-118	2026-04-12	Imprimerie Du Stade	P06	2	Téléphone
+BPF-4418-119	2026-04-13	restaurant  le saint-do	P03	10	Magasin
+BPF-4418-120	2026-04-14	Bureau D'études Lambert	P05	4	Magasin
+BPF-4418-121	2026-04-15	 auto-école  camara	P09	6	Magasin
+BPF-4418-122	2026-04-15	Traiteur Saveurs D'asie	P09	1	Magasin
+BPF-4418-123	2026-04-16	Ferreira Rénovation	P11	5	Téléphone
+BPF-4418-124	2026-04-16	GARAGE DIALLO AUTO	P03	2	Site web
+BPF-4418-125	2026-04-17	 COIFFURE L'INSTANT	P06	2	Magasin
+BPF-4418-126	2026-04-17	Bureau D'études Lambert	P04	2	Site web
+BPF-4418-127	2026-04-17	FLEURS  ET COMPAGNIE  	P08	2	Téléphone
+BPF-4418-128	2026-04-18	AUTO-ÉCOLE CAMARA	P05	2	Site web
+BPF-4418-129	2026-04-20	traiteur  saveurs d'asie	P07	5	Site web
+BPF-4418-130	2026-04-23	restaurant le saint-do  	P01	100	Site web
+BPF-4418-131	2026-04-23	FERREIRA  RÉNOVATION  	P04	1	Site web
+BPF-4418-132	2026-04-23	 fleurs et COMPAGNIE	P02	2	Téléphone
+BPF-4418-133	2026-04-24	Pharmacie De La Basilique	P09	2	Site web
+BPF-4418-134	2026-04-25	Coiffure L'instant	P11	50	Site web
+BPF-4418-135	2026-04-29	 BUREAU D'ÉTUDES  LAMBERT	P08	3	Magasin
+BPF-4418-136	2026-04-29	Hôtel Les Tilleuls	P07	1	Magasin
+BPF-4418-137	2026-04-30	bureau d'études lambert	P02	10	Magasin
+BPF-4418-138	2026-04-30	Bureau D'études Lambert	P08	2	Magasin
+BPF-4418-139	2026-04-30	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-4418-140	2026-05-01	 fleurs et  COMPAGNIE	P08	5	Site web
+BPF-4418-141	2026-05-02	TRAITEUR SAVEURS  D'ASIE	P01	50	Téléphone
+BPF-4418-142	2026-05-02	Coiffure L'instant	P03	10	Magasin
+BPF-4418-143	2026-05-03	AUTO-ÉCOLE  camara	P02	4	Magasin
+BPF-4418-144	2026-05-04	Bureau D'études Lambert	P11	20	Site web
+BPF-4418-145	2026-05-05	RESTAURANT le saint-do	P06	1	Site web
+BPF-4418-146	2026-05-06	garage diallo auto  	P11	20	Magasin
+BPF-4418-147	2026-05-08	 ferreira rénovation	P07	3	Magasin
+BPF-4418-148	2026-05-09	bureau d'études lambert  	P04	1	Site web
+BPF-4418-149	2026-05-10	Auto-École Camara	P03	2	Magasin
+BPF-4418-150	2026-05-11	 hôtel  les tilleuls  	P09	1	Site web
+BPF-4418-151	2026-05-11	Bureau D'études Lambert	P02	2	Magasin
+BPF-4418-152	2026-05-12	Imprimerie Du Stade	P11	20	Magasin
+BPF-4418-153	2026-05-12	RESTAURANT LE SAINT-DO	P09	8	Site web
+BPF-4418-154	2026-05-12	ferreira rénovation  	P02	2	Site web
+BPF-4418-155	2026-05-13	fleurs et compagnie	P03	5	Site web
+BPF-4418-156	2026-05-14	 FERREIRA RÉNOVATION	P08	10	Téléphone
+BPF-4418-157	2026-05-15	fleurs et compagnie  	P06	1	Site web
+BPF-4418-158	2026-05-18	 bureau d'études lambert	P04	3	Téléphone
+BPF-4418-159	2026-05-19	 TRAITEUR SAVEURS D'ASIE	P04	4	Magasin
+BPF-4418-160	2026-05-22	Bureau D'études Lambert	P02	3	Téléphone
+BPF-4418-161	2026-05-22	COIFFURE  L'INSTANT	P08	3	Site web
+BPF-4418-162	2026-05-22	Hôtel Les Tilleuls	P01	100	Site web
+BPF-4418-163	2026-05-22	FLEURS ET  COMPAGNIE	P10	5	Magasin
+BPF-4418-164	2026-05-22	 ferreira  rénovation	P03	10	Magasin
+BPF-4418-165	2026-05-23	Imprimerie Du Stade	P07	1	Téléphone
+BPF-4418-166	2026-05-23	 imprimerie du  stade	P08	10	Magasin
+BPF-4418-167	2026-05-24	Restaurant Le Saint-Do	P01	10	Téléphone
+BPF-4418-168	2026-05-24	Coiffure L'instant	P03	4	Téléphone
+BPF-4418-169	2026-05-25	BUREAU D'ÉTUDES LAMBERT	P08	5	Site web
+BPF-4418-170	2026-05-26	Restaurant Le Saint-Do	P03	4	Magasin
+BPF-4418-171	2026-05-26	Agence Mercier Immobilier	P08	2	Téléphone
+BPF-4418-172	2026-05-28	 auto-école  camara	P06	4	Téléphone
+BPF-4418-173	2026-05-28	 coiffure  L'INSTANT  	P03	2	Site web
+BPF-4418-174	2026-05-29	Fleurs Et Compagnie	P06	1	Site web
+BPF-4418-175	2026-06-02	FERREIRA  RÉNOVATION	P11	10	Téléphone
+BPF-4418-176	2026-06-04	 HÔTEL LES TILLEULS  	P03	3	Site web
+BPF-4418-177	2026-06-05	Fleurs Et Compagnie	P10	20	Téléphone
+BPF-4418-178	2026-06-05	Pharmacie De La Basilique	P02	1	Site web
+BPF-4418-179	2026-06-05	Auto-École Camara	P03	2	Magasin
+BPF-4418-180	2026-06-05	AUTO-ÉCOLE CAMARA  	P01	10	Site web
+BPF-4418-181	2026-06-06	 traiteur  SAVEURS D'ASIE  	P03	10	Magasin
+BPF-4418-182	2026-06-07	AUTO-ÉCOLE CAMARA	P09	2	Site web
+BPF-4418-183	2026-06-07	Restaurant Le Saint-Do	P03	5	Site web
+BPF-4418-184	2026-06-09	Auto-École Camara	P02	3	Téléphone
+BPF-4418-185	2026-06-10	TRAITEUR SAVEURS D'ASIE	P08	2	Site web
+BPF-4418-186	2026-06-11	RESTAURANT le  saint-do	P04	4	Téléphone
+BPF-4418-187	2026-06-11	Fleurs Et Compagnie	P11	40	Magasin
+BPF-4418-188	2026-06-12	BUREAU  D'ÉTUDES LAMBERT	P11	20	Site web
+BPF-4418-189	2026-06-12	 fleurs et compagnie  	P05	2	Téléphone
+BPF-4418-190	2026-06-13	Coiffure L'instant	P02	10	Site web
+BPF-4418-191	2026-06-15	BUREAU D'ÉTUDES LAMBERT	P06	2	Site web
+BPF-4418-192	2026-06-15	Imprimerie Du Stade	P11	20	Téléphone
+BPF-4418-193	2026-06-15	traiteur saveurs d'asie  	P06	3	Magasin
+BPF-4418-194	2026-06-15	Garage Diallo Auto	P06	3	Téléphone
+BPF-4418-195	2026-06-16	ferreira  rénovation	P08	2	Magasin
+BPF-4418-196	2026-06-20	bureau d'études lambert	P06	2	Site web
+BPF-4418-197	2026-06-21	Traiteur Saveurs D'asie	P10	30	Site web
+BPF-4418-198	2026-06-23	Agence Mercier Immobilier	P01	100	Site web
+BPF-4418-199	2026-06-23	Pharmacie De La Basilique	P08	8	Site web
+BPF-4418-200	2026-06-24	AUTO-ÉCOLE  CAMARA  	P08	8	Magasin
+BPF-4418-201	2026-06-25	Coiffure L'instant	P03	2	Téléphone
+BPF-4418-202	2026-06-26	COIFFURE  L'INSTANT  	P02	10	Téléphone
+BPF-4418-203	2026-06-26	Bureau D'études Lambert	P02	4	Magasin
+BPF-4418-204	2026-06-26	Coiffure L'instant	P07	3	Site web
+BPF-4418-205	2026-06-27	Restaurant Le Saint-Do	P06	2	Site web
+BPF-4418-206	2026-06-30	IMPRIMERIE  du STADE	P10	30	Site web
+BPF-4418-207	2026-06-30	Hôtel Les Tilleuls	P07	5	Téléphone

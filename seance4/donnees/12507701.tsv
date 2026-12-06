@@ -1,0 +1,188 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4611-001	2026-01-02	Fleurs Et Compagnie	P09	8	Téléphone
+BPF-4611-002	2026-01-02	Fleurs Et Compagnie	P07	2	Magasin
+BPF-4611-003	2026-01-02	fleurs et compagnie	P09	1	Magasin
+BPF-4611-004	2026-01-02	Coiffure L'instant	P10	2	Magasin
+BPF-4611-005	2026-01-02	boulangerie  le fournil	P11	20	Site web
+BPF-4611-006	2026-01-03	restaurant LE saint-do	P01	50	Site web
+BPF-4611-007	2026-01-03	optique ROUSSEAU  	P08	2	Magasin
+BPF-4611-008	2026-01-04	Taxi Plaine Express	P09	4	Site web
+BPF-4611-009	2026-01-04	BOULANGERIE LE  FOURNIL	P07	1	Magasin
+BPF-4611-010	2026-01-06	 FLEURS ET COMPAGNIE  	P04	2	Magasin
+BPF-4611-011	2026-01-06	Laboratoire Analyses Plus	P11	40	Magasin
+BPF-4611-012	2026-01-08	Taxi Plaine Express	P03	4	Magasin
+BPF-4611-013	2026-01-10	Boulangerie Le Fournil	P10	30	Site web
+BPF-4611-014	2026-01-10	Restaurant Le Saint-Do	P11	40	Site web
+BPF-4611-015	2026-01-10	restaurant le  saint-do	P10	30	Téléphone
+BPF-4611-016	2026-01-11	RESTAURANT LE SAINT-DO	P03	10	Magasin
+BPF-4611-017	2026-01-11	boulangerie  le fournil	P05	1	Téléphone
+BPF-4611-018	2026-01-11	Restaurant Le Saint-Do	P10	5	Site web
+BPF-4611-019	2026-01-12	 boulangerie le fournil	P01	10	Site web
+BPF-4611-020	2026-01-12	 fleurs ET COMPAGNIE	P04	1	Magasin
+BPF-4611-021	2026-01-12	Menuiserie Bouzid	P09	2	Site web
+BPF-4611-022	2026-01-12	Menuiserie Bouzid	P10	10	Magasin
+BPF-4611-023	2026-01-14	 fleurs  ET COMPAGNIE	P05	1	Magasin
+BPF-4611-024	2026-01-15	fleurs et compagnie	P03	2	Téléphone
+BPF-4611-025	2026-01-16	LIBRAIRIE  FOLIES D'ENCRE  	P07	1	Magasin
+BPF-4611-026	2026-01-16	FLEURS ET COMPAGNIE	P09	4	Site web
+BPF-4611-027	2026-01-18	taxi  PLAINE express	P10	10	Téléphone
+BPF-4611-028	2026-01-19	Taxi Plaine Express	P07	1	Magasin
+BPF-4611-029	2026-01-20	Boulangerie Le Fournil	P05	4	Magasin
+BPF-4611-030	2026-01-20	 TAXI plaine EXPRESS	P10	5	Téléphone
+BPF-4611-031	2026-01-21	TAXI PLAINE  EXPRESS	P04	2	Magasin
+BPF-4611-032	2026-01-22	Ferreira Rénovation	P06	1	Magasin
+BPF-4611-033	2026-01-23	FLEURS ET  COMPAGNIE	P03	6	Site web
+BPF-4611-034	2026-01-23	Fleurs Et Compagnie	P01	40	Téléphone
+BPF-4611-035	2026-01-24	optique rousseau  	P06	2	Magasin
+BPF-4611-036	2026-01-24	Restaurant Le Saint-Do	P09	8	Magasin
+BPF-4611-037	2026-01-24	 RESTAURANT LE SAINT-DO	P07	5	Site web
+BPF-4611-038	2026-01-24	Boulangerie Le Fournil	P06	4	Téléphone
+BPF-4611-039	2026-01-28	Fleurs Et Compagnie	P10	10	Magasin
+BPF-4611-040	2026-01-29	clinique vétérinaire du  canal	P06	2	Magasin
+BPF-4611-041	2026-01-29	Taxi Plaine Express	P10	30	Magasin
+BPF-4611-042	2026-01-30	librairie  folies d'encre  	P01	10	Magasin
+BPF-4611-043	2026-02-01	Fleurs Et Compagnie	P01	10	Site web
+BPF-4611-044	2026-02-01	 RESTAURANT LE SAINT-DO	P07	2	Magasin
+BPF-4611-045	2026-02-02	Laboratoire Analyses Plus	P06	2	Téléphone
+BPF-4611-046	2026-02-02	boulangerie  LE fournil	P02	1	Site web
+BPF-4611-047	2026-02-03	Clinique Vétérinaire Du Canal	P06	4	Magasin
+BPF-4611-048	2026-02-03	 restaurant le SAINT-DO	P01	50	Site web
+BPF-4611-049	2026-02-03	 optique rousseau	P10	5	Téléphone
+BPF-4611-050	2026-02-05	laboratoire analyses  plus	P09	2	Magasin
+BPF-4611-051	2026-02-05	LABORATOIRE ANALYSES PLUS	P04	1	Magasin
+BPF-4611-052	2026-02-05	Boulangerie Le Fournil	P06	1	Site web
+BPF-4611-053	2026-02-05	Optique Rousseau	P01	10	Magasin
+BPF-4611-054	2026-02-07	 LABORATOIRE ANALYSES PLUS  	P09	2	Site web
+BPF-4611-055	2026-02-07	 taxi plaine EXPRESS	P03	3	Site web
+BPF-4611-056	2026-02-07	MENUISERIE  BOUZID  	P01	20	Site web
+BPF-4611-057	2026-02-08	Fleurs Et Compagnie	P08	2	Téléphone
+BPF-4611-058	2026-02-09	ferreira  rénovation	P09	1	Site web
+BPF-4611-059	2026-02-09	MENUISERIE BOUZID	P08	2	Magasin
+BPF-4611-060	2026-02-09	Taxi Plaine Express	P06	2	Magasin
+BPF-4611-061	2026-02-12	 restaurant le  saint-do	P06	4	Magasin
+BPF-4611-062	2026-02-12	Boulangerie Le Fournil	P04	1	Site web
+BPF-4611-063	2026-02-13	 RESTAURANT LE saint-do  	P10	20	Magasin
+BPF-4611-064	2026-02-13	fleurs et compagnie	P04	1	Magasin
+BPF-4611-065	2026-02-20	 BOULANGERIE LE FOURNIL	P06	2	Magasin
+BPF-4611-066	2026-02-21	 CLINIQUE VÉTÉRINAIRE DU CANAL  	P01	100	Téléphone
+BPF-4611-067	2026-02-21	LABORATOIRE  ANALYSES plus	P09	2	Site web
+BPF-4611-068	2026-02-21	Clinique Vétérinaire Du Canal	P07	2	Site web
+BPF-4611-069	2026-02-22	Taxi Plaine Express	P04	6	Magasin
+BPF-4611-070	2026-02-23	taxi plaine  express	P01	20	Magasin
+BPF-4611-071	2026-02-24	Restaurant Le Saint-Do	P02	1	Magasin
+BPF-4611-072	2026-02-25	clinique vétérinaire du canal	P03	1	Site web
+BPF-4611-073	2026-02-25	 boulangerie le fournil	P05	4	Site web
+BPF-4611-074	2026-02-25	Fleurs Et Compagnie	P06	2	Magasin
+BPF-4611-075	2026-02-25	FLEURS  ET COMPAGNIE	P06	2	Magasin
+BPF-4611-076	2026-02-25	Optique Rousseau	P04	1	Magasin
+BPF-4611-077	2026-02-26	RESTAURANT LE SAINT-DO  	P09	8	Site web
+BPF-4611-078	2026-02-26	 FERREIRA  RÉNOVATION	P06	1	Magasin
+BPF-4611-079	2026-03-01	clinique vétérinaire du canal	P10	2	Site web
+BPF-4611-080	2026-03-01	LIBRAIRIE FOLIES  D'ENCRE	P06	4	Magasin
+BPF-4611-081	2026-03-03	Taxi Plaine Express	P06	4	Site web
+BPF-4611-082	2026-03-03	laboratoire ANALYSES PLUS	P07	3	Magasin
+BPF-4611-083	2026-03-03	pressing MODERNE	P10	10	Magasin
+BPF-4611-084	2026-03-05	 taxi plaine  EXPRESS	P04	2	Magasin
+BPF-4611-085	2026-03-05	FERREIRA  RÉNOVATION	P04	3	Site web
+BPF-4611-086	2026-03-06	Pressing Moderne	P07	1	Magasin
+BPF-4611-087	2026-03-06	BOULANGERIE  LE FOURNIL	P04	2	Téléphone
+BPF-4611-088	2026-03-07	FLEURS ET COMPAGNIE	P09	4	Site web
+BPF-4611-089	2026-03-07	Restaurant Le Saint-Do	P06	4	Téléphone
+BPF-4611-090	2026-03-08	Librairie Folies D'encre	P06	2	Magasin
+BPF-4611-091	2026-03-09	FLEURS  et compagnie	P02	4	Site web
+BPF-4611-092	2026-03-12	taxi plaine express	P01	5	Magasin
+BPF-4611-093	2026-03-12	 MENUISERIE bouzid	P08	8	Site web
+BPF-4611-094	2026-03-13	Coiffure L'instant	P06	2	Magasin
+BPF-4611-095	2026-03-14	boulangerie le fournil	P06	3	Magasin
+BPF-4611-096	2026-03-15	Fleurs Et Compagnie	P04	2	Magasin
+BPF-4611-097	2026-03-18	Menuiserie Bouzid	P09	1	Magasin
+BPF-4611-098	2026-03-18	LABORATOIRE analyses PLUS  	P03	10	Site web
+BPF-4611-099	2026-03-19	Boulangerie Le Fournil	P11	50	Magasin
+BPF-4611-100	2026-03-19	Boulangerie Le Fournil	P06	4	Magasin
+BPF-4611-101	2026-03-20	laboratoire  analyses plus	P08	2	Magasin
+BPF-4611-102	2026-03-20	Boulangerie Le Fournil	P03	5	Magasin
+BPF-4611-103	2026-03-20	Taxi Plaine Express	P10	10	Magasin
+BPF-4611-104	2026-03-21	Laboratoire Analyses Plus	P07	2	Site web
+BPF-4611-105	2026-03-21	FERREIRA RÉNOVATION	P11	40	Site web
+BPF-4611-106	2026-03-22	 optique rousseau	P08	10	Magasin
+BPF-4611-107	2026-03-22	Taxi Plaine Express	P03	5	Magasin
+BPF-4611-108	2026-03-23	laboratoire analyses plus	P01	40	Téléphone
+BPF-4611-109	2026-03-24	Pressing Moderne	P05	3	Téléphone
+BPF-4611-110	2026-03-25	restaurant  le saint-do	P08	2	Magasin
+BPF-4611-111	2026-03-28	ferreira  RÉNOVATION	P02	2	Site web
+BPF-4611-112	2026-03-28	LABORATOIRE ANALYSES PLUS	P05	1	Magasin
+BPF-4611-113	2026-03-29	Taxi Plaine Express	P10	10	Magasin
+BPF-4611-114	2026-03-29	RESTAURANT le SAINT-DO	P10	10	Magasin
+BPF-4611-115	2026-03-31	LIBRAIRIE  FOLIES D'ENCRE	P10	5	Magasin
+BPF-4611-116	2026-03-31	Restaurant Le Saint-Do	P07	1	Site web
+BPF-4611-117	2026-03-31	taxi plaine express	P09	2	Magasin
+BPF-4611-118	2026-04-01	Fleurs Et Compagnie	P10	5	Site web
+BPF-4611-119	2026-04-04	 ferreira  rénovation	P07	1	Magasin
+BPF-4611-120	2026-04-06	Boulangerie Le Fournil	P08	1	Magasin
+BPF-4611-121	2026-04-08	 ferreira  rénovation  	P05	1	Magasin
+BPF-4611-122	2026-04-09	Taxi Plaine Express	P04	2	Magasin
+BPF-4611-123	2026-04-10	 FLEURS ET COMPAGNIE	P10	20	Magasin
+BPF-4611-124	2026-04-10	laboratoire analyses plus  	P04	1	Téléphone
+BPF-4611-125	2026-04-10	BOULANGERIE LE  FOURNIL	P09	6	Téléphone
+BPF-4611-126	2026-04-11	 OPTIQUE ROUSSEAU	P10	2	Téléphone
+BPF-4611-127	2026-04-14	RESTAURANT LE SAINT-DO	P03	4	Site web
+BPF-4611-128	2026-04-14	RESTAURANT  LE SAINT-DO  	P04	1	Téléphone
+BPF-4611-129	2026-04-14	fleurs  et COMPAGNIE  	P04	1	Magasin
+BPF-4611-130	2026-04-18	Laboratoire Analyses Plus	P05	3	Téléphone
+BPF-4611-131	2026-04-19	ferreira rénovation	P11	5	Magasin
+BPF-4611-132	2026-04-19	PRESSING  MODERNE	P05	2	Téléphone
+BPF-4611-133	2026-04-20	Menuiserie Bouzid	P04	1	Magasin
+BPF-4611-134	2026-04-21	Restaurant Le Saint-Do	P04	3	Téléphone
+BPF-4611-135	2026-04-21	Clinique Vétérinaire Du Canal	P06	3	Magasin
+BPF-4611-136	2026-04-23	ferreira rénovation	P09	1	Magasin
+BPF-4611-137	2026-04-24	 FLEURS  ET COMPAGNIE	P11	40	Magasin
+BPF-4611-138	2026-04-24	Optique Rousseau	P05	4	Magasin
+BPF-4611-139	2026-04-26	Fleurs Et Compagnie	P08	10	Magasin
+BPF-4611-140	2026-04-27	Boulangerie Le Fournil	P02	2	Magasin
+BPF-4611-141	2026-04-28	Menuiserie Bouzid	P07	5	Site web
+BPF-4611-142	2026-04-28	clinique vétérinaire du canal	P09	4	Site web
+BPF-4611-143	2026-04-29	Menuiserie Bouzid	P04	2	Magasin
+BPF-4611-144	2026-05-03	Boulangerie Le Fournil	P06	2	Magasin
+BPF-4611-145	2026-05-03	pressing  moderne	P04	6	Téléphone
+BPF-4611-146	2026-05-04	librairie  FOLIES D'ENCRE	P04	1	Magasin
+BPF-4611-147	2026-05-05	LABORATOIRE  ANALYSES PLUS	P10	30	Magasin
+BPF-4611-148	2026-05-05	Clinique Vétérinaire Du Canal	P09	4	Magasin
+BPF-4611-149	2026-05-07	laboratoire analyses plus	P11	20	Site web
+BPF-4611-150	2026-05-08	 clinique vétérinaire du CANAL	P11	50	Site web
+BPF-4611-151	2026-05-09	BOULANGERIE le fournil	P11	5	Téléphone
+BPF-4611-152	2026-05-11	Librairie Folies D'encre	P05	1	Magasin
+BPF-4611-153	2026-05-11	Fleurs Et Compagnie	P08	1	Magasin
+BPF-4611-154	2026-05-11	Coiffure L'instant	P09	2	Site web
+BPF-4611-155	2026-05-15	Laboratoire Analyses Plus	P05	1	Site web
+BPF-4611-156	2026-05-16	restaurant le saint-do	P10	20	Téléphone
+BPF-4611-157	2026-05-18	FLEURS  et COMPAGNIE  	P06	1	Site web
+BPF-4611-158	2026-05-18	Taxi Plaine Express	P11	5	Site web
+BPF-4611-159	2026-05-19	Fleurs Et Compagnie	P07	3	Magasin
+BPF-4611-160	2026-05-21	Boulangerie Le Fournil	P06	2	Site web
+BPF-4611-161	2026-05-23	Clinique Vétérinaire Du Canal	P09	6	Magasin
+BPF-4611-162	2026-05-23	Laboratoire Analyses Plus	P05	4	Site web
+BPF-4611-163	2026-05-24	Clinique Vétérinaire Du Canal	P04	6	Magasin
+BPF-4611-164	2026-05-27	Fleurs Et Compagnie	P06	2	Magasin
+BPF-4611-165	2026-05-28	Clinique Vétérinaire Du Canal	P04	6	Magasin
+BPF-4611-166	2026-05-29	Taxi Plaine Express	P09	2	Magasin
+BPF-4611-167	2026-05-30	librairie  folies d'encre	P04	2	Site web
+BPF-4611-168	2026-06-09	Menuiserie Bouzid	P04	1	Site web
+BPF-4611-169	2026-06-12	 LIBRAIRIE folies  d'encre  	P10	30	Magasin
+BPF-4611-170	2026-06-12	optique  rousseau  	P05	4	Site web
+BPF-4611-171	2026-06-14	OPTIQUE ROUSSEAU  	P04	2	Téléphone
+BPF-4611-172	2026-06-15	clinique vétérinaire DU CANAL	P10	10	Téléphone
+BPF-4611-173	2026-06-16	LIBRAIRIE FOLIES D'ENCRE	P07	2	Site web
+BPF-4611-174	2026-06-18	MENUISERIE  BOUZID	P04	3	Site web
+BPF-4611-175	2026-06-19	fleurs et COMPAGNIE  	P11	20	Site web
+BPF-4611-176	2026-06-19	Clinique Vétérinaire Du Canal	P10	30	Téléphone
+BPF-4611-177	2026-06-20	BOULANGERIE LE FOURNIL	P03	4	Magasin
+BPF-4611-178	2026-06-22	LABORATOIRE ANALYSES  PLUS	P04	1	Site web
+BPF-4611-179	2026-06-23	 boulangerie  le fournil	P04	3	Magasin
+BPF-4611-180	2026-06-24	Boulangerie Le Fournil	P04	2	Site web
+BPF-4611-181	2026-06-25	Taxi Plaine Express	P08	3	Site web
+BPF-4611-182	2026-06-26	Taxi Plaine Express	P08	8	Magasin
+BPF-4611-183	2026-06-26	restaurant LE SAINT-DO  	P04	4	Magasin
+BPF-4611-184	2026-06-28	taxi plaine express	P01	10	Magasin
+BPF-4611-185	2026-06-29	fleurs et compagnie	P06	4	Site web
+BPF-4611-186	2026-06-30	FLEURS ET COMPAGNIE	P10	20	Téléphone
+BPF-4611-187	2026-06-30	 fleurs  et COMPAGNIE  	P09	2	Magasin

@@ -1,0 +1,179 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6658-001	2026-01-02	Pharmacie De La Basilique	P05	2	Magasin
+BPF-6658-002	2026-01-02	RESTAURANT LE SAINT-DO	P02	4	Magasin
+BPF-6658-003	2026-01-05	Auto-École Camara	P07	2	Site web
+BPF-6658-004	2026-01-05	transports kaya	P09	4	Magasin
+BPF-6658-005	2026-01-05	FERREIRA  RÉNOVATION	P10	30	Site web
+BPF-6658-006	2026-01-06	TRANSPORTS  KAYA	P02	3	Téléphone
+BPF-6658-007	2026-01-06	COIFFURE  L'INSTANT	P04	2	Site web
+BPF-6658-008	2026-01-09	Épicerie Nguyen Et Fils	P11	40	Site web
+BPF-6658-009	2026-01-09	TRANSPORTS KAYA	P05	2	Téléphone
+BPF-6658-010	2026-01-12	Coiffure L'instant	P06	2	Magasin
+BPF-6658-011	2026-01-12	 pressing moderne	P04	6	Magasin
+BPF-6658-012	2026-01-13	Restaurant Le Saint-Do	P05	2	Magasin
+BPF-6658-013	2026-01-15	auto-école  camara	P01	40	Magasin
+BPF-6658-014	2026-01-15	ÉPICERIE nguyen et FILS  	P08	2	Magasin
+BPF-6658-015	2026-01-15	 PHARMACIE de la  basilique	P09	1	Magasin
+BPF-6658-016	2026-01-16	Pressing Moderne	P06	1	Téléphone
+BPF-6658-017	2026-01-16	Pressing Moderne	P11	40	Téléphone
+BPF-6658-018	2026-01-16	 restaurant le saint-do	P09	4	Site web
+BPF-6658-019	2026-01-17	épicerie nguyen et FILS	P11	20	Site web
+BPF-6658-020	2026-01-18	ÉPICERIE NGUYEN ET FILS	P10	10	Site web
+BPF-6658-021	2026-01-19	Traiteur Saveurs D'asie	P11	5	Téléphone
+BPF-6658-022	2026-01-20	boulangerie LE fournil	P06	1	Site web
+BPF-6658-023	2026-01-21	 BOULANGERIE le  fournil  	P07	1	Téléphone
+BPF-6658-024	2026-01-22	Restaurant Le Saint-Do	P09	4	Site web
+BPF-6658-025	2026-01-22	TRANSPORTS  KAYA	P07	1	Site web
+BPF-6658-026	2026-01-23	ÉPICERIE NGUYEN ET FILS	P03	5	Magasin
+BPF-6658-027	2026-01-24	Pressing Moderne	P07	2	Site web
+BPF-6658-028	2026-01-24	 transports  kaya	P07	3	Téléphone
+BPF-6658-029	2026-01-26	pressing moderne	P01	100	Site web
+BPF-6658-030	2026-01-26	RESTAURANT le SAINT-DO	P01	25	Magasin
+BPF-6658-031	2026-01-27	librairie folies  d'encre	P08	2	Téléphone
+BPF-6658-032	2026-01-28	Ferreira Rénovation	P11	20	Magasin
+BPF-6658-033	2026-01-28	 épicerie nguyen ET  fils  	P02	5	Magasin
+BPF-6658-034	2026-01-29	Boulangerie Le Fournil	P02	10	Magasin
+BPF-6658-035	2026-01-30	Pressing Moderne	P07	2	Magasin
+BPF-6658-036	2026-02-01	Cabinet Haddad Conseil	P09	2	Magasin
+BPF-6658-037	2026-02-01	 épicerie nguyen et fils	P10	10	Magasin
+BPF-6658-038	2026-02-01	cabinet haddad conseil  	P04	6	Magasin
+BPF-6658-039	2026-02-02	 TRANSPORTS KAYA	P06	3	Téléphone
+BPF-6658-040	2026-02-03	Auto-École Camara	P07	2	Téléphone
+BPF-6658-041	2026-02-04	FERREIRA  RÉNOVATION	P05	1	Site web
+BPF-6658-042	2026-02-04	Épicerie Nguyen Et Fils	P02	4	Magasin
+BPF-6658-043	2026-02-04	Boulangerie Le Fournil	P11	10	Téléphone
+BPF-6658-044	2026-02-06	PHARMACIE DE la BASILIQUE	P08	10	Site web
+BPF-6658-045	2026-02-09	pharmacie de la basilique	P02	10	Site web
+BPF-6658-046	2026-02-11	PHARMACIE DE LA BASILIQUE	P02	5	Magasin
+BPF-6658-047	2026-02-11	 pharmacie de LA  BASILIQUE	P02	4	Site web
+BPF-6658-048	2026-02-16	 transports  kaya	P05	1	Magasin
+BPF-6658-049	2026-02-16	PHARMACIE DE LA  BASILIQUE  	P09	4	Magasin
+BPF-6658-050	2026-02-17	CABINET haddad conseil  	P04	3	Téléphone
+BPF-6658-051	2026-02-17	Pressing Moderne	P02	3	Magasin
+BPF-6658-052	2026-02-19	restaurant le saint-do	P11	5	Magasin
+BPF-6658-053	2026-02-20	Restaurant Le Saint-Do	P06	1	Téléphone
+BPF-6658-054	2026-02-21	PHARMACIE DE la BASILIQUE	P05	2	Téléphone
+BPF-6658-055	2026-02-22	Pressing Moderne	P02	3	Magasin
+BPF-6658-056	2026-02-23	 TRAITEUR SAVEURS D'ASIE	P01	40	Magasin
+BPF-6658-057	2026-02-24	BOULANGERIE  LE FOURNIL	P01	20	Magasin
+BPF-6658-058	2026-02-25	Restaurant Le Saint-Do	P01	10	Téléphone
+BPF-6658-059	2026-02-25	Pharmacie De La Basilique	P06	2	Magasin
+BPF-6658-060	2026-02-25	Traiteur Saveurs D'asie	P10	30	Téléphone
+BPF-6658-061	2026-02-26	PHARMACIE DE LA BASILIQUE	P05	4	Téléphone
+BPF-6658-062	2026-03-03	 TRANSPORTS  KAYA	P09	4	Téléphone
+BPF-6658-063	2026-03-03	PHARMACIE DE LA BASILIQUE	P01	20	Site web
+BPF-6658-064	2026-03-04	COIFFURE l'instant	P04	1	Site web
+BPF-6658-065	2026-03-04	PHARMACIE de LA basilique	P02	3	Magasin
+BPF-6658-066	2026-03-04	 boulangerie LE FOURNIL	P01	10	Téléphone
+BPF-6658-067	2026-03-06	pressing MODERNE	P09	1	Magasin
+BPF-6658-068	2026-03-07	Épicerie Nguyen Et Fils	P09	1	Site web
+BPF-6658-069	2026-03-08	Traiteur Saveurs D'asie	P09	2	Magasin
+BPF-6658-070	2026-03-09	TRANSPORTS  KAYA	P01	5	Site web
+BPF-6658-071	2026-03-10	auto-école CAMARA	P05	1	Site web
+BPF-6658-072	2026-03-11	transports  kaya	P01	20	Magasin
+BPF-6658-073	2026-03-12	PRESSING MODERNE	P11	20	Site web
+BPF-6658-074	2026-03-12	Auto-École Camara	P11	20	Site web
+BPF-6658-075	2026-03-14	pharmacie de la  basilique  	P08	5	Magasin
+BPF-6658-076	2026-03-14	Cabinet Haddad Conseil	P08	2	Magasin
+BPF-6658-077	2026-03-16	RESTAURANT LE SAINT-DO	P03	4	Magasin
+BPF-6658-078	2026-03-17	Coiffure L'instant	P07	3	Magasin
+BPF-6658-079	2026-03-18	BOULANGERIE LE  FOURNIL	P03	6	Magasin
+BPF-6658-080	2026-03-18	Coiffure L'instant	P07	5	Téléphone
+BPF-6658-081	2026-03-23	 FERREIRA  RÉNOVATION  	P08	1	Magasin
+BPF-6658-082	2026-03-23	ferreira  rénovation  	P06	1	Téléphone
+BPF-6658-083	2026-03-25	Restaurant Le Saint-Do	P11	20	Magasin
+BPF-6658-084	2026-03-27	PRESSING  MODERNE  	P09	6	Téléphone
+BPF-6658-085	2026-03-27	Librairie Folies D'encre	P10	10	Téléphone
+BPF-6658-086	2026-03-28	ÉPICERIE nguyen et FILS  	P06	1	Téléphone
+BPF-6658-087	2026-03-29	Épicerie Nguyen Et Fils	P05	3	Magasin
+BPF-6658-088	2026-03-30	 FERREIRA RÉNOVATION	P08	2	Magasin
+BPF-6658-089	2026-03-30	 RESTAURANT le saint-do  	P08	2	Site web
+BPF-6658-090	2026-04-01	Auto-École Camara	P06	3	Magasin
+BPF-6658-091	2026-04-03	restaurant le saint-do	P04	4	Site web
+BPF-6658-092	2026-04-03	Traiteur Saveurs D'asie	P04	1	Magasin
+BPF-6658-093	2026-04-04	FERREIRA  RÉNOVATION	P11	50	Téléphone
+BPF-6658-094	2026-04-06	 coiffure l'instant	P09	4	Téléphone
+BPF-6658-095	2026-04-06	Boulangerie Le Fournil	P11	50	Site web
+BPF-6658-096	2026-04-09	 restaurant le saint-do  	P09	2	Téléphone
+BPF-6658-097	2026-04-09	auto-école  camara	P09	1	Site web
+BPF-6658-098	2026-04-09	COIFFURE L'INSTANT	P07	2	Magasin
+BPF-6658-099	2026-04-11	Restaurant Le Saint-Do	P11	10	Site web
+BPF-6658-100	2026-04-11	restaurant LE saint-do	P04	3	Site web
+BPF-6658-101	2026-04-12	Boulangerie Le Fournil	P04	4	Magasin
+BPF-6658-102	2026-04-12	Auto-École Camara	P02	4	Site web
+BPF-6658-103	2026-04-13	AUTO-ÉCOLE  CAMARA	P04	1	Magasin
+BPF-6658-104	2026-04-13	auto-école camara  	P08	1	Magasin
+BPF-6658-105	2026-04-14	ÉPICERIE  NGUYEN ET FILS  	P10	10	Site web
+BPF-6658-106	2026-04-16	Cabinet Haddad Conseil	P07	5	Site web
+BPF-6658-107	2026-04-16	coiffure  l'instant  	P05	4	Site web
+BPF-6658-108	2026-04-17	Ferreira Rénovation	P07	1	Site web
+BPF-6658-109	2026-04-19	 PHARMACIE DE LA BASILIQUE	P10	2	Site web
+BPF-6658-110	2026-04-19	Restaurant Le Saint-Do	P11	50	Magasin
+BPF-6658-111	2026-04-20	PRESSING MODERNE	P05	4	Magasin
+BPF-6658-112	2026-04-20	RESTAURANT LE saint-do	P05	4	Magasin
+BPF-6658-113	2026-04-21	Traiteur Saveurs D'asie	P09	2	Site web
+BPF-6658-114	2026-04-22	PHARMACIE DE LA  BASILIQUE	P08	5	Magasin
+BPF-6658-115	2026-04-23	Épicerie Nguyen Et Fils	P02	3	Magasin
+BPF-6658-116	2026-04-25	Auto-École Camara	P05	4	Téléphone
+BPF-6658-117	2026-04-26	Coiffure L'instant	P01	20	Téléphone
+BPF-6658-118	2026-04-29	Épicerie Nguyen Et Fils	P01	50	Site web
+BPF-6658-119	2026-04-29	 pharmacie de  la BASILIQUE	P10	30	Téléphone
+BPF-6658-120	2026-05-02	Épicerie Nguyen Et Fils	P02	1	Magasin
+BPF-6658-121	2026-05-03	pressing  moderne	P04	3	Magasin
+BPF-6658-122	2026-05-07	 TRANSPORTS  KAYA	P09	1	Magasin
+BPF-6658-123	2026-05-08	Pharmacie De La Basilique	P04	3	Magasin
+BPF-6658-124	2026-05-10	Pharmacie De La Basilique	P02	2	Magasin
+BPF-6658-125	2026-05-11	Cabinet Haddad Conseil	P09	8	Site web
+BPF-6658-126	2026-05-12	boulangerie le fournil	P06	2	Magasin
+BPF-6658-127	2026-05-12	Épicerie Nguyen Et Fils	P05	4	Magasin
+BPF-6658-128	2026-05-13	 restaurant LE SAINT-DO  	P04	2	Site web
+BPF-6658-129	2026-05-13	 restaurant LE saint-do	P06	2	Téléphone
+BPF-6658-130	2026-05-13	 ÉPICERIE NGUYEN ET FILS	P05	1	Magasin
+BPF-6658-131	2026-05-15	COIFFURE  L'INSTANT  	P02	3	Téléphone
+BPF-6658-132	2026-05-15	AUTO-ÉCOLE CAMARA	P06	1	Téléphone
+BPF-6658-133	2026-05-15	ferreira rénovation	P08	10	Site web
+BPF-6658-134	2026-05-17	COIFFURE  L'INSTANT	P11	5	Magasin
+BPF-6658-135	2026-05-21	BOULANGERIE LE FOURNIL  	P01	10	Magasin
+BPF-6658-136	2026-05-21	Pressing Moderne	P05	3	Site web
+BPF-6658-137	2026-05-22	Pharmacie De La Basilique	P08	3	Magasin
+BPF-6658-138	2026-05-22	PRESSING  MODERNE	P08	3	Magasin
+BPF-6658-139	2026-05-22	PRESSING  MODERNE	P04	4	Site web
+BPF-6658-140	2026-05-23	 auto-école  camara  	P02	4	Magasin
+BPF-6658-141	2026-05-25	traiteur saveurs d'asie	P08	3	Téléphone
+BPF-6658-142	2026-05-26	CABINET HADDAD CONSEIL	P07	1	Site web
+BPF-6658-143	2026-05-27	Restaurant Le Saint-Do	P07	1	Site web
+BPF-6658-144	2026-05-28	 BOULANGERIE  LE FOURNIL	P03	4	Téléphone
+BPF-6658-145	2026-05-28	Coiffure L'instant	P01	40	Téléphone
+BPF-6658-146	2026-05-29	Coiffure L'instant	P10	5	Magasin
+BPF-6658-147	2026-05-29	Épicerie Nguyen Et Fils	P05	4	Site web
+BPF-6658-148	2026-05-30	Auto-École Camara	P11	20	Magasin
+BPF-6658-149	2026-05-30	RESTAURANT LE SAINT-DO  	P06	1	Téléphone
+BPF-6658-150	2026-05-31	PHARMACIE DE LA BASILIQUE	P05	4	Site web
+BPF-6658-151	2026-05-31	coiffure l'instant	P02	1	Téléphone
+BPF-6658-152	2026-06-01	TRANSPORTS KAYA	P11	50	Téléphone
+BPF-6658-153	2026-06-01	Auto-École Camara	P06	2	Magasin
+BPF-6658-154	2026-06-02	PRESSING  moderne  	P02	4	Site web
+BPF-6658-155	2026-06-03	Restaurant Le Saint-Do	P05	4	Magasin
+BPF-6658-156	2026-06-03	AUTO-ÉCOLE CAMARA	P03	6	Site web
+BPF-6658-157	2026-06-05	 PRESSING MODERNE	P04	6	Site web
+BPF-6658-158	2026-06-06	Auto-École Camara	P05	3	Site web
+BPF-6658-159	2026-06-06	 FERREIRA RÉNOVATION	P11	20	Site web
+BPF-6658-160	2026-06-06	restaurant  LE saint-do	P09	8	Magasin
+BPF-6658-161	2026-06-08	FERREIRA  RÉNOVATION  	P04	3	Magasin
+BPF-6658-162	2026-06-08	Pharmacie De La Basilique	P02	10	Magasin
+BPF-6658-163	2026-06-10	Transports Kaya	P01	25	Magasin
+BPF-6658-164	2026-06-10	 pharmacie de la BASILIQUE	P10	10	Magasin
+BPF-6658-165	2026-06-12	auto-école  camara  	P05	2	Site web
+BPF-6658-166	2026-06-14	 ÉPICERIE NGUYEN ET FILS	P07	2	Téléphone
+BPF-6658-167	2026-06-19	Auto-École Camara	P01	25	Magasin
+BPF-6658-168	2026-06-19	Boulangerie Le Fournil	P06	3	Site web
+BPF-6658-169	2026-06-20	restaurant le  saint-do	P10	30	Magasin
+BPF-6658-170	2026-06-22	TRANSPORTS  KAYA	P09	8	Téléphone
+BPF-6658-171	2026-06-22	Transports Kaya	P03	10	Téléphone
+BPF-6658-172	2026-06-23	Traiteur Saveurs D'asie	P11	5	Magasin
+BPF-6658-173	2026-06-23	Traiteur Saveurs D'asie	P01	100	Magasin
+BPF-6658-174	2026-06-24	épicerie NGUYEN ET fils	P08	5	Site web
+BPF-6658-175	2026-06-24	 auto-école camara  	P07	2	Magasin
+BPF-6658-176	2026-06-27	 traiteur saveurs  D'ASIE	P05	2	Site web
+BPF-6658-177	2026-06-29	ÉPICERIE NGUYEN ET FILS	P01	20	Site web
+BPF-6658-178	2026-06-30	pharmacie  de la basilique	P09	8	Téléphone

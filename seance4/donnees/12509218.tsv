@@ -1,0 +1,199 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6321-001	2026-01-02	transports  kaya	P01	50	Magasin
+BPF-6321-002	2026-01-03	Clinique Vétérinaire Du Canal	P02	4	Magasin
+BPF-6321-003	2026-01-04	Garage Diallo Auto	P03	4	Téléphone
+BPF-6321-004	2026-01-05	 taxi PLAINE express	P10	10	Téléphone
+BPF-6321-005	2026-01-05	Clinique Vétérinaire Du Canal	P07	1	Téléphone
+BPF-6321-006	2026-01-07	Hôtel Les Tilleuls	P11	50	Site web
+BPF-6321-007	2026-01-08	crèche les  PETITS PAS  	P11	20	Site web
+BPF-6321-008	2026-01-08	traiteur saveurs d'asie	P02	2	Magasin
+BPF-6321-009	2026-01-09	fleurs et compagnie	P01	25	Site web
+BPF-6321-010	2026-01-09	Clinique Vétérinaire Du Canal	P11	40	Magasin
+BPF-6321-011	2026-01-11	 FERREIRA  RÉNOVATION  	P01	40	Magasin
+BPF-6321-012	2026-01-11	traiteur  saveurs d'asie	P07	3	Site web
+BPF-6321-013	2026-01-12	Taxi Plaine Express	P01	10	Site web
+BPF-6321-014	2026-01-12	Épicerie Nguyen Et Fils	P10	20	Téléphone
+BPF-6321-015	2026-01-14	boulangerie le fournil	P05	1	Site web
+BPF-6321-016	2026-01-17	hôtel LES tilleuls	P11	5	Téléphone
+BPF-6321-017	2026-01-17	clinique vétérinaire du  canal	P10	10	Magasin
+BPF-6321-018	2026-01-20	Crèche Les Petits Pas	P08	2	Site web
+BPF-6321-019	2026-01-21	Boulangerie Le Fournil	P02	2	Magasin
+BPF-6321-020	2026-01-21	Taxi Plaine Express	P05	1	Site web
+BPF-6321-021	2026-01-21	Boulangerie Le Fournil	P11	5	Magasin
+BPF-6321-022	2026-01-22	Taxi Plaine Express	P09	1	Site web
+BPF-6321-023	2026-01-23	Ferreira Rénovation	P07	5	Téléphone
+BPF-6321-024	2026-01-26	ferreira rénovation  	P09	8	Téléphone
+BPF-6321-025	2026-01-27	Traiteur Saveurs D'asie	P10	2	Magasin
+BPF-6321-026	2026-01-29	 TAXI PLAINE  EXPRESS	P05	4	Site web
+BPF-6321-027	2026-01-29	 traiteur saveurs d'asie	P07	3	Site web
+BPF-6321-028	2026-01-29	Ferreira Rénovation	P01	100	Téléphone
+BPF-6321-029	2026-01-30	garage DIALLO  auto	P09	4	Site web
+BPF-6321-030	2026-01-30	Fleurs Et Compagnie	P06	2	Téléphone
+BPF-6321-031	2026-02-02	fleurs  et compagnie	P01	50	Magasin
+BPF-6321-032	2026-02-02	TRAITEUR SAVEURS D'ASIE	P08	5	Magasin
+BPF-6321-033	2026-02-03	 boulangerie le fournil  	P05	1	Magasin
+BPF-6321-034	2026-02-04	Fleurs Et Compagnie	P09	2	Site web
+BPF-6321-035	2026-02-07	 TRAITEUR SAVEURS D'ASIE	P02	5	Site web
+BPF-6321-036	2026-02-07	Traiteur Saveurs D'asie	P11	50	Site web
+BPF-6321-037	2026-02-07	Taxi Plaine Express	P11	10	Magasin
+BPF-6321-038	2026-02-08	Garage Diallo Auto	P11	40	Magasin
+BPF-6321-039	2026-02-09	TRAITEUR SAVEURS D'ASIE	P10	5	Téléphone
+BPF-6321-040	2026-02-09	Fleurs Et Compagnie	P11	10	Site web
+BPF-6321-041	2026-02-10	 clinique vétérinaire du  canal  	P01	20	Magasin
+BPF-6321-042	2026-02-10	Ferreira Rénovation	P08	2	Téléphone
+BPF-6321-043	2026-02-11	Clinique Vétérinaire Du Canal	P05	1	Téléphone
+BPF-6321-044	2026-02-11	Crèche Les Petits Pas	P04	6	Magasin
+BPF-6321-045	2026-02-13	Fleurs Et Compagnie	P10	10	Téléphone
+BPF-6321-046	2026-02-14	BOULANGERIE LE  FOURNIL  	P01	10	Magasin
+BPF-6321-047	2026-02-14	IMPRIMERIE du  stade  	P01	10	Magasin
+BPF-6321-048	2026-02-14	CLINIQUE vétérinaire du canal	P01	20	Site web
+BPF-6321-049	2026-02-15	 BOULANGERIE LE FOURNIL  	P10	2	Téléphone
+BPF-6321-050	2026-02-15	transports  KAYA	P11	50	Magasin
+BPF-6321-051	2026-02-16	BOULANGERIE LE fournil  	P01	20	Téléphone
+BPF-6321-052	2026-02-16	TRAITEUR SAVEURS  D'ASIE  	P11	20	Site web
+BPF-6321-053	2026-02-17	HÔTEL LES  TILLEULS  	P02	1	Site web
+BPF-6321-054	2026-02-18	clinique vétérinaire  du CANAL  	P09	4	Magasin
+BPF-6321-055	2026-02-18	Clinique Vétérinaire Du Canal	P02	2	Magasin
+BPF-6321-056	2026-02-18	Fleurs Et Compagnie	P07	2	Site web
+BPF-6321-057	2026-02-19	taxi plaine express	P05	2	Téléphone
+BPF-6321-058	2026-02-19	TRAITEUR SAVEURS D'ASIE	P07	2	Magasin
+BPF-6321-059	2026-02-20	hôtel  les TILLEULS	P06	2	Magasin
+BPF-6321-060	2026-02-21	traiteur SAVEURS  d'asie	P06	4	Magasin
+BPF-6321-061	2026-02-21	 CLINIQUE  VÉTÉRINAIRE DU CANAL	P01	50	Téléphone
+BPF-6321-062	2026-02-21	Ferreira Rénovation	P09	8	Site web
+BPF-6321-063	2026-02-22	Clinique Vétérinaire Du Canal	P05	1	Site web
+BPF-6321-064	2026-02-23	taxi plaine express	P02	2	Magasin
+BPF-6321-065	2026-02-24	Épicerie Nguyen Et Fils	P10	5	Magasin
+BPF-6321-066	2026-02-27	Clinique Vétérinaire Du Canal	P11	50	Magasin
+BPF-6321-067	2026-02-27	imprimerie du stade	P01	40	Site web
+BPF-6321-068	2026-02-28	Boulangerie Le Fournil	P02	1	Téléphone
+BPF-6321-069	2026-02-28	TAXI PLAINE  EXPRESS	P02	2	Magasin
+BPF-6321-070	2026-03-03	Garage Diallo Auto	P08	8	Magasin
+BPF-6321-071	2026-03-04	Taxi Plaine Express	P05	3	Site web
+BPF-6321-072	2026-03-05	 HÔTEL les TILLEULS  	P02	1	Site web
+BPF-6321-073	2026-03-05	TAXI PLAINE EXPRESS	P11	50	Magasin
+BPF-6321-074	2026-03-06	Hôtel Les Tilleuls	P01	10	Magasin
+BPF-6321-075	2026-03-07	Hôtel Les Tilleuls	P02	2	Magasin
+BPF-6321-076	2026-03-08	 ferreira rénovation	P05	1	Magasin
+BPF-6321-077	2026-03-09	TRANSPORTS  KAYA	P08	1	Site web
+BPF-6321-078	2026-03-09	Clinique Vétérinaire Du Canal	P11	40	Site web
+BPF-6321-079	2026-03-09	Garage Diallo Auto	P09	6	Téléphone
+BPF-6321-080	2026-03-12	 TRAITEUR SAVEURS d'asie  	P01	10	Magasin
+BPF-6321-081	2026-03-12	Traiteur Saveurs D'asie	P04	2	Magasin
+BPF-6321-082	2026-03-13	BOULANGERIE LE  FOURNIL	P01	10	Téléphone
+BPF-6321-083	2026-03-13	Taxi Plaine Express	P05	1	Téléphone
+BPF-6321-084	2026-03-13	FERREIRA RÉNOVATION	P02	5	Magasin
+BPF-6321-085	2026-03-15	traiteur SAVEURS  d'asie	P07	2	Magasin
+BPF-6321-086	2026-03-15	taxi  plaine express  	P07	2	Magasin
+BPF-6321-087	2026-03-18	Taxi Plaine Express	P09	1	Téléphone
+BPF-6321-088	2026-03-19	Fleurs Et Compagnie	P09	4	Téléphone
+BPF-6321-089	2026-03-20	traiteur saveurs D'ASIE	P06	4	Magasin
+BPF-6321-090	2026-03-20	 ÉPICERIE nguyen ET FILS	P01	50	Magasin
+BPF-6321-091	2026-03-22	Taxi Plaine Express	P05	1	Magasin
+BPF-6321-092	2026-03-23	Transports Kaya	P03	3	Magasin
+BPF-6321-093	2026-03-24	Crèche Les Petits Pas	P09	4	Téléphone
+BPF-6321-094	2026-03-26	Crèche Les Petits Pas	P09	8	Téléphone
+BPF-6321-095	2026-03-29	TRAITEUR SAVEURS D'ASIE	P11	10	Site web
+BPF-6321-096	2026-03-29	Clinique Vétérinaire Du Canal	P10	30	Magasin
+BPF-6321-097	2026-03-29	CLINIQUE vétérinaire DU CANAL	P02	2	Téléphone
+BPF-6321-098	2026-03-30	Traiteur Saveurs D'asie	P03	4	Magasin
+BPF-6321-099	2026-03-31	Hôtel Les Tilleuls	P11	20	Téléphone
+BPF-6321-100	2026-04-01	traiteur SAVEURS D'ASIE	P01	5	Site web
+BPF-6321-101	2026-04-01	traiteur SAVEURS d'asie	P11	40	Site web
+BPF-6321-102	2026-04-02	Boulangerie Le Fournil	P02	2	Site web
+BPF-6321-103	2026-04-03	Ferreira Rénovation	P07	1	Site web
+BPF-6321-104	2026-04-05	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-6321-105	2026-04-06	Ferreira Rénovation	P07	1	Téléphone
+BPF-6321-106	2026-04-07	Boulangerie Le Fournil	P02	2	Site web
+BPF-6321-107	2026-04-08	 transports  kaya  	P05	2	Site web
+BPF-6321-108	2026-04-11	clinique vétérinaire du canal	P01	5	Site web
+BPF-6321-109	2026-04-11	Boulangerie Le Fournil	P11	20	Magasin
+BPF-6321-110	2026-04-13	Clinique Vétérinaire Du Canal	P01	25	Magasin
+BPF-6321-111	2026-04-15	TRAITEUR SAVEURS  D'ASIE	P01	25	Site web
+BPF-6321-112	2026-04-18	traiteur saveurs  d'asie	P11	10	Site web
+BPF-6321-113	2026-04-19	taxi  plaine express	P08	5	Site web
+BPF-6321-114	2026-04-20	Épicerie Nguyen Et Fils	P04	6	Site web
+BPF-6321-115	2026-04-20	garage diallo auto  	P07	3	Magasin
+BPF-6321-116	2026-04-23	boulangerie le fournil  	P11	5	Site web
+BPF-6321-117	2026-04-23	taxi plaine  express	P11	10	Téléphone
+BPF-6321-118	2026-04-24	 FERREIRA  RÉNOVATION	P11	20	Site web
+BPF-6321-119	2026-04-24	TRAITEUR SAVEURS  D'ASIE	P05	1	Magasin
+BPF-6321-120	2026-04-26	ÉPICERIE NGUYEN ET FILS	P02	4	Magasin
+BPF-6321-121	2026-04-29	Fleurs Et Compagnie	P04	1	Site web
+BPF-6321-122	2026-04-29	Traiteur Saveurs D'asie	P04	6	Téléphone
+BPF-6321-123	2026-04-29	Boulangerie Le Fournil	P01	5	Site web
+BPF-6321-124	2026-05-04	traiteur saveurs D'ASIE	P03	1	Magasin
+BPF-6321-125	2026-05-04	Traiteur Saveurs D'asie	P09	2	Site web
+BPF-6321-126	2026-05-05	CLINIQUE VÉTÉRINAIRE DU CANAL	P11	50	Magasin
+BPF-6321-127	2026-05-05	Traiteur Saveurs D'asie	P06	1	Téléphone
+BPF-6321-128	2026-05-06	 TRAITEUR SAVEURS d'asie  	P09	2	Magasin
+BPF-6321-129	2026-05-08	TRANSPORTS  KAYA	P02	10	Magasin
+BPF-6321-130	2026-05-08	Garage Diallo Auto	P06	1	Magasin
+BPF-6321-131	2026-05-09	 FLEURS ET COMPAGNIE  	P05	1	Site web
+BPF-6321-132	2026-05-09	GARAGE DIALLO AUTO  	P01	100	Magasin
+BPF-6321-133	2026-05-10	Clinique Vétérinaire Du Canal	P09	8	Site web
+BPF-6321-134	2026-05-12	Clinique Vétérinaire Du Canal	P11	20	Téléphone
+BPF-6321-135	2026-05-13	Clinique Vétérinaire Du Canal	P01	50	Magasin
+BPF-6321-136	2026-05-15	Épicerie Nguyen Et Fils	P03	5	Magasin
+BPF-6321-137	2026-05-15	Fleurs Et Compagnie	P01	40	Site web
+BPF-6321-138	2026-05-15	 FERREIRA RÉNOVATION  	P01	10	Site web
+BPF-6321-139	2026-05-16	 CLINIQUE VÉTÉRINAIRE DU CANAL	P02	3	Magasin
+BPF-6321-140	2026-05-16	clinique vétérinaire du canal	P11	20	Téléphone
+BPF-6321-141	2026-05-16	 FERREIRA RÉNOVATION  	P07	1	Site web
+BPF-6321-142	2026-05-17	Taxi Plaine Express	P11	20	Site web
+BPF-6321-143	2026-05-17	Taxi Plaine Express	P11	5	Magasin
+BPF-6321-144	2026-05-18	Ferreira Rénovation	P09	2	Magasin
+BPF-6321-145	2026-05-20	 boulangerie  le fournil  	P05	4	Site web
+BPF-6321-146	2026-05-21	Garage Diallo Auto	P08	1	Site web
+BPF-6321-147	2026-05-21	Taxi Plaine Express	P11	20	Site web
+BPF-6321-148	2026-05-22	Garage Diallo Auto	P05	3	Magasin
+BPF-6321-149	2026-05-22	CLINIQUE VÉTÉRINAIRE DU CANAL	P09	2	Magasin
+BPF-6321-150	2026-05-22	Traiteur Saveurs D'asie	P09	2	Magasin
+BPF-6321-151	2026-05-24	 HÔTEL  LES TILLEULS	P08	10	Magasin
+BPF-6321-152	2026-05-24	garage diallo  auto	P10	10	Magasin
+BPF-6321-153	2026-05-24	Imprimerie Du Stade	P03	2	Magasin
+BPF-6321-154	2026-05-25	 taxi plaine express	P01	20	Magasin
+BPF-6321-155	2026-05-26	GARAGE DIALLO AUTO	P11	5	Site web
+BPF-6321-156	2026-05-26	Traiteur Saveurs D'asie	P07	5	Magasin
+BPF-6321-157	2026-05-27	Taxi Plaine Express	P11	5	Magasin
+BPF-6321-158	2026-05-27	 FLEURS ET COMPAGNIE	P08	5	Magasin
+BPF-6321-159	2026-05-29	 taxi plaine express	P08	8	Magasin
+BPF-6321-160	2026-05-30	TRAITEUR SAVEURS D'ASIE  	P08	5	Site web
+BPF-6321-161	2026-05-30	hôtel  les tilleuls	P03	5	Magasin
+BPF-6321-162	2026-05-31	traiteur saveurs d'asie	P09	6	Site web
+BPF-6321-163	2026-05-31	Ferreira Rénovation	P08	5	Magasin
+BPF-6321-164	2026-06-02	 traiteur  SAVEURS D'ASIE	P04	4	Magasin
+BPF-6321-165	2026-06-03	BOULANGERIE LE FOURNIL	P06	4	Magasin
+BPF-6321-166	2026-06-03	Clinique Vétérinaire Du Canal	P09	6	Site web
+BPF-6321-167	2026-06-05	TAXI PLAINE EXPRESS	P05	2	Téléphone
+BPF-6321-168	2026-06-06	Ferreira Rénovation	P09	1	Magasin
+BPF-6321-169	2026-06-06	BOULANGERIE LE FOURNIL  	P05	1	Magasin
+BPF-6321-170	2026-06-06	 traiteur  saveurs d'asie  	P05	2	Site web
+BPF-6321-171	2026-06-07	FLEURS ET  COMPAGNIE	P09	6	Magasin
+BPF-6321-172	2026-06-07	traiteur saveurs d'asie	P11	20	Magasin
+BPF-6321-173	2026-06-12	traiteur saveurs d'asie	P08	5	Site web
+BPF-6321-174	2026-06-14	TRAITEUR SAVEURS D'ASIE  	P10	10	Site web
+BPF-6321-175	2026-06-15	Boulangerie Le Fournil	P11	20	Magasin
+BPF-6321-176	2026-06-16	 TAXI PLAINE  EXPRESS	P01	50	Téléphone
+BPF-6321-177	2026-06-17	fleurs et  compagnie  	P02	5	Site web
+BPF-6321-178	2026-06-17	Taxi Plaine Express	P02	10	Magasin
+BPF-6321-179	2026-06-17	traiteur saveurs d'asie	P09	4	Site web
+BPF-6321-180	2026-06-18	TAXI plaine  EXPRESS	P01	40	Magasin
+BPF-6321-181	2026-06-19	traiteur saveurs  d'asie	P07	1	Site web
+BPF-6321-182	2026-06-19	Traiteur Saveurs D'asie	P09	6	Site web
+BPF-6321-183	2026-06-20	épicerie  nguyen et fils	P10	10	Magasin
+BPF-6321-184	2026-06-20	transports  kaya	P02	4	Site web
+BPF-6321-185	2026-06-20	Traiteur Saveurs D'asie	P08	2	Magasin
+BPF-6321-186	2026-06-22	Traiteur Saveurs D'asie	P09	6	Téléphone
+BPF-6321-187	2026-06-22	Épicerie Nguyen Et Fils	P11	40	Téléphone
+BPF-6321-188	2026-06-23	clinique vétérinaire du  canal  	P04	2	Magasin
+BPF-6321-189	2026-06-23	 clinique vétérinaire du  canal	P05	1	Site web
+BPF-6321-190	2026-06-23	garage diallo auto  	P05	1	Site web
+BPF-6321-191	2026-06-24	Épicerie Nguyen Et Fils	P07	3	Site web
+BPF-6321-192	2026-06-25	Fleurs Et Compagnie	P02	10	Magasin
+BPF-6321-193	2026-06-25	Traiteur Saveurs D'asie	P09	1	Magasin
+BPF-6321-194	2026-06-27	 FERREIRA  RÉNOVATION  	P02	5	Téléphone
+BPF-6321-195	2026-06-27	Garage Diallo Auto	P11	20	Magasin
+BPF-6321-196	2026-06-28	 traiteur saveurs d'asie  	P05	1	Magasin
+BPF-6321-197	2026-06-28	 boulangerie le fournil	P09	2	Magasin
+BPF-6321-198	2026-06-30	Imprimerie Du Stade	P08	1	Téléphone

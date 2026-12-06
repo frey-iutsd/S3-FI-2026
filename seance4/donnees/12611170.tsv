@@ -1,0 +1,197 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-7079-001	2026-01-02	CABINET HADDAD  CONSEIL	P10	2	Site web
+BPF-7079-002	2026-01-03	cabinet haddad conseil	P03	1	Téléphone
+BPF-7079-003	2026-01-03	 COIFFURE  L'INSTANT	P08	1	Magasin
+BPF-7079-004	2026-01-04	Ferreira Rénovation	P06	1	Site web
+BPF-7079-005	2026-01-04	fleurs et compagnie	P07	5	Magasin
+BPF-7079-006	2026-01-07	Épicerie Nguyen Et Fils	P11	20	Magasin
+BPF-7079-007	2026-01-08	Épicerie Nguyen Et Fils	P07	2	Site web
+BPF-7079-008	2026-01-08	pharmacie  de la basilique	P07	1	Téléphone
+BPF-7079-009	2026-01-10	Ferreira Rénovation	P08	8	Site web
+BPF-7079-010	2026-01-11	COIFFURE  L'INSTANT  	P04	6	Magasin
+BPF-7079-011	2026-01-12	Cabinet Haddad Conseil	P06	3	Magasin
+BPF-7079-012	2026-01-12	RESTAURANT LE SAINT-DO	P07	5	Magasin
+BPF-7079-013	2026-01-12	CLINIQUE  VÉTÉRINAIRE DU CANAL	P05	3	Magasin
+BPF-7079-014	2026-01-12	 imprimerie du stade	P04	3	Site web
+BPF-7079-015	2026-01-16	Bureau D'études Lambert	P10	5	Magasin
+BPF-7079-016	2026-01-17	 bureau  d'études lambert	P03	10	Magasin
+BPF-7079-017	2026-01-17	 COIFFURE  L'INSTANT	P01	40	Site web
+BPF-7079-018	2026-01-18	Bureau D'études Lambert	P02	5	Site web
+BPF-7079-019	2026-01-21	Ferreira Rénovation	P03	3	Site web
+BPF-7079-020	2026-01-22	ferreira rénovation	P01	5	Magasin
+BPF-7079-021	2026-01-22	Coiffure L'instant	P01	25	Site web
+BPF-7079-022	2026-01-24	Imprimerie Du Stade	P03	6	Magasin
+BPF-7079-023	2026-01-25	Bureau D'études Lambert	P04	6	Téléphone
+BPF-7079-024	2026-01-26	 FERREIRA RÉNOVATION  	P09	8	Site web
+BPF-7079-025	2026-01-27	LABORATOIRE ANALYSES  PLUS	P09	1	Magasin
+BPF-7079-026	2026-01-27	 CABINET HADDAD CONSEIL	P09	2	Site web
+BPF-7079-027	2026-01-28	RESTAURANT LE  SAINT-DO	P06	2	Magasin
+BPF-7079-028	2026-01-28	Ferreira Rénovation	P08	2	Téléphone
+BPF-7079-029	2026-01-29	 ÉPICERIE NGUYEN ET FILS	P07	5	Site web
+BPF-7079-030	2026-01-30	ferreira  RÉNOVATION	P10	10	Site web
+BPF-7079-031	2026-02-02	 imprimerie du STADE	P03	1	Site web
+BPF-7079-032	2026-02-04	Clinique Vétérinaire Du Canal	P08	1	Magasin
+BPF-7079-033	2026-02-05	 cabinet haddad  conseil  	P06	4	Site web
+BPF-7079-034	2026-02-06	coiffure  l'instant  	P08	2	Magasin
+BPF-7079-035	2026-02-08	Épicerie Nguyen Et Fils	P04	4	Magasin
+BPF-7079-036	2026-02-08	Boulangerie Le Fournil	P08	8	Site web
+BPF-7079-037	2026-02-08	 cabinet haddad conseil	P07	1	Site web
+BPF-7079-038	2026-02-09	BUREAU D'ÉTUDES LAMBERT	P11	10	Téléphone
+BPF-7079-039	2026-02-09	 bureau d'études  lambert	P03	5	Téléphone
+BPF-7079-040	2026-02-09	pharmacie de la BASILIQUE	P07	2	Magasin
+BPF-7079-041	2026-02-10	 ferreira  RÉNOVATION  	P09	1	Site web
+BPF-7079-042	2026-02-10	Ferreira Rénovation	P11	40	Téléphone
+BPF-7079-043	2026-02-11	 CLINIQUE VÉTÉRINAIRE DU CANAL  	P09	8	Magasin
+BPF-7079-044	2026-02-12	cabinet haddad conseil  	P04	2	Téléphone
+BPF-7079-045	2026-02-12	Épicerie Nguyen Et Fils	P01	25	Téléphone
+BPF-7079-046	2026-02-15	 BUREAU D'ÉTUDES LAMBERT  	P03	4	Magasin
+BPF-7079-047	2026-02-16	LABORATOIRE analyses PLUS	P01	5	Magasin
+BPF-7079-048	2026-02-16	cabinet  HADDAD CONSEIL  	P02	2	Site web
+BPF-7079-049	2026-02-16	FLEURS ET COMPAGNIE	P06	3	Magasin
+BPF-7079-050	2026-02-16	BUREAU D'ÉTUDES LAMBERT  	P06	1	Magasin
+BPF-7079-051	2026-02-17	Cabinet Haddad Conseil	P06	1	Magasin
+BPF-7079-052	2026-02-17	LABORATOIRE ANALYSES PLUS	P09	2	Magasin
+BPF-7079-053	2026-02-20	cabinet haddad conseil  	P11	40	Magasin
+BPF-7079-054	2026-02-20	CABINET haddad CONSEIL  	P10	2	Site web
+BPF-7079-055	2026-02-20	 ÉPICERIE NGUYEN ET  FILS	P06	1	Site web
+BPF-7079-056	2026-02-21	ÉPICERIE NGUYEN et FILS  	P10	30	Site web
+BPF-7079-057	2026-02-22	Cabinet Haddad Conseil	P03	10	Site web
+BPF-7079-058	2026-02-24	BUREAU d'études LAMBERT	P11	20	Téléphone
+BPF-7079-059	2026-02-26	Ferreira Rénovation	P08	10	Magasin
+BPF-7079-060	2026-02-27	Imprimerie Du Stade	P04	4	Site web
+BPF-7079-061	2026-02-28	Bureau D'études Lambert	P03	2	Site web
+BPF-7079-062	2026-02-28	 coiffure  L'INSTANT	P04	6	Magasin
+BPF-7079-063	2026-03-01	Imprimerie Du Stade	P10	10	Site web
+BPF-7079-064	2026-03-02	IMPRIMERIE  DU STADE	P01	100	Magasin
+BPF-7079-065	2026-03-04	Ferreira Rénovation	P03	1	Magasin
+BPF-7079-066	2026-03-04	Restaurant Le Saint-Do	P04	4	Site web
+BPF-7079-067	2026-03-05	 ferreira rénovation	P05	4	Site web
+BPF-7079-068	2026-03-06	Ferreira Rénovation	P03	2	Téléphone
+BPF-7079-069	2026-03-07	Bureau D'études Lambert	P07	2	Magasin
+BPF-7079-070	2026-03-10	Imprimerie Du Stade	P04	3	Site web
+BPF-7079-071	2026-03-11	Ferreira Rénovation	P10	5	Magasin
+BPF-7079-072	2026-03-12	Coiffure L'instant	P04	2	Site web
+BPF-7079-073	2026-03-14	 COIFFURE  l'instant	P06	2	Magasin
+BPF-7079-074	2026-03-15	Épicerie Nguyen Et Fils	P09	1	Site web
+BPF-7079-075	2026-03-16	 BUREAU  D'ÉTUDES LAMBERT	P07	2	Site web
+BPF-7079-076	2026-03-17	LABORATOIRE ANALYSES PLUS	P06	3	Site web
+BPF-7079-077	2026-03-19	 coiffure l'instant	P03	4	Site web
+BPF-7079-078	2026-03-19	boulangerie  le FOURNIL	P04	1	Magasin
+BPF-7079-079	2026-03-20	BUREAU D'ÉTUDES LAMBERT  	P11	5	Site web
+BPF-7079-080	2026-03-20	Bureau D'études Lambert	P10	5	Magasin
+BPF-7079-081	2026-03-20	Imprimerie Du Stade	P06	1	Site web
+BPF-7079-082	2026-03-21	bureau d'études lambert	P08	2	Site web
+BPF-7079-083	2026-03-22	 imprimerie du stade	P10	10	Site web
+BPF-7079-084	2026-03-24	 IMPRIMERIE DU STADE  	P03	10	Site web
+BPF-7079-085	2026-03-24	COIFFURE  L'INSTANT	P01	100	Magasin
+BPF-7079-086	2026-03-24	Imprimerie Du Stade	P03	4	Site web
+BPF-7079-087	2026-03-26	Cabinet Haddad Conseil	P11	10	Magasin
+BPF-7079-088	2026-03-26	RESTAURANT LE SAINT-DO	P08	8	Site web
+BPF-7079-089	2026-03-29	BUREAU  d'études LAMBERT  	P05	2	Magasin
+BPF-7079-090	2026-03-29	Ferreira Rénovation	P09	4	Téléphone
+BPF-7079-091	2026-03-30	Imprimerie Du Stade	P03	2	Site web
+BPF-7079-092	2026-03-30	Cabinet Haddad Conseil	P08	5	Téléphone
+BPF-7079-093	2026-03-30	fleurs et compagnie	P01	10	Magasin
+BPF-7079-094	2026-03-31	Pharmacie De La Basilique	P05	3	Site web
+BPF-7079-095	2026-03-31	 COIFFURE l'instant	P08	10	Site web
+BPF-7079-096	2026-04-01	coiffure  l'instant	P08	1	Site web
+BPF-7079-097	2026-04-02	Imprimerie Du Stade	P07	5	Téléphone
+BPF-7079-098	2026-04-03	BUREAU D'ÉTUDES LAMBERT	P03	6	Magasin
+BPF-7079-099	2026-04-03	Imprimerie Du Stade	P03	2	Magasin
+BPF-7079-100	2026-04-04	FLEURS  et COMPAGNIE  	P08	5	Site web
+BPF-7079-101	2026-04-04	Fleurs Et Compagnie	P04	4	Site web
+BPF-7079-102	2026-04-05	COIFFURE  L'INSTANT  	P07	2	Magasin
+BPF-7079-103	2026-04-06	Épicerie Nguyen Et Fils	P05	3	Magasin
+BPF-7079-104	2026-04-06	Bureau D'études Lambert	P08	2	Magasin
+BPF-7079-105	2026-04-08	fleurs  et compagnie	P01	100	Magasin
+BPF-7079-106	2026-04-09	ÉPICERIE NGUYEN et fils  	P05	1	Magasin
+BPF-7079-107	2026-04-09	Fleurs Et Compagnie	P10	10	Téléphone
+BPF-7079-108	2026-04-10	COIFFURE L'INSTANT	P04	1	Téléphone
+BPF-7079-109	2026-04-11	Épicerie Nguyen Et Fils	P11	5	Magasin
+BPF-7079-110	2026-04-12	Pharmacie De La Basilique	P06	3	Magasin
+BPF-7079-111	2026-04-12	Coiffure L'instant	P01	10	Site web
+BPF-7079-112	2026-04-12	Cabinet Haddad Conseil	P10	10	Site web
+BPF-7079-113	2026-04-13	pharmacie de la basilique  	P03	1	Téléphone
+BPF-7079-114	2026-04-14	 coiffure l'instant	P05	1	Magasin
+BPF-7079-115	2026-04-16	Coiffure L'instant	P05	1	Téléphone
+BPF-7079-116	2026-04-20	Épicerie Nguyen Et Fils	P10	20	Site web
+BPF-7079-117	2026-04-20	 coiffure l'instant	P05	3	Téléphone
+BPF-7079-118	2026-04-22	Pharmacie De La Basilique	P01	25	Magasin
+BPF-7079-119	2026-04-22	COIFFURE L'INSTANT	P01	25	Magasin
+BPF-7079-120	2026-04-23	Coiffure L'instant	P07	5	Téléphone
+BPF-7079-121	2026-04-24	Restaurant Le Saint-Do	P01	10	Magasin
+BPF-7079-122	2026-04-24	Laboratoire Analyses Plus	P08	5	Magasin
+BPF-7079-123	2026-04-24	fleurs  et compagnie  	P11	20	Magasin
+BPF-7079-124	2026-04-25	Bureau D'études Lambert	P02	1	Téléphone
+BPF-7079-125	2026-04-25	Restaurant Le Saint-Do	P06	1	Téléphone
+BPF-7079-126	2026-04-26	Boulangerie Le Fournil	P02	4	Site web
+BPF-7079-127	2026-04-27	bureau d'études lambert	P11	20	Magasin
+BPF-7079-128	2026-04-28	imprimerie du stade	P09	6	Magasin
+BPF-7079-129	2026-04-29	Fleurs Et Compagnie	P10	20	Magasin
+BPF-7079-130	2026-04-29	fleurs  ET compagnie	P08	8	Magasin
+BPF-7079-131	2026-05-02	épicerie NGUYEN ET FILS	P08	2	Site web
+BPF-7079-132	2026-05-03	Boulangerie Le Fournil	P06	4	Magasin
+BPF-7079-133	2026-05-03	épicerie  nguyen et fils  	P06	4	Site web
+BPF-7079-134	2026-05-04	CABINET HADDAD CONSEIL	P09	8	Magasin
+BPF-7079-135	2026-05-04	ÉPICERIE NGUYEN ET  FILS	P07	3	Site web
+BPF-7079-136	2026-05-07	 ferreira rénovation	P02	3	Magasin
+BPF-7079-137	2026-05-08	 PHARMACIE DE la basilique  	P06	1	Magasin
+BPF-7079-138	2026-05-08	CABINET HADDAD CONSEIL	P09	4	Site web
+BPF-7079-139	2026-05-08	 imprimerie du stade	P10	2	Magasin
+BPF-7079-140	2026-05-09	ferreira rénovation  	P03	10	Téléphone
+BPF-7079-141	2026-05-09	 coiffure l'instant  	P06	3	Site web
+BPF-7079-142	2026-05-12	COIFFURE L'INSTANT  	P06	4	Magasin
+BPF-7079-143	2026-05-12	 CABINET HADDAD  CONSEIL	P11	50	Magasin
+BPF-7079-144	2026-05-12	 ferreira  rénovation	P02	4	Téléphone
+BPF-7079-145	2026-05-14	Coiffure L'instant	P04	1	Magasin
+BPF-7079-146	2026-05-14	BUREAU d'études lambert	P04	3	Site web
+BPF-7079-147	2026-05-15	 FLEURS  et COMPAGNIE	P06	1	Magasin
+BPF-7079-148	2026-05-15	Boulangerie Le Fournil	P03	10	Magasin
+BPF-7079-149	2026-05-17	FERREIRA  rénovation  	P01	10	Site web
+BPF-7079-150	2026-05-17	Clinique Vétérinaire Du Canal	P01	25	Site web
+BPF-7079-151	2026-05-18	Boulangerie Le Fournil	P04	1	Site web
+BPF-7079-152	2026-05-18	Ferreira Rénovation	P10	20	Magasin
+BPF-7079-153	2026-05-18	Épicerie Nguyen Et Fils	P11	50	Site web
+BPF-7079-154	2026-05-18	Imprimerie Du Stade	P05	1	Magasin
+BPF-7079-155	2026-05-18	Bureau D'études Lambert	P06	1	Téléphone
+BPF-7079-156	2026-05-19	 COIFFURE L'INSTANT	P02	4	Magasin
+BPF-7079-157	2026-05-19	COIFFURE L'INSTANT	P05	1	Magasin
+BPF-7079-158	2026-05-19	Imprimerie Du Stade	P10	20	Site web
+BPF-7079-159	2026-05-19	Bureau D'études Lambert	P10	5	Site web
+BPF-7079-160	2026-05-21	Coiffure L'instant	P05	4	Magasin
+BPF-7079-161	2026-05-25	IMPRIMERIE DU  STADE  	P05	1	Magasin
+BPF-7079-162	2026-05-26	CABINET haddad CONSEIL  	P10	10	Site web
+BPF-7079-163	2026-05-27	Coiffure L'instant	P03	4	Téléphone
+BPF-7079-164	2026-05-27	Imprimerie Du Stade	P06	2	Magasin
+BPF-7079-165	2026-05-29	Restaurant Le Saint-Do	P02	10	Téléphone
+BPF-7079-166	2026-05-29	BUREAU  D'ÉTUDES LAMBERT	P03	3	Site web
+BPF-7079-167	2026-05-29	 coiffure l'instant	P02	2	Magasin
+BPF-7079-168	2026-05-30	bureau d'études lambert	P04	1	Magasin
+BPF-7079-169	2026-06-02	ÉPICERIE NGUYEN ET FILS  	P10	2	Magasin
+BPF-7079-170	2026-06-02	coiffure l'instant	P09	2	Magasin
+BPF-7079-171	2026-06-03	 CABINET HADDAD CONSEIL	P02	2	Magasin
+BPF-7079-172	2026-06-05	restaurant le saint-do  	P04	6	Site web
+BPF-7079-173	2026-06-06	imprimerie  du stade	P09	1	Téléphone
+BPF-7079-174	2026-06-06	Coiffure L'instant	P10	20	Site web
+BPF-7079-175	2026-06-07	IMPRIMERIE DU STADE  	P05	4	Magasin
+BPF-7079-176	2026-06-08	Épicerie Nguyen Et Fils	P05	2	Site web
+BPF-7079-177	2026-06-09	cabinet  HADDAD CONSEIL  	P10	20	Site web
+BPF-7079-178	2026-06-10	Cabinet Haddad Conseil	P07	2	Magasin
+BPF-7079-179	2026-06-11	BUREAU  D'ÉTUDES LAMBERT	P04	4	Téléphone
+BPF-7079-180	2026-06-15	Coiffure L'instant	P10	30	Site web
+BPF-7079-181	2026-06-15	Ferreira Rénovation	P07	2	Téléphone
+BPF-7079-182	2026-06-16	Bureau D'études Lambert	P05	4	Téléphone
+BPF-7079-183	2026-06-16	 cabinet haddad  conseil	P04	1	Magasin
+BPF-7079-184	2026-06-18	LABORATOIRE ANALYSES PLUS	P09	1	Magasin
+BPF-7079-185	2026-06-20	ÉPICERIE NGUYEN ET FILS	P03	1	Téléphone
+BPF-7079-186	2026-06-20	Laboratoire Analyses Plus	P11	10	Site web
+BPF-7079-187	2026-06-23	Cabinet Haddad Conseil	P06	2	Magasin
+BPF-7079-188	2026-06-23	Restaurant Le Saint-Do	P03	6	Site web
+BPF-7079-189	2026-06-23	Boulangerie Le Fournil	P11	10	Site web
+BPF-7079-190	2026-06-24	RESTAURANT le  saint-do	P01	10	Magasin
+BPF-7079-191	2026-06-24	laboratoire ANALYSES PLUS	P04	1	Magasin
+BPF-7079-192	2026-06-26	Cabinet Haddad Conseil	P07	5	Site web
+BPF-7079-193	2026-06-28	 cabinet haddad conseil	P06	3	Site web
+BPF-7079-194	2026-06-28	PHARMACIE DE LA BASILIQUE	P11	10	Magasin
+BPF-7079-195	2026-06-28	Imprimerie Du Stade	P03	5	Magasin
+BPF-7079-196	2026-06-29	restaurant le saint-do	P05	1	Téléphone

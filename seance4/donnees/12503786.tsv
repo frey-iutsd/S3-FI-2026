@@ -1,0 +1,182 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3258-001	2026-01-03	PRESSING moderne	P05	1	Site web
+BPF-3258-002	2026-01-04	Pressing Moderne	P10	2	Téléphone
+BPF-3258-003	2026-01-04	Optique Rousseau	P05	3	Magasin
+BPF-3258-004	2026-01-06	 AGENCE MERCIER immobilier  	P07	2	Site web
+BPF-3258-005	2026-01-07	Transports Kaya	P09	2	Téléphone
+BPF-3258-006	2026-01-07	Bureau D'études Lambert	P05	3	Magasin
+BPF-3258-007	2026-01-07	pressing  moderne	P10	2	Site web
+BPF-3258-008	2026-01-08	Bureau D'études Lambert	P01	100	Site web
+BPF-3258-009	2026-01-10	Crèche Les Petits Pas	P01	10	Magasin
+BPF-3258-010	2026-01-10	restaurant le  saint-do	P08	1	Magasin
+BPF-3258-011	2026-01-11	 bureau  d'études lambert	P05	1	Téléphone
+BPF-3258-012	2026-01-11	Restaurant Le Saint-Do	P09	6	Magasin
+BPF-3258-013	2026-01-11	Pressing Moderne	P02	10	Site web
+BPF-3258-014	2026-01-12	coiffure  l'instant	P11	20	Téléphone
+BPF-3258-015	2026-01-12	Transports Kaya	P10	20	Site web
+BPF-3258-016	2026-01-17	CRÈCHE LES PETITS  PAS  	P06	2	Magasin
+BPF-3258-017	2026-01-19	Garage Diallo Auto	P07	5	Site web
+BPF-3258-018	2026-01-20	TRANSPORTS kaya	P06	2	Téléphone
+BPF-3258-019	2026-01-22	restaurant le saint-do	P06	3	Site web
+BPF-3258-020	2026-01-23	PRESSING MODERNE  	P08	3	Téléphone
+BPF-3258-021	2026-01-24	crèche les petits pas	P11	50	Magasin
+BPF-3258-022	2026-01-27	fleurs et  compagnie	P09	2	Magasin
+BPF-3258-023	2026-01-28	Pressing Moderne	P04	2	Site web
+BPF-3258-024	2026-01-30	BUREAU  D'ÉTUDES LAMBERT  	P06	4	Magasin
+BPF-3258-025	2026-01-30	optique  rousseau	P09	4	Magasin
+BPF-3258-026	2026-01-31	crèche les petits pas  	P05	3	Site web
+BPF-3258-027	2026-02-02	Restaurant Le Saint-Do	P05	1	Magasin
+BPF-3258-028	2026-02-02	Taxi Plaine Express	P10	30	Magasin
+BPF-3258-029	2026-02-05	agence mercier immobilier  	P08	2	Téléphone
+BPF-3258-030	2026-02-08	 restaurant le saint-do  	P10	10	Magasin
+BPF-3258-031	2026-02-08	taxi plaine express	P11	20	Magasin
+BPF-3258-032	2026-02-08	Transports Kaya	P10	5	Site web
+BPF-3258-033	2026-02-11	 RESTAURANT LE SAINT-DO  	P10	10	Téléphone
+BPF-3258-034	2026-02-13	 BUREAU  D'ÉTUDES LAMBERT	P04	1	Magasin
+BPF-3258-035	2026-02-14	PRESSING MODERNE	P11	40	Magasin
+BPF-3258-036	2026-02-15	Optique Rousseau	P03	2	Magasin
+BPF-3258-037	2026-02-15	CRÈCHE LES PETITS PAS	P10	5	Magasin
+BPF-3258-038	2026-02-17	Restaurant Le Saint-Do	P08	8	Téléphone
+BPF-3258-039	2026-02-17	restaurant le saint-do	P05	2	Téléphone
+BPF-3258-040	2026-02-17	Transports Kaya	P05	1	Téléphone
+BPF-3258-041	2026-02-17	 TRANSPORTS  kaya	P11	5	Site web
+BPF-3258-042	2026-02-20	Bureau D'études Lambert	P07	2	Magasin
+BPF-3258-043	2026-02-20	RESTAURANT LE SAINT-DO	P04	2	Site web
+BPF-3258-044	2026-02-21	Laboratoire Analyses Plus	P04	2	Site web
+BPF-3258-045	2026-02-22	TAXI plaine EXPRESS	P08	10	Téléphone
+BPF-3258-046	2026-02-22	COIFFURE L'INSTANT	P08	10	Magasin
+BPF-3258-047	2026-02-24	Optique Rousseau	P08	2	Site web
+BPF-3258-048	2026-02-25	FLEURS ET COMPAGNIE	P10	10	Magasin
+BPF-3258-049	2026-02-25	 OPTIQUE ROUSSEAU	P04	4	Magasin
+BPF-3258-050	2026-02-26	Optique Rousseau	P08	8	Site web
+BPF-3258-051	2026-02-26	Pressing Moderne	P02	4	Site web
+BPF-3258-052	2026-02-27	 bureau d'études lambert  	P02	3	Site web
+BPF-3258-053	2026-03-01	 OPTIQUE rousseau	P04	6	Magasin
+BPF-3258-054	2026-03-03	AGENCE  MERCIER IMMOBILIER	P05	3	Magasin
+BPF-3258-055	2026-03-03	 TAXI PLAINE EXPRESS  	P11	40	Magasin
+BPF-3258-056	2026-03-03	Bureau D'études Lambert	P09	4	Téléphone
+BPF-3258-057	2026-03-04	Restaurant Le Saint-Do	P04	4	Magasin
+BPF-3258-058	2026-03-04	 GARAGE DIALLO AUTO  	P07	1	Téléphone
+BPF-3258-059	2026-03-04	 TRANSPORTS KAYA	P11	20	Magasin
+BPF-3258-060	2026-03-08	RESTAURANT LE SAINT-DO  	P10	5	Site web
+BPF-3258-061	2026-03-09	 LABORATOIRE ANALYSES PLUS	P06	2	Site web
+BPF-3258-062	2026-03-09	Transports Kaya	P08	5	Site web
+BPF-3258-063	2026-03-12	transports kaya	P02	5	Site web
+BPF-3258-064	2026-03-12	Taxi Plaine Express	P07	1	Site web
+BPF-3258-065	2026-03-16	Taxi Plaine Express	P09	6	Site web
+BPF-3258-066	2026-03-17	COIFFURE L'INSTANT	P06	3	Magasin
+BPF-3258-067	2026-03-18	Restaurant Le Saint-Do	P08	5	Téléphone
+BPF-3258-068	2026-03-19	Transports Kaya	P09	2	Téléphone
+BPF-3258-069	2026-03-20	agence mercier  IMMOBILIER	P02	2	Magasin
+BPF-3258-070	2026-03-22	Agence Mercier Immobilier	P07	2	Magasin
+BPF-3258-071	2026-03-22	restaurant le saint-do	P10	10	Magasin
+BPF-3258-072	2026-03-23	Restaurant Le Saint-Do	P11	5	Magasin
+BPF-3258-073	2026-03-23	FLEURS ET COMPAGNIE	P09	4	Site web
+BPF-3258-074	2026-03-26	BUREAU D'ÉTUDES LAMBERT  	P11	20	Magasin
+BPF-3258-075	2026-03-30	 OPTIQUE  ROUSSEAU	P04	2	Site web
+BPF-3258-076	2026-04-01	COIFFURE L'INSTANT	P11	20	Magasin
+BPF-3258-077	2026-04-04	Garage Diallo Auto	P05	2	Magasin
+BPF-3258-078	2026-04-05	TRANSPORTS KAYA	P07	2	Site web
+BPF-3258-079	2026-04-05	Restaurant Le Saint-Do	P10	30	Magasin
+BPF-3258-080	2026-04-06	bureau d'études lambert	P04	1	Magasin
+BPF-3258-081	2026-04-06	 optique rousseau	P11	20	Magasin
+BPF-3258-082	2026-04-07	 garage diallo AUTO	P08	8	Site web
+BPF-3258-083	2026-04-07	transports  kaya	P06	3	Site web
+BPF-3258-084	2026-04-08	Transports Kaya	P08	10	Téléphone
+BPF-3258-085	2026-04-09	bureau D'ÉTUDES LAMBERT	P11	20	Téléphone
+BPF-3258-086	2026-04-10	 bureau d'études lambert	P11	50	Magasin
+BPF-3258-087	2026-04-11	coiffure l'instant  	P02	4	Site web
+BPF-3258-088	2026-04-11	Agence Mercier Immobilier	P08	3	Site web
+BPF-3258-089	2026-04-11	 optique ROUSSEAU	P11	20	Site web
+BPF-3258-090	2026-04-12	 RESTAURANT le SAINT-DO  	P04	2	Téléphone
+BPF-3258-091	2026-04-13	bureau d'études lambert	P09	1	Magasin
+BPF-3258-092	2026-04-14	Transports Kaya	P05	1	Site web
+BPF-3258-093	2026-04-14	Bureau D'études Lambert	P03	10	Magasin
+BPF-3258-094	2026-04-15	Garage Diallo Auto	P09	2	Magasin
+BPF-3258-095	2026-04-15	 BUREAU D'ÉTUDES LAMBERT	P08	5	Téléphone
+BPF-3258-096	2026-04-16	taxi PLAINE express  	P04	3	Site web
+BPF-3258-097	2026-04-17	PRESSING MODERNE	P06	4	Téléphone
+BPF-3258-098	2026-04-17	BUREAU  D'ÉTUDES lambert	P01	25	Magasin
+BPF-3258-099	2026-04-18	Crèche Les Petits Pas	P01	20	Magasin
+BPF-3258-100	2026-04-18	coiffure l'instant	P09	6	Téléphone
+BPF-3258-101	2026-04-18	COIFFURE L'INSTANT	P04	3	Téléphone
+BPF-3258-102	2026-04-19	Taxi Plaine Express	P11	20	Magasin
+BPF-3258-103	2026-04-19	pressing moderne	P05	1	Site web
+BPF-3258-104	2026-04-20	Agence Mercier Immobilier	P10	20	Site web
+BPF-3258-105	2026-04-21	taxi  plaine express	P09	2	Magasin
+BPF-3258-106	2026-04-22	COIFFURE L'INSTANT	P03	1	Téléphone
+BPF-3258-107	2026-04-23	Pressing Moderne	P06	1	Téléphone
+BPF-3258-108	2026-04-23	 LABORATOIRE analyses plus	P11	5	Site web
+BPF-3258-109	2026-04-25	Restaurant Le Saint-Do	P04	1	Site web
+BPF-3258-110	2026-04-26	Crèche Les Petits Pas	P08	8	Site web
+BPF-3258-111	2026-04-26	coiffure l'instant	P08	8	Magasin
+BPF-3258-112	2026-04-27	Fleurs Et Compagnie	P08	1	Téléphone
+BPF-3258-113	2026-04-27	coiffure l'instant	P10	2	Site web
+BPF-3258-114	2026-04-27	taxi plaine express	P07	2	Site web
+BPF-3258-115	2026-04-27	laboratoire analyses  plus	P11	20	Magasin
+BPF-3258-116	2026-04-28	Agence Mercier Immobilier	P05	3	Téléphone
+BPF-3258-117	2026-04-28	 GARAGE  DIALLO AUTO	P03	4	Site web
+BPF-3258-118	2026-04-30	AGENCE MERCIER IMMOBILIER	P05	3	Magasin
+BPF-3258-119	2026-05-01	Transports Kaya	P09	6	Magasin
+BPF-3258-120	2026-05-02	 restaurant LE SAINT-DO	P01	40	Site web
+BPF-3258-121	2026-05-02	taxi  PLAINE EXPRESS	P04	2	Magasin
+BPF-3258-122	2026-05-04	Transports Kaya	P09	8	Site web
+BPF-3258-123	2026-05-04	RESTAURANT LE SAINT-DO	P07	1	Magasin
+BPF-3258-124	2026-05-06	Garage Diallo Auto	P06	1	Magasin
+BPF-3258-125	2026-05-06	Crèche Les Petits Pas	P09	2	Magasin
+BPF-3258-126	2026-05-06	GARAGE DIALLO AUTO	P07	2	Site web
+BPF-3258-127	2026-05-08	Crèche Les Petits Pas	P11	20	Site web
+BPF-3258-128	2026-05-08	pressing moderne	P01	100	Site web
+BPF-3258-129	2026-05-09	 LABORATOIRE  ANALYSES PLUS	P07	2	Téléphone
+BPF-3258-130	2026-05-09	bureau d'études lambert	P09	2	Téléphone
+BPF-3258-131	2026-05-09	TRANSPORTS KAYA	P04	1	Site web
+BPF-3258-132	2026-05-10	Garage Diallo Auto	P11	40	Magasin
+BPF-3258-133	2026-05-12	Optique Rousseau	P05	3	Site web
+BPF-3258-134	2026-05-14	Bureau D'études Lambert	P10	5	Magasin
+BPF-3258-135	2026-05-14	Taxi Plaine Express	P08	2	Magasin
+BPF-3258-136	2026-05-16	COIFFURE  l'instant  	P06	1	Site web
+BPF-3258-137	2026-05-17	pressing moderne	P10	30	Magasin
+BPF-3258-138	2026-05-22	Pressing Moderne	P08	1	Magasin
+BPF-3258-139	2026-05-23	 LABORATOIRE ANALYSES PLUS	P07	5	Site web
+BPF-3258-140	2026-05-24	Transports Kaya	P05	1	Site web
+BPF-3258-141	2026-05-24	 TRANSPORTS KAYA	P09	6	Magasin
+BPF-3258-142	2026-05-25	laboratoire analyses  plus  	P11	5	Magasin
+BPF-3258-143	2026-05-25	Coiffure L'instant	P06	1	Magasin
+BPF-3258-144	2026-05-25	 TRANSPORTS  KAYA	P07	2	Magasin
+BPF-3258-145	2026-05-27	Taxi Plaine Express	P06	3	Téléphone
+BPF-3258-146	2026-05-29	 RESTAURANT  LE SAINT-DO	P11	50	Téléphone
+BPF-3258-147	2026-05-30	RESTAURANT le saint-do	P04	2	Site web
+BPF-3258-148	2026-05-31	Taxi Plaine Express	P08	1	Téléphone
+BPF-3258-149	2026-05-31	Garage Diallo Auto	P10	30	Magasin
+BPF-3258-150	2026-05-31	Garage Diallo Auto	P07	1	Magasin
+BPF-3258-151	2026-06-01	 COIFFURE l'instant	P09	2	Magasin
+BPF-3258-152	2026-06-02	crèche les petits pas	P04	2	Magasin
+BPF-3258-153	2026-06-03	fleurs et  compagnie	P08	8	Site web
+BPF-3258-154	2026-06-04	Bureau D'études Lambert	P03	6	Site web
+BPF-3258-155	2026-06-07	bureau d'études  lambert	P06	3	Magasin
+BPF-3258-156	2026-06-07	TAXI PLAINE EXPRESS	P03	2	Téléphone
+BPF-3258-157	2026-06-08	 garage diallo auto	P05	1	Site web
+BPF-3258-158	2026-06-08	garage diallo  auto	P10	10	Magasin
+BPF-3258-159	2026-06-09	coiffure l'instant	P11	10	Magasin
+BPF-3258-160	2026-06-09	TAXI  PLAINE EXPRESS	P04	2	Téléphone
+BPF-3258-161	2026-06-10	OPTIQUE rousseau  	P11	20	Magasin
+BPF-3258-162	2026-06-12	 BUREAU  D'ÉTUDES LAMBERT	P11	20	Magasin
+BPF-3258-163	2026-06-13	Crèche Les Petits Pas	P04	3	Téléphone
+BPF-3258-164	2026-06-13	coiffure L'INSTANT	P09	2	Site web
+BPF-3258-165	2026-06-15	 laboratoire  analyses plus  	P11	20	Site web
+BPF-3258-166	2026-06-15	restaurant le saint-do	P04	6	Magasin
+BPF-3258-167	2026-06-16	Laboratoire Analyses Plus	P11	20	Site web
+BPF-3258-168	2026-06-16	TAXI  PLAINE EXPRESS	P10	30	Site web
+BPF-3258-169	2026-06-17	Pressing Moderne	P10	10	Magasin
+BPF-3258-170	2026-06-18	PRESSING  MODERNE  	P08	3	Magasin
+BPF-3258-171	2026-06-18	 crèche les petits pas  	P08	10	Téléphone
+BPF-3258-172	2026-06-18	Bureau D'études Lambert	P06	2	Magasin
+BPF-3258-173	2026-06-19	Pressing Moderne	P06	2	Site web
+BPF-3258-174	2026-06-20	taxi plaine  express	P08	2	Site web
+BPF-3258-175	2026-06-22	Fleurs Et Compagnie	P10	20	Site web
+BPF-3258-176	2026-06-25	optique ROUSSEAU  	P11	20	Téléphone
+BPF-3258-177	2026-06-25	Bureau D'études Lambert	P04	6	Magasin
+BPF-3258-178	2026-06-27	Crèche Les Petits Pas	P10	10	Site web
+BPF-3258-179	2026-06-28	FLEURS ET COMPAGNIE	P06	4	Téléphone
+BPF-3258-180	2026-06-29	Transports Kaya	P11	40	Site web
+BPF-3258-181	2026-06-30	fleurs et compagnie  	P11	10	Téléphone

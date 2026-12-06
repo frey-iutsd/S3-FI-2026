@@ -1,0 +1,199 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8599-001	2026-01-05	CLINIQUE vétérinaire DU CANAL	P01	5	Magasin
+BPF-8599-002	2026-01-05	Pharmacie De La Basilique	P09	6	Site web
+BPF-8599-003	2026-01-07	 fleurs et compagnie	P09	2	Site web
+BPF-8599-004	2026-01-07	Ferreira Rénovation	P01	50	Magasin
+BPF-8599-005	2026-01-07	OPTIQUE rousseau	P04	1	Site web
+BPF-8599-006	2026-01-08	Auto-École Camara	P07	2	Magasin
+BPF-8599-007	2026-01-08	Menuiserie Bouzid	P07	1	Magasin
+BPF-8599-008	2026-01-08	 clinique vétérinaire DU CANAL	P09	6	Site web
+BPF-8599-009	2026-01-09	 CLINIQUE  vétérinaire DU CANAL  	P02	5	Téléphone
+BPF-8599-010	2026-01-10	fleurs et  compagnie	P09	8	Site web
+BPF-8599-011	2026-01-11	menuiserie  bouzid	P08	3	Magasin
+BPF-8599-012	2026-01-12	pharmacie  DE LA BASILIQUE	P04	1	Téléphone
+BPF-8599-013	2026-01-13	Clinique Vétérinaire Du Canal	P09	6	Site web
+BPF-8599-014	2026-01-13	Pharmacie De La Basilique	P04	6	Magasin
+BPF-8599-015	2026-01-14	clinique vétérinaire du canal  	P03	2	Magasin
+BPF-8599-016	2026-01-14	FLEURS ET COMPAGNIE	P09	1	Téléphone
+BPF-8599-017	2026-01-15	Clinique Vétérinaire Du Canal	P06	4	Site web
+BPF-8599-018	2026-01-18	CLINIQUE VÉTÉRINAIRE  DU CANAL  	P11	5	Site web
+BPF-8599-019	2026-01-20	Clinique Vétérinaire Du Canal	P06	1	Magasin
+BPF-8599-020	2026-01-20	MENUISERIE BOUZID	P04	2	Téléphone
+BPF-8599-021	2026-01-20	IMPRIMERIE  du stade	P01	50	Magasin
+BPF-8599-022	2026-01-21	Ferreira Rénovation	P06	2	Magasin
+BPF-8599-023	2026-01-23	Clinique Vétérinaire Du Canal	P04	4	Magasin
+BPF-8599-024	2026-01-26	Fleurs Et Compagnie	P11	50	Site web
+BPF-8599-025	2026-01-26	Clinique Vétérinaire Du Canal	P01	100	Magasin
+BPF-8599-026	2026-01-26	Menuiserie Bouzid	P03	10	Site web
+BPF-8599-027	2026-01-30	imprimerie DU STADE	P09	8	Magasin
+BPF-8599-028	2026-01-31	Épicerie Nguyen Et Fils	P04	2	Magasin
+BPF-8599-029	2026-02-01	Imprimerie Du Stade	P02	3	Site web
+BPF-8599-030	2026-02-02	Ferreira Rénovation	P07	2	Site web
+BPF-8599-031	2026-02-02	 auto-école camara  	P03	5	Magasin
+BPF-8599-032	2026-02-03	Pharmacie De La Basilique	P07	2	Site web
+BPF-8599-033	2026-02-04	imprimerie  du stade	P02	4	Téléphone
+BPF-8599-034	2026-02-05	Ferreira Rénovation	P04	1	Magasin
+BPF-8599-035	2026-02-05	Fleurs Et Compagnie	P03	6	Magasin
+BPF-8599-036	2026-02-05	Ferreira Rénovation	P09	6	Téléphone
+BPF-8599-037	2026-02-06	 ÉPICERIE NGUYEN ET  FILS  	P02	3	Site web
+BPF-8599-038	2026-02-06	OPTIQUE rousseau  	P09	2	Site web
+BPF-8599-039	2026-02-07	 MENUISERIE  bouzid	P02	5	Site web
+BPF-8599-040	2026-02-07	clinique VÉTÉRINAIRE  du canal  	P09	6	Site web
+BPF-8599-041	2026-02-08	Auto-École Camara	P02	4	Site web
+BPF-8599-042	2026-02-09	FERREIRA RÉNOVATION  	P05	1	Magasin
+BPF-8599-043	2026-02-11	menuiserie bouzid	P06	3	Magasin
+BPF-8599-044	2026-02-12	FLEURS ET COMPAGNIE  	P09	1	Site web
+BPF-8599-045	2026-02-12	Imprimerie Du Stade	P10	10	Site web
+BPF-8599-046	2026-02-12	Imprimerie Du Stade	P08	2	Magasin
+BPF-8599-047	2026-02-12	MENUISERIE BOUZID	P05	4	Site web
+BPF-8599-048	2026-02-14	Ferreira Rénovation	P04	1	Magasin
+BPF-8599-049	2026-02-15	IMPRIMERIE DU STADE	P02	4	Téléphone
+BPF-8599-050	2026-02-16	Auto-École Camara	P09	8	Téléphone
+BPF-8599-051	2026-02-18	optique  ROUSSEAU	P11	50	Site web
+BPF-8599-052	2026-02-18	Clinique Vétérinaire Du Canal	P07	2	Magasin
+BPF-8599-053	2026-02-19	 fleurs et compagnie	P04	4	Magasin
+BPF-8599-054	2026-02-19	pharmacie  de la basilique	P04	4	Magasin
+BPF-8599-055	2026-02-19	FLEURS ET  COMPAGNIE	P07	3	Site web
+BPF-8599-056	2026-02-20	TAXI PLAINE EXPRESS	P08	2	Site web
+BPF-8599-057	2026-02-20	Fleurs Et Compagnie	P11	10	Magasin
+BPF-8599-058	2026-02-22	GARAGE DIALLO AUTO	P01	40	Magasin
+BPF-8599-059	2026-02-22	optique ROUSSEAU	P09	2	Téléphone
+BPF-8599-060	2026-02-23	FERREIRA RÉNOVATION  	P10	20	Magasin
+BPF-8599-061	2026-02-23	Pharmacie De La Basilique	P10	20	Magasin
+BPF-8599-062	2026-02-23	 GARAGE DIALLO AUTO  	P11	10	Téléphone
+BPF-8599-063	2026-02-24	IMPRIMERIE DU STADE  	P06	4	Site web
+BPF-8599-064	2026-02-25	Clinique Vétérinaire Du Canal	P01	50	Magasin
+BPF-8599-065	2026-02-25	menuiserie bouzid	P11	50	Site web
+BPF-8599-066	2026-02-25	épicerie nguyen ET fils	P09	8	Magasin
+BPF-8599-067	2026-02-27	optique rousseau	P04	1	Magasin
+BPF-8599-068	2026-02-28	Ferreira Rénovation	P02	4	Site web
+BPF-8599-069	2026-03-01	GARAGE diallo auto	P05	3	Site web
+BPF-8599-070	2026-03-01	Optique Rousseau	P07	1	Site web
+BPF-8599-071	2026-03-01	OPTIQUE rousseau	P04	2	Magasin
+BPF-8599-072	2026-03-02	ferreira rénovation	P11	5	Téléphone
+BPF-8599-073	2026-03-02	PHARMACIE DE LA BASILIQUE	P04	1	Magasin
+BPF-8599-074	2026-03-04	 clinique vétérinaire du canal  	P02	3	Magasin
+BPF-8599-075	2026-03-06	pharmacie de la basilique  	P09	8	Site web
+BPF-8599-076	2026-03-06	Épicerie Nguyen Et Fils	P03	2	Magasin
+BPF-8599-077	2026-03-07	 imprimerie du stade	P09	4	Magasin
+BPF-8599-078	2026-03-07	 ÉPICERIE  nguyen et fils	P01	100	Téléphone
+BPF-8599-079	2026-03-08	Fleurs Et Compagnie	P11	10	Site web
+BPF-8599-080	2026-03-10	Clinique Vétérinaire Du Canal	P09	1	Téléphone
+BPF-8599-081	2026-03-11	Fleurs Et Compagnie	P09	4	Magasin
+BPF-8599-082	2026-03-12	Clinique Vétérinaire Du Canal	P03	4	Site web
+BPF-8599-083	2026-03-12	Optique Rousseau	P02	2	Téléphone
+BPF-8599-084	2026-03-14	IMPRIMERIE DU  STADE  	P10	20	Site web
+BPF-8599-085	2026-03-14	clinique vétérinaire DU canal	P06	4	Téléphone
+BPF-8599-086	2026-03-15	 optique ROUSSEAU  	P04	2	Site web
+BPF-8599-087	2026-03-17	Ferreira Rénovation	P09	6	Site web
+BPF-8599-088	2026-03-17	Optique Rousseau	P01	5	Site web
+BPF-8599-089	2026-03-19	FLEURS  ET COMPAGNIE	P11	40	Site web
+BPF-8599-090	2026-03-19	FLEURS ET COMPAGNIE	P11	40	Téléphone
+BPF-8599-091	2026-03-19	clinique vétérinaire DU canal	P05	2	Magasin
+BPF-8599-092	2026-03-19	 épicerie NGUYEN ET  fils  	P11	20	Magasin
+BPF-8599-093	2026-03-20	imprimerie du  stade	P05	2	Magasin
+BPF-8599-094	2026-03-21	Menuiserie Bouzid	P05	1	Magasin
+BPF-8599-095	2026-03-24	MENUISERIE  bouzid	P09	2	Site web
+BPF-8599-096	2026-03-24	Fleurs Et Compagnie	P09	1	Magasin
+BPF-8599-097	2026-03-24	Fleurs Et Compagnie	P11	50	Magasin
+BPF-8599-098	2026-03-26	Auto-École Camara	P03	5	Magasin
+BPF-8599-099	2026-03-27	optique  rousseau	P07	3	Magasin
+BPF-8599-100	2026-03-29	Menuiserie Bouzid	P09	6	Site web
+BPF-8599-101	2026-03-29	OPTIQUE  ROUSSEAU  	P07	2	Magasin
+BPF-8599-102	2026-03-30	Clinique Vétérinaire Du Canal	P10	10	Téléphone
+BPF-8599-103	2026-03-30	 fleurs  et COMPAGNIE  	P03	6	Site web
+BPF-8599-104	2026-03-31	OPTIQUE ROUSSEAU	P11	5	Téléphone
+BPF-8599-105	2026-04-01	Menuiserie Bouzid	P01	40	Magasin
+BPF-8599-106	2026-04-03	FERREIRA RÉNOVATION  	P07	1	Magasin
+BPF-8599-107	2026-04-03	Garage Diallo Auto	P04	2	Site web
+BPF-8599-108	2026-04-04	CLINIQUE vétérinaire du  canal	P08	10	Site web
+BPF-8599-109	2026-04-07	Fleurs Et Compagnie	P06	1	Magasin
+BPF-8599-110	2026-04-08	Ferreira Rénovation	P08	8	Magasin
+BPF-8599-111	2026-04-08	Imprimerie Du Stade	P07	2	Téléphone
+BPF-8599-112	2026-04-09	OPTIQUE rousseau	P07	5	Magasin
+BPF-8599-113	2026-04-10	Garage Diallo Auto	P07	1	Téléphone
+BPF-8599-114	2026-04-11	 clinique vétérinaire du canal	P03	5	Magasin
+BPF-8599-115	2026-04-11	MENUISERIE BOUZID  	P03	6	Magasin
+BPF-8599-116	2026-04-12	Ferreira Rénovation	P10	30	Téléphone
+BPF-8599-117	2026-04-13	OPTIQUE ROUSSEAU	P07	5	Site web
+BPF-8599-118	2026-04-13	 menuiserie bouzid	P10	5	Site web
+BPF-8599-119	2026-04-14	FLEURS ET COMPAGNIE	P11	20	Site web
+BPF-8599-120	2026-04-14	 taxi plaine  express	P11	50	Téléphone
+BPF-8599-121	2026-04-14	CLINIQUE  VÉTÉRINAIRE DU CANAL	P05	4	Magasin
+BPF-8599-122	2026-04-15	Imprimerie Du Stade	P01	5	Site web
+BPF-8599-123	2026-04-16	FERREIRA RÉNOVATION  	P02	4	Magasin
+BPF-8599-124	2026-04-17	Fleurs Et Compagnie	P05	2	Magasin
+BPF-8599-125	2026-04-18	FERREIRA RÉNOVATION	P09	4	Téléphone
+BPF-8599-126	2026-04-19	 auto-école camara  	P06	1	Téléphone
+BPF-8599-127	2026-04-19	MENUISERIE  bouzid	P03	10	Magasin
+BPF-8599-128	2026-04-21	Menuiserie Bouzid	P11	50	Magasin
+BPF-8599-129	2026-04-21	auto-école CAMARA	P11	20	Site web
+BPF-8599-130	2026-04-22	menuiserie  bouzid  	P03	3	Téléphone
+BPF-8599-131	2026-04-28	Taxi Plaine Express	P04	3	Site web
+BPF-8599-132	2026-04-28	Imprimerie Du Stade	P07	1	Magasin
+BPF-8599-133	2026-04-28	MENUISERIE BOUZID  	P02	2	Site web
+BPF-8599-134	2026-04-28	Imprimerie Du Stade	P06	1	Magasin
+BPF-8599-135	2026-04-29	Ferreira Rénovation	P08	10	Site web
+BPF-8599-136	2026-04-29	Menuiserie Bouzid	P10	20	Site web
+BPF-8599-137	2026-04-30	Menuiserie Bouzid	P06	1	Magasin
+BPF-8599-138	2026-05-01	Menuiserie Bouzid	P08	10	Magasin
+BPF-8599-139	2026-05-01	Agence Mercier Immobilier	P11	40	Magasin
+BPF-8599-140	2026-05-02	 CLINIQUE VÉTÉRINAIRE DU CANAL	P11	5	Site web
+BPF-8599-141	2026-05-05	Optique Rousseau	P08	1	Magasin
+BPF-8599-142	2026-05-06	Taxi Plaine Express	P06	3	Site web
+BPF-8599-143	2026-05-07	 GARAGE DIALLO AUTO	P04	6	Magasin
+BPF-8599-144	2026-05-07	menuiserie bouzid	P05	1	Magasin
+BPF-8599-145	2026-05-08	 IMPRIMERIE du  stade	P04	3	Site web
+BPF-8599-146	2026-05-10	TAXI PLAINE EXPRESS	P08	3	Téléphone
+BPF-8599-147	2026-05-12	Fleurs Et Compagnie	P01	5	Site web
+BPF-8599-148	2026-05-14	menuiserie  bouzid	P02	2	Site web
+BPF-8599-149	2026-05-14	Imprimerie Du Stade	P07	5	Site web
+BPF-8599-150	2026-05-15	auto-école camara	P08	5	Site web
+BPF-8599-151	2026-05-15	Fleurs Et Compagnie	P09	4	Magasin
+BPF-8599-152	2026-05-16	PHARMACIE DE LA BASILIQUE	P02	5	Téléphone
+BPF-8599-153	2026-05-16	 optique rousseau  	P07	2	Magasin
+BPF-8599-154	2026-05-16	 clinique vétérinaire DU  canal	P07	5	Site web
+BPF-8599-155	2026-05-19	Taxi Plaine Express	P11	5	Magasin
+BPF-8599-156	2026-05-19	imprimerie du stade	P05	1	Téléphone
+BPF-8599-157	2026-05-21	 FLEURS et COMPAGNIE	P11	40	Magasin
+BPF-8599-158	2026-05-22	FLEURS ET  COMPAGNIE  	P03	4	Site web
+BPF-8599-159	2026-05-23	optique rousseau	P02	5	Site web
+BPF-8599-160	2026-05-23	MENUISERIE  BOUZID	P01	40	Site web
+BPF-8599-161	2026-05-24	Fleurs Et Compagnie	P09	1	Magasin
+BPF-8599-162	2026-05-24	FERREIRA RÉNOVATION  	P04	2	Magasin
+BPF-8599-163	2026-05-26	optique  rousseau	P01	100	Site web
+BPF-8599-164	2026-05-26	imprimerie  du stade	P10	20	Magasin
+BPF-8599-165	2026-05-28	Épicerie Nguyen Et Fils	P10	20	Téléphone
+BPF-8599-166	2026-05-28	OPTIQUE ROUSSEAU	P03	4	Site web
+BPF-8599-167	2026-06-01	fleurs et compagnie	P09	4	Magasin
+BPF-8599-168	2026-06-02	CLINIQUE  VÉTÉRINAIRE DU canal	P05	1	Magasin
+BPF-8599-169	2026-06-03	pharmacie de la basilique	P07	3	Site web
+BPF-8599-170	2026-06-03	 OPTIQUE ROUSSEAU	P07	1	Magasin
+BPF-8599-171	2026-06-04	Pharmacie De La Basilique	P06	1	Magasin
+BPF-8599-172	2026-06-05	 CLINIQUE VÉTÉRINAIRE DU CANAL	P03	2	Téléphone
+BPF-8599-173	2026-06-07	CLINIQUE VÉTÉRINAIRE DU CANAL  	P06	4	Magasin
+BPF-8599-174	2026-06-08	menuiserie bouzid	P05	3	Magasin
+BPF-8599-175	2026-06-08	 épicerie nguyen et  FILS	P04	1	Magasin
+BPF-8599-176	2026-06-08	Optique Rousseau	P09	4	Site web
+BPF-8599-177	2026-06-09	menuiserie  bouzid  	P08	2	Téléphone
+BPF-8599-178	2026-06-10	Garage Diallo Auto	P11	20	Téléphone
+BPF-8599-179	2026-06-12	Agence Mercier Immobilier	P02	1	Site web
+BPF-8599-180	2026-06-12	garage diallo AUTO	P09	4	Téléphone
+BPF-8599-181	2026-06-12	Optique Rousseau	P04	1	Téléphone
+BPF-8599-182	2026-06-13	Optique Rousseau	P09	4	Téléphone
+BPF-8599-183	2026-06-14	optique  ROUSSEAU	P05	1	Magasin
+BPF-8599-184	2026-06-14	Pharmacie De La Basilique	P02	2	Magasin
+BPF-8599-185	2026-06-15	Menuiserie Bouzid	P11	40	Site web
+BPF-8599-186	2026-06-15	auto-école camara	P08	3	Magasin
+BPF-8599-187	2026-06-15	 ferreira  rénovation	P02	1	Magasin
+BPF-8599-188	2026-06-16	Garage Diallo Auto	P02	3	Site web
+BPF-8599-189	2026-06-18	IMPRIMERIE DU STADE	P04	2	Magasin
+BPF-8599-190	2026-06-20	IMPRIMERIE  DU STADE	P01	25	Site web
+BPF-8599-191	2026-06-20	fleurs ET COMPAGNIE  	P01	40	Téléphone
+BPF-8599-192	2026-06-21	 clinique vétérinaire du canal	P11	10	Magasin
+BPF-8599-193	2026-06-22	Clinique Vétérinaire Du Canal	P11	50	Site web
+BPF-8599-194	2026-06-25	 clinique VÉTÉRINAIRE du  canal	P01	100	Téléphone
+BPF-8599-195	2026-06-28	Imprimerie Du Stade	P11	40	Magasin
+BPF-8599-196	2026-06-28	CLINIQUE VÉTÉRINAIRE DU canal  	P03	4	Site web
+BPF-8599-197	2026-06-28	imprimerie du stade	P04	2	Téléphone
+BPF-8599-198	2026-06-28	Garage Diallo Auto	P09	8	Téléphone

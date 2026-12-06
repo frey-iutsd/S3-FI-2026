@@ -1,0 +1,189 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2315-001	2026-01-03	ferreira  rénovation	P01	50	Site web
+BPF-2315-002	2026-01-05	HÔTEL LES TILLEULS	P08	2	Site web
+BPF-2315-003	2026-01-05	HÔTEL  LES tilleuls	P08	2	Site web
+BPF-2315-004	2026-01-09	 HÔTEL LES TILLEULS	P11	40	Site web
+BPF-2315-005	2026-01-11	Optique Rousseau	P02	2	Magasin
+BPF-2315-006	2026-01-11	Crèche Les Petits Pas	P05	3	Téléphone
+BPF-2315-007	2026-01-11	Hôtel Les Tilleuls	P08	1	Téléphone
+BPF-2315-008	2026-01-12	Hôtel Les Tilleuls	P02	10	Site web
+BPF-2315-009	2026-01-13	 ferreira RÉNOVATION  	P03	1	Site web
+BPF-2315-010	2026-01-13	 épicerie  nguyen et fils  	P04	3	Magasin
+BPF-2315-011	2026-01-13	Cabinet Haddad Conseil	P04	2	Site web
+BPF-2315-012	2026-01-13	OPTIQUE ROUSSEAU	P06	4	Site web
+BPF-2315-013	2026-01-14	imprimerie  du stade  	P01	40	Téléphone
+BPF-2315-014	2026-01-14	Hôtel Les Tilleuls	P02	2	Magasin
+BPF-2315-015	2026-01-15	 ferreira  rénovation  	P01	50	Site web
+BPF-2315-016	2026-01-16	cabinet haddad  conseil  	P02	10	Téléphone
+BPF-2315-017	2026-01-16	Transports Kaya	P10	10	Magasin
+BPF-2315-018	2026-01-17	Imprimerie Du Stade	P10	2	Téléphone
+BPF-2315-019	2026-01-17	Taxi Plaine Express	P03	4	Magasin
+BPF-2315-020	2026-01-18	 IMPRIMERIE DU STADE	P06	4	Site web
+BPF-2315-021	2026-01-18	Optique Rousseau	P05	4	Magasin
+BPF-2315-022	2026-01-19	CRÈCHE LES PETITS  PAS	P04	1	Magasin
+BPF-2315-023	2026-01-19	fleurs ET COMPAGNIE  	P05	2	Site web
+BPF-2315-024	2026-01-21	Épicerie Nguyen Et Fils	P11	5	Magasin
+BPF-2315-025	2026-01-22	 GARAGE DIALLO auto	P09	1	Magasin
+BPF-2315-026	2026-01-22	FLEURS ET COMPAGNIE	P03	2	Site web
+BPF-2315-027	2026-01-23	HÔTEL  LES TILLEULS  	P09	1	Magasin
+BPF-2315-028	2026-01-23	IMPRIMERIE DU STADE	P11	10	Site web
+BPF-2315-029	2026-01-25	Imprimerie Du Stade	P06	3	Site web
+BPF-2315-030	2026-01-25	 fleurs et compagnie	P08	2	Site web
+BPF-2315-031	2026-01-26	épicerie NGUYEN ET fils	P02	3	Magasin
+BPF-2315-032	2026-01-26	FERREIRA  rénovation	P04	6	Magasin
+BPF-2315-033	2026-01-26	 bureau D'ÉTUDES LAMBERT	P08	2	Magasin
+BPF-2315-034	2026-01-27	Épicerie Nguyen Et Fils	P10	2	Magasin
+BPF-2315-035	2026-01-27	CABINET  HADDAD CONSEIL  	P04	4	Site web
+BPF-2315-036	2026-01-27	 IMPRIMERIE DU STADE	P09	8	Site web
+BPF-2315-037	2026-01-29	 ferreira rénovation	P11	40	Site web
+BPF-2315-038	2026-01-30	crèche les petits pas	P08	1	Magasin
+BPF-2315-039	2026-01-31	CRÈCHE LES PETITS PAS	P08	5	Magasin
+BPF-2315-040	2026-02-01	Cabinet Haddad Conseil	P05	3	Téléphone
+BPF-2315-041	2026-02-01	 TAXI  PLAINE EXPRESS	P08	3	Site web
+BPF-2315-042	2026-02-02	 garage DIALLO  AUTO  	P01	5	Téléphone
+BPF-2315-043	2026-02-02	Crèche Les Petits Pas	P01	10	Magasin
+BPF-2315-044	2026-02-03	Imprimerie Du Stade	P08	5	Site web
+BPF-2315-045	2026-02-05	 ÉPICERIE NGUYEN ET FILS	P08	8	Site web
+BPF-2315-046	2026-02-07	CRÈCHE LES petits PAS	P01	10	Site web
+BPF-2315-047	2026-02-07	Imprimerie Du Stade	P03	2	Magasin
+BPF-2315-048	2026-02-08	IMPRIMERIE DU STADE	P07	1	Téléphone
+BPF-2315-049	2026-02-09	cabinet haddad conseil	P07	2	Magasin
+BPF-2315-050	2026-02-11	 HÔTEL  les tilleuls	P11	50	Magasin
+BPF-2315-051	2026-02-12	IMPRIMERIE DU STADE	P06	1	Téléphone
+BPF-2315-052	2026-02-15	 HÔTEL LES TILLEULS  	P02	1	Site web
+BPF-2315-053	2026-02-16	CABINET HADDAD  conseil	P10	20	Site web
+BPF-2315-054	2026-02-16	Optique Rousseau	P02	1	Téléphone
+BPF-2315-055	2026-02-17	Bureau D'études Lambert	P08	2	Magasin
+BPF-2315-056	2026-02-17	 FLEURS et compagnie  	P06	3	Magasin
+BPF-2315-057	2026-02-18	Épicerie Nguyen Et Fils	P06	1	Magasin
+BPF-2315-058	2026-02-19	Fleurs Et Compagnie	P03	6	Magasin
+BPF-2315-059	2026-02-20	Bureau D'études Lambert	P11	50	Téléphone
+BPF-2315-060	2026-02-21	Épicerie Nguyen Et Fils	P01	10	Magasin
+BPF-2315-061	2026-02-21	Imprimerie Du Stade	P11	40	Téléphone
+BPF-2315-062	2026-02-21	 FERREIRA  RÉNOVATION	P11	20	Site web
+BPF-2315-063	2026-02-21	Imprimerie Du Stade	P02	10	Téléphone
+BPF-2315-064	2026-02-21	FERREIRA  RÉNOVATION	P05	1	Site web
+BPF-2315-065	2026-02-26	 TRANSPORTS KAYA	P11	20	Téléphone
+BPF-2315-066	2026-02-26	Ferreira Rénovation	P02	2	Magasin
+BPF-2315-067	2026-03-03	Crèche Les Petits Pas	P04	1	Site web
+BPF-2315-068	2026-03-06	Cabinet Haddad Conseil	P02	10	Site web
+BPF-2315-069	2026-03-07	Crèche Les Petits Pas	P09	2	Magasin
+BPF-2315-070	2026-03-07	GARAGE DIALLO  AUTO	P04	1	Magasin
+BPF-2315-071	2026-03-08	HÔTEL  LES TILLEULS  	P09	8	Magasin
+BPF-2315-072	2026-03-09	FERREIRA  rénovation	P11	20	Téléphone
+BPF-2315-073	2026-03-10	 taxi plaine express	P03	3	Site web
+BPF-2315-074	2026-03-11	Hôtel Les Tilleuls	P09	6	Magasin
+BPF-2315-075	2026-03-12	Garage Diallo Auto	P01	50	Site web
+BPF-2315-076	2026-03-13	épicerie nguyen et fils	P06	1	Site web
+BPF-2315-077	2026-03-13	Garage Diallo Auto	P07	1	Téléphone
+BPF-2315-078	2026-03-15	Garage Diallo Auto	P02	3	Site web
+BPF-2315-079	2026-03-15	épicerie nguyen et fils	P02	2	Site web
+BPF-2315-080	2026-03-17	Ferreira Rénovation	P05	2	Magasin
+BPF-2315-081	2026-03-18	 IMPRIMERIE DU STADE	P08	10	Site web
+BPF-2315-082	2026-03-19	Fleurs Et Compagnie	P06	1	Site web
+BPF-2315-083	2026-03-19	Taxi Plaine Express	P06	1	Téléphone
+BPF-2315-084	2026-03-20	garage diallo auto	P03	6	Magasin
+BPF-2315-085	2026-03-21	Fleurs Et Compagnie	P10	20	Site web
+BPF-2315-086	2026-03-21	imprimerie du stade  	P08	8	Magasin
+BPF-2315-087	2026-03-23	FLEURS ET  COMPAGNIE	P11	5	Site web
+BPF-2315-088	2026-03-24	Ferreira Rénovation	P05	4	Magasin
+BPF-2315-089	2026-03-25	Épicerie Nguyen Et Fils	P08	2	Site web
+BPF-2315-090	2026-03-27	 CRÈCHE LES PETITS PAS  	P05	1	Magasin
+BPF-2315-091	2026-03-30	épicerie nguyen et fils	P11	40	Magasin
+BPF-2315-092	2026-03-31	 imprimerie du stade	P09	1	Site web
+BPF-2315-093	2026-04-01	Ferreira Rénovation	P06	3	Téléphone
+BPF-2315-094	2026-04-04	CRÈCHE LES PETITS PAS	P07	2	Téléphone
+BPF-2315-095	2026-04-05	FLEURS ET COMPAGNIE	P10	5	Magasin
+BPF-2315-096	2026-04-06	Hôtel Les Tilleuls	P04	2	Site web
+BPF-2315-097	2026-04-07	cabinet haddad  CONSEIL	P09	2	Magasin
+BPF-2315-098	2026-04-07	épicerie nguyen et fils	P04	1	Site web
+BPF-2315-099	2026-04-09	 imprimerie du  stade	P03	6	Magasin
+BPF-2315-100	2026-04-10	Garage Diallo Auto	P11	10	Site web
+BPF-2315-101	2026-04-10	bureau  d'études lambert	P08	10	Site web
+BPF-2315-102	2026-04-11	crèche les petits pas	P09	4	Site web
+BPF-2315-103	2026-04-12	Garage Diallo Auto	P09	6	Téléphone
+BPF-2315-104	2026-04-13	imprimerie  du stade	P09	1	Magasin
+BPF-2315-105	2026-04-14	 épicerie nguyen  et fils  	P05	1	Téléphone
+BPF-2315-106	2026-04-16	IMPRIMERIE DU  STADE  	P11	10	Site web
+BPF-2315-107	2026-04-17	Ferreira Rénovation	P11	20	Téléphone
+BPF-2315-108	2026-04-17	Hôtel Les Tilleuls	P04	1	Magasin
+BPF-2315-109	2026-04-18	garage diallo auto  	P09	2	Téléphone
+BPF-2315-110	2026-04-19	ferreira rénovation	P08	3	Site web
+BPF-2315-111	2026-04-19	Épicerie Nguyen Et Fils	P05	2	Magasin
+BPF-2315-112	2026-04-20	Hôtel Les Tilleuls	P10	20	Magasin
+BPF-2315-113	2026-04-21	Crèche Les Petits Pas	P03	6	Magasin
+BPF-2315-114	2026-04-22	Crèche Les Petits Pas	P11	50	Site web
+BPF-2315-115	2026-04-23	Imprimerie Du Stade	P03	3	Magasin
+BPF-2315-116	2026-04-25	Ferreira Rénovation	P02	4	Téléphone
+BPF-2315-117	2026-04-26	Ferreira Rénovation	P04	1	Site web
+BPF-2315-118	2026-04-27	ferreira rénovation  	P06	1	Téléphone
+BPF-2315-119	2026-04-27	 optique rousseau	P08	10	Site web
+BPF-2315-120	2026-04-28	Crèche Les Petits Pas	P01	50	Magasin
+BPF-2315-121	2026-04-29	Hôtel Les Tilleuls	P11	20	Magasin
+BPF-2315-122	2026-04-30	CABINET HADDAD CONSEIL	P10	5	Téléphone
+BPF-2315-123	2026-05-03	 épicerie nguyen  ET fils  	P08	10	Magasin
+BPF-2315-124	2026-05-04	épicerie nguyen et fils	P08	1	Téléphone
+BPF-2315-125	2026-05-04	fleurs et compagnie  	P06	2	Magasin
+BPF-2315-126	2026-05-05	Épicerie Nguyen Et Fils	P03	1	Téléphone
+BPF-2315-127	2026-05-05	FERREIRA  rénovation	P06	1	Magasin
+BPF-2315-128	2026-05-05	Hôtel Les Tilleuls	P08	2	Magasin
+BPF-2315-129	2026-05-08	Hôtel Les Tilleuls	P03	1	Magasin
+BPF-2315-130	2026-05-08	Hôtel Les Tilleuls	P08	1	Magasin
+BPF-2315-131	2026-05-09	Épicerie Nguyen Et Fils	P08	2	Téléphone
+BPF-2315-132	2026-05-11	Cabinet Haddad Conseil	P04	3	Téléphone
+BPF-2315-133	2026-05-12	Ferreira Rénovation	P09	8	Site web
+BPF-2315-134	2026-05-12	Épicerie Nguyen Et Fils	P09	6	Site web
+BPF-2315-135	2026-05-15	 ÉPICERIE NGUYEN ET fils  	P06	4	Site web
+BPF-2315-136	2026-05-15	 bureau D'ÉTUDES  lambert  	P04	2	Site web
+BPF-2315-137	2026-05-15	 CABINET HADDAD CONSEIL	P06	3	Magasin
+BPF-2315-138	2026-05-16	Ferreira Rénovation	P11	50	Magasin
+BPF-2315-139	2026-05-16	Imprimerie Du Stade	P11	10	Magasin
+BPF-2315-140	2026-05-16	Ferreira Rénovation	P11	20	Magasin
+BPF-2315-141	2026-05-17	 fleurs ET  COMPAGNIE	P04	6	Téléphone
+BPF-2315-142	2026-05-19	Épicerie Nguyen Et Fils	P08	1	Téléphone
+BPF-2315-143	2026-05-19	FLEURS ET COMPAGNIE	P06	4	Magasin
+BPF-2315-144	2026-05-19	crèche les petits pas	P05	2	Magasin
+BPF-2315-145	2026-05-20	TAXI  PLAINE EXPRESS	P02	2	Site web
+BPF-2315-146	2026-05-21	 CABINET HADDAD CONSEIL	P08	1	Téléphone
+BPF-2315-147	2026-05-21	HÔTEL LES TILLEULS  	P04	2	Site web
+BPF-2315-148	2026-05-21	GARAGE  DIALLO AUTO	P11	5	Téléphone
+BPF-2315-149	2026-05-21	fleurs  et compagnie	P01	5	Magasin
+BPF-2315-150	2026-05-22	HÔTEL LES  TILLEULS	P01	20	Téléphone
+BPF-2315-151	2026-05-23	Ferreira Rénovation	P09	2	Téléphone
+BPF-2315-152	2026-05-24	 IMPRIMERIE DU STADE  	P08	1	Magasin
+BPF-2315-153	2026-05-24	Imprimerie Du Stade	P08	8	Magasin
+BPF-2315-154	2026-05-24	 TAXI PLAINE EXPRESS	P04	6	Site web
+BPF-2315-155	2026-05-25	Imprimerie Du Stade	P11	20	Site web
+BPF-2315-156	2026-05-25	Garage Diallo Auto	P11	20	Site web
+BPF-2315-157	2026-05-25	Imprimerie Du Stade	P05	1	Magasin
+BPF-2315-158	2026-05-25	imprimerie du stade	P01	20	Téléphone
+BPF-2315-159	2026-05-25	cabinet  haddad conseil	P05	2	Site web
+BPF-2315-160	2026-05-26	FERREIRA RÉNOVATION  	P09	1	Site web
+BPF-2315-161	2026-05-28	optique ROUSSEAU	P06	1	Magasin
+BPF-2315-162	2026-05-29	Imprimerie Du Stade	P01	10	Téléphone
+BPF-2315-163	2026-05-29	HÔTEL LES TILLEULS  	P07	5	Magasin
+BPF-2315-164	2026-05-31	Cabinet Haddad Conseil	P11	50	Site web
+BPF-2315-165	2026-06-01	taxi plaine  express  	P04	2	Téléphone
+BPF-2315-166	2026-06-02	IMPRIMERIE DU STADE	P08	1	Magasin
+BPF-2315-167	2026-06-03	Hôtel Les Tilleuls	P10	10	Site web
+BPF-2315-168	2026-06-03	CABINET HADDAD  CONSEIL	P04	1	Téléphone
+BPF-2315-169	2026-06-06	 OPTIQUE  ROUSSEAU	P08	2	Téléphone
+BPF-2315-170	2026-06-10	cabinet haddad conseil	P01	100	Magasin
+BPF-2315-171	2026-06-11	Optique Rousseau	P05	2	Magasin
+BPF-2315-172	2026-06-13	 imprimerie DU stade	P02	10	Téléphone
+BPF-2315-173	2026-06-14	Imprimerie Du Stade	P04	1	Magasin
+BPF-2315-174	2026-06-14	Ferreira Rénovation	P05	4	Magasin
+BPF-2315-175	2026-06-15	Hôtel Les Tilleuls	P08	1	Téléphone
+BPF-2315-176	2026-06-15	Fleurs Et Compagnie	P06	2	Téléphone
+BPF-2315-177	2026-06-16	IMPRIMERIE DU  STADE  	P06	2	Magasin
+BPF-2315-178	2026-06-18	ferreira rénovation	P06	3	Magasin
+BPF-2315-179	2026-06-19	Bureau D'études Lambert	P02	10	Magasin
+BPF-2315-180	2026-06-22	ferreira rénovation	P08	1	Site web
+BPF-2315-181	2026-06-22	IMPRIMERIE  DU STADE	P08	10	Téléphone
+BPF-2315-182	2026-06-22	Épicerie Nguyen Et Fils	P11	10	Magasin
+BPF-2315-183	2026-06-23	IMPRIMERIE  DU STADE	P10	10	Téléphone
+BPF-2315-184	2026-06-23	Hôtel Les Tilleuls	P06	4	Magasin
+BPF-2315-185	2026-06-24	Ferreira Rénovation	P01	40	Téléphone
+BPF-2315-186	2026-06-25	Hôtel Les Tilleuls	P06	1	Site web
+BPF-2315-187	2026-06-26	FLEURS ET COMPAGNIE	P08	1	Magasin
+BPF-2315-188	2026-06-29	Fleurs Et Compagnie	P08	5	Site web

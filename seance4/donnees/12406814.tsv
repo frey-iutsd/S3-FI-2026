@@ -1,0 +1,203 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-5800-001	2026-01-02	CRÈCHE LES PETITS PAS  	P10	30	Magasin
+BPF-5800-002	2026-01-02	Crèche Les Petits Pas	P08	3	Site web
+BPF-5800-003	2026-01-03	Agence Mercier Immobilier	P10	5	Site web
+BPF-5800-004	2026-01-07	crèche les petits pas	P10	5	Site web
+BPF-5800-005	2026-01-07	Garage Diallo Auto	P06	2	Site web
+BPF-5800-006	2026-01-08	OPTIQUE ROUSSEAU  	P10	5	Site web
+BPF-5800-007	2026-01-08	FERREIRA RÉNOVATION	P08	2	Magasin
+BPF-5800-008	2026-01-09	Crèche Les Petits Pas	P09	1	Téléphone
+BPF-5800-009	2026-01-12	Traiteur Saveurs D'asie	P06	2	Site web
+BPF-5800-010	2026-01-12	ferreira  rénovation	P08	3	Magasin
+BPF-5800-011	2026-01-12	AUTO-ÉCOLE  CAMARA	P02	4	Magasin
+BPF-5800-012	2026-01-12	 GARAGE DIALLO AUTO	P07	3	Magasin
+BPF-5800-013	2026-01-13	auto-école  camara	P08	5	Téléphone
+BPF-5800-014	2026-01-13	Ferreira Rénovation	P02	4	Magasin
+BPF-5800-015	2026-01-13	Boulangerie Le Fournil	P08	8	Magasin
+BPF-5800-016	2026-01-13	Traiteur Saveurs D'asie	P08	2	Site web
+BPF-5800-017	2026-01-15	 AGENCE mercier  immobilier	P10	10	Téléphone
+BPF-5800-018	2026-01-16	Ferreira Rénovation	P09	2	Magasin
+BPF-5800-019	2026-01-18	garage diallo auto  	P08	2	Magasin
+BPF-5800-020	2026-01-18	 imprimerie DU stade	P09	8	Site web
+BPF-5800-021	2026-01-18	FERREIRA  RÉNOVATION	P03	4	Téléphone
+BPF-5800-022	2026-01-21	Optique Rousseau	P01	50	Site web
+BPF-5800-023	2026-01-21	AGENCE MERCIER IMMOBILIER  	P04	4	Site web
+BPF-5800-024	2026-01-24	GARAGE DIALLO AUTO	P04	2	Magasin
+BPF-5800-025	2026-01-24	 optique rousseau	P02	10	Téléphone
+BPF-5800-026	2026-01-24	Ferreira Rénovation	P05	1	Téléphone
+BPF-5800-027	2026-01-26	Taxi Plaine Express	P07	1	Téléphone
+BPF-5800-028	2026-01-28	Librairie Folies D'encre	P02	1	Site web
+BPF-5800-029	2026-01-29	AUTO-ÉCOLE  CAMARA	P02	1	Magasin
+BPF-5800-030	2026-01-30	crèche  LES petits PAS	P09	2	Site web
+BPF-5800-031	2026-01-31	imprimerie du stade  	P04	4	Magasin
+BPF-5800-032	2026-02-01	garage  diallo auto	P11	5	Magasin
+BPF-5800-033	2026-02-04	Taxi Plaine Express	P05	2	Site web
+BPF-5800-034	2026-02-04	 taxi plaine express	P06	4	Site web
+BPF-5800-035	2026-02-04	Librairie Folies D'encre	P01	10	Site web
+BPF-5800-036	2026-02-05	Garage Diallo Auto	P03	2	Magasin
+BPF-5800-037	2026-02-06	auto-école  CAMARA  	P10	2	Téléphone
+BPF-5800-038	2026-02-06	traiteur SAVEURS  D'ASIE	P09	2	Site web
+BPF-5800-039	2026-02-06	Taxi Plaine Express	P06	2	Téléphone
+BPF-5800-040	2026-02-06	Auto-École Camara	P06	1	Magasin
+BPF-5800-041	2026-02-07	auto-école  camara	P04	2	Magasin
+BPF-5800-042	2026-02-08	Traiteur Saveurs D'asie	P09	6	Site web
+BPF-5800-043	2026-02-08	crèche les petits pas	P09	4	Magasin
+BPF-5800-044	2026-02-08	agence mercier  immobilier	P04	2	Site web
+BPF-5800-045	2026-02-09	ferreira rénovation  	P03	1	Site web
+BPF-5800-046	2026-02-09	Optique Rousseau	P04	2	Magasin
+BPF-5800-047	2026-02-10	crèche les  petits pas	P04	1	Téléphone
+BPF-5800-048	2026-02-12	AGENCE MERCIER IMMOBILIER  	P05	2	Téléphone
+BPF-5800-049	2026-02-13	Ferreira Rénovation	P04	1	Téléphone
+BPF-5800-050	2026-02-14	Crèche Les Petits Pas	P05	2	Site web
+BPF-5800-051	2026-02-14	 boulangerie le FOURNIL	P11	40	Magasin
+BPF-5800-052	2026-02-15	Auto-École Camara	P06	4	Magasin
+BPF-5800-053	2026-02-15	Optique Rousseau	P10	20	Téléphone
+BPF-5800-054	2026-02-16	Taxi Plaine Express	P03	5	Magasin
+BPF-5800-055	2026-02-17	Boulangerie Le Fournil	P09	1	Téléphone
+BPF-5800-056	2026-02-17	Auto-École Camara	P08	5	Site web
+BPF-5800-057	2026-02-18	GARAGE DIALLO AUTO	P02	5	Site web
+BPF-5800-058	2026-02-18	garage diallo auto	P10	10	Site web
+BPF-5800-059	2026-02-22	auto-école camara  	P04	2	Magasin
+BPF-5800-060	2026-02-22	Traiteur Saveurs D'asie	P07	1	Téléphone
+BPF-5800-061	2026-02-23	taxi  plaine express  	P10	2	Magasin
+BPF-5800-062	2026-02-23	Optique Rousseau	P02	1	Site web
+BPF-5800-063	2026-02-23	crèche les  petits pas	P10	10	Site web
+BPF-5800-064	2026-02-24	CRÈCHE LES PETITS PAS	P11	20	Téléphone
+BPF-5800-065	2026-02-25	TRAITEUR  SAVEURS D'ASIE	P04	2	Magasin
+BPF-5800-066	2026-02-25	Ferreira Rénovation	P02	5	Site web
+BPF-5800-067	2026-03-01	Imprimerie Du Stade	P10	10	Site web
+BPF-5800-068	2026-03-02	 auto-école  camara	P04	2	Site web
+BPF-5800-069	2026-03-03	Ferreira Rénovation	P06	4	Magasin
+BPF-5800-070	2026-03-05	Traiteur Saveurs D'asie	P04	3	Magasin
+BPF-5800-071	2026-03-06	Optique Rousseau	P10	10	Site web
+BPF-5800-072	2026-03-06	ferreira  RÉNOVATION	P09	8	Site web
+BPF-5800-073	2026-03-07	Librairie Folies D'encre	P02	4	Magasin
+BPF-5800-074	2026-03-08	 GARAGE  DIALLO auto  	P01	50	Site web
+BPF-5800-075	2026-03-11	CRÈCHE LES  PETITS PAS	P04	6	Site web
+BPF-5800-076	2026-03-13	garage  DIALLO auto	P02	1	Magasin
+BPF-5800-077	2026-03-13	garage diallo auto	P06	1	Magasin
+BPF-5800-078	2026-03-13	Crèche Les Petits Pas	P03	3	Magasin
+BPF-5800-079	2026-03-13	 OPTIQUE ROUSSEAU	P04	1	Magasin
+BPF-5800-080	2026-03-14	Ferreira Rénovation	P11	50	Site web
+BPF-5800-081	2026-03-16	agence mercier immobilier	P09	2	Magasin
+BPF-5800-082	2026-03-16	 FERREIRA RÉNOVATION	P08	8	Téléphone
+BPF-5800-083	2026-03-18	Auto-École Camara	P10	20	Site web
+BPF-5800-084	2026-03-19	crèche les petits pas  	P08	10	Site web
+BPF-5800-085	2026-03-19	FERREIRA  RÉNOVATION	P04	1	Site web
+BPF-5800-086	2026-03-19	Imprimerie Du Stade	P07	2	Magasin
+BPF-5800-087	2026-03-20	Garage Diallo Auto	P09	1	Téléphone
+BPF-5800-088	2026-03-21	 ferreira rénovation	P04	3	Magasin
+BPF-5800-089	2026-03-22	TAXI PLAINE  EXPRESS	P07	1	Site web
+BPF-5800-090	2026-03-23	Garage Diallo Auto	P09	6	Magasin
+BPF-5800-091	2026-03-23	Traiteur Saveurs D'asie	P03	1	Magasin
+BPF-5800-092	2026-03-25	Hôtel Les Tilleuls	P03	3	Téléphone
+BPF-5800-093	2026-03-26	BOULANGERIE  LE FOURNIL  	P04	3	Téléphone
+BPF-5800-094	2026-03-27	 OPTIQUE ROUSSEAU  	P06	2	Téléphone
+BPF-5800-095	2026-03-27	Garage Diallo Auto	P10	10	Site web
+BPF-5800-096	2026-03-27	Optique Rousseau	P08	10	Site web
+BPF-5800-097	2026-03-30	auto-école camara  	P11	20	Téléphone
+BPF-5800-098	2026-03-30	 optique  ROUSSEAU	P07	2	Téléphone
+BPF-5800-099	2026-03-31	CRÈCHE  LES PETITS PAS	P04	2	Magasin
+BPF-5800-100	2026-03-31	Optique Rousseau	P10	5	Magasin
+BPF-5800-101	2026-04-01	Agence Mercier Immobilier	P08	5	Magasin
+BPF-5800-102	2026-04-01	Agence Mercier Immobilier	P02	1	Téléphone
+BPF-5800-103	2026-04-03	Ferreira Rénovation	P11	20	Site web
+BPF-5800-104	2026-04-04	 TRAITEUR SAVEURS D'ASIE	P01	10	Téléphone
+BPF-5800-105	2026-04-04	AGENCE  MERCIER IMMOBILIER	P10	30	Magasin
+BPF-5800-106	2026-04-04	Agence Mercier Immobilier	P04	1	Magasin
+BPF-5800-107	2026-04-04	Taxi Plaine Express	P06	1	Site web
+BPF-5800-108	2026-04-04	 LIBRAIRIE FOLIES D'ENCRE	P02	4	Site web
+BPF-5800-109	2026-04-04	Garage Diallo Auto	P10	10	Site web
+BPF-5800-110	2026-04-06	TAXI PLAINE EXPRESS	P04	3	Téléphone
+BPF-5800-111	2026-04-07	Ferreira Rénovation	P05	3	Téléphone
+BPF-5800-112	2026-04-09	 TAXI PLAINE EXPRESS	P06	1	Site web
+BPF-5800-113	2026-04-09	Optique Rousseau	P09	2	Site web
+BPF-5800-114	2026-04-10	Auto-École Camara	P09	8	Magasin
+BPF-5800-115	2026-04-10	 CRÈCHE LES  PETITS PAS	P06	4	Magasin
+BPF-5800-116	2026-04-10	Librairie Folies D'encre	P06	1	Site web
+BPF-5800-117	2026-04-11	garage DIALLO auto	P05	1	Magasin
+BPF-5800-118	2026-04-12	Librairie Folies D'encre	P08	8	Site web
+BPF-5800-119	2026-04-12	Taxi Plaine Express	P01	100	Magasin
+BPF-5800-120	2026-04-15	AUTO-ÉCOLE  CAMARA	P01	50	Téléphone
+BPF-5800-121	2026-04-16	Garage Diallo Auto	P09	4	Magasin
+BPF-5800-122	2026-04-20	 agence mercier immobilier	P11	20	Site web
+BPF-5800-123	2026-04-20	optique  rousseau	P04	2	Site web
+BPF-5800-124	2026-04-21	Agence Mercier Immobilier	P10	30	Magasin
+BPF-5800-125	2026-04-21	Auto-École Camara	P10	20	Site web
+BPF-5800-126	2026-04-22	Auto-École Camara	P04	2	Site web
+BPF-5800-127	2026-04-22	Crèche Les Petits Pas	P02	10	Site web
+BPF-5800-128	2026-04-22	CRÈCHE les petits pas  	P06	1	Magasin
+BPF-5800-129	2026-04-22	OPTIQUE  ROUSSEAU	P01	5	Magasin
+BPF-5800-130	2026-04-23	Garage Diallo Auto	P06	1	Magasin
+BPF-5800-131	2026-04-24	taxi plaine express  	P05	4	Site web
+BPF-5800-132	2026-05-02	Auto-École Camara	P11	20	Magasin
+BPF-5800-133	2026-05-03	Boulangerie Le Fournil	P06	2	Magasin
+BPF-5800-134	2026-05-03	Crèche Les Petits Pas	P05	2	Magasin
+BPF-5800-135	2026-05-03	Traiteur Saveurs D'asie	P02	3	Téléphone
+BPF-5800-136	2026-05-04	Imprimerie Du Stade	P08	8	Magasin
+BPF-5800-137	2026-05-05	Crèche Les Petits Pas	P10	10	Site web
+BPF-5800-138	2026-05-05	Librairie Folies D'encre	P09	2	Téléphone
+BPF-5800-139	2026-05-06	Crèche Les Petits Pas	P06	1	Site web
+BPF-5800-140	2026-05-09	Traiteur Saveurs D'asie	P07	3	Magasin
+BPF-5800-141	2026-05-11	IMPRIMERIE DU  STADE	P10	10	Site web
+BPF-5800-142	2026-05-11	Crèche Les Petits Pas	P01	40	Magasin
+BPF-5800-143	2026-05-12	OPTIQUE ROUSSEAU	P02	2	Site web
+BPF-5800-144	2026-05-12	Imprimerie Du Stade	P09	1	Site web
+BPF-5800-145	2026-05-13	FERREIRA RÉNOVATION	P06	1	Site web
+BPF-5800-146	2026-05-13	Garage Diallo Auto	P09	8	Magasin
+BPF-5800-147	2026-05-13	TRAITEUR SAVEURS d'asie  	P02	2	Magasin
+BPF-5800-148	2026-05-15	taxi PLAINE express	P07	1	Site web
+BPF-5800-149	2026-05-15	 ferreira  rénovation	P04	6	Téléphone
+BPF-5800-150	2026-05-16	crèche les  petits pas	P05	4	Site web
+BPF-5800-151	2026-05-16	optique rousseau	P03	2	Site web
+BPF-5800-152	2026-05-17	optique rousseau	P09	4	Magasin
+BPF-5800-153	2026-05-18	ferreira RÉNOVATION  	P11	50	Magasin
+BPF-5800-154	2026-05-19	Taxi Plaine Express	P07	2	Site web
+BPF-5800-155	2026-05-21	Crèche Les Petits Pas	P07	3	Site web
+BPF-5800-156	2026-05-22	 FERREIRA  rénovation	P03	10	Téléphone
+BPF-5800-157	2026-05-25	FERREIRA RÉNOVATION	P02	10	Magasin
+BPF-5800-158	2026-05-26	 AGENCE  MERCIER IMMOBILIER  	P03	5	Site web
+BPF-5800-159	2026-05-28	LIBRAIRIE FOLIES D'ENCRE	P04	1	Magasin
+BPF-5800-160	2026-05-29	librairie folies  d'encre	P08	8	Magasin
+BPF-5800-161	2026-05-30	Agence Mercier Immobilier	P05	1	Magasin
+BPF-5800-162	2026-05-30	CRÈCHE LES PETITS  PAS  	P04	3	Magasin
+BPF-5800-163	2026-05-31	hôtel LES tilleuls	P03	10	Téléphone
+BPF-5800-164	2026-06-01	 AUTO-ÉCOLE  CAMARA	P06	1	Site web
+BPF-5800-165	2026-06-01	optique rousseau  	P07	5	Téléphone
+BPF-5800-166	2026-06-02	Traiteur Saveurs D'asie	P08	3	Téléphone
+BPF-5800-167	2026-06-02	optique rousseau	P02	10	Site web
+BPF-5800-168	2026-06-06	TAXI PLAINE  express	P03	3	Magasin
+BPF-5800-169	2026-06-07	ferreira rénovation  	P04	2	Téléphone
+BPF-5800-170	2026-06-08	TAXI plaine EXPRESS  	P10	20	Magasin
+BPF-5800-171	2026-06-08	OPTIQUE ROUSSEAU  	P03	4	Site web
+BPF-5800-172	2026-06-08	 BOULANGERIE LE FOURNIL	P11	5	Magasin
+BPF-5800-173	2026-06-10	Ferreira Rénovation	P06	3	Site web
+BPF-5800-174	2026-06-10	crèche LES petits pas	P06	2	Magasin
+BPF-5800-175	2026-06-11	LIBRAIRIE FOLIES D'ENCRE  	P07	1	Téléphone
+BPF-5800-176	2026-06-12	FERREIRA RÉNOVATION	P02	2	Téléphone
+BPF-5800-177	2026-06-12	Auto-École Camara	P09	8	Magasin
+BPF-5800-178	2026-06-13	 taxi PLAINE  express  	P02	1	Téléphone
+BPF-5800-179	2026-06-13	Auto-École Camara	P09	6	Magasin
+BPF-5800-180	2026-06-14	GARAGE DIALLO AUTO  	P10	10	Magasin
+BPF-5800-181	2026-06-14	librairie FOLIES d'encre  	P01	20	Téléphone
+BPF-5800-182	2026-06-14	crèche les petits pas	P11	50	Magasin
+BPF-5800-183	2026-06-15	CRÈCHE LES PETITS pas	P06	3	Site web
+BPF-5800-184	2026-06-17	Ferreira Rénovation	P02	3	Magasin
+BPF-5800-185	2026-06-17	taxi PLAINE express  	P03	3	Magasin
+BPF-5800-186	2026-06-17	Optique Rousseau	P02	4	Site web
+BPF-5800-187	2026-06-19	hôtel les  tilleuls	P10	10	Magasin
+BPF-5800-188	2026-06-20	AGENCE MERCIER IMMOBILIER	P10	30	Magasin
+BPF-5800-189	2026-06-20	 OPTIQUE ROUSSEAU	P02	4	Magasin
+BPF-5800-190	2026-06-24	 crèche  les petits pas	P09	2	Magasin
+BPF-5800-191	2026-06-24	Garage Diallo Auto	P09	8	Magasin
+BPF-5800-192	2026-06-24	 garage DIALLO  AUTO  	P01	100	Téléphone
+BPF-5800-193	2026-06-25	 garage diallo  auto  	P09	2	Magasin
+BPF-5800-194	2026-06-26	Garage Diallo Auto	P11	10	Site web
+BPF-5800-195	2026-06-26	Traiteur Saveurs D'asie	P06	1	Magasin
+BPF-5800-196	2026-06-26	AGENCE MERCIER IMMOBILIER	P04	1	Magasin
+BPF-5800-197	2026-06-26	ferreira rénovation	P11	20	Site web
+BPF-5800-198	2026-06-27	Librairie Folies D'encre	P09	2	Site web
+BPF-5800-199	2026-06-28	 AUTO-ÉCOLE CAMARA  	P09	2	Magasin
+BPF-5800-200	2026-06-28	Garage Diallo Auto	P09	2	Site web
+BPF-5800-201	2026-06-29	 crèche  les petits pas  	P09	1	Magasin
+BPF-5800-202	2026-06-30	Crèche Les Petits Pas	P08	2	Magasin

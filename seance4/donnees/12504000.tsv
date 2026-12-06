@@ -1,0 +1,175 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6612-001	2026-01-02	Bureau D'études Lambert	P10	30	Magasin
+BPF-6612-002	2026-01-04	 optique rousseau	P04	4	Magasin
+BPF-6612-003	2026-01-05	 BOULANGERIE le fournil	P01	10	Site web
+BPF-6612-004	2026-01-06	Épicerie Nguyen Et Fils	P04	4	Site web
+BPF-6612-005	2026-01-06	BOULANGERIE LE  FOURNIL  	P10	10	Magasin
+BPF-6612-006	2026-01-07	FLEURS et compagnie	P01	100	Site web
+BPF-6612-007	2026-01-07	Bureau D'études Lambert	P08	5	Site web
+BPF-6612-008	2026-01-09	 AUTO-ÉCOLE  CAMARA	P01	100	Magasin
+BPF-6612-009	2026-01-11	AUTO-ÉCOLE CAMARA	P08	5	Magasin
+BPF-6612-010	2026-01-11	Épicerie Nguyen Et Fils	P10	30	Téléphone
+BPF-6612-011	2026-01-12	Crèche Les Petits Pas	P04	1	Magasin
+BPF-6612-012	2026-01-12	 menuiserie bouzid  	P06	1	Site web
+BPF-6612-013	2026-01-13	BOULANGERIE LE FOURNIL	P02	3	Site web
+BPF-6612-014	2026-01-14	Menuiserie Bouzid	P11	20	Téléphone
+BPF-6612-015	2026-01-15	Fleurs Et Compagnie	P03	2	Magasin
+BPF-6612-016	2026-01-16	FLEURS ET COMPAGNIE	P01	50	Site web
+BPF-6612-017	2026-01-17	Clinique Vétérinaire Du Canal	P11	50	Magasin
+BPF-6612-018	2026-01-17	Optique Rousseau	P01	5	Magasin
+BPF-6612-019	2026-01-19	Menuiserie Bouzid	P09	6	Téléphone
+BPF-6612-020	2026-01-20	fleurs  ET COMPAGNIE	P11	50	Site web
+BPF-6612-021	2026-01-23	 clinique  vétérinaire du canal	P05	3	Téléphone
+BPF-6612-022	2026-01-26	MENUISERIE BOUZID	P11	40	Téléphone
+BPF-6612-023	2026-01-27	Épicerie Nguyen Et Fils	P07	1	Magasin
+BPF-6612-024	2026-01-28	Crèche Les Petits Pas	P02	2	Site web
+BPF-6612-025	2026-01-29	Fleurs Et Compagnie	P08	2	Magasin
+BPF-6612-026	2026-01-30	Fleurs Et Compagnie	P08	2	Magasin
+BPF-6612-027	2026-02-01	CRÈCHE LES PETITS PAS	P06	4	Site web
+BPF-6612-028	2026-02-01	Pharmacie De La Basilique	P06	2	Site web
+BPF-6612-029	2026-02-02	CABINET  HADDAD CONSEIL	P05	2	Site web
+BPF-6612-030	2026-02-03	optique ROUSSEAU  	P09	4	Magasin
+BPF-6612-031	2026-02-03	 ferreira rénovation  	P07	3	Magasin
+BPF-6612-032	2026-02-05	auto-école camara	P02	1	Site web
+BPF-6612-033	2026-02-06	fleurs et  compagnie	P07	2	Site web
+BPF-6612-034	2026-02-06	ferreira  rénovation	P05	1	Site web
+BPF-6612-035	2026-02-06	Ferreira Rénovation	P01	100	Magasin
+BPF-6612-036	2026-02-07	cabinet haddad  conseil	P06	3	Magasin
+BPF-6612-037	2026-02-07	Ferreira Rénovation	P08	2	Magasin
+BPF-6612-038	2026-02-07	Optique Rousseau	P11	20	Magasin
+BPF-6612-039	2026-02-07	 fleurs et compagnie  	P01	10	Magasin
+BPF-6612-040	2026-02-08	 fleurs et  compagnie	P05	2	Magasin
+BPF-6612-041	2026-02-08	Épicerie Nguyen Et Fils	P02	4	Magasin
+BPF-6612-042	2026-02-09	Boulangerie Le Fournil	P03	2	Téléphone
+BPF-6612-043	2026-02-10	bureau d'études lambert  	P03	5	Téléphone
+BPF-6612-044	2026-02-10	 ÉPICERIE NGUYEN ET FILS	P09	1	Magasin
+BPF-6612-045	2026-02-10	bureau D'ÉTUDES lambert	P05	1	Téléphone
+BPF-6612-046	2026-02-10	Fleurs Et Compagnie	P03	3	Site web
+BPF-6612-047	2026-02-10	Fleurs Et Compagnie	P05	2	Magasin
+BPF-6612-048	2026-02-11	 AUTO-ÉCOLE  CAMARA	P06	1	Magasin
+BPF-6612-049	2026-02-13	FERREIRA  RÉNOVATION	P11	20	Magasin
+BPF-6612-050	2026-02-14	Auto-École Camara	P04	2	Magasin
+BPF-6612-051	2026-02-15	ferreira rénovation	P03	10	Magasin
+BPF-6612-052	2026-02-18	Cabinet Haddad Conseil	P10	20	Magasin
+BPF-6612-053	2026-02-20	Fleurs Et Compagnie	P10	5	Magasin
+BPF-6612-054	2026-02-20	 fleurs  ET compagnie  	P04	2	Magasin
+BPF-6612-055	2026-02-22	 BUREAU D'ÉTUDES  LAMBERT  	P04	3	Téléphone
+BPF-6612-056	2026-02-24	 boulangerie LE FOURNIL	P11	5	Téléphone
+BPF-6612-057	2026-02-24	Menuiserie Bouzid	P03	5	Magasin
+BPF-6612-058	2026-02-26	FLEURS ET  COMPAGNIE	P02	3	Magasin
+BPF-6612-059	2026-02-27	FERREIRA RÉNOVATION	P05	4	Magasin
+BPF-6612-060	2026-02-28	 CABINET  haddad conseil	P04	2	Site web
+BPF-6612-061	2026-02-28	 boulangerie le fournil  	P07	1	Magasin
+BPF-6612-062	2026-03-01	Épicerie Nguyen Et Fils	P09	8	Magasin
+BPF-6612-063	2026-03-04	Optique Rousseau	P06	4	Téléphone
+BPF-6612-064	2026-03-06	BOULANGERIE LE FOURNIL	P10	10	Site web
+BPF-6612-065	2026-03-07	FERREIRA RÉNOVATION	P11	5	Site web
+BPF-6612-066	2026-03-07	Crèche Les Petits Pas	P04	2	Magasin
+BPF-6612-067	2026-03-08	 FLEURS ET COMPAGNIE	P02	4	Téléphone
+BPF-6612-068	2026-03-08	Épicerie Nguyen Et Fils	P05	2	Magasin
+BPF-6612-069	2026-03-10	Épicerie Nguyen Et Fils	P11	5	Site web
+BPF-6612-070	2026-03-11	BUREAU  D'ÉTUDES LAMBERT	P09	1	Site web
+BPF-6612-071	2026-03-13	Épicerie Nguyen Et Fils	P11	5	Magasin
+BPF-6612-072	2026-03-13	CRÈCHE LES PETITS PAS  	P04	4	Téléphone
+BPF-6612-073	2026-03-14	FLEURS ET COMPAGNIE  	P10	2	Site web
+BPF-6612-074	2026-03-14	BUREAU d'études  LAMBERT	P02	1	Téléphone
+BPF-6612-075	2026-03-15	Boulangerie Le Fournil	P01	25	Téléphone
+BPF-6612-076	2026-03-15	 crèche  LES petits pas  	P05	2	Site web
+BPF-6612-077	2026-03-17	Boulangerie Le Fournil	P02	4	Téléphone
+BPF-6612-078	2026-03-19	MENUISERIE  BOUZID	P06	3	Magasin
+BPF-6612-079	2026-03-19	Cabinet Haddad Conseil	P08	3	Magasin
+BPF-6612-080	2026-03-23	optique ROUSSEAU  	P11	10	Magasin
+BPF-6612-081	2026-03-26	 optique rousseau	P06	1	Magasin
+BPF-6612-082	2026-03-27	 ferreira  rénovation	P11	50	Site web
+BPF-6612-083	2026-03-27	FLEURS et  COMPAGNIE	P11	40	Téléphone
+BPF-6612-084	2026-03-30	ÉPICERIE  NGUYEN ET FILS	P01	10	Site web
+BPF-6612-085	2026-03-30	menuiserie bouzid	P01	10	Magasin
+BPF-6612-086	2026-03-31	Fleurs Et Compagnie	P11	10	Site web
+BPF-6612-087	2026-03-31	 BOULANGERIE le  fournil  	P10	10	Site web
+BPF-6612-088	2026-03-31	bureau  d'études lambert	P06	1	Site web
+BPF-6612-089	2026-04-01	ÉPICERIE nguyen et fils	P04	6	Téléphone
+BPF-6612-090	2026-04-09	ferreira rénovation  	P01	50	Téléphone
+BPF-6612-091	2026-04-09	Boulangerie Le Fournil	P08	10	Site web
+BPF-6612-092	2026-04-11	bureau d'études  lambert  	P02	2	Magasin
+BPF-6612-093	2026-04-13	Boulangerie Le Fournil	P06	2	Magasin
+BPF-6612-094	2026-04-14	Crèche Les Petits Pas	P02	4	Magasin
+BPF-6612-095	2026-04-15	Cabinet Haddad Conseil	P10	5	Site web
+BPF-6612-096	2026-04-16	 FLEURS ET COMPAGNIE  	P11	10	Magasin
+BPF-6612-097	2026-04-18	Bureau D'études Lambert	P06	1	Magasin
+BPF-6612-098	2026-04-19	Ferreira Rénovation	P02	3	Site web
+BPF-6612-099	2026-04-20	 FERREIRA rénovation	P01	25	Magasin
+BPF-6612-100	2026-04-20	menuiserie BOUZID	P06	4	Magasin
+BPF-6612-101	2026-04-24	FERREIRA  rénovation	P07	2	Site web
+BPF-6612-102	2026-04-24	auto-école  camara	P04	6	Site web
+BPF-6612-103	2026-04-27	Auto-École Camara	P11	50	Site web
+BPF-6612-104	2026-04-28	BUREAU D'ÉTUDES LAMBERT	P08	1	Magasin
+BPF-6612-105	2026-05-01	Crèche Les Petits Pas	P01	40	Magasin
+BPF-6612-106	2026-05-01	Fleurs Et Compagnie	P10	5	Site web
+BPF-6612-107	2026-05-02	cabinet  haddad conseil	P11	50	Site web
+BPF-6612-108	2026-05-05	épicerie nguyen et fils	P05	4	Téléphone
+BPF-6612-109	2026-05-05	Ferreira Rénovation	P01	25	Site web
+BPF-6612-110	2026-05-05	crèche les petits pas  	P01	10	Site web
+BPF-6612-111	2026-05-06	Fleurs Et Compagnie	P02	2	Site web
+BPF-6612-112	2026-05-06	Crèche Les Petits Pas	P04	2	Téléphone
+BPF-6612-113	2026-05-07	Boulangerie Le Fournil	P01	10	Téléphone
+BPF-6612-114	2026-05-08	 crèche  les petits pas	P07	2	Site web
+BPF-6612-115	2026-05-08	Crèche Les Petits Pas	P03	2	Site web
+BPF-6612-116	2026-05-08	CRÈCHE LES petits PAS	P09	2	Site web
+BPF-6612-117	2026-05-08	 fleurs  et compagnie	P05	2	Site web
+BPF-6612-118	2026-05-09	 BUREAU d'études LAMBERT	P09	2	Site web
+BPF-6612-119	2026-05-10	AUTO-ÉCOLE CAMARA  	P10	10	Site web
+BPF-6612-120	2026-05-12	AUTO-ÉCOLE CAMARA	P11	20	Téléphone
+BPF-6612-121	2026-05-13	fleurs ET COMPAGNIE	P02	4	Site web
+BPF-6612-122	2026-05-13	Ferreira Rénovation	P03	2	Magasin
+BPF-6612-123	2026-05-13	fleurs et compagnie	P01	100	Magasin
+BPF-6612-124	2026-05-13	Cabinet Haddad Conseil	P10	10	Téléphone
+BPF-6612-125	2026-05-13	ÉPICERIE  NGUYEN et FILS	P03	4	Téléphone
+BPF-6612-126	2026-05-14	Boulangerie Le Fournil	P04	1	Magasin
+BPF-6612-127	2026-05-14	Crèche Les Petits Pas	P08	8	Téléphone
+BPF-6612-128	2026-05-15	clinique VÉTÉRINAIRE DU CANAL	P08	3	Magasin
+BPF-6612-129	2026-05-16	Crèche Les Petits Pas	P02	5	Site web
+BPF-6612-130	2026-05-18	CRÈCHE LES PETITS PAS  	P05	4	Magasin
+BPF-6612-131	2026-05-19	Boulangerie Le Fournil	P07	5	Site web
+BPF-6612-132	2026-05-20	Fleurs Et Compagnie	P01	20	Téléphone
+BPF-6612-133	2026-05-22	fleurs et compagnie  	P09	2	Magasin
+BPF-6612-134	2026-05-23	menuiserie  bouzid	P03	1	Magasin
+BPF-6612-135	2026-05-24	boulangerie LE  FOURNIL  	P10	30	Site web
+BPF-6612-136	2026-05-24	ÉPICERIE NGUYEN  ET FILS	P02	3	Site web
+BPF-6612-137	2026-05-25	ÉPICERIE  NGUYEN ET FILS	P10	5	Site web
+BPF-6612-138	2026-05-26	 boulangerie le fournil	P05	1	Magasin
+BPF-6612-139	2026-05-26	BOULANGERIE LE FOURNIL	P10	20	Site web
+BPF-6612-140	2026-05-26	Auto-École Camara	P06	2	Magasin
+BPF-6612-141	2026-05-28	 clinique vétérinaire du canal  	P03	6	Site web
+BPF-6612-142	2026-05-29	FERREIRA  rénovation	P03	4	Site web
+BPF-6612-143	2026-05-31	 fleurs ET compagnie  	P03	1	Site web
+BPF-6612-144	2026-06-01	Optique Rousseau	P11	5	Site web
+BPF-6612-145	2026-06-01	ferreira  rénovation	P05	2	Site web
+BPF-6612-146	2026-06-02	CABINET HADDAD CONSEIL  	P05	1	Téléphone
+BPF-6612-147	2026-06-02	BOULANGERIE LE fournil	P02	10	Site web
+BPF-6612-148	2026-06-03	 PHARMACIE DE la BASILIQUE	P06	2	Site web
+BPF-6612-149	2026-06-04	Crèche Les Petits Pas	P11	10	Téléphone
+BPF-6612-150	2026-06-06	Boulangerie Le Fournil	P10	20	Site web
+BPF-6612-151	2026-06-08	 ÉPICERIE NGUYEN  ET FILS	P07	2	Magasin
+BPF-6612-152	2026-06-08	Boulangerie Le Fournil	P01	40	Magasin
+BPF-6612-153	2026-06-08	 CABINET HADDAD CONSEIL	P04	3	Téléphone
+BPF-6612-154	2026-06-09	Crèche Les Petits Pas	P09	2	Magasin
+BPF-6612-155	2026-06-10	crèche les  petits pas	P11	10	Site web
+BPF-6612-156	2026-06-11	boulangerie le fournil  	P08	5	Magasin
+BPF-6612-157	2026-06-14	Menuiserie Bouzid	P09	6	Magasin
+BPF-6612-158	2026-06-15	Bureau D'études Lambert	P02	4	Site web
+BPF-6612-159	2026-06-15	Cabinet Haddad Conseil	P08	1	Site web
+BPF-6612-160	2026-06-16	 CRÈCHE LES  PETITS PAS	P05	1	Site web
+BPF-6612-161	2026-06-16	 cabinet haddad  conseil	P03	2	Magasin
+BPF-6612-162	2026-06-16	Fleurs Et Compagnie	P07	5	Magasin
+BPF-6612-163	2026-06-19	Crèche Les Petits Pas	P06	1	Téléphone
+BPF-6612-164	2026-06-22	Bureau D'études Lambert	P06	2	Site web
+BPF-6612-165	2026-06-23	BOULANGERIE LE FOURNIL	P05	3	Site web
+BPF-6612-166	2026-06-24	boulangerie le fournil	P06	1	Téléphone
+BPF-6612-167	2026-06-24	Épicerie Nguyen Et Fils	P07	2	Site web
+BPF-6612-168	2026-06-25	menuiserie bouzid  	P06	4	Téléphone
+BPF-6612-169	2026-06-26	Ferreira Rénovation	P04	6	Magasin
+BPF-6612-170	2026-06-26	 ferreira rénovation	P03	10	Magasin
+BPF-6612-171	2026-06-26	boulangerie  le fournil  	P01	100	Site web
+BPF-6612-172	2026-06-26	FERREIRA RÉNOVATION  	P10	5	Magasin
+BPF-6612-173	2026-06-28	ferreira  RÉNOVATION	P01	40	Magasin
+BPF-6612-174	2026-06-30	BOULANGERIE LE FOURNIL  	P10	5	Magasin

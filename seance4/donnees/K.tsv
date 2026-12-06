@@ -1,0 +1,204 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4125-001	2026-01-03	 AUTO-ÉCOLE camara	P11	20	Téléphone
+BPF-4125-002	2026-01-06	Hôtel Les Tilleuls	P07	1	Magasin
+BPF-4125-003	2026-01-07	Hôtel Les Tilleuls	P02	2	Magasin
+BPF-4125-004	2026-01-07	 clinique vétérinaire du canal	P06	4	Magasin
+BPF-4125-005	2026-01-07	CRÈCHE LES petits  PAS	P03	4	Magasin
+BPF-4125-006	2026-01-07	MENUISERIE  bouzid	P11	10	Magasin
+BPF-4125-007	2026-01-07	 hôtel les tilleuls	P04	4	Site web
+BPF-4125-008	2026-01-10	restaurant le saint-do  	P07	1	Téléphone
+BPF-4125-009	2026-01-10	restaurant le saint-do  	P09	6	Magasin
+BPF-4125-010	2026-01-10	optique  rousseau	P02	5	Site web
+BPF-4125-011	2026-01-11	Crèche Les Petits Pas	P09	4	Site web
+BPF-4125-012	2026-01-12	MENUISERIE BOUZID	P11	5	Magasin
+BPF-4125-013	2026-01-13	 CLINIQUE VÉTÉRINAIRE DU CANAL  	P07	2	Magasin
+BPF-4125-014	2026-01-14	PRESSING MODERNE  	P02	5	Magasin
+BPF-4125-015	2026-01-14	librairie FOLIES  d'encre	P10	2	Magasin
+BPF-4125-016	2026-01-15	Optique Rousseau	P03	4	Magasin
+BPF-4125-017	2026-01-17	LIBRAIRIE  folies d'encre	P07	2	Site web
+BPF-4125-018	2026-01-19	AGENCE  MERCIER IMMOBILIER  	P02	2	Site web
+BPF-4125-019	2026-01-19	 MENUISERIE BOUZID	P07	3	Magasin
+BPF-4125-020	2026-01-20	MENUISERIE bouzid	P02	2	Magasin
+BPF-4125-021	2026-01-21	PRESSING MODERNE	P04	2	Magasin
+BPF-4125-022	2026-01-22	AUTO-ÉCOLE CAMARA	P04	2	Site web
+BPF-4125-023	2026-01-23	AUTO-ÉCOLE CAMARA  	P10	30	Site web
+BPF-4125-024	2026-01-23	Hôtel Les Tilleuls	P08	8	Téléphone
+BPF-4125-025	2026-01-23	MENUISERIE  bouzid  	P10	20	Magasin
+BPF-4125-026	2026-01-24	hôtel les tilleuls  	P08	5	Site web
+BPF-4125-027	2026-01-27	menuiserie bouzid	P03	2	Téléphone
+BPF-4125-028	2026-01-29	LIBRAIRIE  FOLIES D'ENCRE	P11	40	Magasin
+BPF-4125-029	2026-01-30	Restaurant Le Saint-Do	P04	2	Magasin
+BPF-4125-030	2026-01-31	MENUISERIE BOUZID	P09	8	Site web
+BPF-4125-031	2026-01-31	menuiserie  bouzid	P08	2	Magasin
+BPF-4125-032	2026-02-01	imprimerie du stade  	P10	20	Téléphone
+BPF-4125-033	2026-02-04	Crèche Les Petits Pas	P09	4	Magasin
+BPF-4125-034	2026-02-04	Menuiserie Bouzid	P11	10	Site web
+BPF-4125-035	2026-02-07	garage diallo  AUTO	P06	2	Magasin
+BPF-4125-036	2026-02-08	Optique Rousseau	P07	2	Magasin
+BPF-4125-037	2026-02-09	optique rousseau	P05	3	Magasin
+BPF-4125-038	2026-02-12	 menuiserie bouzid	P07	2	Site web
+BPF-4125-039	2026-02-13	Auto-École Camara	P04	2	Site web
+BPF-4125-040	2026-02-14	 crèche les petits pas	P03	2	Site web
+BPF-4125-041	2026-02-15	optique rousseau  	P03	4	Magasin
+BPF-4125-042	2026-02-16	Auto-École Camara	P03	4	Site web
+BPF-4125-043	2026-02-17	menuiserie bouzid	P05	4	Magasin
+BPF-4125-044	2026-02-17	Menuiserie Bouzid	P01	40	Téléphone
+BPF-4125-045	2026-02-19	Agence Mercier Immobilier	P04	1	Site web
+BPF-4125-046	2026-02-20	imprimerie DU stade	P03	3	Magasin
+BPF-4125-047	2026-02-20	Librairie Folies D'encre	P04	2	Site web
+BPF-4125-048	2026-02-21	auto-école camara	P07	5	Téléphone
+BPF-4125-049	2026-02-21	Imprimerie Du Stade	P09	1	Magasin
+BPF-4125-050	2026-02-22	agence mercier immobilier  	P03	10	Site web
+BPF-4125-051	2026-02-22	Crèche Les Petits Pas	P02	4	Téléphone
+BPF-4125-052	2026-02-26	Pressing Moderne	P08	1	Magasin
+BPF-4125-053	2026-02-28	garage diallo auto	P09	1	Site web
+BPF-4125-054	2026-03-01	Hôtel Les Tilleuls	P04	3	Magasin
+BPF-4125-055	2026-03-01	Pressing Moderne	P02	10	Magasin
+BPF-4125-056	2026-03-04	RESTAURANT LE SAINT-DO	P08	5	Magasin
+BPF-4125-057	2026-03-04	 agence mercier IMMOBILIER	P04	1	Téléphone
+BPF-4125-058	2026-03-05	AGENCE MERCIER  IMMOBILIER	P05	4	Téléphone
+BPF-4125-059	2026-03-05	hôtel les tilleuls	P02	10	Site web
+BPF-4125-060	2026-03-06	 MENUISERIE  BOUZID	P04	1	Magasin
+BPF-4125-061	2026-03-07	IMPRIMERIE DU STADE	P05	1	Téléphone
+BPF-4125-062	2026-03-07	Imprimerie Du Stade	P09	8	Site web
+BPF-4125-063	2026-03-08	Hôtel Les Tilleuls	P05	1	Site web
+BPF-4125-064	2026-03-10	Imprimerie Du Stade	P06	3	Site web
+BPF-4125-065	2026-03-11	auto-école  camara  	P10	5	Site web
+BPF-4125-066	2026-03-12	Clinique Vétérinaire Du Canal	P10	5	Site web
+BPF-4125-067	2026-03-12	 PRESSING  MODERNE	P07	1	Magasin
+BPF-4125-068	2026-03-12	Agence Mercier Immobilier	P03	10	Magasin
+BPF-4125-069	2026-03-14	HÔTEL les  TILLEULS	P01	40	Magasin
+BPF-4125-070	2026-03-14	Hôtel Les Tilleuls	P11	50	Magasin
+BPF-4125-071	2026-03-14	optique  rousseau	P02	2	Magasin
+BPF-4125-072	2026-03-15	optique rousseau	P06	3	Magasin
+BPF-4125-073	2026-03-15	Menuiserie Bouzid	P05	2	Site web
+BPF-4125-074	2026-03-16	Pressing Moderne	P10	30	Magasin
+BPF-4125-075	2026-03-16	CLINIQUE VÉTÉRINAIRE DU CANAL	P03	4	Téléphone
+BPF-4125-076	2026-03-18	 MENUISERIE bouzid  	P11	5	Téléphone
+BPF-4125-077	2026-03-19	LIBRAIRIE FOLIES D'ENCRE	P07	3	Téléphone
+BPF-4125-078	2026-03-19	garage diallo auto  	P10	20	Site web
+BPF-4125-079	2026-03-20	AUTO-ÉCOLE CAMARA	P10	5	Magasin
+BPF-4125-080	2026-03-20	Garage Diallo Auto	P01	40	Magasin
+BPF-4125-081	2026-03-20	MENUISERIE  bouzid  	P02	4	Site web
+BPF-4125-082	2026-03-20	Optique Rousseau	P08	3	Site web
+BPF-4125-083	2026-03-20	RESTAURANT le SAINT-DO	P03	1	Magasin
+BPF-4125-084	2026-03-22	Clinique Vétérinaire Du Canal	P10	10	Magasin
+BPF-4125-085	2026-03-23	clinique vétérinaire du canal  	P08	10	Site web
+BPF-4125-086	2026-03-26	imprimerie du stade	P01	20	Magasin
+BPF-4125-087	2026-03-28	 AUTO-ÉCOLE CAMARA	P03	2	Site web
+BPF-4125-088	2026-03-28	LIBRAIRIE FOLIES D'ENCRE	P04	2	Magasin
+BPF-4125-089	2026-03-30	Agence Mercier Immobilier	P03	6	Téléphone
+BPF-4125-090	2026-03-31	Optique Rousseau	P10	2	Site web
+BPF-4125-091	2026-03-31	Auto-École Camara	P04	3	Site web
+BPF-4125-092	2026-04-01	Clinique Vétérinaire Du Canal	P07	1	Magasin
+BPF-4125-093	2026-04-04	Optique Rousseau	P02	2	Téléphone
+BPF-4125-094	2026-04-04	librairie folies d'encre	P11	50	Site web
+BPF-4125-095	2026-04-06	CRÈCHE LES PETITS pas  	P02	10	Magasin
+BPF-4125-096	2026-04-06	Restaurant Le Saint-Do	P07	2	Téléphone
+BPF-4125-097	2026-04-06	Crèche Les Petits Pas	P11	50	Magasin
+BPF-4125-098	2026-04-06	 IMPRIMERIE  DU STADE  	P03	3	Téléphone
+BPF-4125-099	2026-04-07	CLINIQUE VÉTÉRINAIRE DU  canal	P04	3	Site web
+BPF-4125-100	2026-04-08	 menuiserie  bouzid	P01	100	Site web
+BPF-4125-101	2026-04-10	optique ROUSSEAU	P02	5	Magasin
+BPF-4125-102	2026-04-10	optique  ROUSSEAU  	P03	1	Site web
+BPF-4125-103	2026-04-11	pressing moderne	P11	40	Téléphone
+BPF-4125-104	2026-04-11	 OPTIQUE  ROUSSEAU	P05	3	Téléphone
+BPF-4125-105	2026-04-13	menuiserie BOUZID  	P09	8	Magasin
+BPF-4125-106	2026-04-14	 LIBRAIRIE FOLIES  d'encre  	P09	2	Téléphone
+BPF-4125-107	2026-04-14	auto-école camara  	P10	10	Magasin
+BPF-4125-108	2026-04-15	Optique Rousseau	P11	10	Magasin
+BPF-4125-109	2026-04-16	Clinique Vétérinaire Du Canal	P02	4	Magasin
+BPF-4125-110	2026-04-17	AUTO-ÉCOLE CAMARA	P03	6	Site web
+BPF-4125-111	2026-04-18	 crèche les PETITS PAS	P03	2	Téléphone
+BPF-4125-112	2026-04-18	 LIBRAIRIE FOLIES  d'encre	P02	2	Magasin
+BPF-4125-113	2026-04-19	 RESTAURANT LE SAINT-DO	P03	3	Magasin
+BPF-4125-114	2026-04-19	AGENCE MERCIER IMMOBILIER	P04	6	Téléphone
+BPF-4125-115	2026-04-20	 LIBRAIRIE FOLIES D'ENCRE  	P04	1	Magasin
+BPF-4125-116	2026-04-23	Pressing Moderne	P02	2	Magasin
+BPF-4125-117	2026-04-24	 HÔTEL LES TILLEULS  	P03	2	Site web
+BPF-4125-118	2026-04-24	Menuiserie Bouzid	P11	10	Magasin
+BPF-4125-119	2026-04-25	clinique vétérinaire du  canal  	P07	3	Magasin
+BPF-4125-120	2026-04-26	menuiserie bouzid  	P10	30	Magasin
+BPF-4125-121	2026-04-26	 GARAGE DIALLO AUTO  	P07	2	Site web
+BPF-4125-122	2026-04-26	Hôtel Les Tilleuls	P11	10	Magasin
+BPF-4125-123	2026-04-27	PRESSING  MODERNE	P10	10	Magasin
+BPF-4125-124	2026-04-27	optique rousseau	P07	5	Site web
+BPF-4125-125	2026-04-27	Hôtel Les Tilleuls	P01	100	Magasin
+BPF-4125-126	2026-04-28	 RESTAURANT  LE SAINT-DO	P03	3	Magasin
+BPF-4125-127	2026-04-29	LIBRAIRIE FOLIES D'ENCRE  	P08	5	Magasin
+BPF-4125-128	2026-05-01	Hôtel Les Tilleuls	P10	30	Site web
+BPF-4125-129	2026-05-01	crèche les petits  pas	P08	1	Téléphone
+BPF-4125-130	2026-05-01	Hôtel Les Tilleuls	P04	6	Magasin
+BPF-4125-131	2026-05-01	OPTIQUE ROUSSEAU  	P08	5	Site web
+BPF-4125-132	2026-05-02	 auto-école CAMARA	P04	2	Site web
+BPF-4125-133	2026-05-03	Librairie Folies D'encre	P01	10	Site web
+BPF-4125-134	2026-05-06	CLINIQUE VÉTÉRINAIRE DU CANAL	P09	2	Magasin
+BPF-4125-135	2026-05-08	 optique rousseau	P11	40	Site web
+BPF-4125-136	2026-05-09	optique rousseau	P02	1	Magasin
+BPF-4125-137	2026-05-09	OPTIQUE  ROUSSEAU  	P05	1	Site web
+BPF-4125-138	2026-05-09	agence mercier  immobilier  	P04	3	Magasin
+BPF-4125-139	2026-05-11	LIBRAIRIE FOLIES D'ENCRE  	P02	5	Magasin
+BPF-4125-140	2026-05-13	 optique  rousseau	P04	1	Magasin
+BPF-4125-141	2026-05-13	 CRÈCHE LES PETITS PAS	P08	2	Téléphone
+BPF-4125-142	2026-05-14	Hôtel Les Tilleuls	P11	5	Magasin
+BPF-4125-143	2026-05-14	Hôtel Les Tilleuls	P09	1	Site web
+BPF-4125-144	2026-05-14	Garage Diallo Auto	P04	2	Site web
+BPF-4125-145	2026-05-14	optique rousseau  	P08	8	Site web
+BPF-4125-146	2026-05-16	restaurant  LE SAINT-DO	P10	5	Téléphone
+BPF-4125-147	2026-05-16	 OPTIQUE ROUSSEAU	P08	2	Téléphone
+BPF-4125-148	2026-05-18	Crèche Les Petits Pas	P09	2	Site web
+BPF-4125-149	2026-05-18	Crèche Les Petits Pas	P01	50	Magasin
+BPF-4125-150	2026-05-19	LIBRAIRIE FOLIES D'ENCRE  	P04	6	Magasin
+BPF-4125-151	2026-05-20	crèche LES  petits PAS	P09	2	Téléphone
+BPF-4125-152	2026-05-20	hôtel les TILLEULS	P01	10	Téléphone
+BPF-4125-153	2026-05-20	 imprimerie du stade  	P02	2	Magasin
+BPF-4125-154	2026-05-20	CLINIQUE  VÉTÉRINAIRE DU CANAL	P11	40	Magasin
+BPF-4125-155	2026-05-20	crèche les petits pas  	P04	2	Magasin
+BPF-4125-156	2026-05-20	Pressing Moderne	P09	2	Téléphone
+BPF-4125-157	2026-05-22	Optique Rousseau	P04	2	Téléphone
+BPF-4125-158	2026-05-23	RESTAURANT LE SAINT-DO	P02	2	Site web
+BPF-4125-159	2026-05-23	restaurant  le saint-do  	P03	4	Magasin
+BPF-4125-160	2026-05-23	 OPTIQUE  rousseau	P04	4	Magasin
+BPF-4125-161	2026-05-25	AGENCE  mercier IMMOBILIER	P05	1	Magasin
+BPF-4125-162	2026-05-25	 MENUISERIE BOUZID  	P11	5	Site web
+BPF-4125-163	2026-05-26	 hôtel  les tilleuls	P03	10	Site web
+BPF-4125-164	2026-05-27	Menuiserie Bouzid	P03	4	Téléphone
+BPF-4125-165	2026-05-28	CRÈCHE les PETITS pas	P05	2	Magasin
+BPF-4125-166	2026-05-28	AGENCE MERCIER immobilier	P11	20	Site web
+BPF-4125-167	2026-05-28	 auto-école  camara  	P07	1	Magasin
+BPF-4125-168	2026-05-29	RESTAURANT  le SAINT-DO  	P10	2	Site web
+BPF-4125-169	2026-05-29	LIBRAIRIE FOLIES D'ENCRE	P08	2	Site web
+BPF-4125-170	2026-05-30	Optique Rousseau	P01	20	Site web
+BPF-4125-171	2026-05-30	OPTIQUE ROUSSEAU	P02	2	Magasin
+BPF-4125-172	2026-05-31	 GARAGE DIALLO AUTO  	P11	5	Téléphone
+BPF-4125-173	2026-06-02	menuiserie bouzid	P01	50	Site web
+BPF-4125-174	2026-06-02	 pressing  moderne	P09	2	Site web
+BPF-4125-175	2026-06-02	AGENCE  MERCIER immobilier  	P09	6	Site web
+BPF-4125-176	2026-06-02	AGENCE MERCIER immobilier  	P11	5	Site web
+BPF-4125-177	2026-06-03	CRÈCHE LES PETITS PAS	P03	5	Site web
+BPF-4125-178	2026-06-03	hôtel LES TILLEULS	P02	1	Site web
+BPF-4125-179	2026-06-05	crèche les petits pas	P08	2	Site web
+BPF-4125-180	2026-06-05	Menuiserie Bouzid	P10	20	Site web
+BPF-4125-181	2026-06-05	 RESTAURANT LE SAINT-DO  	P04	6	Magasin
+BPF-4125-182	2026-06-10	 AUTO-ÉCOLE CAMARA  	P07	5	Site web
+BPF-4125-183	2026-06-11	optique ROUSSEAU	P05	4	Magasin
+BPF-4125-184	2026-06-12	HÔTEL LES TILLEULS	P07	1	Site web
+BPF-4125-185	2026-06-12	Clinique Vétérinaire Du Canal	P04	6	Magasin
+BPF-4125-186	2026-06-14	MENUISERIE  BOUZID	P08	10	Site web
+BPF-4125-187	2026-06-15	Auto-École Camara	P02	4	Téléphone
+BPF-4125-188	2026-06-15	Garage Diallo Auto	P06	3	Téléphone
+BPF-4125-189	2026-06-18	auto-école camara	P04	2	Site web
+BPF-4125-190	2026-06-20	Menuiserie Bouzid	P03	2	Magasin
+BPF-4125-191	2026-06-21	Clinique Vétérinaire Du Canal	P11	20	Magasin
+BPF-4125-192	2026-06-22	Menuiserie Bouzid	P04	2	Site web
+BPF-4125-193	2026-06-22	auto-école camara  	P02	2	Site web
+BPF-4125-194	2026-06-22	Garage Diallo Auto	P11	50	Site web
+BPF-4125-195	2026-06-24	 garage diallo auto  	P09	1	Téléphone
+BPF-4125-196	2026-06-24	crèche les petits  pas  	P02	2	Site web
+BPF-4125-197	2026-06-26	Clinique Vétérinaire Du Canal	P05	2	Magasin
+BPF-4125-198	2026-06-28	 agence mercier IMMOBILIER	P03	3	Site web
+BPF-4125-199	2026-06-28	Hôtel Les Tilleuls	P07	5	Magasin
+BPF-4125-200	2026-06-28	hôtel les tilleuls  	P02	2	Magasin
+BPF-4125-201	2026-06-28	Librairie Folies D'encre	P09	1	Téléphone
+BPF-4125-202	2026-06-29	 menuiserie  bouzid  	P02	10	Magasin
+BPF-4125-203	2026-06-29	RESTAURANT LE  saint-do  	P10	30	Magasin

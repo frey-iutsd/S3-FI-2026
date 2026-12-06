@@ -1,0 +1,179 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6255-001	2026-01-02	Taxi Plaine Express	P04	3	Site web
+BPF-6255-002	2026-01-02	hôtel les tilleuls  	P06	2	Site web
+BPF-6255-003	2026-01-03	Transports Kaya	P06	2	Magasin
+BPF-6255-004	2026-01-04	 traiteur saveurs d'asie	P06	4	Magasin
+BPF-6255-005	2026-01-04	ÉPICERIE NGUYEN ET FILS	P08	2	Site web
+BPF-6255-006	2026-01-04	TAXI PLAINE  EXPRESS	P03	2	Site web
+BPF-6255-007	2026-01-05	HÔTEL  LES TILLEULS  	P03	2	Site web
+BPF-6255-008	2026-01-05	TAXI PLAINE EXPRESS	P05	2	Site web
+BPF-6255-009	2026-01-05	 TAXI plaine EXPRESS	P04	1	Site web
+BPF-6255-010	2026-01-07	Librairie Folies D'encre	P07	1	Site web
+BPF-6255-011	2026-01-08	TRANSPORTS kaya  	P03	3	Site web
+BPF-6255-012	2026-01-09	Imprimerie Du Stade	P01	10	Magasin
+BPF-6255-013	2026-01-10	BUREAU D'ÉTUDES LAMBERT  	P10	30	Site web
+BPF-6255-014	2026-01-10	agence mercier IMMOBILIER  	P01	25	Téléphone
+BPF-6255-015	2026-01-11	Agence Mercier Immobilier	P01	40	Site web
+BPF-6255-016	2026-01-12	Imprimerie Du Stade	P05	3	Téléphone
+BPF-6255-017	2026-01-14	hôtel les tilleuls  	P11	50	Téléphone
+BPF-6255-018	2026-01-15	hôtel  LES TILLEULS	P10	2	Magasin
+BPF-6255-019	2026-01-19	Agence Mercier Immobilier	P05	1	Magasin
+BPF-6255-020	2026-01-21	 CABINET haddad conseil	P01	50	Site web
+BPF-6255-021	2026-01-23	TRANSPORTS  KAYA  	P09	4	Magasin
+BPF-6255-022	2026-01-23	TRAITEUR SAVEURS D'ASIE	P05	1	Site web
+BPF-6255-023	2026-01-25	Transports Kaya	P10	2	Site web
+BPF-6255-024	2026-01-25	Agence Mercier Immobilier	P05	4	Site web
+BPF-6255-025	2026-01-27	 LIBRAIRIE FOLIES D'ENCRE	P04	1	Téléphone
+BPF-6255-026	2026-01-27	garage  diallo auto	P04	2	Site web
+BPF-6255-027	2026-01-27	Bureau D'études Lambert	P11	40	Magasin
+BPF-6255-028	2026-01-28	 HÔTEL les  TILLEULS  	P10	10	Téléphone
+BPF-6255-029	2026-01-28	Garage Diallo Auto	P04	2	Magasin
+BPF-6255-030	2026-01-28	TAXI PLAINE EXPRESS	P10	20	Téléphone
+BPF-6255-031	2026-01-29	taxi  plaine express	P06	3	Magasin
+BPF-6255-032	2026-01-30	TAXI PLAINE EXPRESS  	P11	5	Téléphone
+BPF-6255-033	2026-01-30	Taxi Plaine Express	P03	2	Site web
+BPF-6255-034	2026-01-31	Garage Diallo Auto	P04	2	Téléphone
+BPF-6255-035	2026-01-31	Librairie Folies D'encre	P03	6	Téléphone
+BPF-6255-036	2026-01-31	restaurant le saint-do	P01	25	Magasin
+BPF-6255-037	2026-02-01	garage diallo auto  	P04	2	Site web
+BPF-6255-038	2026-02-01	agence mercier  immobilier	P05	1	Téléphone
+BPF-6255-039	2026-02-01	 bureau d'études  lambert  	P06	4	Magasin
+BPF-6255-040	2026-02-01	Imprimerie Du Stade	P05	1	Téléphone
+BPF-6255-041	2026-02-01	Garage Diallo Auto	P03	3	Magasin
+BPF-6255-042	2026-02-02	GARAGE DIALLO  AUTO	P01	10	Magasin
+BPF-6255-043	2026-02-02	Traiteur Saveurs D'asie	P10	2	Téléphone
+BPF-6255-044	2026-02-03	AGENCE MERCIER IMMOBILIER	P06	1	Magasin
+BPF-6255-045	2026-02-03	AGENCE MERCIER IMMOBILIER	P06	3	Site web
+BPF-6255-046	2026-02-04	 bureau d'études  lambert  	P06	1	Téléphone
+BPF-6255-047	2026-02-05	Librairie Folies D'encre	P07	2	Site web
+BPF-6255-048	2026-02-06	Librairie Folies D'encre	P04	2	Magasin
+BPF-6255-049	2026-02-09	Transports Kaya	P07	1	Site web
+BPF-6255-050	2026-02-11	bureau d'études LAMBERT	P02	2	Magasin
+BPF-6255-051	2026-02-12	HÔTEL LES  TILLEULS	P03	6	Site web
+BPF-6255-052	2026-02-14	IMPRIMERIE DU  STADE	P06	1	Téléphone
+BPF-6255-053	2026-02-18	GARAGE DIALLO AUTO  	P05	2	Téléphone
+BPF-6255-054	2026-02-19	BUREAU d'études  lambert  	P04	1	Téléphone
+BPF-6255-055	2026-02-21	Transports Kaya	P05	3	Magasin
+BPF-6255-056	2026-02-22	Traiteur Saveurs D'asie	P05	2	Site web
+BPF-6255-057	2026-02-23	restaurant LE SAINT-DO	P06	2	Site web
+BPF-6255-058	2026-02-26	Garage Diallo Auto	P01	40	Téléphone
+BPF-6255-059	2026-02-27	traiteur saveurs  D'ASIE	P01	100	Magasin
+BPF-6255-060	2026-02-28	agence  mercier immobilier	P03	6	Site web
+BPF-6255-061	2026-03-01	Hôtel Les Tilleuls	P04	4	Site web
+BPF-6255-062	2026-03-02	Hôtel Les Tilleuls	P04	2	Téléphone
+BPF-6255-063	2026-03-05	Bureau D'études Lambert	P03	4	Magasin
+BPF-6255-064	2026-03-09	 restaurant le saint-do  	P11	40	Magasin
+BPF-6255-065	2026-03-11	CABINET HADDAD conseil	P05	2	Site web
+BPF-6255-066	2026-03-11	TRAITEUR SAVEURS D'ASIE	P04	6	Site web
+BPF-6255-067	2026-03-11	TAXI PLAINE EXPRESS	P11	20	Site web
+BPF-6255-068	2026-03-13	restaurant  le saint-do	P11	40	Magasin
+BPF-6255-069	2026-03-13	 bureau d'études lambert  	P04	2	Magasin
+BPF-6255-070	2026-03-13	transports  kaya	P03	10	Téléphone
+BPF-6255-071	2026-03-17	Bureau D'études Lambert	P03	10	Téléphone
+BPF-6255-072	2026-03-19	épicerie NGUYEN ET  fils	P03	10	Magasin
+BPF-6255-073	2026-03-21	Librairie Folies D'encre	P06	1	Magasin
+BPF-6255-074	2026-03-22	Librairie Folies D'encre	P11	40	Site web
+BPF-6255-075	2026-03-22	épicerie NGUYEN et FILS	P09	4	Site web
+BPF-6255-076	2026-03-22	 cabinet  haddad conseil	P08	5	Magasin
+BPF-6255-077	2026-03-23	Hôtel Les Tilleuls	P02	10	Site web
+BPF-6255-078	2026-03-23	Hôtel Les Tilleuls	P06	4	Site web
+BPF-6255-079	2026-03-23	Taxi Plaine Express	P01	5	Téléphone
+BPF-6255-080	2026-03-25	 IMPRIMERIE DU  stade  	P03	10	Téléphone
+BPF-6255-081	2026-03-25	 taxi plaine  express	P10	30	Site web
+BPF-6255-082	2026-03-26	traiteur  saveurs d'asie	P04	4	Site web
+BPF-6255-083	2026-03-28	Bureau D'études Lambert	P06	1	Site web
+BPF-6255-084	2026-03-28	transports KAYA	P10	10	Téléphone
+BPF-6255-085	2026-03-28	Cabinet Haddad Conseil	P02	10	Magasin
+BPF-6255-086	2026-03-29	hôtel les tilleuls	P05	1	Site web
+BPF-6255-087	2026-03-29	Hôtel Les Tilleuls	P07	5	Site web
+BPF-6255-088	2026-03-31	 AGENCE MERCIER IMMOBILIER	P11	5	Site web
+BPF-6255-089	2026-03-31	Hôtel Les Tilleuls	P05	1	Site web
+BPF-6255-090	2026-03-31	Traiteur Saveurs D'asie	P02	4	Téléphone
+BPF-6255-091	2026-04-01	Librairie Folies D'encre	P08	1	Magasin
+BPF-6255-092	2026-04-03	Taxi Plaine Express	P06	3	Téléphone
+BPF-6255-093	2026-04-03	transports  kaya	P06	4	Site web
+BPF-6255-094	2026-04-04	 HÔTEL LES TILLEULS	P02	1	Téléphone
+BPF-6255-095	2026-04-04	Traiteur Saveurs D'asie	P11	10	Téléphone
+BPF-6255-096	2026-04-05	TAXI  PLAINE EXPRESS  	P01	10	Site web
+BPF-6255-097	2026-04-05	librairie folies d'encre	P06	1	Téléphone
+BPF-6255-098	2026-04-06	imprimerie  DU STADE  	P11	40	Magasin
+BPF-6255-099	2026-04-07	hôtel les tilleuls  	P01	10	Téléphone
+BPF-6255-100	2026-04-08	Agence Mercier Immobilier	P01	100	Téléphone
+BPF-6255-101	2026-04-08	restaurant le saint-do	P08	10	Téléphone
+BPF-6255-102	2026-04-09	Bureau D'études Lambert	P02	3	Magasin
+BPF-6255-103	2026-04-11	 bureau d'études lambert	P10	5	Site web
+BPF-6255-104	2026-04-11	Agence Mercier Immobilier	P04	2	Magasin
+BPF-6255-105	2026-04-13	taxi plaine  express	P06	1	Magasin
+BPF-6255-106	2026-04-14	TRAITEUR  SAVEURS D'ASIE  	P06	2	Magasin
+BPF-6255-107	2026-04-16	TRANSPORTS KAYA	P03	10	Site web
+BPF-6255-108	2026-04-16	 librairie folies d'encre	P04	1	Magasin
+BPF-6255-109	2026-04-17	 TAXI PLAINE EXPRESS  	P04	2	Magasin
+BPF-6255-110	2026-04-18	LIBRAIRIE FOLIES D'ENCRE  	P07	3	Site web
+BPF-6255-111	2026-04-20	Hôtel Les Tilleuls	P05	2	Site web
+BPF-6255-112	2026-04-21	GARAGE DIALLO AUTO	P11	5	Magasin
+BPF-6255-113	2026-04-21	Agence Mercier Immobilier	P04	1	Téléphone
+BPF-6255-114	2026-04-21	Traiteur Saveurs D'asie	P05	3	Site web
+BPF-6255-115	2026-04-22	TRAITEUR saveurs D'ASIE	P04	6	Magasin
+BPF-6255-116	2026-04-23	Cabinet Haddad Conseil	P01	10	Site web
+BPF-6255-117	2026-04-27	Restaurant Le Saint-Do	P10	10	Téléphone
+BPF-6255-118	2026-04-27	Cabinet Haddad Conseil	P08	10	Magasin
+BPF-6255-119	2026-04-28	traiteur  saveurs d'asie	P03	6	Magasin
+BPF-6255-120	2026-05-01	 TRANSPORTS  KAYA	P10	20	Site web
+BPF-6255-121	2026-05-05	 cabinet haddad  conseil	P03	4	Site web
+BPF-6255-122	2026-05-06	 librairie folies d'encre  	P04	4	Magasin
+BPF-6255-123	2026-05-08	 CABINET HADDAD  conseil	P10	10	Site web
+BPF-6255-124	2026-05-09	 AGENCE  MERCIER IMMOBILIER	P09	6	Site web
+BPF-6255-125	2026-05-09	CABINET HADDAD CONSEIL  	P07	1	Téléphone
+BPF-6255-126	2026-05-09	Librairie Folies D'encre	P05	3	Magasin
+BPF-6255-127	2026-05-11	TAXI  PLAINE EXPRESS	P04	3	Téléphone
+BPF-6255-128	2026-05-13	Hôtel Les Tilleuls	P05	1	Téléphone
+BPF-6255-129	2026-05-14	Librairie Folies D'encre	P03	2	Site web
+BPF-6255-130	2026-05-17	Librairie Folies D'encre	P03	10	Site web
+BPF-6255-131	2026-05-17	BUREAU d'études lambert	P06	4	Site web
+BPF-6255-132	2026-05-18	Imprimerie Du Stade	P06	1	Site web
+BPF-6255-133	2026-05-19	Bureau D'études Lambert	P10	30	Magasin
+BPF-6255-134	2026-05-20	LIBRAIRIE FOLIES D'ENCRE	P05	1	Téléphone
+BPF-6255-135	2026-05-21	 transports kaya	P05	1	Site web
+BPF-6255-136	2026-05-21	AGENCE mercier IMMOBILIER	P09	1	Site web
+BPF-6255-137	2026-05-23	 traiteur  saveurs d'asie  	P06	4	Site web
+BPF-6255-138	2026-05-25	Garage Diallo Auto	P01	10	Site web
+BPF-6255-139	2026-05-26	Taxi Plaine Express	P03	2	Site web
+BPF-6255-140	2026-05-26	Traiteur Saveurs D'asie	P03	1	Magasin
+BPF-6255-141	2026-05-27	Librairie Folies D'encre	P04	1	Téléphone
+BPF-6255-142	2026-05-28	GARAGE DIALLO AUTO	P05	1	Magasin
+BPF-6255-143	2026-05-28	Hôtel Les Tilleuls	P02	4	Téléphone
+BPF-6255-144	2026-05-28	Garage Diallo Auto	P06	2	Magasin
+BPF-6255-145	2026-05-28	Taxi Plaine Express	P03	5	Magasin
+BPF-6255-146	2026-05-30	taxi plaine express	P01	25	Téléphone
+BPF-6255-147	2026-05-31	 librairie  folies d'encre	P02	5	Téléphone
+BPF-6255-148	2026-06-01	Hôtel Les Tilleuls	P04	2	Magasin
+BPF-6255-149	2026-06-02	Épicerie Nguyen Et Fils	P09	2	Site web
+BPF-6255-150	2026-06-02	Transports Kaya	P05	1	Site web
+BPF-6255-151	2026-06-03	ÉPICERIE NGUYEN ET FILS	P02	3	Téléphone
+BPF-6255-152	2026-06-04	TRANSPORTS KAYA  	P07	3	Téléphone
+BPF-6255-153	2026-06-05	hôtel les tilleuls	P04	3	Téléphone
+BPF-6255-154	2026-06-05	Taxi Plaine Express	P03	10	Téléphone
+BPF-6255-155	2026-06-10	TAXI  PLAINE EXPRESS	P08	3	Site web
+BPF-6255-156	2026-06-10	Hôtel Les Tilleuls	P11	10	Magasin
+BPF-6255-157	2026-06-10	TAXI PLAINE EXPRESS  	P06	4	Téléphone
+BPF-6255-158	2026-06-10	BUREAU D'ÉTUDES lambert	P11	10	Magasin
+BPF-6255-159	2026-06-11	 hôtel  LES TILLEULS	P10	10	Site web
+BPF-6255-160	2026-06-13	TRAITEUR SAVEURS D'ASIE	P05	1	Magasin
+BPF-6255-161	2026-06-15	TRANSPORTS  KAYA	P11	10	Site web
+BPF-6255-162	2026-06-15	Agence Mercier Immobilier	P05	2	Magasin
+BPF-6255-163	2026-06-16	traiteur SAVEURS d'asie	P09	2	Magasin
+BPF-6255-164	2026-06-17	LIBRAIRIE  FOLIES D'ENCRE	P01	40	Site web
+BPF-6255-165	2026-06-18	Bureau D'études Lambert	P04	4	Magasin
+BPF-6255-166	2026-06-19	GARAGE diallo  AUTO	P05	1	Site web
+BPF-6255-167	2026-06-19	Agence Mercier Immobilier	P03	1	Magasin
+BPF-6255-168	2026-06-20	Bureau D'études Lambert	P05	2	Magasin
+BPF-6255-169	2026-06-21	Bureau D'études Lambert	P09	6	Site web
+BPF-6255-170	2026-06-23	 TRAITEUR  SAVEURS D'ASIE	P06	1	Site web
+BPF-6255-171	2026-06-23	agence mercier immobilier	P06	1	Magasin
+BPF-6255-172	2026-06-26	Traiteur Saveurs D'asie	P01	20	Site web
+BPF-6255-173	2026-06-26	 LIBRAIRIE FOLIES D'ENCRE  	P04	3	Magasin
+BPF-6255-174	2026-06-27	Traiteur Saveurs D'asie	P07	5	Site web
+BPF-6255-175	2026-06-28	Traiteur Saveurs D'asie	P10	30	Site web
+BPF-6255-176	2026-06-29	traiteur saveurs d'asie	P03	6	Site web
+BPF-6255-177	2026-06-30	 HÔTEL LES TILLEULS	P11	5	Magasin
+BPF-6255-178	2026-06-30	 GARAGE DIALLO  AUTO	P05	3	Magasin

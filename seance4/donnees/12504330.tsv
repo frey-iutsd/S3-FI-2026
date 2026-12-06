@@ -1,0 +1,219 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3069-001	2026-01-02	Garage Diallo Auto	P09	8	Site web
+BPF-3069-002	2026-01-02	 hôtel  les tilleuls	P11	10	Site web
+BPF-3069-003	2026-01-03	épicerie NGUYEN  ET FILS  	P07	1	Téléphone
+BPF-3069-004	2026-01-03	Menuiserie Bouzid	P09	2	Magasin
+BPF-3069-005	2026-01-05	Épicerie Nguyen Et Fils	P09	8	Site web
+BPF-3069-006	2026-01-06	HÔTEL les TILLEULS	P08	8	Site web
+BPF-3069-007	2026-01-06	GARAGE DIALLO AUTO	P09	6	Site web
+BPF-3069-008	2026-01-07	traiteur saveurs d'asie	P02	3	Magasin
+BPF-3069-009	2026-01-08	Épicerie Nguyen Et Fils	P05	3	Magasin
+BPF-3069-010	2026-01-11	Taxi Plaine Express	P09	4	Site web
+BPF-3069-011	2026-01-11	Transports Kaya	P09	2	Site web
+BPF-3069-012	2026-01-11	Hôtel Les Tilleuls	P11	50	Site web
+BPF-3069-013	2026-01-12	TAXI PLAINE  EXPRESS	P06	2	Magasin
+BPF-3069-014	2026-01-13	MENUISERIE BOUZID	P10	20	Téléphone
+BPF-3069-015	2026-01-14	LABORATOIRE ANALYSES plus	P03	6	Magasin
+BPF-3069-016	2026-01-15	Hôtel Les Tilleuls	P07	2	Magasin
+BPF-3069-017	2026-01-15	pressing moderne	P11	20	Site web
+BPF-3069-018	2026-01-16	 cabinet haddad conseil	P04	4	Site web
+BPF-3069-019	2026-01-17	 MENUISERIE BOUZID	P08	5	Magasin
+BPF-3069-020	2026-01-18	Menuiserie Bouzid	P01	40	Magasin
+BPF-3069-021	2026-01-20	Coiffure L'instant	P05	1	Site web
+BPF-3069-022	2026-01-20	pressing moderne  	P09	6	Site web
+BPF-3069-023	2026-01-22	TAXI  PLAINE EXPRESS	P01	25	Site web
+BPF-3069-024	2026-01-22	Hôtel Les Tilleuls	P11	40	Téléphone
+BPF-3069-025	2026-01-22	PRESSING  MODERNE	P05	3	Téléphone
+BPF-3069-026	2026-01-23	PRESSING  MODERNE	P01	100	Magasin
+BPF-3069-027	2026-01-24	CABINET haddad CONSEIL	P08	3	Site web
+BPF-3069-028	2026-01-24	Taxi Plaine Express	P09	2	Magasin
+BPF-3069-029	2026-01-24	TRAITEUR SAVEURS D'ASIE	P10	10	Site web
+BPF-3069-030	2026-01-28	Coiffure L'instant	P03	4	Magasin
+BPF-3069-031	2026-01-28	 TRANSPORTS kaya  	P06	4	Site web
+BPF-3069-032	2026-01-28	laboratoire analyses PLUS	P05	1	Magasin
+BPF-3069-033	2026-01-30	Épicerie Nguyen Et Fils	P07	1	Site web
+BPF-3069-034	2026-01-31	Transports Kaya	P05	3	Site web
+BPF-3069-035	2026-01-31	Taxi Plaine Express	P03	5	Magasin
+BPF-3069-036	2026-01-31	Hôtel Les Tilleuls	P10	10	Magasin
+BPF-3069-037	2026-01-31	Coiffure L'instant	P05	1	Site web
+BPF-3069-038	2026-02-01	Transports Kaya	P09	2	Site web
+BPF-3069-039	2026-02-02	Garage Diallo Auto	P09	2	Téléphone
+BPF-3069-040	2026-02-02	 taxi plaine express	P01	40	Site web
+BPF-3069-041	2026-02-03	 coiffure l'instant	P09	4	Magasin
+BPF-3069-042	2026-02-03	clinique vétérinaire du canal	P05	2	Magasin
+BPF-3069-043	2026-02-04	Garage Diallo Auto	P01	25	Magasin
+BPF-3069-044	2026-02-04	 TRANSPORTS KAYA	P11	20	Site web
+BPF-3069-045	2026-02-05	épicerie nguyen et  fils	P09	8	Site web
+BPF-3069-046	2026-02-06	Cabinet Haddad Conseil	P10	10	Magasin
+BPF-3069-047	2026-02-06	garage DIALLO  auto	P01	10	Site web
+BPF-3069-048	2026-02-07	 HÔTEL LES TILLEULS	P02	1	Site web
+BPF-3069-049	2026-02-09	Épicerie Nguyen Et Fils	P06	1	Site web
+BPF-3069-050	2026-02-09	Cabinet Haddad Conseil	P08	2	Site web
+BPF-3069-051	2026-02-09	Menuiserie Bouzid	P07	2	Site web
+BPF-3069-052	2026-02-09	coiffure  l'instant	P09	2	Magasin
+BPF-3069-053	2026-02-10	 épicerie nguyen  et fils  	P11	40	Magasin
+BPF-3069-054	2026-02-10	garage diallo  auto	P08	8	Site web
+BPF-3069-055	2026-02-10	menuiserie bouzid	P04	1	Magasin
+BPF-3069-056	2026-02-11	Taxi Plaine Express	P08	10	Magasin
+BPF-3069-057	2026-02-11	Laboratoire Analyses Plus	P07	1	Magasin
+BPF-3069-058	2026-02-12	Hôtel Les Tilleuls	P01	10	Site web
+BPF-3069-059	2026-02-13	Garage Diallo Auto	P10	10	Site web
+BPF-3069-060	2026-02-14	Clinique Vétérinaire Du Canal	P10	10	Site web
+BPF-3069-061	2026-02-18	Garage Diallo Auto	P05	4	Site web
+BPF-3069-062	2026-02-18	TAXI  PLAINE EXPRESS	P05	1	Site web
+BPF-3069-063	2026-02-19	TAXI  PLAINE EXPRESS  	P06	1	Téléphone
+BPF-3069-064	2026-02-20	Clinique Vétérinaire Du Canal	P10	5	Magasin
+BPF-3069-065	2026-02-21	ÉPICERIE nguyen ET fils  	P10	20	Magasin
+BPF-3069-066	2026-02-21	Pressing Moderne	P01	25	Téléphone
+BPF-3069-067	2026-02-21	menuiserie BOUZID  	P04	2	Magasin
+BPF-3069-068	2026-02-24	menuiserie  bouzid	P07	5	Téléphone
+BPF-3069-069	2026-02-25	ÉPICERIE nguyen  et FILS	P05	2	Site web
+BPF-3069-070	2026-02-26	Laboratoire Analyses Plus	P02	1	Magasin
+BPF-3069-071	2026-02-26	Garage Diallo Auto	P10	30	Site web
+BPF-3069-072	2026-02-27	Laboratoire Analyses Plus	P08	2	Magasin
+BPF-3069-073	2026-02-27	hôtel les tilleuls  	P08	2	Site web
+BPF-3069-074	2026-02-28	Garage Diallo Auto	P09	6	Magasin
+BPF-3069-075	2026-03-01	Menuiserie Bouzid	P04	3	Magasin
+BPF-3069-076	2026-03-02	 traiteur saveurs d'asie	P10	10	Site web
+BPF-3069-077	2026-03-02	 ÉPICERIE NGUYEN ET FILS	P09	2	Site web
+BPF-3069-078	2026-03-03	Coiffure L'instant	P11	20	Téléphone
+BPF-3069-079	2026-03-03	 GARAGE  DIALLO auto  	P09	6	Magasin
+BPF-3069-080	2026-03-04	 coiffure  l'instant  	P06	1	Magasin
+BPF-3069-081	2026-03-05	Traiteur Saveurs D'asie	P10	20	Téléphone
+BPF-3069-082	2026-03-05	coiffure l'instant	P05	2	Téléphone
+BPF-3069-083	2026-03-08	Hôtel Les Tilleuls	P02	2	Site web
+BPF-3069-084	2026-03-08	 laboratoire analyses  plus	P09	6	Magasin
+BPF-3069-085	2026-03-10	 TRANSPORTS KAYA  	P09	2	Site web
+BPF-3069-086	2026-03-11	CABINET HADDAD CONSEIL	P06	2	Site web
+BPF-3069-087	2026-03-12	GARAGE  DIALLO AUTO	P05	3	Site web
+BPF-3069-088	2026-03-12	Menuiserie Bouzid	P04	1	Téléphone
+BPF-3069-089	2026-03-12	 HÔTEL LES  TILLEULS  	P08	8	Téléphone
+BPF-3069-090	2026-03-15	ÉPICERIE NGUYEN ET FILS	P09	2	Téléphone
+BPF-3069-091	2026-03-15	 TRANSPORTS KAYA	P09	2	Magasin
+BPF-3069-092	2026-03-16	épicerie nguyen et fils	P06	1	Magasin
+BPF-3069-093	2026-03-16	Clinique Vétérinaire Du Canal	P05	2	Site web
+BPF-3069-094	2026-03-16	Hôtel Les Tilleuls	P11	10	Site web
+BPF-3069-095	2026-03-16	 épicerie  NGUYEN et FILS	P09	1	Téléphone
+BPF-3069-096	2026-03-17	Coiffure L'instant	P08	2	Téléphone
+BPF-3069-097	2026-03-18	Garage Diallo Auto	P11	10	Magasin
+BPF-3069-098	2026-03-19	Coiffure L'instant	P08	10	Magasin
+BPF-3069-099	2026-03-20	Laboratoire Analyses Plus	P05	1	Magasin
+BPF-3069-100	2026-03-20	 ÉPICERIE nguyen et  fils  	P01	10	Site web
+BPF-3069-101	2026-03-21	Menuiserie Bouzid	P05	1	Magasin
+BPF-3069-102	2026-03-21	Garage Diallo Auto	P11	20	Magasin
+BPF-3069-103	2026-03-22	HÔTEL LES TILLEULS	P09	1	Magasin
+BPF-3069-104	2026-03-24	CABINET HADDAD  CONSEIL	P03	5	Site web
+BPF-3069-105	2026-03-25	 laboratoire analyses  PLUS  	P05	1	Téléphone
+BPF-3069-106	2026-03-25	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-3069-107	2026-03-25	clinique vétérinaire du canal	P06	2	Magasin
+BPF-3069-108	2026-03-26	LABORATOIRE ANALYSES PLUS	P04	6	Téléphone
+BPF-3069-109	2026-03-26	 TAXI PLAINE EXPRESS  	P04	4	Magasin
+BPF-3069-110	2026-03-26	Traiteur Saveurs D'asie	P11	40	Magasin
+BPF-3069-111	2026-03-26	Taxi Plaine Express	P11	50	Site web
+BPF-3069-112	2026-03-26	ÉPICERIE NGUYEN  ET FILS	P10	10	Téléphone
+BPF-3069-113	2026-03-27	Laboratoire Analyses Plus	P02	2	Téléphone
+BPF-3069-114	2026-03-28	 pressing  moderne	P08	5	Site web
+BPF-3069-115	2026-03-29	Clinique Vétérinaire Du Canal	P01	5	Site web
+BPF-3069-116	2026-04-01	coiffure  L'INSTANT	P05	2	Site web
+BPF-3069-117	2026-04-02	taxi plaine express	P07	2	Site web
+BPF-3069-118	2026-04-03	épicerie  nguyen ET FILS  	P11	20	Magasin
+BPF-3069-119	2026-04-04	Taxi Plaine Express	P11	20	Site web
+BPF-3069-120	2026-04-04	Pressing Moderne	P10	20	Site web
+BPF-3069-121	2026-04-05	Menuiserie Bouzid	P03	3	Magasin
+BPF-3069-122	2026-04-05	Menuiserie Bouzid	P11	50	Téléphone
+BPF-3069-123	2026-04-06	pressing moderne  	P01	10	Site web
+BPF-3069-124	2026-04-07	Cabinet Haddad Conseil	P11	40	Site web
+BPF-3069-125	2026-04-08	menuiserie  bouzid  	P07	2	Magasin
+BPF-3069-126	2026-04-09	Clinique Vétérinaire Du Canal	P10	20	Magasin
+BPF-3069-127	2026-04-10	ÉPICERIE nguyen ET fils	P02	4	Magasin
+BPF-3069-128	2026-04-11	Clinique Vétérinaire Du Canal	P09	2	Magasin
+BPF-3069-129	2026-04-13	 COIFFURE L'INSTANT  	P04	6	Téléphone
+BPF-3069-130	2026-04-14	hôtel les tilleuls	P11	40	Magasin
+BPF-3069-131	2026-04-16	traiteur saveurs  d'asie  	P11	20	Site web
+BPF-3069-132	2026-04-16	ÉPICERIE  NGUYEN et FILS	P06	2	Site web
+BPF-3069-133	2026-04-17	Transports Kaya	P05	1	Site web
+BPF-3069-134	2026-04-17	Garage Diallo Auto	P02	1	Magasin
+BPF-3069-135	2026-04-18	 garage diallo auto  	P08	2	Site web
+BPF-3069-136	2026-04-18	HÔTEL LES TILLEULS	P09	6	Magasin
+BPF-3069-137	2026-04-18	 ÉPICERIE NGUYEN ET FILS	P09	1	Magasin
+BPF-3069-138	2026-04-19	Taxi Plaine Express	P06	2	Magasin
+BPF-3069-139	2026-04-21	 COIFFURE  L'INSTANT  	P01	10	Site web
+BPF-3069-140	2026-04-21	 garage diallo auto  	P08	2	Magasin
+BPF-3069-141	2026-04-22	Hôtel Les Tilleuls	P07	5	Site web
+BPF-3069-142	2026-04-22	LABORATOIRE ANALYSES plus	P10	10	Site web
+BPF-3069-143	2026-04-24	Traiteur Saveurs D'asie	P08	10	Magasin
+BPF-3069-144	2026-04-29	clinique vétérinaire du canal	P02	2	Téléphone
+BPF-3069-145	2026-04-29	Cabinet Haddad Conseil	P06	2	Magasin
+BPF-3069-146	2026-05-01	Coiffure L'instant	P07	1	Site web
+BPF-3069-147	2026-05-01	Pressing Moderne	P02	1	Magasin
+BPF-3069-148	2026-05-01	hôtel les tilleuls	P05	2	Site web
+BPF-3069-149	2026-05-04	 MENUISERIE  BOUZID  	P08	1	Site web
+BPF-3069-150	2026-05-04	TAXI PLAINE EXPRESS  	P08	3	Téléphone
+BPF-3069-151	2026-05-04	Épicerie Nguyen Et Fils	P08	2	Magasin
+BPF-3069-152	2026-05-05	 COIFFURE L'INSTANT	P05	4	Site web
+BPF-3069-153	2026-05-05	 taxi plaine express	P09	8	Téléphone
+BPF-3069-154	2026-05-06	garage diallo  AUTO	P03	3	Site web
+BPF-3069-155	2026-05-07	 taxi plaine express  	P09	1	Site web
+BPF-3069-156	2026-05-07	épicerie nguyen et  fils	P09	8	Magasin
+BPF-3069-157	2026-05-07	Hôtel Les Tilleuls	P06	4	Magasin
+BPF-3069-158	2026-05-07	Menuiserie Bouzid	P07	5	Téléphone
+BPF-3069-159	2026-05-07	Épicerie Nguyen Et Fils	P05	1	Magasin
+BPF-3069-160	2026-05-08	Coiffure L'instant	P06	2	Téléphone
+BPF-3069-161	2026-05-08	Garage Diallo Auto	P09	1	Magasin
+BPF-3069-162	2026-05-08	GARAGE DIALLO AUTO	P01	10	Magasin
+BPF-3069-163	2026-05-09	pressing moderne	P03	3	Site web
+BPF-3069-164	2026-05-09	Épicerie Nguyen Et Fils	P06	3	Magasin
+BPF-3069-165	2026-05-11	Laboratoire Analyses Plus	P09	2	Site web
+BPF-3069-166	2026-05-11	Hôtel Les Tilleuls	P11	10	Site web
+BPF-3069-167	2026-05-12	LABORATOIRE ANALYSES  plus  	P08	10	Téléphone
+BPF-3069-168	2026-05-14	Clinique Vétérinaire Du Canal	P03	2	Magasin
+BPF-3069-169	2026-05-14	Menuiserie Bouzid	P09	6	Magasin
+BPF-3069-170	2026-05-17	Menuiserie Bouzid	P03	4	Site web
+BPF-3069-171	2026-05-20	 GARAGE DIALLO  AUTO	P07	1	Magasin
+BPF-3069-172	2026-05-22	TAXI  PLAINE EXPRESS	P07	2	Site web
+BPF-3069-173	2026-05-23	Épicerie Nguyen Et Fils	P11	40	Site web
+BPF-3069-174	2026-05-24	TRANSPORTS  KAYA	P01	5	Magasin
+BPF-3069-175	2026-05-24	Hôtel Les Tilleuls	P11	5	Téléphone
+BPF-3069-176	2026-05-25	 TRAITEUR SAVEURS  d'asie	P03	10	Téléphone
+BPF-3069-177	2026-05-25	Laboratoire Analyses Plus	P08	3	Site web
+BPF-3069-178	2026-05-28	Transports Kaya	P03	10	Magasin
+BPF-3069-179	2026-05-30	garage diallo auto  	P07	1	Téléphone
+BPF-3069-180	2026-05-30	Laboratoire Analyses Plus	P03	5	Site web
+BPF-3069-181	2026-06-01	Taxi Plaine Express	P06	4	Magasin
+BPF-3069-182	2026-06-02	Coiffure L'instant	P10	30	Site web
+BPF-3069-183	2026-06-05	Hôtel Les Tilleuls	P09	2	Téléphone
+BPF-3069-184	2026-06-06	Coiffure L'instant	P01	50	Site web
+BPF-3069-185	2026-06-06	transports  kaya  	P01	40	Magasin
+BPF-3069-186	2026-06-06	PRESSING  MODERNE  	P11	50	Téléphone
+BPF-3069-187	2026-06-07	Garage Diallo Auto	P08	2	Magasin
+BPF-3069-188	2026-06-09	Épicerie Nguyen Et Fils	P11	20	Magasin
+BPF-3069-189	2026-06-09	 hôtel  les tilleuls  	P09	1	Magasin
+BPF-3069-190	2026-06-09	menuiserie bouzid  	P05	1	Magasin
+BPF-3069-191	2026-06-09	ÉPICERIE NGUYEN ET  FILS  	P09	4	Site web
+BPF-3069-192	2026-06-10	Laboratoire Analyses Plus	P03	6	Magasin
+BPF-3069-193	2026-06-11	 COIFFURE l'instant	P03	3	Site web
+BPF-3069-194	2026-06-11	laboratoire analyses plus  	P08	5	Magasin
+BPF-3069-195	2026-06-13	TAXI  PLAINE EXPRESS	P05	2	Magasin
+BPF-3069-196	2026-06-13	Garage Diallo Auto	P04	6	Site web
+BPF-3069-197	2026-06-14	Laboratoire Analyses Plus	P06	2	Téléphone
+BPF-3069-198	2026-06-14	 pressing MODERNE	P07	2	Site web
+BPF-3069-199	2026-06-14	Coiffure L'instant	P05	1	Magasin
+BPF-3069-200	2026-06-14	coiffure L'INSTANT	P05	2	Magasin
+BPF-3069-201	2026-06-15	menuiserie  BOUZID	P10	10	Téléphone
+BPF-3069-202	2026-06-15	Pressing Moderne	P08	2	Site web
+BPF-3069-203	2026-06-16	 cabinet  haddad conseil	P06	3	Téléphone
+BPF-3069-204	2026-06-18	hôtel les tilleuls  	P08	1	Site web
+BPF-3069-205	2026-06-20	Pressing Moderne	P06	3	Magasin
+BPF-3069-206	2026-06-21	 menuiserie BOUZID	P09	8	Site web
+BPF-3069-207	2026-06-23	COIFFURE L'INSTANT  	P10	30	Téléphone
+BPF-3069-208	2026-06-24	 menuiserie bouzid	P06	4	Magasin
+BPF-3069-209	2026-06-24	Garage Diallo Auto	P05	3	Site web
+BPF-3069-210	2026-06-25	Épicerie Nguyen Et Fils	P11	5	Téléphone
+BPF-3069-211	2026-06-26	Laboratoire Analyses Plus	P01	40	Site web
+BPF-3069-212	2026-06-27	garage diallo  auto	P11	20	Magasin
+BPF-3069-213	2026-06-29	Épicerie Nguyen Et Fils	P09	2	Magasin
+BPF-3069-214	2026-06-29	Épicerie Nguyen Et Fils	P04	6	Magasin
+BPF-3069-215	2026-06-29	Épicerie Nguyen Et Fils	P08	3	Magasin
+BPF-3069-216	2026-06-30	transports kaya	P09	2	Site web
+BPF-3069-217	2026-06-30	Cabinet Haddad Conseil	P11	20	Site web
+BPF-3069-218	2026-06-30	 ÉPICERIE NGUYEN ET FILS	P01	40	Magasin

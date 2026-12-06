@@ -1,0 +1,217 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3040-001	2026-01-02	Librairie Folies D'encre	P01	100	Magasin
+BPF-3040-002	2026-01-02	Pressing Moderne	P01	25	Magasin
+BPF-3040-003	2026-01-03	 COIFFURE  L'INSTANT	P10	20	Site web
+BPF-3040-004	2026-01-04	 traiteur saveurs d'asie	P09	2	Téléphone
+BPF-3040-005	2026-01-05	Pressing Moderne	P02	2	Magasin
+BPF-3040-006	2026-01-06	 PHARMACIE DE LA BASILIQUE	P05	4	Magasin
+BPF-3040-007	2026-01-07	pressing  moderne  	P11	10	Magasin
+BPF-3040-008	2026-01-07	librairie folies d'encre	P05	2	Site web
+BPF-3040-009	2026-01-08	transports  kaya	P11	50	Téléphone
+BPF-3040-010	2026-01-09	IMPRIMERIE DU STADE	P05	2	Magasin
+BPF-3040-011	2026-01-09	CABINET  HADDAD CONSEIL  	P04	2	Téléphone
+BPF-3040-012	2026-01-09	COIFFURE  l'instant	P08	2	Téléphone
+BPF-3040-013	2026-01-10	Imprimerie Du Stade	P01	20	Site web
+BPF-3040-014	2026-01-11	TRAITEUR saveurs d'asie	P01	100	Téléphone
+BPF-3040-015	2026-01-13	Imprimerie Du Stade	P06	2	Site web
+BPF-3040-016	2026-01-15	 imprimerie du STADE	P02	4	Site web
+BPF-3040-017	2026-01-17	Bureau D'études Lambert	P11	40	Site web
+BPF-3040-018	2026-01-17	 bureau d'études lambert  	P04	6	Magasin
+BPF-3040-019	2026-01-19	GARAGE DIALLO  auto	P01	10	Téléphone
+BPF-3040-020	2026-01-20	 cabinet haddad conseil	P05	1	Site web
+BPF-3040-021	2026-01-21	Librairie Folies D'encre	P06	2	Site web
+BPF-3040-022	2026-01-22	Bureau D'études Lambert	P04	6	Site web
+BPF-3040-023	2026-01-23	Librairie Folies D'encre	P11	20	Site web
+BPF-3040-024	2026-01-23	Librairie Folies D'encre	P05	3	Site web
+BPF-3040-025	2026-01-24	LIBRAIRIE FOLIES D'ENCRE	P11	5	Téléphone
+BPF-3040-026	2026-01-25	IMPRIMERIE  DU STADE	P02	5	Site web
+BPF-3040-027	2026-01-26	TRANSPORTS KAYA  	P02	1	Magasin
+BPF-3040-028	2026-01-26	Coiffure L'instant	P09	2	Magasin
+BPF-3040-029	2026-01-26	Pressing Moderne	P01	100	Magasin
+BPF-3040-030	2026-01-27	 transports  kaya  	P04	3	Site web
+BPF-3040-031	2026-01-27	Coiffure L'instant	P01	25	Site web
+BPF-3040-032	2026-01-28	Transports Kaya	P10	20	Magasin
+BPF-3040-033	2026-01-28	Transports Kaya	P08	10	Magasin
+BPF-3040-034	2026-01-28	Librairie Folies D'encre	P08	5	Magasin
+BPF-3040-035	2026-01-29	transports kaya	P10	10	Site web
+BPF-3040-036	2026-01-29	 COIFFURE L'INSTANT  	P01	10	Magasin
+BPF-3040-037	2026-01-29	coiffure l'instant	P09	4	Magasin
+BPF-3040-038	2026-01-30	TRAITEUR SAVEURS D'ASIE  	P11	50	Magasin
+BPF-3040-039	2026-01-30	Coiffure L'instant	P08	2	Téléphone
+BPF-3040-040	2026-02-03	COIFFURE L'INSTANT	P02	3	Téléphone
+BPF-3040-041	2026-02-03	CABINET HADDAD CONSEIL	P03	6	Téléphone
+BPF-3040-042	2026-02-06	TRANSPORTS KAYA	P02	4	Site web
+BPF-3040-043	2026-02-06	Traiteur Saveurs D'asie	P02	1	Magasin
+BPF-3040-044	2026-02-08	Optique Rousseau	P02	3	Téléphone
+BPF-3040-045	2026-02-08	Traiteur Saveurs D'asie	P09	8	Magasin
+BPF-3040-046	2026-02-08	Garage Diallo Auto	P10	5	Magasin
+BPF-3040-047	2026-02-10	Librairie Folies D'encre	P01	20	Magasin
+BPF-3040-048	2026-02-10	coiffure l'instant  	P02	2	Magasin
+BPF-3040-049	2026-02-10	Pressing Moderne	P01	40	Site web
+BPF-3040-050	2026-02-11	Garage Diallo Auto	P11	50	Site web
+BPF-3040-051	2026-02-12	 GARAGE  DIALLO AUTO	P02	4	Téléphone
+BPF-3040-052	2026-02-12	garage diallo auto	P07	5	Magasin
+BPF-3040-053	2026-02-12	Transports Kaya	P04	1	Site web
+BPF-3040-054	2026-02-14	Librairie Folies D'encre	P11	20	Site web
+BPF-3040-055	2026-02-14	Optique Rousseau	P04	4	Magasin
+BPF-3040-056	2026-02-15	Traiteur Saveurs D'asie	P04	6	Téléphone
+BPF-3040-057	2026-02-15	Transports Kaya	P01	40	Site web
+BPF-3040-058	2026-02-15	COIFFURE L'INSTANT  	P11	5	Site web
+BPF-3040-059	2026-02-16	Pharmacie De La Basilique	P09	1	Magasin
+BPF-3040-060	2026-02-17	Librairie Folies D'encre	P04	1	Téléphone
+BPF-3040-061	2026-02-18	Imprimerie Du Stade	P04	6	Téléphone
+BPF-3040-062	2026-02-19	Traiteur Saveurs D'asie	P09	2	Site web
+BPF-3040-063	2026-02-19	Boulangerie Le Fournil	P01	5	Magasin
+BPF-3040-064	2026-02-19	bureau D'ÉTUDES  lambert	P02	4	Magasin
+BPF-3040-065	2026-02-20	cabinet haddad  conseil	P03	6	Magasin
+BPF-3040-066	2026-02-20	coiffure l'instant  	P06	2	Magasin
+BPF-3040-067	2026-02-20	Pressing Moderne	P04	2	Site web
+BPF-3040-068	2026-02-20	Imprimerie Du Stade	P06	1	Site web
+BPF-3040-069	2026-02-22	pressing moderne  	P02	2	Magasin
+BPF-3040-070	2026-02-23	Librairie Folies D'encre	P02	10	Téléphone
+BPF-3040-071	2026-02-24	PRESSING MODERNE  	P05	2	Site web
+BPF-3040-072	2026-02-26	 OPTIQUE  ROUSSEAU	P06	1	Site web
+BPF-3040-073	2026-02-27	Librairie Folies D'encre	P08	2	Magasin
+BPF-3040-074	2026-02-28	 PRESSING MODERNE	P02	5	Magasin
+BPF-3040-075	2026-03-01	Librairie Folies D'encre	P03	3	Magasin
+BPF-3040-076	2026-03-02	Pharmacie De La Basilique	P05	4	Site web
+BPF-3040-077	2026-03-03	COIFFURE L'INSTANT	P04	6	Téléphone
+BPF-3040-078	2026-03-06	BUREAU d'études LAMBERT	P11	10	Magasin
+BPF-3040-079	2026-03-08	Transports Kaya	P08	5	Magasin
+BPF-3040-080	2026-03-15	 PRESSING  MODERNE	P08	5	Téléphone
+BPF-3040-081	2026-03-15	Imprimerie Du Stade	P03	1	Site web
+BPF-3040-082	2026-03-16	transports  kaya	P09	2	Magasin
+BPF-3040-083	2026-03-17	BUREAU  D'ÉTUDES LAMBERT  	P04	1	Magasin
+BPF-3040-084	2026-03-17	traiteur saveurs  d'asie	P10	20	Magasin
+BPF-3040-085	2026-03-18	Coiffure L'instant	P02	10	Magasin
+BPF-3040-086	2026-03-19	 TRANSPORTS  KAYA	P11	20	Magasin
+BPF-3040-087	2026-03-19	 transports kaya  	P07	1	Téléphone
+BPF-3040-088	2026-03-19	COIFFURE L'INSTANT	P11	5	Magasin
+BPF-3040-089	2026-03-19	Cabinet Haddad Conseil	P09	6	Téléphone
+BPF-3040-090	2026-03-20	Pressing Moderne	P02	2	Magasin
+BPF-3040-091	2026-03-21	Imprimerie Du Stade	P09	4	Site web
+BPF-3040-092	2026-03-22	 COIFFURE L'INSTANT  	P06	4	Magasin
+BPF-3040-093	2026-03-26	Imprimerie Du Stade	P05	3	Magasin
+BPF-3040-094	2026-03-26	Pressing Moderne	P11	40	Site web
+BPF-3040-095	2026-03-26	TRANSPORTS  kaya	P07	2	Site web
+BPF-3040-096	2026-03-26	 IMPRIMERIE DU  STADE	P04	1	Magasin
+BPF-3040-097	2026-03-27	 OPTIQUE rousseau	P03	5	Site web
+BPF-3040-098	2026-03-27	Imprimerie Du Stade	P04	2	Téléphone
+BPF-3040-099	2026-03-28	 IMPRIMERIE du STADE	P05	1	Site web
+BPF-3040-100	2026-03-29	transports  kaya	P07	1	Site web
+BPF-3040-101	2026-03-29	Pressing Moderne	P05	1	Magasin
+BPF-3040-102	2026-03-30	Librairie Folies D'encre	P02	2	Magasin
+BPF-3040-103	2026-03-31	Imprimerie Du Stade	P01	5	Site web
+BPF-3040-104	2026-04-01	Librairie Folies D'encre	P11	5	Magasin
+BPF-3040-105	2026-04-01	 coiffure l'instant  	P01	5	Site web
+BPF-3040-106	2026-04-03	 COIFFURE L'INSTANT  	P11	5	Site web
+BPF-3040-107	2026-04-04	 pressing MODERNE  	P02	2	Magasin
+BPF-3040-108	2026-04-04	Bureau D'études Lambert	P06	1	Magasin
+BPF-3040-109	2026-04-05	Imprimerie Du Stade	P02	2	Magasin
+BPF-3040-110	2026-04-06	IMPRIMERIE DU STADE  	P02	3	Magasin
+BPF-3040-111	2026-04-06	Librairie Folies D'encre	P04	3	Magasin
+BPF-3040-112	2026-04-06	Bureau D'études Lambert	P11	10	Magasin
+BPF-3040-113	2026-04-07	Librairie Folies D'encre	P02	3	Site web
+BPF-3040-114	2026-04-09	 PRESSING MODERNE	P06	4	Magasin
+BPF-3040-115	2026-04-10	Imprimerie Du Stade	P09	6	Magasin
+BPF-3040-116	2026-04-11	pharmacie de la  basilique	P02	2	Magasin
+BPF-3040-117	2026-04-11	transports  kaya	P07	1	Magasin
+BPF-3040-118	2026-04-12	LIBRAIRIE folies d'encre  	P01	40	Magasin
+BPF-3040-119	2026-04-12	Librairie Folies D'encre	P08	8	Téléphone
+BPF-3040-120	2026-04-12	PRESSING MODERNE  	P01	10	Magasin
+BPF-3040-121	2026-04-12	 COIFFURE L'INSTANT  	P08	1	Site web
+BPF-3040-122	2026-04-13	 coiffure  l'instant	P03	5	Magasin
+BPF-3040-123	2026-04-15	Pressing Moderne	P11	10	Téléphone
+BPF-3040-124	2026-04-17	 librairie folies  d'encre  	P08	10	Site web
+BPF-3040-125	2026-04-18	Coiffure L'instant	P09	2	Site web
+BPF-3040-126	2026-04-18	 pressing MODERNE	P04	1	Téléphone
+BPF-3040-127	2026-04-19	 transports  kaya  	P05	1	Site web
+BPF-3040-128	2026-04-19	Transports Kaya	P03	3	Magasin
+BPF-3040-129	2026-04-21	Traiteur Saveurs D'asie	P05	1	Téléphone
+BPF-3040-130	2026-04-21	transports kaya	P11	40	Magasin
+BPF-3040-131	2026-04-22	COIFFURE  L'INSTANT	P08	2	Magasin
+BPF-3040-132	2026-04-24	pressing  moderne  	P08	5	Site web
+BPF-3040-133	2026-04-24	TRANSPORTS kaya	P09	1	Magasin
+BPF-3040-134	2026-04-24	 PRESSING  MODERNE	P07	5	Site web
+BPF-3040-135	2026-04-24	 librairie  folies d'encre  	P08	2	Site web
+BPF-3040-136	2026-04-25	Coiffure L'instant	P06	1	Magasin
+BPF-3040-137	2026-04-25	TRANSPORTS KAYA	P09	6	Site web
+BPF-3040-138	2026-04-26	Cabinet Haddad Conseil	P02	2	Site web
+BPF-3040-139	2026-04-26	Coiffure L'instant	P09	2	Téléphone
+BPF-3040-140	2026-04-27	transports  KAYA	P01	25	Magasin
+BPF-3040-141	2026-04-27	TRAITEUR SAVEURS D'ASIE  	P09	4	Site web
+BPF-3040-142	2026-04-28	garage diallo auto	P07	1	Site web
+BPF-3040-143	2026-04-29	PRESSING moderne  	P02	5	Magasin
+BPF-3040-144	2026-05-01	LIBRAIRIE  FOLIES D'ENCRE  	P02	5	Magasin
+BPF-3040-145	2026-05-02	Optique Rousseau	P08	2	Magasin
+BPF-3040-146	2026-05-03	Transports Kaya	P05	2	Magasin
+BPF-3040-147	2026-05-04	Imprimerie Du Stade	P02	5	Magasin
+BPF-3040-148	2026-05-07	librairie  folies D'ENCRE  	P01	10	Site web
+BPF-3040-149	2026-05-07	Imprimerie Du Stade	P10	10	Magasin
+BPF-3040-150	2026-05-08	Imprimerie Du Stade	P10	10	Magasin
+BPF-3040-151	2026-05-08	Librairie Folies D'encre	P02	1	Magasin
+BPF-3040-152	2026-05-09	Pressing Moderne	P03	5	Magasin
+BPF-3040-153	2026-05-09	Transports Kaya	P10	10	Site web
+BPF-3040-154	2026-05-09	COIFFURE L'INSTANT  	P09	2	Site web
+BPF-3040-155	2026-05-09	COIFFURE  L'INSTANT  	P08	10	Téléphone
+BPF-3040-156	2026-05-13	 imprimerie DU  stade	P07	1	Téléphone
+BPF-3040-157	2026-05-13	 boulangerie le  fournil	P10	2	Site web
+BPF-3040-158	2026-05-13	Librairie Folies D'encre	P04	2	Téléphone
+BPF-3040-159	2026-05-14	PRESSING MODERNE  	P11	10	Magasin
+BPF-3040-160	2026-05-14	PRESSING MODERNE  	P01	20	Téléphone
+BPF-3040-161	2026-05-14	Pressing Moderne	P04	4	Magasin
+BPF-3040-162	2026-05-15	imprimerie du stade  	P07	2	Téléphone
+BPF-3040-163	2026-05-16	Bureau D'études Lambert	P03	5	Site web
+BPF-3040-164	2026-05-17	Coiffure L'instant	P09	2	Magasin
+BPF-3040-165	2026-05-18	Pressing Moderne	P04	4	Magasin
+BPF-3040-166	2026-05-18	IMPRIMERIE  DU STADE  	P05	3	Site web
+BPF-3040-167	2026-05-19	Imprimerie Du Stade	P11	20	Site web
+BPF-3040-168	2026-05-19	 PHARMACIE de LA BASILIQUE  	P09	2	Site web
+BPF-3040-169	2026-05-21	LIBRAIRIE FOLIES D'ENCRE	P11	5	Téléphone
+BPF-3040-170	2026-05-21	optique rousseau  	P02	10	Site web
+BPF-3040-171	2026-05-24	PRESSING MODERNE	P11	20	Magasin
+BPF-3040-172	2026-05-24	COIFFURE L'INSTANT	P06	1	Site web
+BPF-3040-173	2026-05-25	Bureau D'études Lambert	P02	10	Magasin
+BPF-3040-174	2026-05-25	pharmacie DE LA basilique	P02	5	Site web
+BPF-3040-175	2026-05-25	cabinet haddad CONSEIL	P08	10	Site web
+BPF-3040-176	2026-05-26	OPTIQUE  ROUSSEAU	P07	1	Magasin
+BPF-3040-177	2026-05-26	Librairie Folies D'encre	P04	1	Magasin
+BPF-3040-178	2026-05-29	IMPRIMERIE  DU STADE  	P01	50	Magasin
+BPF-3040-179	2026-05-31	Coiffure L'instant	P08	2	Magasin
+BPF-3040-180	2026-06-02	transports  kaya	P05	1	Téléphone
+BPF-3040-181	2026-06-03	 imprimerie  du stade	P06	2	Téléphone
+BPF-3040-182	2026-06-05	bureau d'études lambert	P08	5	Site web
+BPF-3040-183	2026-06-05	PHARMACIE DE  la BASILIQUE	P09	8	Site web
+BPF-3040-184	2026-06-06	 PHARMACIE  DE LA BASILIQUE	P05	4	Magasin
+BPF-3040-185	2026-06-07	Traiteur Saveurs D'asie	P01	5	Téléphone
+BPF-3040-186	2026-06-08	GARAGE DIALLO AUTO	P02	4	Site web
+BPF-3040-187	2026-06-09	Optique Rousseau	P05	4	Magasin
+BPF-3040-188	2026-06-09	coiffure  l'instant	P03	5	Téléphone
+BPF-3040-189	2026-06-09	coiffure L'INSTANT	P06	2	Magasin
+BPF-3040-190	2026-06-11	Pharmacie De La Basilique	P07	2	Téléphone
+BPF-3040-191	2026-06-12	boulangerie  LE fournil	P04	6	Téléphone
+BPF-3040-192	2026-06-12	GARAGE DIALLO  AUTO	P01	50	Magasin
+BPF-3040-193	2026-06-13	Pressing Moderne	P01	10	Site web
+BPF-3040-194	2026-06-14	Boulangerie Le Fournil	P01	10	Magasin
+BPF-3040-195	2026-06-14	Imprimerie Du Stade	P03	5	Site web
+BPF-3040-196	2026-06-14	Bureau D'études Lambert	P05	3	Magasin
+BPF-3040-197	2026-06-15	transports  KAYA	P04	1	Site web
+BPF-3040-198	2026-06-16	Optique Rousseau	P10	20	Magasin
+BPF-3040-199	2026-06-16	COIFFURE L'INSTANT	P10	30	Magasin
+BPF-3040-200	2026-06-16	Coiffure L'instant	P04	6	Site web
+BPF-3040-201	2026-06-17	 cabinet  haddad conseil  	P11	40	Magasin
+BPF-3040-202	2026-06-18	 transports  kaya	P05	4	Magasin
+BPF-3040-203	2026-06-19	pressing moderne	P05	2	Site web
+BPF-3040-204	2026-06-20	Boulangerie Le Fournil	P10	30	Site web
+BPF-3040-205	2026-06-21	Bureau D'études Lambert	P10	5	Site web
+BPF-3040-206	2026-06-21	Transports Kaya	P04	1	Site web
+BPF-3040-207	2026-06-22	Garage Diallo Auto	P11	40	Téléphone
+BPF-3040-208	2026-06-23	 coiffure l'instant	P11	50	Site web
+BPF-3040-209	2026-06-23	 optique  rousseau  	P11	40	Magasin
+BPF-3040-210	2026-06-23	COIFFURE l'instant  	P06	2	Magasin
+BPF-3040-211	2026-06-26	 bureau d'études lambert	P07	2	Téléphone
+BPF-3040-212	2026-06-26	Imprimerie Du Stade	P04	1	Magasin
+BPF-3040-213	2026-06-27	IMPRIMERIE DU  STADE	P03	2	Magasin
+BPF-3040-214	2026-06-27	Transports Kaya	P04	3	Site web
+BPF-3040-215	2026-06-30	Optique Rousseau	P02	1	Magasin
+BPF-3040-216	2026-06-30	 TRANSPORTS  KAYA	P01	20	Site web

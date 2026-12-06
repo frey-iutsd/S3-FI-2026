@@ -1,0 +1,205 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4972-001	2026-01-02	CLINIQUE VÉTÉRINAIRE DU CANAL	P10	2	Site web
+BPF-4972-002	2026-01-03	Transports Kaya	P02	4	Magasin
+BPF-4972-003	2026-01-03	Transports Kaya	P07	5	Magasin
+BPF-4972-004	2026-01-03	imprimerie du  stade	P09	8	Site web
+BPF-4972-005	2026-01-04	Taxi Plaine Express	P02	1	Magasin
+BPF-4972-006	2026-01-04	auto-école camara	P03	3	Magasin
+BPF-4972-007	2026-01-05	Laboratoire Analyses Plus	P07	2	Téléphone
+BPF-4972-008	2026-01-06	Pressing Moderne	P03	1	Magasin
+BPF-4972-009	2026-01-07	Pressing Moderne	P04	4	Site web
+BPF-4972-010	2026-01-08	ferreira  rénovation	P03	1	Téléphone
+BPF-4972-011	2026-01-11	Ferreira Rénovation	P07	2	Site web
+BPF-4972-012	2026-01-11	auto-école camara  	P07	1	Magasin
+BPF-4972-013	2026-01-12	Cabinet Haddad Conseil	P01	25	Téléphone
+BPF-4972-014	2026-01-14	 AUTO-ÉCOLE CAMARA	P10	10	Magasin
+BPF-4972-015	2026-01-14	 imprimerie  du stade	P01	40	Téléphone
+BPF-4972-016	2026-01-15	boulangerie le fournil	P08	3	Téléphone
+BPF-4972-017	2026-01-15	Librairie Folies D'encre	P11	10	Site web
+BPF-4972-018	2026-01-15	 LABORATOIRE  ANALYSES PLUS	P01	5	Site web
+BPF-4972-019	2026-01-16	ferreira rénovation	P07	5	Magasin
+BPF-4972-020	2026-01-17	 fleurs ET COMPAGNIE  	P06	4	Magasin
+BPF-4972-021	2026-01-17	TAXI  PLAINE EXPRESS	P10	30	Site web
+BPF-4972-022	2026-01-17	CABINET HADDAD  CONSEIL  	P01	50	Site web
+BPF-4972-023	2026-01-18	ferreira  rénovation	P04	2	Site web
+BPF-4972-024	2026-01-19	auto-école camara	P08	8	Site web
+BPF-4972-025	2026-01-19	auto-école camara	P11	20	Magasin
+BPF-4972-026	2026-01-20	Fleurs Et Compagnie	P10	10	Site web
+BPF-4972-027	2026-01-22	ferreira RÉNOVATION  	P03	2	Site web
+BPF-4972-028	2026-01-22	 TAXI PLAINE EXPRESS  	P08	2	Magasin
+BPF-4972-029	2026-01-23	ferreira rénovation	P03	3	Site web
+BPF-4972-030	2026-01-24	 clinique vétérinaire DU canal  	P06	2	Magasin
+BPF-4972-031	2026-01-26	Clinique Vétérinaire Du Canal	P11	10	Téléphone
+BPF-4972-032	2026-01-26	 LABORATOIRE ANALYSES  PLUS  	P07	3	Magasin
+BPF-4972-033	2026-01-26	transports  kaya	P07	5	Téléphone
+BPF-4972-034	2026-01-26	Imprimerie Du Stade	P07	2	Magasin
+BPF-4972-035	2026-01-28	 CLINIQUE VÉTÉRINAIRE DU CANAL	P10	5	Magasin
+BPF-4972-036	2026-01-28	 FERREIRA  RÉNOVATION	P02	2	Magasin
+BPF-4972-037	2026-01-29	Transports Kaya	P05	1	Magasin
+BPF-4972-038	2026-01-30	 transports kaya  	P04	1	Téléphone
+BPF-4972-039	2026-01-30	Laboratoire Analyses Plus	P03	6	Magasin
+BPF-4972-040	2026-01-30	Auto-École Camara	P04	2	Téléphone
+BPF-4972-041	2026-01-31	Clinique Vétérinaire Du Canal	P10	5	Magasin
+BPF-4972-042	2026-01-31	Fleurs Et Compagnie	P07	2	Téléphone
+BPF-4972-043	2026-02-02	Laboratoire Analyses Plus	P11	20	Magasin
+BPF-4972-044	2026-02-02	ferreira  rénovation	P04	2	Magasin
+BPF-4972-045	2026-02-03	Pressing Moderne	P07	2	Téléphone
+BPF-4972-046	2026-02-04	Clinique Vétérinaire Du Canal	P07	3	Site web
+BPF-4972-047	2026-02-05	auto-école  camara	P08	5	Site web
+BPF-4972-048	2026-02-05	TAXI  PLAINE EXPRESS	P09	8	Site web
+BPF-4972-049	2026-02-05	Taxi Plaine Express	P01	10	Site web
+BPF-4972-050	2026-02-05	imprimerie du stade	P04	1	Site web
+BPF-4972-051	2026-02-10	imprimerie du  STADE  	P10	5	Magasin
+BPF-4972-052	2026-02-12	Boulangerie Le Fournil	P03	3	Site web
+BPF-4972-053	2026-02-12	Taxi Plaine Express	P10	2	Téléphone
+BPF-4972-054	2026-02-13	TAXI plaine  EXPRESS	P04	6	Magasin
+BPF-4972-055	2026-02-15	IMPRIMERIE du stade	P10	30	Site web
+BPF-4972-056	2026-02-15	cabinet haddad conseil	P02	10	Magasin
+BPF-4972-057	2026-02-15	Pressing Moderne	P01	10	Magasin
+BPF-4972-058	2026-02-15	FERREIRA RÉNOVATION	P03	3	Téléphone
+BPF-4972-059	2026-02-18	Clinique Vétérinaire Du Canal	P07	3	Site web
+BPF-4972-060	2026-02-18	 CLINIQUE vétérinaire DU CANAL	P10	10	Magasin
+BPF-4972-061	2026-02-18	Fleurs Et Compagnie	P01	40	Magasin
+BPF-4972-062	2026-02-20	Cabinet Haddad Conseil	P06	2	Site web
+BPF-4972-063	2026-02-21	Imprimerie Du Stade	P06	3	Site web
+BPF-4972-064	2026-02-21	PRESSING MODERNE	P02	2	Magasin
+BPF-4972-065	2026-02-22	FERREIRA RÉNOVATION	P10	10	Magasin
+BPF-4972-066	2026-02-22	pressing  moderne  	P11	5	Téléphone
+BPF-4972-067	2026-02-22	pressing  moderne	P03	4	Magasin
+BPF-4972-068	2026-02-24	TAXI PLAINE EXPRESS	P08	5	Site web
+BPF-4972-069	2026-02-27	Pressing Moderne	P07	5	Téléphone
+BPF-4972-070	2026-02-28	pressing moderne	P08	10	Magasin
+BPF-4972-071	2026-03-10	Boulangerie Le Fournil	P02	10	Site web
+BPF-4972-072	2026-03-10	fleurs et  COMPAGNIE  	P04	1	Site web
+BPF-4972-073	2026-03-11	auto-école camara  	P06	3	Magasin
+BPF-4972-074	2026-03-11	Pressing Moderne	P01	40	Site web
+BPF-4972-075	2026-03-14	 FERREIRA RÉNOVATION	P08	2	Magasin
+BPF-4972-076	2026-03-14	 BOULANGERIE LE FOURNIL	P08	8	Téléphone
+BPF-4972-077	2026-03-15	TAXI  PLAINE EXPRESS	P07	5	Téléphone
+BPF-4972-078	2026-03-15	 FERREIRA RÉNOVATION  	P07	3	Magasin
+BPF-4972-079	2026-03-16	IMPRIMERIE DU STADE  	P04	2	Téléphone
+BPF-4972-080	2026-03-16	Taxi Plaine Express	P04	3	Magasin
+BPF-4972-081	2026-03-18	 clinique  VÉTÉRINAIRE du canal  	P05	3	Téléphone
+BPF-4972-082	2026-03-18	FLEURS ET COMPAGNIE  	P09	4	Magasin
+BPF-4972-083	2026-03-19	Taxi Plaine Express	P08	3	Magasin
+BPF-4972-084	2026-03-21	laboratoire analyses plus	P09	4	Téléphone
+BPF-4972-085	2026-03-21	Laboratoire Analyses Plus	P05	2	Site web
+BPF-4972-086	2026-03-23	Clinique Vétérinaire Du Canal	P07	1	Site web
+BPF-4972-087	2026-03-25	IMPRIMERIE  DU STADE  	P07	1	Site web
+BPF-4972-088	2026-03-25	Fleurs Et Compagnie	P10	20	Magasin
+BPF-4972-089	2026-03-25	Ferreira Rénovation	P05	1	Magasin
+BPF-4972-090	2026-03-27	taxi PLAINE express  	P07	5	Magasin
+BPF-4972-091	2026-03-28	Fleurs Et Compagnie	P08	3	Magasin
+BPF-4972-092	2026-03-29	Clinique Vétérinaire Du Canal	P08	1	Magasin
+BPF-4972-093	2026-03-30	Auto-École Camara	P11	20	Magasin
+BPF-4972-094	2026-03-31	Pressing Moderne	P11	50	Téléphone
+BPF-4972-095	2026-03-31	taxi plaine EXPRESS	P07	5	Magasin
+BPF-4972-096	2026-03-31	clinique vétérinaire du canal	P10	5	Magasin
+BPF-4972-097	2026-04-01	Imprimerie Du Stade	P01	5	Magasin
+BPF-4972-098	2026-04-02	 PRESSING MODERNE	P01	5	Magasin
+BPF-4972-099	2026-04-02	TAXI PLAINE EXPRESS	P05	1	Site web
+BPF-4972-100	2026-04-04	CLINIQUE vétérinaire DU canal  	P01	40	Site web
+BPF-4972-101	2026-04-05	Ferreira Rénovation	P01	5	Site web
+BPF-4972-102	2026-04-07	Ferreira Rénovation	P11	50	Site web
+BPF-4972-103	2026-04-08	Cabinet Haddad Conseil	P05	4	Magasin
+BPF-4972-104	2026-04-08	Cabinet Haddad Conseil	P03	3	Site web
+BPF-4972-105	2026-04-08	Fleurs Et Compagnie	P04	6	Magasin
+BPF-4972-106	2026-04-10	 boulangerie LE FOURNIL  	P10	2	Site web
+BPF-4972-107	2026-04-11	Laboratoire Analyses Plus	P11	20	Magasin
+BPF-4972-108	2026-04-11	Librairie Folies D'encre	P05	3	Magasin
+BPF-4972-109	2026-04-11	Laboratoire Analyses Plus	P01	20	Site web
+BPF-4972-110	2026-04-11	fleurs  et compagnie  	P05	3	Magasin
+BPF-4972-111	2026-04-13	 TAXI PLAINE EXPRESS  	P08	10	Magasin
+BPF-4972-112	2026-04-13	FERREIRA RÉNOVATION	P04	3	Téléphone
+BPF-4972-113	2026-04-14	taxi plaine express  	P08	2	Magasin
+BPF-4972-114	2026-04-15	auto-école  camara	P05	3	Site web
+BPF-4972-115	2026-04-17	 TAXI PLAINE  EXPRESS	P04	2	Magasin
+BPF-4972-116	2026-04-18	Transports Kaya	P07	1	Magasin
+BPF-4972-117	2026-04-19	BOULANGERIE le FOURNIL	P06	1	Site web
+BPF-4972-118	2026-04-20	Taxi Plaine Express	P02	4	Magasin
+BPF-4972-119	2026-04-20	Taxi Plaine Express	P05	2	Magasin
+BPF-4972-120	2026-04-22	fleurs et compagnie	P08	2	Magasin
+BPF-4972-121	2026-04-23	ferreira  rénovation  	P05	4	Téléphone
+BPF-4972-122	2026-04-24	boulangerie le  fournil	P04	6	Magasin
+BPF-4972-123	2026-04-24	 ferreira  rénovation	P04	4	Site web
+BPF-4972-124	2026-04-24	Ferreira Rénovation	P03	6	Site web
+BPF-4972-125	2026-04-26	Ferreira Rénovation	P04	1	Site web
+BPF-4972-126	2026-04-26	laboratoire ANALYSES plus  	P07	3	Téléphone
+BPF-4972-127	2026-04-27	Pressing Moderne	P01	20	Magasin
+BPF-4972-128	2026-04-28	Auto-École Camara	P07	2	Magasin
+BPF-4972-129	2026-04-28	Cabinet Haddad Conseil	P03	5	Site web
+BPF-4972-130	2026-04-29	Fleurs Et Compagnie	P10	10	Téléphone
+BPF-4972-131	2026-04-30	TRANSPORTS  KAYA	P04	1	Magasin
+BPF-4972-132	2026-05-01	BOULANGERIE  le fournil	P11	20	Magasin
+BPF-4972-133	2026-05-01	laboratoire analyses plus	P07	2	Magasin
+BPF-4972-134	2026-05-01	pressing moderne  	P10	5	Magasin
+BPF-4972-135	2026-05-01	TAXI PLAINE EXPRESS	P07	1	Site web
+BPF-4972-136	2026-05-03	FLEURS  ET COMPAGNIE	P02	2	Magasin
+BPF-4972-137	2026-05-04	FERREIRA RÉNOVATION	P03	6	Magasin
+BPF-4972-138	2026-05-04	Ferreira Rénovation	P01	5	Magasin
+BPF-4972-139	2026-05-05	Fleurs Et Compagnie	P04	4	Magasin
+BPF-4972-140	2026-05-07	Imprimerie Du Stade	P07	5	Téléphone
+BPF-4972-141	2026-05-08	LABORATOIRE analyses PLUS	P10	5	Magasin
+BPF-4972-142	2026-05-08	taxi plaine  express	P08	5	Magasin
+BPF-4972-143	2026-05-08	Auto-École Camara	P05	1	Magasin
+BPF-4972-144	2026-05-09	auto-école  camara	P01	25	Téléphone
+BPF-4972-145	2026-05-10	fleurs et  compagnie	P09	8	Magasin
+BPF-4972-146	2026-05-10	ferreira  rénovation	P11	10	Site web
+BPF-4972-147	2026-05-11	CABINET HADDAD CONSEIL  	P05	3	Site web
+BPF-4972-148	2026-05-11	Auto-École Camara	P02	2	Site web
+BPF-4972-149	2026-05-12	 fleurs et compagnie  	P02	2	Magasin
+BPF-4972-150	2026-05-13	Laboratoire Analyses Plus	P07	1	Téléphone
+BPF-4972-151	2026-05-13	 LIBRAIRIE FOLIES d'encre  	P03	6	Magasin
+BPF-4972-152	2026-05-14	 cabinet haddad conseil	P04	4	Site web
+BPF-4972-153	2026-05-14	clinique vétérinaire DU canal  	P03	5	Magasin
+BPF-4972-154	2026-05-15	Pressing Moderne	P02	2	Site web
+BPF-4972-155	2026-05-16	Clinique Vétérinaire Du Canal	P06	3	Magasin
+BPF-4972-156	2026-05-17	Ferreira Rénovation	P11	5	Magasin
+BPF-4972-157	2026-05-18	CLINIQUE VÉTÉRINAIRE DU CANAL	P11	10	Magasin
+BPF-4972-158	2026-05-18	Imprimerie Du Stade	P10	2	Site web
+BPF-4972-159	2026-05-21	Pressing Moderne	P01	20	Site web
+BPF-4972-160	2026-05-21	 auto-école camara	P03	3	Site web
+BPF-4972-161	2026-05-24	 pressing moderne	P01	40	Magasin
+BPF-4972-162	2026-05-25	Auto-École Camara	P07	2	Site web
+BPF-4972-163	2026-05-27	Auto-École Camara	P03	6	Site web
+BPF-4972-164	2026-05-27	Pressing Moderne	P09	2	Magasin
+BPF-4972-165	2026-05-27	pressing  moderne  	P10	30	Téléphone
+BPF-4972-166	2026-05-27	PRESSING  moderne	P10	10	Site web
+BPF-4972-167	2026-05-30	PRESSING MODERNE  	P09	2	Magasin
+BPF-4972-168	2026-05-31	Imprimerie Du Stade	P05	1	Magasin
+BPF-4972-169	2026-05-31	TAXI PLAINE EXPRESS	P05	1	Site web
+BPF-4972-170	2026-06-01	auto-école  camara	P05	1	Site web
+BPF-4972-171	2026-06-02	boulangerie  le fournil	P02	2	Magasin
+BPF-4972-172	2026-06-02	Pressing Moderne	P01	50	Site web
+BPF-4972-173	2026-06-03	Imprimerie Du Stade	P04	2	Site web
+BPF-4972-174	2026-06-03	Laboratoire Analyses Plus	P02	5	Magasin
+BPF-4972-175	2026-06-03	Boulangerie Le Fournil	P01	40	Magasin
+BPF-4972-176	2026-06-04	clinique vétérinaire du canal  	P07	1	Magasin
+BPF-4972-177	2026-06-05	pressing moderne	P07	2	Téléphone
+BPF-4972-178	2026-06-05	LABORATOIRE ANALYSES  plus  	P01	25	Magasin
+BPF-4972-179	2026-06-06	Auto-École Camara	P11	10	Magasin
+BPF-4972-180	2026-06-07	AUTO-ÉCOLE  CAMARA	P07	5	Téléphone
+BPF-4972-181	2026-06-09	 clinique vétérinaire du canal	P09	1	Site web
+BPF-4972-182	2026-06-09	boulangerie le fournil	P01	25	Téléphone
+BPF-4972-183	2026-06-09	pressing  moderne  	P11	20	Site web
+BPF-4972-184	2026-06-10	 taxi plaine  express	P09	1	Magasin
+BPF-4972-185	2026-06-10	Boulangerie Le Fournil	P07	1	Magasin
+BPF-4972-186	2026-06-10	TAXI PLAINE EXPRESS  	P01	20	Site web
+BPF-4972-187	2026-06-13	Fleurs Et Compagnie	P07	2	Téléphone
+BPF-4972-188	2026-06-13	Ferreira Rénovation	P02	4	Magasin
+BPF-4972-189	2026-06-15	Cabinet Haddad Conseil	P07	1	Téléphone
+BPF-4972-190	2026-06-16	Auto-École Camara	P08	3	Magasin
+BPF-4972-191	2026-06-16	Auto-École Camara	P11	5	Magasin
+BPF-4972-192	2026-06-17	Ferreira Rénovation	P01	20	Site web
+BPF-4972-193	2026-06-17	Ferreira Rénovation	P05	1	Site web
+BPF-4972-194	2026-06-18	IMPRIMERIE DU STADE	P05	2	Site web
+BPF-4972-195	2026-06-19	laboratoire analyses  plus  	P04	6	Site web
+BPF-4972-196	2026-06-19	Auto-École Camara	P05	2	Téléphone
+BPF-4972-197	2026-06-20	 BOULANGERIE LE FOURNIL	P04	4	Magasin
+BPF-4972-198	2026-06-20	Taxi Plaine Express	P10	2	Site web
+BPF-4972-199	2026-06-20	CLINIQUE VÉTÉRINAIRE  DU CANAL	P07	1	Magasin
+BPF-4972-200	2026-06-21	Boulangerie Le Fournil	P02	10	Site web
+BPF-4972-201	2026-06-24	AUTO-ÉCOLE CAMARA  	P08	2	Magasin
+BPF-4972-202	2026-06-27	TAXI PLAINE EXPRESS  	P02	5	Site web
+BPF-4972-203	2026-06-29	 auto-école  camara  	P01	100	Site web
+BPF-4972-204	2026-06-30	 pressing moderne	P10	20	Magasin

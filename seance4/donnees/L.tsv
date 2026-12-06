@@ -1,0 +1,182 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-7936-001	2026-01-04	Boulangerie Le Fournil	P05	4	Magasin
+BPF-7936-002	2026-01-04	Pharmacie De La Basilique	P02	1	Magasin
+BPF-7936-003	2026-01-06	PHARMACIE DE LA BASILIQUE  	P05	4	Téléphone
+BPF-7936-004	2026-01-09	Pharmacie De La Basilique	P07	2	Magasin
+BPF-7936-005	2026-01-09	imprimerie du stade	P06	4	Site web
+BPF-7936-006	2026-01-11	boulangerie  le fournil	P02	5	Magasin
+BPF-7936-007	2026-01-11	 AUTO-ÉCOLE CAMARA	P03	10	Téléphone
+BPF-7936-008	2026-01-13	PHARMACIE de la basilique  	P11	20	Site web
+BPF-7936-009	2026-01-14	clinique vétérinaire du canal	P06	2	Téléphone
+BPF-7936-010	2026-01-14	TRANSPORTS  KAYA  	P09	6	Téléphone
+BPF-7936-011	2026-01-18	cabinet haddad  conseil	P11	20	Magasin
+BPF-7936-012	2026-01-21	Épicerie Nguyen Et Fils	P09	8	Téléphone
+BPF-7936-013	2026-01-22	Pharmacie De La Basilique	P03	6	Site web
+BPF-7936-014	2026-01-23	Auto-École Camara	P05	3	Site web
+BPF-7936-015	2026-01-23	BOULANGERIE  LE FOURNIL  	P01	100	Téléphone
+BPF-7936-016	2026-01-23	Hôtel Les Tilleuls	P07	5	Site web
+BPF-7936-017	2026-01-24	Ferreira Rénovation	P03	3	Site web
+BPF-7936-018	2026-01-27	TRANSPORTS KAYA	P09	4	Téléphone
+BPF-7936-019	2026-01-30	 IMPRIMERIE DU  STADE	P07	3	Magasin
+BPF-7936-020	2026-01-31	AUTO-ÉCOLE CAMARA	P03	4	Site web
+BPF-7936-021	2026-01-31	 CLINIQUE VÉTÉRINAIRE  DU CANAL  	P02	5	Téléphone
+BPF-7936-022	2026-02-01	 ÉPICERIE NGUYEN  ET FILS  	P03	6	Site web
+BPF-7936-023	2026-02-01	Boulangerie Le Fournil	P01	10	Site web
+BPF-7936-024	2026-02-02	 CABINET  HADDAD CONSEIL	P05	1	Magasin
+BPF-7936-025	2026-02-03	Boulangerie Le Fournil	P04	1	Magasin
+BPF-7936-026	2026-02-06	Clinique Vétérinaire Du Canal	P07	3	Magasin
+BPF-7936-027	2026-02-10	Boulangerie Le Fournil	P08	5	Magasin
+BPF-7936-028	2026-02-11	Ferreira Rénovation	P01	10	Téléphone
+BPF-7936-029	2026-02-12	boulangerie le fournil	P01	10	Magasin
+BPF-7936-030	2026-02-12	Pharmacie De La Basilique	P07	2	Magasin
+BPF-7936-031	2026-02-13	FERREIRA  RÉNOVATION	P10	5	Magasin
+BPF-7936-032	2026-02-14	Librairie Folies D'encre	P03	3	Site web
+BPF-7936-033	2026-02-14	Épicerie Nguyen Et Fils	P01	50	Téléphone
+BPF-7936-034	2026-02-14	hôtel LES TILLEULS	P02	2	Site web
+BPF-7936-035	2026-02-14	imprimerie DU  stade  	P04	1	Site web
+BPF-7936-036	2026-02-16	 ferreira  rénovation	P05	2	Téléphone
+BPF-7936-037	2026-02-18	Laboratoire Analyses Plus	P08	1	Site web
+BPF-7936-038	2026-02-20	pharmacie de la basilique  	P07	3	Site web
+BPF-7936-039	2026-02-20	 CABINET HADDAD CONSEIL  	P01	40	Magasin
+BPF-7936-040	2026-02-20	IMPRIMERIE DU STADE	P02	2	Téléphone
+BPF-7936-041	2026-02-21	AUTO-ÉCOLE camara	P06	1	Magasin
+BPF-7936-042	2026-02-22	Boulangerie Le Fournil	P07	2	Site web
+BPF-7936-043	2026-02-23	Boulangerie Le Fournil	P06	4	Magasin
+BPF-7936-044	2026-02-25	 AUTO-ÉCOLE  camara  	P11	20	Magasin
+BPF-7936-045	2026-02-25	Laboratoire Analyses Plus	P01	10	Magasin
+BPF-7936-046	2026-02-26	 BOULANGERIE le fournil	P07	5	Téléphone
+BPF-7936-047	2026-02-26	boulangerie le  fournil	P09	1	Site web
+BPF-7936-048	2026-02-26	pharmacie de la basilique  	P01	10	Site web
+BPF-7936-049	2026-02-27	AUTO-ÉCOLE CAMARA	P10	2	Site web
+BPF-7936-050	2026-02-27	 boulangerie le fournil	P11	50	Magasin
+BPF-7936-051	2026-02-27	IMPRIMERIE  DU stade	P11	5	Magasin
+BPF-7936-052	2026-02-28	Boulangerie Le Fournil	P11	20	Magasin
+BPF-7936-053	2026-03-01	Clinique Vétérinaire Du Canal	P11	20	Magasin
+BPF-7936-054	2026-03-02	 LABORATOIRE analyses PLUS  	P06	2	Site web
+BPF-7936-055	2026-03-02	ÉPICERIE NGUYEN  ET FILS  	P03	10	Magasin
+BPF-7936-056	2026-03-03	Pharmacie De La Basilique	P05	4	Magasin
+BPF-7936-057	2026-03-04	Ferreira Rénovation	P08	1	Magasin
+BPF-7936-058	2026-03-05	CLINIQUE vétérinaire DU CANAL	P06	1	Site web
+BPF-7936-059	2026-03-06	Pharmacie De La Basilique	P08	3	Téléphone
+BPF-7936-060	2026-03-08	 laboratoire analyses plus	P05	3	Téléphone
+BPF-7936-061	2026-03-08	clinique vétérinaire du canal  	P05	2	Site web
+BPF-7936-062	2026-03-10	 clinique vétérinaire du CANAL	P07	1	Site web
+BPF-7936-063	2026-03-12	Pharmacie De La Basilique	P04	1	Téléphone
+BPF-7936-064	2026-03-13	Hôtel Les Tilleuls	P06	1	Site web
+BPF-7936-065	2026-03-15	Librairie Folies D'encre	P05	2	Téléphone
+BPF-7936-066	2026-03-15	Épicerie Nguyen Et Fils	P03	10	Téléphone
+BPF-7936-067	2026-03-16	Pharmacie De La Basilique	P06	2	Magasin
+BPF-7936-068	2026-03-17	 laboratoire ANALYSES PLUS  	P11	5	Magasin
+BPF-7936-069	2026-03-17	Boulangerie Le Fournil	P08	10	Site web
+BPF-7936-070	2026-03-17	Pharmacie De La Basilique	P02	10	Site web
+BPF-7936-071	2026-03-19	Épicerie Nguyen Et Fils	P06	1	Site web
+BPF-7936-072	2026-03-20	Épicerie Nguyen Et Fils	P06	4	Magasin
+BPF-7936-073	2026-03-20	 imprimerie du STADE  	P01	20	Magasin
+BPF-7936-074	2026-03-21	CLINIQUE VÉTÉRINAIRE DU CANAL	P09	2	Magasin
+BPF-7936-075	2026-03-22	Boulangerie Le Fournil	P01	20	Site web
+BPF-7936-076	2026-03-22	Auto-École Camara	P05	1	Téléphone
+BPF-7936-077	2026-03-22	boulangerie le fournil  	P11	40	Site web
+BPF-7936-078	2026-03-23	TRANSPORTS  KAYA  	P02	3	Magasin
+BPF-7936-079	2026-03-24	Clinique Vétérinaire Du Canal	P02	2	Magasin
+BPF-7936-080	2026-03-26	 HÔTEL  les TILLEULS	P11	40	Téléphone
+BPF-7936-081	2026-03-27	Ferreira Rénovation	P07	2	Téléphone
+BPF-7936-082	2026-03-27	clinique vétérinaire du canal	P05	3	Site web
+BPF-7936-083	2026-03-27	Laboratoire Analyses Plus	P01	40	Magasin
+BPF-7936-084	2026-03-27	Imprimerie Du Stade	P06	4	Magasin
+BPF-7936-085	2026-03-28	boulangerie le fournil	P05	2	Téléphone
+BPF-7936-086	2026-03-29	ÉPICERIE NGUYEN ET FILS	P02	10	Site web
+BPF-7936-087	2026-03-30	Pharmacie De La Basilique	P07	2	Téléphone
+BPF-7936-088	2026-03-31	FERREIRA RÉNOVATION	P11	5	Téléphone
+BPF-7936-089	2026-04-02	pharmacie de la basilique	P07	1	Téléphone
+BPF-7936-090	2026-04-02	auto-école CAMARA	P08	2	Téléphone
+BPF-7936-091	2026-04-02	TRANSPORTS  KAYA  	P01	5	Téléphone
+BPF-7936-092	2026-04-03	auto-école CAMARA  	P07	2	Téléphone
+BPF-7936-093	2026-04-05	 TRANSPORTS KAYA	P02	3	Téléphone
+BPF-7936-094	2026-04-08	HÔTEL  LES tilleuls	P02	2	Téléphone
+BPF-7936-095	2026-04-09	Pharmacie De La Basilique	P01	20	Site web
+BPF-7936-096	2026-04-11	boulangerie le  fournil  	P03	1	Site web
+BPF-7936-097	2026-04-11	Imprimerie Du Stade	P05	2	Magasin
+BPF-7936-098	2026-04-13	 ÉPICERIE  NGUYEN ET FILS	P11	10	Magasin
+BPF-7936-099	2026-04-14	 laboratoire  analyses plus	P05	1	Magasin
+BPF-7936-100	2026-04-14	LABORATOIRE ANALYSES  PLUS	P08	3	Magasin
+BPF-7936-101	2026-04-15	PHARMACIE  DE LA BASILIQUE	P02	10	Téléphone
+BPF-7936-102	2026-04-17	Pharmacie De La Basilique	P08	2	Magasin
+BPF-7936-103	2026-04-17	pharmacie de la basilique	P07	2	Site web
+BPF-7936-104	2026-04-17	 TRANSPORTS KAYA  	P01	25	Site web
+BPF-7936-105	2026-04-17	Librairie Folies D'encre	P04	4	Magasin
+BPF-7936-106	2026-04-19	Transports Kaya	P08	2	Téléphone
+BPF-7936-107	2026-04-20	Épicerie Nguyen Et Fils	P11	20	Magasin
+BPF-7936-108	2026-04-22	Clinique Vétérinaire Du Canal	P02	2	Site web
+BPF-7936-109	2026-04-22	Imprimerie Du Stade	P06	4	Téléphone
+BPF-7936-110	2026-04-22	 FERREIRA RÉNOVATION	P07	3	Téléphone
+BPF-7936-111	2026-04-22	Laboratoire Analyses Plus	P07	2	Site web
+BPF-7936-112	2026-04-24	Auto-École Camara	P05	2	Téléphone
+BPF-7936-113	2026-04-24	laboratoire ANALYSES plus	P02	1	Magasin
+BPF-7936-114	2026-04-25	 LIBRAIRIE folies D'ENCRE  	P08	1	Téléphone
+BPF-7936-115	2026-04-25	BOULANGERIE LE  FOURNIL	P06	1	Site web
+BPF-7936-116	2026-04-27	Auto-École Camara	P09	2	Site web
+BPF-7936-117	2026-04-27	 ferreira rénovation	P06	1	Site web
+BPF-7936-118	2026-04-28	Transports Kaya	P11	10	Site web
+BPF-7936-119	2026-04-29	Hôtel Les Tilleuls	P04	6	Téléphone
+BPF-7936-120	2026-04-29	 FERREIRA RÉNOVATION	P01	25	Site web
+BPF-7936-121	2026-04-29	Pharmacie De La Basilique	P03	5	Magasin
+BPF-7936-122	2026-04-30	clinique vétérinaire DU canal	P01	40	Site web
+BPF-7936-123	2026-05-03	LIBRAIRIE FOLIES  D'ENCRE  	P07	2	Site web
+BPF-7936-124	2026-05-04	Pharmacie De La Basilique	P10	20	Site web
+BPF-7936-125	2026-05-04	Épicerie Nguyen Et Fils	P06	3	Site web
+BPF-7936-126	2026-05-04	CABINET  haddad conseil  	P02	2	Magasin
+BPF-7936-127	2026-05-05	TRANSPORTS KAYA  	P02	3	Magasin
+BPF-7936-128	2026-05-06	Auto-École Camara	P08	3	Site web
+BPF-7936-129	2026-05-06	BOULANGERIE  LE FOURNIL	P05	2	Magasin
+BPF-7936-130	2026-05-07	 CLINIQUE VÉTÉRINAIRE DU CANAL	P07	5	Téléphone
+BPF-7936-131	2026-05-08	Ferreira Rénovation	P06	2	Site web
+BPF-7936-132	2026-05-08	 clinique vétérinaire du canal  	P07	5	Site web
+BPF-7936-133	2026-05-10	Ferreira Rénovation	P02	2	Téléphone
+BPF-7936-134	2026-05-11	Hôtel Les Tilleuls	P08	10	Site web
+BPF-7936-135	2026-05-12	ÉPICERIE NGUYEN ET FILS	P11	50	Téléphone
+BPF-7936-136	2026-05-14	Clinique Vétérinaire Du Canal	P11	20	Téléphone
+BPF-7936-137	2026-05-17	 épicerie nguyen et fils  	P06	2	Site web
+BPF-7936-138	2026-05-19	 transports  kaya	P04	1	Téléphone
+BPF-7936-139	2026-05-21	LABORATOIRE ANALYSES PLUS	P02	2	Magasin
+BPF-7936-140	2026-05-22	Imprimerie Du Stade	P09	4	Site web
+BPF-7936-141	2026-05-23	Laboratoire Analyses Plus	P08	1	Magasin
+BPF-7936-142	2026-05-24	CLINIQUE VÉTÉRINAIRE DU CANAL  	P06	2	Site web
+BPF-7936-143	2026-05-24	CLINIQUE VÉTÉRINAIRE  DU CANAL	P03	3	Téléphone
+BPF-7936-144	2026-05-24	 boulangerie le fournil	P06	2	Magasin
+BPF-7936-145	2026-05-24	laboratoire analyses  plus	P03	2	Téléphone
+BPF-7936-146	2026-05-27	Pharmacie De La Basilique	P06	3	Magasin
+BPF-7936-147	2026-05-28	CLINIQUE vétérinaire DU CANAL	P04	2	Téléphone
+BPF-7936-148	2026-05-28	BOULANGERIE LE  FOURNIL	P07	1	Site web
+BPF-7936-149	2026-05-28	Imprimerie Du Stade	P03	5	Site web
+BPF-7936-150	2026-05-29	auto-école  camara  	P08	2	Téléphone
+BPF-7936-151	2026-05-29	cabinet HADDAD conseil  	P03	5	Téléphone
+BPF-7936-152	2026-05-30	Transports Kaya	P09	8	Magasin
+BPF-7936-153	2026-05-31	Ferreira Rénovation	P03	2	Téléphone
+BPF-7936-154	2026-05-31	transports kaya	P03	3	Site web
+BPF-7936-155	2026-06-01	Clinique Vétérinaire Du Canal	P09	6	Magasin
+BPF-7936-156	2026-06-01	laboratoire analyses plus  	P06	1	Magasin
+BPF-7936-157	2026-06-03	ferreira rénovation  	P10	20	Magasin
+BPF-7936-158	2026-06-07	Imprimerie Du Stade	P04	6	Site web
+BPF-7936-159	2026-06-08	Librairie Folies D'encre	P01	10	Téléphone
+BPF-7936-160	2026-06-09	 ferreira  rénovation	P07	1	Site web
+BPF-7936-161	2026-06-09	Épicerie Nguyen Et Fils	P04	1	Site web
+BPF-7936-162	2026-06-10	boulangerie le  fournil  	P05	2	Magasin
+BPF-7936-163	2026-06-11	FERREIRA  rénovation  	P02	3	Magasin
+BPF-7936-164	2026-06-12	Imprimerie Du Stade	P02	2	Téléphone
+BPF-7936-165	2026-06-12	Ferreira Rénovation	P02	1	Site web
+BPF-7936-166	2026-06-14	Imprimerie Du Stade	P11	10	Magasin
+BPF-7936-167	2026-06-15	boulangerie le  fournil	P09	1	Site web
+BPF-7936-168	2026-06-15	 IMPRIMERIE DU STADE	P08	8	Site web
+BPF-7936-169	2026-06-17	Laboratoire Analyses Plus	P11	20	Magasin
+BPF-7936-170	2026-06-18	Librairie Folies D'encre	P02	2	Magasin
+BPF-7936-171	2026-06-19	Épicerie Nguyen Et Fils	P02	4	Magasin
+BPF-7936-172	2026-06-21	Imprimerie Du Stade	P11	20	Site web
+BPF-7936-173	2026-06-22	hôtel les TILLEULS  	P01	25	Magasin
+BPF-7936-174	2026-06-23	AUTO-ÉCOLE CAMARA	P01	100	Magasin
+BPF-7936-175	2026-06-24	librairie folies d'encre  	P04	2	Site web
+BPF-7936-176	2026-06-25	 CLINIQUE VÉTÉRINAIRE du  CANAL  	P10	5	Téléphone
+BPF-7936-177	2026-06-25	ÉPICERIE NGUYEN ET  FILS	P10	10	Site web
+BPF-7936-178	2026-06-25	Auto-École Camara	P08	3	Téléphone
+BPF-7936-179	2026-06-26	librairie  folies d'encre  	P10	20	Site web
+BPF-7936-180	2026-06-27	 auto-école camara	P05	2	Téléphone
+BPF-7936-181	2026-06-28	Pharmacie De La Basilique	P07	3	Magasin

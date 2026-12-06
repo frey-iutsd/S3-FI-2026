@@ -1,0 +1,197 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4293-001	2026-01-02	Fleurs Et Compagnie	P04	4	Site web
+BPF-4293-002	2026-01-04	Coiffure L'instant	P08	2	Magasin
+BPF-4293-003	2026-01-06	Bureau D'études Lambert	P02	10	Site web
+BPF-4293-004	2026-01-07	 CLINIQUE  VÉTÉRINAIRE DU CANAL	P02	1	Magasin
+BPF-4293-005	2026-01-07	Agence Mercier Immobilier	P01	20	Téléphone
+BPF-4293-006	2026-01-07	Menuiserie Bouzid	P01	20	Magasin
+BPF-4293-007	2026-01-10	FLEURS ET COMPAGNIE  	P08	1	Téléphone
+BPF-4293-008	2026-01-10	Transports Kaya	P02	5	Site web
+BPF-4293-009	2026-01-12	COIFFURE  L'INSTANT	P11	20	Site web
+BPF-4293-010	2026-01-14	fleurs ET COMPAGNIE	P03	10	Magasin
+BPF-4293-011	2026-01-15	AGENCE mercier IMMOBILIER	P11	5	Magasin
+BPF-4293-012	2026-01-16	Transports Kaya	P05	4	Site web
+BPF-4293-013	2026-01-16	Bureau D'études Lambert	P08	2	Site web
+BPF-4293-014	2026-01-17	Boulangerie Le Fournil	P11	20	Téléphone
+BPF-4293-015	2026-01-18	boulangerie le  fournil	P03	6	Magasin
+BPF-4293-016	2026-01-18	bureau d'études lambert	P05	3	Magasin
+BPF-4293-017	2026-01-20	Fleurs Et Compagnie	P05	1	Magasin
+BPF-4293-018	2026-01-21	Agence Mercier Immobilier	P05	1	Magasin
+BPF-4293-019	2026-01-22	 menuiserie bouzid  	P03	1	Site web
+BPF-4293-020	2026-01-23	Boulangerie Le Fournil	P10	10	Téléphone
+BPF-4293-021	2026-01-23	Garage Diallo Auto	P10	10	Site web
+BPF-4293-022	2026-01-25	garage diallo  auto	P07	5	Magasin
+BPF-4293-023	2026-01-26	Boulangerie Le Fournil	P01	20	Site web
+BPF-4293-024	2026-01-28	Clinique Vétérinaire Du Canal	P01	25	Téléphone
+BPF-4293-025	2026-01-28	Fleurs Et Compagnie	P10	10	Magasin
+BPF-4293-026	2026-01-29	coiffure l'instant  	P10	10	Magasin
+BPF-4293-027	2026-01-29	Transports Kaya	P07	3	Site web
+BPF-4293-028	2026-01-29	pressing moderne  	P11	20	Site web
+BPF-4293-029	2026-01-31	GARAGE DIALLO AUTO	P02	10	Téléphone
+BPF-4293-030	2026-01-31	 boulangerie le FOURNIL	P05	2	Magasin
+BPF-4293-031	2026-02-01	Fleurs Et Compagnie	P04	1	Site web
+BPF-4293-032	2026-02-02	fleurs  et COMPAGNIE	P10	5	Site web
+BPF-4293-033	2026-02-02	Cabinet Haddad Conseil	P08	10	Site web
+BPF-4293-034	2026-02-02	 bureau d'études lambert  	P08	2	Magasin
+BPF-4293-035	2026-02-03	FLEURS ET  COMPAGNIE	P03	1	Magasin
+BPF-4293-036	2026-02-03	agence mercier immobilier  	P05	2	Magasin
+BPF-4293-037	2026-02-04	Cabinet Haddad Conseil	P01	50	Magasin
+BPF-4293-038	2026-02-06	Fleurs Et Compagnie	P02	3	Site web
+BPF-4293-039	2026-02-07	Agence Mercier Immobilier	P11	5	Site web
+BPF-4293-040	2026-02-08	 GARAGE  diallo auto  	P02	5	Téléphone
+BPF-4293-041	2026-02-08	 TRAITEUR SAVEURS D'ASIE  	P02	10	Site web
+BPF-4293-042	2026-02-09	 MENUISERIE BOUZID  	P02	10	Site web
+BPF-4293-043	2026-02-10	Boulangerie Le Fournil	P10	10	Magasin
+BPF-4293-044	2026-02-11	COIFFURE L'INSTANT	P07	1	Téléphone
+BPF-4293-045	2026-02-11	menuiserie  bouzid	P11	5	Téléphone
+BPF-4293-046	2026-02-13	Bureau D'études Lambert	P11	40	Téléphone
+BPF-4293-047	2026-02-13	BUREAU  D'ÉTUDES LAMBERT	P03	5	Site web
+BPF-4293-048	2026-02-14	 GARAGE DIALLO AUTO	P03	5	Magasin
+BPF-4293-049	2026-02-15	 MENUISERIE bouzid  	P07	3	Site web
+BPF-4293-050	2026-02-15	MENUISERIE BOUZID  	P02	1	Magasin
+BPF-4293-051	2026-02-16	Menuiserie Bouzid	P10	30	Téléphone
+BPF-4293-052	2026-02-16	BOULANGERIE LE FOURNIL	P11	20	Magasin
+BPF-4293-053	2026-02-17	Transports Kaya	P04	3	Site web
+BPF-4293-054	2026-02-18	FLEURS et compagnie	P02	10	Magasin
+BPF-4293-055	2026-02-19	agence MERCIER  IMMOBILIER	P10	10	Téléphone
+BPF-4293-056	2026-02-20	Clinique Vétérinaire Du Canal	P09	8	Site web
+BPF-4293-057	2026-02-21	Menuiserie Bouzid	P09	1	Site web
+BPF-4293-058	2026-02-21	Fleurs Et Compagnie	P10	10	Magasin
+BPF-4293-059	2026-02-22	Fleurs Et Compagnie	P08	2	Téléphone
+BPF-4293-060	2026-02-22	 AGENCE MERCIER IMMOBILIER	P03	3	Site web
+BPF-4293-061	2026-02-22	Boulangerie Le Fournil	P10	20	Magasin
+BPF-4293-062	2026-02-23	Boulangerie Le Fournil	P08	2	Site web
+BPF-4293-063	2026-02-23	menuiserie bouzid	P04	3	Téléphone
+BPF-4293-064	2026-02-27	Cabinet Haddad Conseil	P10	10	Magasin
+BPF-4293-065	2026-03-01	TRAITEUR SAVEURS D'ASIE  	P06	1	Site web
+BPF-4293-066	2026-03-03	Agence Mercier Immobilier	P07	1	Site web
+BPF-4293-067	2026-03-03	Menuiserie Bouzid	P08	10	Site web
+BPF-4293-068	2026-03-04	Menuiserie Bouzid	P11	20	Téléphone
+BPF-4293-069	2026-03-05	Clinique Vétérinaire Du Canal	P09	4	Magasin
+BPF-4293-070	2026-03-06	agence mercier immobilier	P08	1	Magasin
+BPF-4293-071	2026-03-06	Boulangerie Le Fournil	P10	10	Magasin
+BPF-4293-072	2026-03-07	 traiteur  saveurs d'asie	P03	10	Téléphone
+BPF-4293-073	2026-03-08	Menuiserie Bouzid	P06	1	Magasin
+BPF-4293-074	2026-03-09	agence mercier immobilier  	P09	1	Téléphone
+BPF-4293-075	2026-03-09	Transports Kaya	P08	3	Magasin
+BPF-4293-076	2026-03-10	Fleurs Et Compagnie	P04	4	Téléphone
+BPF-4293-077	2026-03-10	Boulangerie Le Fournil	P01	100	Magasin
+BPF-4293-078	2026-03-11	Garage Diallo Auto	P09	8	Téléphone
+BPF-4293-079	2026-03-13	menuiserie bouzid	P02	1	Site web
+BPF-4293-080	2026-03-13	CLINIQUE VÉTÉRINAIRE  DU CANAL	P02	4	Téléphone
+BPF-4293-081	2026-03-16	 GARAGE DIALLO AUTO	P09	8	Magasin
+BPF-4293-082	2026-03-17	BUREAU D'ÉTUDES LAMBERT	P10	20	Magasin
+BPF-4293-083	2026-03-17	TRANSPORTS KAYA	P07	3	Site web
+BPF-4293-084	2026-03-17	Cabinet Haddad Conseil	P08	2	Site web
+BPF-4293-085	2026-03-19	clinique vétérinaire du canal	P04	2	Téléphone
+BPF-4293-086	2026-03-19	Clinique Vétérinaire Du Canal	P10	10	Téléphone
+BPF-4293-087	2026-03-20	Bureau D'études Lambert	P01	50	Magasin
+BPF-4293-088	2026-03-20	Transports Kaya	P07	2	Magasin
+BPF-4293-089	2026-03-20	clinique vétérinaire du canal	P05	2	Site web
+BPF-4293-090	2026-03-20	AGENCE MERCIER IMMOBILIER  	P04	1	Site web
+BPF-4293-091	2026-03-21	coiffure  l'instant	P01	50	Magasin
+BPF-4293-092	2026-03-22	PRESSING MODERNE	P11	20	Téléphone
+BPF-4293-093	2026-03-22	 AGENCE mercier IMMOBILIER	P10	5	Magasin
+BPF-4293-094	2026-03-23	BOULANGERIE LE  FOURNIL	P11	50	Site web
+BPF-4293-095	2026-03-23	Fleurs Et Compagnie	P08	1	Site web
+BPF-4293-096	2026-03-23	BOULANGERIE LE FOURNIL	P10	30	Site web
+BPF-4293-097	2026-03-25	Pressing Moderne	P05	3	Téléphone
+BPF-4293-098	2026-03-25	 BOULANGERIE LE FOURNIL	P10	30	Magasin
+BPF-4293-099	2026-03-27	Traiteur Saveurs D'asie	P05	2	Téléphone
+BPF-4293-100	2026-03-27	Boulangerie Le Fournil	P03	2	Magasin
+BPF-4293-101	2026-03-28	Agence Mercier Immobilier	P06	2	Magasin
+BPF-4293-102	2026-03-29	Clinique Vétérinaire Du Canal	P03	10	Magasin
+BPF-4293-103	2026-03-29	Coiffure L'instant	P05	2	Magasin
+BPF-4293-104	2026-03-30	 boulangerie  le fournil	P10	10	Site web
+BPF-4293-105	2026-03-31	FLEURS  et COMPAGNIE	P05	4	Magasin
+BPF-4293-106	2026-04-01	Bureau D'études Lambert	P10	2	Site web
+BPF-4293-107	2026-04-01	Bureau D'études Lambert	P01	40	Magasin
+BPF-4293-108	2026-04-02	Clinique Vétérinaire Du Canal	P03	5	Site web
+BPF-4293-109	2026-04-03	 transports  KAYA	P08	1	Site web
+BPF-4293-110	2026-04-04	FLEURS ET COMPAGNIE	P01	100	Site web
+BPF-4293-111	2026-04-05	Fleurs Et Compagnie	P10	10	Site web
+BPF-4293-112	2026-04-09	 coiffure  l'instant	P04	4	Site web
+BPF-4293-113	2026-04-09	Agence Mercier Immobilier	P06	4	Magasin
+BPF-4293-114	2026-04-10	 agence mercier immobilier  	P09	1	Téléphone
+BPF-4293-115	2026-04-13	fleurs et compagnie	P09	1	Magasin
+BPF-4293-116	2026-04-14	MENUISERIE  BOUZID  	P08	3	Téléphone
+BPF-4293-117	2026-04-16	Clinique Vétérinaire Du Canal	P03	3	Téléphone
+BPF-4293-118	2026-04-16	FLEURS ET COMPAGNIE	P11	10	Téléphone
+BPF-4293-119	2026-04-18	 BUREAU D'ÉTUDES LAMBERT	P06	1	Magasin
+BPF-4293-120	2026-04-20	GARAGE DIALLO AUTO	P01	10	Magasin
+BPF-4293-121	2026-04-22	Traiteur Saveurs D'asie	P08	10	Site web
+BPF-4293-122	2026-04-23	MENUISERIE BOUZID  	P02	2	Magasin
+BPF-4293-123	2026-04-29	AGENCE  MERCIER IMMOBILIER  	P08	10	Site web
+BPF-4293-124	2026-05-01	Menuiserie Bouzid	P08	5	Site web
+BPF-4293-125	2026-05-01	Coiffure L'instant	P01	25	Site web
+BPF-4293-126	2026-05-01	 BUREAU d'études LAMBERT	P06	3	Magasin
+BPF-4293-127	2026-05-01	Menuiserie Bouzid	P10	5	Site web
+BPF-4293-128	2026-05-03	 CABINET  HADDAD CONSEIL	P08	3	Magasin
+BPF-4293-129	2026-05-04	BOULANGERIE  LE FOURNIL	P02	2	Site web
+BPF-4293-130	2026-05-04	Menuiserie Bouzid	P06	2	Magasin
+BPF-4293-131	2026-05-05	agence mercier immobilier  	P02	1	Site web
+BPF-4293-132	2026-05-05	CABINET haddad CONSEIL  	P10	10	Magasin
+BPF-4293-133	2026-05-06	agence mercier immobilier	P02	1	Téléphone
+BPF-4293-134	2026-05-06	 AGENCE MERCIER  IMMOBILIER  	P04	1	Téléphone
+BPF-4293-135	2026-05-06	AGENCE MERCIER  IMMOBILIER	P07	2	Magasin
+BPF-4293-136	2026-05-06	Menuiserie Bouzid	P05	4	Téléphone
+BPF-4293-137	2026-05-07	 garage DIALLO AUTO	P02	2	Site web
+BPF-4293-138	2026-05-08	AGENCE MERCIER IMMOBILIER	P02	2	Site web
+BPF-4293-139	2026-05-09	TRANSPORTS KAYA  	P11	5	Téléphone
+BPF-4293-140	2026-05-10	 garage diallo auto	P08	1	Magasin
+BPF-4293-141	2026-05-10	FLEURS ET COMPAGNIE  	P08	1	Téléphone
+BPF-4293-142	2026-05-11	Agence Mercier Immobilier	P02	10	Magasin
+BPF-4293-143	2026-05-13	Fleurs Et Compagnie	P10	10	Site web
+BPF-4293-144	2026-05-13	agence MERCIER  IMMOBILIER	P07	2	Site web
+BPF-4293-145	2026-05-17	Garage Diallo Auto	P01	20	Magasin
+BPF-4293-146	2026-05-18	agence  mercier immobilier	P08	2	Magasin
+BPF-4293-147	2026-05-18	Menuiserie Bouzid	P10	30	Magasin
+BPF-4293-148	2026-05-19	Garage Diallo Auto	P02	3	Site web
+BPF-4293-149	2026-05-20	CABINET HADDAD CONSEIL	P02	2	Téléphone
+BPF-4293-150	2026-05-23	Menuiserie Bouzid	P05	1	Magasin
+BPF-4293-151	2026-05-23	Boulangerie Le Fournil	P06	3	Téléphone
+BPF-4293-152	2026-05-25	agence mercier immobilier	P10	20	Téléphone
+BPF-4293-153	2026-05-25	 AGENCE  mercier immobilier  	P08	2	Magasin
+BPF-4293-154	2026-05-25	Agence Mercier Immobilier	P05	3	Téléphone
+BPF-4293-155	2026-05-26	Cabinet Haddad Conseil	P03	4	Site web
+BPF-4293-156	2026-05-28	MENUISERIE  BOUZID  	P05	1	Magasin
+BPF-4293-157	2026-05-29	Boulangerie Le Fournil	P05	1	Magasin
+BPF-4293-158	2026-05-30	Garage Diallo Auto	P06	3	Magasin
+BPF-4293-159	2026-05-31	 TRAITEUR saveurs d'asie	P02	5	Magasin
+BPF-4293-160	2026-06-01	BOULANGERIE LE fournil	P08	8	Site web
+BPF-4293-161	2026-06-02	boulangerie le  fournil	P10	5	Magasin
+BPF-4293-162	2026-06-02	CABINET HADDAD CONSEIL  	P06	1	Magasin
+BPF-4293-163	2026-06-03	MENUISERIE BOUZID  	P02	5	Téléphone
+BPF-4293-164	2026-06-04	Fleurs Et Compagnie	P06	3	Magasin
+BPF-4293-165	2026-06-05	boulangerie le fournil	P06	2	Téléphone
+BPF-4293-166	2026-06-06	Traiteur Saveurs D'asie	P10	10	Site web
+BPF-4293-167	2026-06-06	BOULANGERIE LE FOURNIL	P10	2	Site web
+BPF-4293-168	2026-06-06	BUREAU D'ÉTUDES LAMBERT	P04	4	Site web
+BPF-4293-169	2026-06-07	CABINET HADDAD CONSEIL	P08	10	Magasin
+BPF-4293-170	2026-06-10	transports  kaya	P01	100	Site web
+BPF-4293-171	2026-06-10	Transports Kaya	P11	40	Site web
+BPF-4293-172	2026-06-11	 agence mercier immobilier  	P09	2	Site web
+BPF-4293-173	2026-06-12	 menuiserie  bouzid  	P08	1	Magasin
+BPF-4293-174	2026-06-12	 agence mercier immobilier  	P11	50	Magasin
+BPF-4293-175	2026-06-15	 MENUISERIE BOUZID	P03	5	Magasin
+BPF-4293-176	2026-06-16	Transports Kaya	P07	5	Téléphone
+BPF-4293-177	2026-06-17	menuiserie  bouzid	P08	10	Téléphone
+BPF-4293-178	2026-06-18	BUREAU  D'ÉTUDES LAMBERT	P01	25	Site web
+BPF-4293-179	2026-06-18	cabinet haddad conseil	P11	40	Magasin
+BPF-4293-180	2026-06-19	Agence Mercier Immobilier	P10	10	Magasin
+BPF-4293-181	2026-06-19	Garage Diallo Auto	P09	8	Téléphone
+BPF-4293-182	2026-06-23	fleurs et compagnie  	P01	40	Magasin
+BPF-4293-183	2026-06-23	MENUISERIE  BOUZID  	P08	10	Magasin
+BPF-4293-184	2026-06-23	Transports Kaya	P05	4	Site web
+BPF-4293-185	2026-06-24	COIFFURE  L'INSTANT  	P01	10	Site web
+BPF-4293-186	2026-06-24	Garage Diallo Auto	P02	5	Site web
+BPF-4293-187	2026-06-25	Pressing Moderne	P05	3	Téléphone
+BPF-4293-188	2026-06-26	Traiteur Saveurs D'asie	P01	100	Magasin
+BPF-4293-189	2026-06-27	transports kaya	P06	2	Site web
+BPF-4293-190	2026-06-27	boulangerie le FOURNIL	P03	2	Site web
+BPF-4293-191	2026-06-28	Garage Diallo Auto	P02	3	Site web
+BPF-4293-192	2026-06-28	 fleurs et  compagnie	P07	1	Magasin
+BPF-4293-193	2026-06-28	GARAGE DIALLO auto  	P04	1	Magasin
+BPF-4293-194	2026-06-29	fleurs et  compagnie	P05	4	Magasin
+BPF-4293-195	2026-06-29	Garage Diallo Auto	P10	30	Magasin
+BPF-4293-196	2026-06-30	Fleurs Et Compagnie	P11	50	Site web

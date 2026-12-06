@@ -1,0 +1,184 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2136-001	2026-01-04	 MENUISERIE  BOUZID	P03	10	Site web
+BPF-2136-002	2026-01-04	AUTO-ÉCOLE  CAMARA  	P01	25	Téléphone
+BPF-2136-003	2026-01-04	 AUTO-ÉCOLE CAMARA	P01	5	Site web
+BPF-2136-004	2026-01-05	Coiffure L'instant	P09	8	Magasin
+BPF-2136-005	2026-01-05	 laboratoire analyses plus  	P10	2	Téléphone
+BPF-2136-006	2026-01-06	 auto-école camara	P04	2	Magasin
+BPF-2136-007	2026-01-06	BUREAU  D'ÉTUDES lambert	P08	2	Site web
+BPF-2136-008	2026-01-07	LIBRAIRIE FOLIES D'ENCRE	P11	20	Magasin
+BPF-2136-009	2026-01-08	ferreira rénovation	P02	5	Magasin
+BPF-2136-010	2026-01-09	bureau  d'études lambert	P02	3	Téléphone
+BPF-2136-011	2026-01-09	 RESTAURANT LE SAINT-DO	P03	5	Magasin
+BPF-2136-012	2026-01-11	restaurant le  saint-do	P02	4	Site web
+BPF-2136-013	2026-01-13	LIBRAIRIE  folies D'ENCRE	P07	1	Magasin
+BPF-2136-014	2026-01-17	RESTAURANT le saint-do	P08	3	Site web
+BPF-2136-015	2026-01-18	Menuiserie Bouzid	P08	1	Téléphone
+BPF-2136-016	2026-01-18	Restaurant Le Saint-Do	P01	5	Magasin
+BPF-2136-017	2026-01-18	Librairie Folies D'encre	P09	2	Magasin
+BPF-2136-018	2026-01-21	Menuiserie Bouzid	P11	40	Site web
+BPF-2136-019	2026-01-22	Restaurant Le Saint-Do	P10	5	Téléphone
+BPF-2136-020	2026-01-22	MENUISERIE  BOUZID  	P10	30	Téléphone
+BPF-2136-021	2026-01-23	auto-école  CAMARA  	P10	20	Site web
+BPF-2136-022	2026-01-24	Librairie Folies D'encre	P08	8	Magasin
+BPF-2136-023	2026-01-25	 FERREIRA RÉNOVATION  	P09	2	Magasin
+BPF-2136-024	2026-01-26	Ferreira Rénovation	P07	1	Magasin
+BPF-2136-025	2026-01-26	MENUISERIE  BOUZID	P05	1	Site web
+BPF-2136-026	2026-01-27	librairie folies d'encre  	P05	2	Téléphone
+BPF-2136-027	2026-01-27	AUTO-ÉCOLE CAMARA	P08	5	Magasin
+BPF-2136-028	2026-01-28	Restaurant Le Saint-Do	P01	50	Téléphone
+BPF-2136-029	2026-01-29	Ferreira Rénovation	P02	2	Site web
+BPF-2136-030	2026-01-31	menuiserie  bouzid	P03	3	Magasin
+BPF-2136-031	2026-02-02	Menuiserie Bouzid	P05	1	Magasin
+BPF-2136-032	2026-02-02	Coiffure L'instant	P04	2	Téléphone
+BPF-2136-033	2026-02-02	bureau D'ÉTUDES LAMBERT	P08	1	Site web
+BPF-2136-034	2026-02-03	MENUISERIE  BOUZID	P11	5	Site web
+BPF-2136-035	2026-02-04	LIBRAIRIE folies  D'ENCRE	P05	4	Magasin
+BPF-2136-036	2026-02-05	BUREAU D'ÉTUDES LAMBERT	P02	4	Magasin
+BPF-2136-037	2026-02-07	auto-école  camara	P01	50	Magasin
+BPF-2136-038	2026-02-07	Librairie Folies D'encre	P09	2	Site web
+BPF-2136-039	2026-02-08	 AUTO-ÉCOLE CAMARA	P10	30	Site web
+BPF-2136-040	2026-02-09	Restaurant Le Saint-Do	P05	1	Magasin
+BPF-2136-041	2026-02-09	bureau  d'études LAMBERT	P01	25	Site web
+BPF-2136-042	2026-02-11	Menuiserie Bouzid	P08	2	Téléphone
+BPF-2136-043	2026-02-11	Ferreira Rénovation	P05	4	Magasin
+BPF-2136-044	2026-02-15	Ferreira Rénovation	P09	6	Magasin
+BPF-2136-045	2026-02-15	Bureau D'études Lambert	P02	4	Magasin
+BPF-2136-046	2026-02-16	Menuiserie Bouzid	P03	2	Magasin
+BPF-2136-047	2026-02-18	 restaurant le saint-do  	P10	2	Téléphone
+BPF-2136-048	2026-02-18	 AUTO-ÉCOLE  CAMARA	P02	5	Magasin
+BPF-2136-049	2026-02-19	Imprimerie Du Stade	P09	2	Magasin
+BPF-2136-050	2026-02-21	Épicerie Nguyen Et Fils	P01	20	Site web
+BPF-2136-051	2026-02-22	MENUISERIE BOUZID  	P05	2	Site web
+BPF-2136-052	2026-02-24	Restaurant Le Saint-Do	P05	2	Site web
+BPF-2136-053	2026-02-24	COIFFURE L'INSTANT	P07	2	Magasin
+BPF-2136-054	2026-02-25	Bureau D'études Lambert	P04	6	Magasin
+BPF-2136-055	2026-02-25	 laboratoire ANALYSES PLUS	P03	3	Site web
+BPF-2136-056	2026-02-26	Traiteur Saveurs D'asie	P03	3	Magasin
+BPF-2136-057	2026-02-27	Laboratoire Analyses Plus	P06	1	Site web
+BPF-2136-058	2026-03-01	Ferreira Rénovation	P11	20	Téléphone
+BPF-2136-059	2026-03-02	 bureau d'études lambert  	P07	1	Site web
+BPF-2136-060	2026-03-03	Menuiserie Bouzid	P03	1	Site web
+BPF-2136-061	2026-03-03	Menuiserie Bouzid	P04	4	Magasin
+BPF-2136-062	2026-03-04	menuiserie bouzid	P10	20	Site web
+BPF-2136-063	2026-03-05	 TRAITEUR SAVEURS  D'ASIE	P09	1	Magasin
+BPF-2136-064	2026-03-05	COIFFURE L'INSTANT	P03	3	Magasin
+BPF-2136-065	2026-03-05	 AUTO-ÉCOLE  CAMARA	P09	2	Magasin
+BPF-2136-066	2026-03-08	OPTIQUE ROUSSEAU  	P01	10	Magasin
+BPF-2136-067	2026-03-08	LIBRAIRIE FOLIES D'ENCRE	P03	4	Magasin
+BPF-2136-068	2026-03-08	AUTO-ÉCOLE CAMARA	P06	3	Magasin
+BPF-2136-069	2026-03-09	Menuiserie Bouzid	P02	2	Magasin
+BPF-2136-070	2026-03-11	 AUTO-ÉCOLE CAMARA	P09	6	Site web
+BPF-2136-071	2026-03-13	librairie folies  d'encre  	P03	5	Magasin
+BPF-2136-072	2026-03-13	TRAITEUR SAVEURS D'ASIE	P09	1	Magasin
+BPF-2136-073	2026-03-14	LIBRAIRIE folies d'encre	P07	1	Site web
+BPF-2136-074	2026-03-15	Optique Rousseau	P05	1	Site web
+BPF-2136-075	2026-03-16	Menuiserie Bouzid	P02	4	Site web
+BPF-2136-076	2026-03-19	Ferreira Rénovation	P10	5	Magasin
+BPF-2136-077	2026-03-19	librairie  FOLIES D'ENCRE	P06	1	Magasin
+BPF-2136-078	2026-03-19	Restaurant Le Saint-Do	P01	50	Magasin
+BPF-2136-079	2026-03-20	 AUTO-ÉCOLE camara  	P08	8	Site web
+BPF-2136-080	2026-03-20	Librairie Folies D'encre	P04	1	Site web
+BPF-2136-081	2026-03-21	ferreira rénovation	P07	1	Site web
+BPF-2136-082	2026-03-28	Auto-École Camara	P01	25	Magasin
+BPF-2136-083	2026-03-29	Traiteur Saveurs D'asie	P03	3	Magasin
+BPF-2136-084	2026-03-30	menuiserie  bouzid	P09	8	Magasin
+BPF-2136-085	2026-03-30	Auto-École Camara	P05	2	Site web
+BPF-2136-086	2026-03-31	bureau  d'études lambert	P09	8	Site web
+BPF-2136-087	2026-04-01	auto-école camara	P03	5	Magasin
+BPF-2136-088	2026-04-02	 laboratoire analyses plus	P03	5	Magasin
+BPF-2136-089	2026-04-03	restaurant le saint-do	P05	4	Site web
+BPF-2136-090	2026-04-04	 librairie folies d'encre	P05	4	Téléphone
+BPF-2136-091	2026-04-05	menuiserie  bouzid  	P05	4	Site web
+BPF-2136-092	2026-04-07	Traiteur Saveurs D'asie	P05	2	Site web
+BPF-2136-093	2026-04-08	 RESTAURANT LE SAINT-DO	P03	2	Magasin
+BPF-2136-094	2026-04-09	AUTO-ÉCOLE  CAMARA  	P03	2	Magasin
+BPF-2136-095	2026-04-09	Auto-École Camara	P03	4	Magasin
+BPF-2136-096	2026-04-10	AUTO-ÉCOLE CAMARA  	P04	6	Site web
+BPF-2136-097	2026-04-10	Épicerie Nguyen Et Fils	P06	1	Site web
+BPF-2136-098	2026-04-11	Auto-École Camara	P07	1	Magasin
+BPF-2136-099	2026-04-12	Bureau D'études Lambert	P11	50	Magasin
+BPF-2136-100	2026-04-13	auto-école camara  	P10	30	Magasin
+BPF-2136-101	2026-04-14	Librairie Folies D'encre	P09	8	Téléphone
+BPF-2136-102	2026-04-14	Restaurant Le Saint-Do	P08	8	Site web
+BPF-2136-103	2026-04-18	 MENUISERIE BOUZID  	P06	3	Site web
+BPF-2136-104	2026-04-21	ferreira rénovation	P01	25	Site web
+BPF-2136-105	2026-04-23	Bureau D'études Lambert	P08	2	Site web
+BPF-2136-106	2026-04-24	Imprimerie Du Stade	P02	4	Magasin
+BPF-2136-107	2026-04-25	Menuiserie Bouzid	P01	20	Magasin
+BPF-2136-108	2026-04-27	Optique Rousseau	P11	50	Téléphone
+BPF-2136-109	2026-04-27	Auto-École Camara	P02	2	Site web
+BPF-2136-110	2026-04-29	 librairie FOLIES d'encre  	P03	5	Magasin
+BPF-2136-111	2026-05-01	Ferreira Rénovation	P02	10	Site web
+BPF-2136-112	2026-05-02	Ferreira Rénovation	P03	3	Site web
+BPF-2136-113	2026-05-03	MENUISERIE  BOUZID	P04	6	Téléphone
+BPF-2136-114	2026-05-03	Librairie Folies D'encre	P05	2	Magasin
+BPF-2136-115	2026-05-05	Menuiserie Bouzid	P09	2	Magasin
+BPF-2136-116	2026-05-07	 COIFFURE L'INSTANT	P07	2	Magasin
+BPF-2136-117	2026-05-08	Épicerie Nguyen Et Fils	P06	1	Site web
+BPF-2136-118	2026-05-08	Auto-École Camara	P05	1	Magasin
+BPF-2136-119	2026-05-09	Restaurant Le Saint-Do	P06	2	Site web
+BPF-2136-120	2026-05-09	auto-école  camara	P06	1	Magasin
+BPF-2136-121	2026-05-10	Menuiserie Bouzid	P11	10	Site web
+BPF-2136-122	2026-05-10	BUREAU d'études LAMBERT  	P09	4	Site web
+BPF-2136-123	2026-05-10	 restaurant LE SAINT-DO	P11	20	Magasin
+BPF-2136-124	2026-05-11	Laboratoire Analyses Plus	P07	1	Magasin
+BPF-2136-125	2026-05-12	Ferreira Rénovation	P02	2	Magasin
+BPF-2136-126	2026-05-12	ferreira  rénovation	P08	5	Magasin
+BPF-2136-127	2026-05-12	Auto-École Camara	P01	50	Téléphone
+BPF-2136-128	2026-05-14	BUREAU D'ÉTUDES  LAMBERT	P05	2	Site web
+BPF-2136-129	2026-05-14	 imprimerie du stade  	P03	3	Site web
+BPF-2136-130	2026-05-16	LIBRAIRIE FOLIES D'ENCRE  	P05	4	Site web
+BPF-2136-131	2026-05-17	Auto-École Camara	P09	6	Magasin
+BPF-2136-132	2026-05-17	Auto-École Camara	P05	3	Site web
+BPF-2136-133	2026-05-18	 menuiserie bouzid	P09	1	Magasin
+BPF-2136-134	2026-05-18	Imprimerie Du Stade	P02	1	Magasin
+BPF-2136-135	2026-05-19	Épicerie Nguyen Et Fils	P09	1	Téléphone
+BPF-2136-136	2026-05-19	Auto-École Camara	P06	2	Téléphone
+BPF-2136-137	2026-05-21	bureau d'études lambert	P05	1	Magasin
+BPF-2136-138	2026-05-22	librairie  folies d'encre  	P01	40	Magasin
+BPF-2136-139	2026-05-22	Auto-École Camara	P01	20	Site web
+BPF-2136-140	2026-05-24	bureau d'études  lambert  	P01	100	Magasin
+BPF-2136-141	2026-05-25	Laboratoire Analyses Plus	P07	2	Magasin
+BPF-2136-142	2026-05-25	 LIBRAIRIE FOLIES D'ENCRE	P02	4	Site web
+BPF-2136-143	2026-05-26	Ferreira Rénovation	P08	2	Site web
+BPF-2136-144	2026-05-30	MENUISERIE BOUZID	P01	100	Magasin
+BPF-2136-145	2026-05-30	 traiteur saveurs  d'asie  	P01	25	Téléphone
+BPF-2136-146	2026-06-02	bureau  d'études lambert	P10	10	Téléphone
+BPF-2136-147	2026-06-02	Auto-École Camara	P02	4	Téléphone
+BPF-2136-148	2026-06-02	épicerie  nguyen et fils	P03	10	Téléphone
+BPF-2136-149	2026-06-02	OPTIQUE ROUSSEAU	P01	100	Magasin
+BPF-2136-150	2026-06-04	Épicerie Nguyen Et Fils	P07	1	Site web
+BPF-2136-151	2026-06-04	auto-école camara	P09	2	Site web
+BPF-2136-152	2026-06-05	MENUISERIE  BOUZID  	P01	100	Magasin
+BPF-2136-153	2026-06-06	MENUISERIE bouzid	P09	8	Téléphone
+BPF-2136-154	2026-06-06	Ferreira Rénovation	P03	5	Magasin
+BPF-2136-155	2026-06-06	restaurant le saint-do	P10	10	Site web
+BPF-2136-156	2026-06-07	Ferreira Rénovation	P09	4	Site web
+BPF-2136-157	2026-06-07	Ferreira Rénovation	P09	4	Site web
+BPF-2136-158	2026-06-08	 RESTAURANT LE  SAINT-DO	P09	2	Site web
+BPF-2136-159	2026-06-10	bureau d'études LAMBERT	P03	1	Magasin
+BPF-2136-160	2026-06-10	 LIBRAIRIE FOLIES D'ENCRE	P03	5	Téléphone
+BPF-2136-161	2026-06-11	Ferreira Rénovation	P07	1	Site web
+BPF-2136-162	2026-06-15	ferreira  rénovation	P03	3	Téléphone
+BPF-2136-163	2026-06-15	ferreira  rénovation  	P03	5	Site web
+BPF-2136-164	2026-06-16	 AUTO-ÉCOLE CAMARA	P05	1	Magasin
+BPF-2136-165	2026-06-17	Traiteur Saveurs D'asie	P07	5	Site web
+BPF-2136-166	2026-06-18	 TRAITEUR SAVEURS D'ASIE	P06	2	Site web
+BPF-2136-167	2026-06-18	 bureau d'études lambert	P02	3	Magasin
+BPF-2136-168	2026-06-19	librairie FOLIES D'ENCRE	P04	3	Magasin
+BPF-2136-169	2026-06-19	BUREAU d'études  LAMBERT	P01	5	Téléphone
+BPF-2136-170	2026-06-19	épicerie nguyen et FILS	P09	4	Magasin
+BPF-2136-171	2026-06-19	 LIBRAIRIE FOLIES  D'ENCRE	P02	4	Magasin
+BPF-2136-172	2026-06-21	LABORATOIRE ANALYSES PLUS	P06	1	Site web
+BPF-2136-173	2026-06-21	Restaurant Le Saint-Do	P03	4	Magasin
+BPF-2136-174	2026-06-21	Menuiserie Bouzid	P11	40	Site web
+BPF-2136-175	2026-06-21	Auto-École Camara	P07	5	Site web
+BPF-2136-176	2026-06-21	librairie folies D'ENCRE	P09	2	Téléphone
+BPF-2136-177	2026-06-22	Auto-École Camara	P08	1	Site web
+BPF-2136-178	2026-06-23	auto-école camara	P09	1	Magasin
+BPF-2136-179	2026-06-24	 MENUISERIE  BOUZID	P05	2	Magasin
+BPF-2136-180	2026-06-24	Restaurant Le Saint-Do	P03	10	Téléphone
+BPF-2136-181	2026-06-25	Ferreira Rénovation	P09	6	Magasin
+BPF-2136-182	2026-06-26	Bureau D'études Lambert	P03	6	Téléphone
+BPF-2136-183	2026-06-29	LABORATOIRE ANALYSES PLUS	P03	2	Téléphone

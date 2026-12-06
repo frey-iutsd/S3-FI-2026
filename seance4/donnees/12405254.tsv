@@ -1,0 +1,187 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-7395-001	2026-01-02	LABORATOIRE ANALYSES PLUS	P09	2	Magasin
+BPF-7395-002	2026-01-02	 ÉPICERIE  NGUYEN ET FILS	P02	1	Magasin
+BPF-7395-003	2026-01-04	Cabinet Haddad Conseil	P09	1	Site web
+BPF-7395-004	2026-01-04	Cabinet Haddad Conseil	P05	1	Site web
+BPF-7395-005	2026-01-04	 AUTO-ÉCOLE  CAMARA	P06	1	Magasin
+BPF-7395-006	2026-01-04	épicerie nguyen et fils	P01	20	Magasin
+BPF-7395-007	2026-01-06	transports kaya  	P01	10	Téléphone
+BPF-7395-008	2026-01-06	 GARAGE  diallo AUTO	P07	1	Téléphone
+BPF-7395-009	2026-01-07	 optique  rousseau	P09	8	Site web
+BPF-7395-010	2026-01-08	Laboratoire Analyses Plus	P03	2	Site web
+BPF-7395-011	2026-01-08	Pharmacie De La Basilique	P03	4	Magasin
+BPF-7395-012	2026-01-09	Restaurant Le Saint-Do	P06	2	Site web
+BPF-7395-013	2026-01-12	 AGENCE  MERCIER IMMOBILIER	P11	40	Magasin
+BPF-7395-014	2026-01-12	Épicerie Nguyen Et Fils	P04	3	Site web
+BPF-7395-015	2026-01-12	ÉPICERIE nguyen et FILS	P04	6	Téléphone
+BPF-7395-016	2026-01-12	 CABINET HADDAD CONSEIL	P06	2	Site web
+BPF-7395-017	2026-01-14	PHARMACIE DE LA BASILIQUE	P04	6	Site web
+BPF-7395-018	2026-01-14	Boulangerie Le Fournil	P07	2	Téléphone
+BPF-7395-019	2026-01-15	cabinet haddad conseil	P06	1	Téléphone
+BPF-7395-020	2026-01-15	pharmacie de la basilique	P11	50	Téléphone
+BPF-7395-021	2026-01-15	boulangerie LE FOURNIL  	P11	20	Téléphone
+BPF-7395-022	2026-01-19	Boulangerie Le Fournil	P06	1	Téléphone
+BPF-7395-023	2026-01-19	Optique Rousseau	P11	50	Magasin
+BPF-7395-024	2026-01-24	PRESSING  moderne  	P02	2	Téléphone
+BPF-7395-025	2026-01-25	 agence mercier  immobilier  	P02	2	Magasin
+BPF-7395-026	2026-01-25	Boulangerie Le Fournil	P10	10	Magasin
+BPF-7395-027	2026-01-27	RESTAURANT LE SAINT-DO  	P01	5	Téléphone
+BPF-7395-028	2026-01-30	Restaurant Le Saint-Do	P09	6	Magasin
+BPF-7395-029	2026-01-30	optique rousseau  	P01	40	Site web
+BPF-7395-030	2026-01-31	Pharmacie De La Basilique	P08	2	Téléphone
+BPF-7395-031	2026-02-04	Épicerie Nguyen Et Fils	P01	40	Magasin
+BPF-7395-032	2026-02-07	AUTO-ÉCOLE  CAMARA	P08	10	Magasin
+BPF-7395-033	2026-02-09	cabinet  haddad conseil	P11	10	Site web
+BPF-7395-034	2026-02-09	Pharmacie De La Basilique	P09	8	Téléphone
+BPF-7395-035	2026-02-11	Cabinet Haddad Conseil	P06	4	Site web
+BPF-7395-036	2026-02-14	auto-école camara  	P01	50	Magasin
+BPF-7395-037	2026-02-14	Cabinet Haddad Conseil	P06	1	Téléphone
+BPF-7395-038	2026-02-15	Transports Kaya	P04	1	Téléphone
+BPF-7395-039	2026-02-16	Garage Diallo Auto	P04	2	Magasin
+BPF-7395-040	2026-02-16	Pharmacie De La Basilique	P11	20	Téléphone
+BPF-7395-041	2026-02-19	Garage Diallo Auto	P05	2	Site web
+BPF-7395-042	2026-02-19	CABINET HADDAD CONSEIL  	P05	2	Magasin
+BPF-7395-043	2026-02-20	Cabinet Haddad Conseil	P08	5	Magasin
+BPF-7395-044	2026-02-20	restaurant le saint-do	P06	3	Site web
+BPF-7395-045	2026-02-20	Pharmacie De La Basilique	P05	1	Magasin
+BPF-7395-046	2026-02-20	laboratoire analyses  plus	P08	10	Site web
+BPF-7395-047	2026-02-20	OPTIQUE  ROUSSEAU	P07	3	Site web
+BPF-7395-048	2026-02-20	Pharmacie De La Basilique	P05	1	Site web
+BPF-7395-049	2026-02-20	Optique Rousseau	P06	2	Site web
+BPF-7395-050	2026-02-21	pharmacie DE LA BASILIQUE	P11	20	Site web
+BPF-7395-051	2026-02-23	TRANSPORTS KAYA  	P01	5	Site web
+BPF-7395-052	2026-02-24	Épicerie Nguyen Et Fils	P04	4	Site web
+BPF-7395-053	2026-02-26	 ÉPICERIE nguyen ET fils	P06	2	Téléphone
+BPF-7395-054	2026-03-01	Optique Rousseau	P11	40	Magasin
+BPF-7395-055	2026-03-01	CABINET HADDAD CONSEIL	P05	1	Magasin
+BPF-7395-056	2026-03-01	 optique rousseau  	P11	40	Magasin
+BPF-7395-057	2026-03-02	 LABORATOIRE analyses plus  	P07	5	Magasin
+BPF-7395-058	2026-03-02	TRANSPORTS  KAYA	P10	2	Magasin
+BPF-7395-059	2026-03-02	cabinet  haddad conseil	P08	1	Téléphone
+BPF-7395-060	2026-03-02	Cabinet Haddad Conseil	P11	50	Site web
+BPF-7395-061	2026-03-03	PHARMACIE DE LA BASILIQUE  	P06	1	Téléphone
+BPF-7395-062	2026-03-04	Garage Diallo Auto	P10	5	Magasin
+BPF-7395-063	2026-03-06	Garage Diallo Auto	P06	1	Magasin
+BPF-7395-064	2026-03-08	Optique Rousseau	P04	1	Magasin
+BPF-7395-065	2026-03-09	Boulangerie Le Fournil	P08	8	Site web
+BPF-7395-066	2026-03-09	AUTO-ÉCOLE CAMARA	P04	2	Magasin
+BPF-7395-067	2026-03-09	 PHARMACIE DE LA BASILIQUE  	P04	3	Téléphone
+BPF-7395-068	2026-03-10	boulangerie  le fournil  	P03	4	Site web
+BPF-7395-069	2026-03-10	TRANSPORTS KAYA	P11	5	Téléphone
+BPF-7395-070	2026-03-12	CABINET HADDAD CONSEIL	P10	5	Magasin
+BPF-7395-071	2026-03-12	cabinet  haddad CONSEIL	P08	1	Site web
+BPF-7395-072	2026-03-12	 CABINET HADDAD CONSEIL  	P08	1	Téléphone
+BPF-7395-073	2026-03-12	épicerie NGUYEN et  fils	P07	3	Site web
+BPF-7395-074	2026-03-14	Transports Kaya	P10	30	Téléphone
+BPF-7395-075	2026-03-16	LABORATOIRE ANALYSES PLUS	P05	1	Site web
+BPF-7395-076	2026-03-18	 TRANSPORTS kaya	P04	3	Téléphone
+BPF-7395-077	2026-03-19	épicerie nguyen et FILS	P01	5	Site web
+BPF-7395-078	2026-03-20	cabinet  haddad conseil  	P06	4	Site web
+BPF-7395-079	2026-03-20	Pharmacie De La Basilique	P08	8	Magasin
+BPF-7395-080	2026-03-21	Optique Rousseau	P06	1	Téléphone
+BPF-7395-081	2026-03-22	Transports Kaya	P02	1	Magasin
+BPF-7395-082	2026-03-22	ÉPICERIE  NGUYEN ET FILS	P04	2	Téléphone
+BPF-7395-083	2026-03-24	Garage Diallo Auto	P04	1	Magasin
+BPF-7395-084	2026-03-24	Épicerie Nguyen Et Fils	P01	10	Magasin
+BPF-7395-085	2026-03-25	épicerie nguyen et fils  	P11	10	Site web
+BPF-7395-086	2026-03-25	Optique Rousseau	P09	6	Site web
+BPF-7395-087	2026-03-27	AUTO-ÉCOLE CAMARA	P04	2	Site web
+BPF-7395-088	2026-03-28	PHARMACIE DE LA BASILIQUE	P11	5	Téléphone
+BPF-7395-089	2026-03-31	Garage Diallo Auto	P04	4	Magasin
+BPF-7395-090	2026-04-02	Transports Kaya	P02	2	Magasin
+BPF-7395-091	2026-04-02	Pressing Moderne	P11	10	Téléphone
+BPF-7395-092	2026-04-02	Auto-École Camara	P11	20	Site web
+BPF-7395-093	2026-04-03	 transports kaya	P10	30	Magasin
+BPF-7395-094	2026-04-05	Garage Diallo Auto	P04	6	Site web
+BPF-7395-095	2026-04-08	Auto-École Camara	P08	2	Téléphone
+BPF-7395-096	2026-04-08	auto-école  camara	P11	10	Magasin
+BPF-7395-097	2026-04-08	 OPTIQUE ROUSSEAU	P06	2	Magasin
+BPF-7395-098	2026-04-12	épicerie nguyen et fils  	P11	10	Site web
+BPF-7395-099	2026-04-13	LABORATOIRE ANALYSES  PLUS	P07	2	Site web
+BPF-7395-100	2026-04-14	Pharmacie De La Basilique	P05	1	Site web
+BPF-7395-101	2026-04-15	 TRANSPORTS  KAYA	P03	1	Téléphone
+BPF-7395-102	2026-04-15	Optique Rousseau	P11	10	Site web
+BPF-7395-103	2026-04-16	 PHARMACIE  de LA basilique	P11	5	Téléphone
+BPF-7395-104	2026-04-16	AUTO-ÉCOLE  CAMARA	P11	40	Site web
+BPF-7395-105	2026-04-16	Transports Kaya	P08	8	Magasin
+BPF-7395-106	2026-04-16	Agence Mercier Immobilier	P02	4	Site web
+BPF-7395-107	2026-04-18	TRANSPORTS KAYA  	P06	1	Magasin
+BPF-7395-108	2026-04-18	 CABINET HADDAD CONSEIL  	P01	40	Magasin
+BPF-7395-109	2026-04-19	 CABINET HADDAD CONSEIL  	P03	6	Téléphone
+BPF-7395-110	2026-04-19	cabinet  haddad conseil	P03	1	Magasin
+BPF-7395-111	2026-04-19	 garage diallo auto  	P06	2	Site web
+BPF-7395-112	2026-04-21	Transports Kaya	P04	2	Téléphone
+BPF-7395-113	2026-04-22	 transports KAYA	P02	10	Magasin
+BPF-7395-114	2026-04-22	Optique Rousseau	P02	10	Téléphone
+BPF-7395-115	2026-04-22	LABORATOIRE ANALYSES PLUS	P07	5	Téléphone
+BPF-7395-116	2026-04-23	 BOULANGERIE LE FOURNIL	P08	3	Magasin
+BPF-7395-117	2026-04-27	 laboratoire analyses plus  	P02	2	Téléphone
+BPF-7395-118	2026-04-28	Auto-École Camara	P01	100	Magasin
+BPF-7395-119	2026-04-29	ÉPICERIE  NGUYEN ET FILS  	P08	8	Magasin
+BPF-7395-120	2026-04-30	 RESTAURANT LE  SAINT-DO	P04	2	Site web
+BPF-7395-121	2026-05-02	Garage Diallo Auto	P08	5	Magasin
+BPF-7395-122	2026-05-03	Épicerie Nguyen Et Fils	P08	2	Site web
+BPF-7395-123	2026-05-03	Restaurant Le Saint-Do	P01	10	Site web
+BPF-7395-124	2026-05-04	AUTO-ÉCOLE camara  	P05	3	Site web
+BPF-7395-125	2026-05-04	Transports Kaya	P08	1	Site web
+BPF-7395-126	2026-05-05	OPTIQUE ROUSSEAU  	P01	25	Magasin
+BPF-7395-127	2026-05-06	Pharmacie De La Basilique	P02	2	Site web
+BPF-7395-128	2026-05-07	Optique Rousseau	P04	1	Magasin
+BPF-7395-129	2026-05-08	Optique Rousseau	P09	2	Site web
+BPF-7395-130	2026-05-09	garage diallo auto  	P01	100	Site web
+BPF-7395-131	2026-05-09	CABINET  haddad conseil	P04	2	Site web
+BPF-7395-132	2026-05-10	Garage Diallo Auto	P07	1	Magasin
+BPF-7395-133	2026-05-11	 PHARMACIE DE LA  BASILIQUE	P05	1	Magasin
+BPF-7395-134	2026-05-12	Cabinet Haddad Conseil	P11	20	Magasin
+BPF-7395-135	2026-05-12	laboratoire analyses plus	P10	10	Téléphone
+BPF-7395-136	2026-05-13	Auto-École Camara	P08	2	Site web
+BPF-7395-137	2026-05-14	 PHARMACIE DE la  basilique	P11	20	Magasin
+BPF-7395-138	2026-05-15	restaurant le  saint-do	P04	6	Site web
+BPF-7395-139	2026-05-15	Épicerie Nguyen Et Fils	P03	5	Magasin
+BPF-7395-140	2026-05-16	Transports Kaya	P08	1	Téléphone
+BPF-7395-141	2026-05-16	Restaurant Le Saint-Do	P11	50	Téléphone
+BPF-7395-142	2026-05-17	 CABINET  HADDAD CONSEIL	P11	50	Magasin
+BPF-7395-143	2026-05-17	 optique  rousseau	P07	1	Site web
+BPF-7395-144	2026-05-19	Épicerie Nguyen Et Fils	P10	2	Magasin
+BPF-7395-145	2026-05-21	auto-école camara	P08	8	Téléphone
+BPF-7395-146	2026-05-21	cabinet HADDAD  conseil  	P09	4	Site web
+BPF-7395-147	2026-05-22	Garage Diallo Auto	P04	3	Site web
+BPF-7395-148	2026-05-28	Optique Rousseau	P11	40	Magasin
+BPF-7395-149	2026-05-28	Optique Rousseau	P09	1	Magasin
+BPF-7395-150	2026-05-28	pharmacie DE LA basilique	P01	10	Téléphone
+BPF-7395-151	2026-05-28	transports kaya	P06	4	Magasin
+BPF-7395-152	2026-05-29	Pharmacie De La Basilique	P09	8	Magasin
+BPF-7395-153	2026-05-30	 épicerie nguyen et  FILS	P05	2	Magasin
+BPF-7395-154	2026-05-31	restaurant  LE SAINT-DO	P02	2	Site web
+BPF-7395-155	2026-05-31	Boulangerie Le Fournil	P06	2	Magasin
+BPF-7395-156	2026-06-01	RESTAURANT  le SAINT-DO	P07	2	Magasin
+BPF-7395-157	2026-06-04	pharmacie de la basilique  	P03	3	Téléphone
+BPF-7395-158	2026-06-04	 transports  kaya	P07	5	Magasin
+BPF-7395-159	2026-06-05	Cabinet Haddad Conseil	P04	2	Magasin
+BPF-7395-160	2026-06-06	transports  kaya  	P06	1	Site web
+BPF-7395-161	2026-06-09	BOULANGERIE le fournil	P01	10	Site web
+BPF-7395-162	2026-06-09	Laboratoire Analyses Plus	P06	2	Magasin
+BPF-7395-163	2026-06-09	Garage Diallo Auto	P03	1	Magasin
+BPF-7395-164	2026-06-09	transports KAYA	P08	2	Téléphone
+BPF-7395-165	2026-06-10	Transports Kaya	P06	2	Site web
+BPF-7395-166	2026-06-10	Pressing Moderne	P08	10	Magasin
+BPF-7395-167	2026-06-13	Optique Rousseau	P05	1	Magasin
+BPF-7395-168	2026-06-13	Épicerie Nguyen Et Fils	P11	40	Magasin
+BPF-7395-169	2026-06-17	Auto-École Camara	P04	3	Téléphone
+BPF-7395-170	2026-06-18	 transports kaya  	P08	8	Site web
+BPF-7395-171	2026-06-19	Laboratoire Analyses Plus	P06	3	Site web
+BPF-7395-172	2026-06-19	Optique Rousseau	P04	4	Site web
+BPF-7395-173	2026-06-20	LABORATOIRE  ANALYSES PLUS	P02	5	Site web
+BPF-7395-174	2026-06-21	Laboratoire Analyses Plus	P08	10	Site web
+BPF-7395-175	2026-06-21	boulangerie le fournil  	P10	30	Magasin
+BPF-7395-176	2026-06-22	Pharmacie De La Basilique	P11	50	Site web
+BPF-7395-177	2026-06-22	Garage Diallo Auto	P11	50	Téléphone
+BPF-7395-178	2026-06-23	PRESSING moderne	P04	6	Site web
+BPF-7395-179	2026-06-23	Agence Mercier Immobilier	P09	6	Magasin
+BPF-7395-180	2026-06-23	Cabinet Haddad Conseil	P08	2	Site web
+BPF-7395-181	2026-06-26	PHARMACIE DE LA BASILIQUE	P10	30	Magasin
+BPF-7395-182	2026-06-26	Boulangerie Le Fournil	P08	10	Téléphone
+BPF-7395-183	2026-06-27	CABINET HADDAD CONSEIL	P04	2	Magasin
+BPF-7395-184	2026-06-28	Restaurant Le Saint-Do	P09	2	Magasin
+BPF-7395-185	2026-06-29	LABORATOIRE  analyses PLUS	P04	3	Magasin
+BPF-7395-186	2026-06-29	 OPTIQUE rousseau	P05	1	Magasin

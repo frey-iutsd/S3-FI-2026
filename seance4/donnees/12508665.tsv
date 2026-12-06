@@ -1,0 +1,209 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8595-001	2026-01-02	librairie folies d'encre  	P07	1	Magasin
+BPF-8595-002	2026-01-02	 clinique vétérinaire  du canal  	P01	25	Site web
+BPF-8595-003	2026-01-03	Agence Mercier Immobilier	P05	4	Téléphone
+BPF-8595-004	2026-01-04	agence mercier  immobilier	P05	2	Téléphone
+BPF-8595-005	2026-01-04	Fleurs Et Compagnie	P07	2	Téléphone
+BPF-8595-006	2026-01-04	LIBRAIRIE FOLIES D'ENCRE	P03	2	Site web
+BPF-8595-007	2026-01-05	 fleurs et  compagnie	P08	3	Téléphone
+BPF-8595-008	2026-01-06	Cabinet Haddad Conseil	P06	1	Site web
+BPF-8595-009	2026-01-06	Pressing Moderne	P10	30	Site web
+BPF-8595-010	2026-01-07	Librairie Folies D'encre	P06	2	Site web
+BPF-8595-011	2026-01-08	agence mercier immobilier  	P08	5	Site web
+BPF-8595-012	2026-01-08	Restaurant Le Saint-Do	P02	2	Téléphone
+BPF-8595-013	2026-01-08	Ferreira Rénovation	P09	2	Magasin
+BPF-8595-014	2026-01-11	PRESSING MODERNE	P02	1	Site web
+BPF-8595-015	2026-01-13	Clinique Vétérinaire Du Canal	P08	1	Magasin
+BPF-8595-016	2026-01-13	Transports Kaya	P05	1	Téléphone
+BPF-8595-017	2026-01-13	BOULANGERIE LE FOURNIL  	P11	40	Magasin
+BPF-8595-018	2026-01-14	Cabinet Haddad Conseil	P03	2	Magasin
+BPF-8595-019	2026-01-16	Cabinet Haddad Conseil	P01	25	Magasin
+BPF-8595-020	2026-01-16	 boulangerie le fournil  	P02	4	Magasin
+BPF-8595-021	2026-01-17	CLINIQUE VÉTÉRINAIRE du canal	P02	3	Site web
+BPF-8595-022	2026-01-19	Librairie Folies D'encre	P11	50	Magasin
+BPF-8595-023	2026-01-19	pressing moderne	P02	3	Téléphone
+BPF-8595-024	2026-01-19	Pressing Moderne	P06	4	Magasin
+BPF-8595-025	2026-01-19	Librairie Folies D'encre	P07	2	Magasin
+BPF-8595-026	2026-01-20	Clinique Vétérinaire Du Canal	P07	1	Téléphone
+BPF-8595-027	2026-01-20	Agence Mercier Immobilier	P05	3	Magasin
+BPF-8595-028	2026-01-21	Pressing Moderne	P07	1	Site web
+BPF-8595-029	2026-01-23	 librairie folies  d'encre	P02	3	Magasin
+BPF-8595-030	2026-01-23	agence  mercier immobilier  	P10	20	Magasin
+BPF-8595-031	2026-01-25	agence MERCIER IMMOBILIER	P08	3	Site web
+BPF-8595-032	2026-01-27	librairie folies d'encre	P04	2	Site web
+BPF-8595-033	2026-01-28	imprimerie du stade	P06	2	Site web
+BPF-8595-034	2026-01-29	boulangerie LE fournil	P03	1	Magasin
+BPF-8595-035	2026-01-29	BOULANGERIE LE FOURNIL	P07	5	Magasin
+BPF-8595-036	2026-02-02	Librairie Folies D'encre	P11	20	Site web
+BPF-8595-037	2026-02-03	Fleurs Et Compagnie	P10	20	Magasin
+BPF-8595-038	2026-02-05	Ferreira Rénovation	P05	1	Magasin
+BPF-8595-039	2026-02-05	Cabinet Haddad Conseil	P06	2	Magasin
+BPF-8595-040	2026-02-06	Restaurant Le Saint-Do	P02	1	Téléphone
+BPF-8595-041	2026-02-06	RESTAURANT LE SAINT-DO	P09	6	Site web
+BPF-8595-042	2026-02-07	Crèche Les Petits Pas	P06	3	Site web
+BPF-8595-043	2026-02-08	agence  MERCIER IMMOBILIER  	P02	1	Site web
+BPF-8595-044	2026-02-09	Boulangerie Le Fournil	P05	2	Magasin
+BPF-8595-045	2026-02-10	FLEURS  ET COMPAGNIE	P03	2	Site web
+BPF-8595-046	2026-02-11	Clinique Vétérinaire Du Canal	P03	1	Site web
+BPF-8595-047	2026-02-11	Pressing Moderne	P09	8	Téléphone
+BPF-8595-048	2026-02-13	Agence Mercier Immobilier	P03	1	Magasin
+BPF-8595-049	2026-02-17	 FLEURS ET compagnie  	P02	2	Magasin
+BPF-8595-050	2026-02-18	Crèche Les Petits Pas	P02	3	Téléphone
+BPF-8595-051	2026-02-20	RESTAURANT LE SAINT-DO  	P04	4	Magasin
+BPF-8595-052	2026-02-21	fleurs ET compagnie  	P05	1	Site web
+BPF-8595-053	2026-02-21	restaurant le saint-do	P11	5	Site web
+BPF-8595-054	2026-02-21	TRANSPORTS KAYA	P02	1	Site web
+BPF-8595-055	2026-02-22	Fleurs Et Compagnie	P08	2	Site web
+BPF-8595-056	2026-02-23	boulangerie  le fournil  	P09	2	Magasin
+BPF-8595-057	2026-02-23	 CABINET HADDAD CONSEIL  	P06	4	Magasin
+BPF-8595-058	2026-02-26	Boulangerie Le Fournil	P03	2	Magasin
+BPF-8595-059	2026-02-27	Agence Mercier Immobilier	P02	10	Magasin
+BPF-8595-060	2026-02-27	Cabinet Haddad Conseil	P07	5	Site web
+BPF-8595-061	2026-02-27	Fleurs Et Compagnie	P02	3	Téléphone
+BPF-8595-062	2026-02-28	Pressing Moderne	P02	2	Magasin
+BPF-8595-063	2026-02-28	Librairie Folies D'encre	P02	5	Magasin
+BPF-8595-064	2026-03-03	Fleurs Et Compagnie	P08	10	Téléphone
+BPF-8595-065	2026-03-05	LIBRAIRIE  FOLIES D'ENCRE	P02	2	Téléphone
+BPF-8595-066	2026-03-05	Pressing Moderne	P03	2	Magasin
+BPF-8595-067	2026-03-05	 librairie folies d'encre	P08	10	Site web
+BPF-8595-068	2026-03-07	 BOULANGERIE  LE FOURNIL	P10	2	Magasin
+BPF-8595-069	2026-03-07	Agence Mercier Immobilier	P03	3	Magasin
+BPF-8595-070	2026-03-07	 fleurs  et compagnie	P10	5	Magasin
+BPF-8595-071	2026-03-08	Agence Mercier Immobilier	P05	1	Magasin
+BPF-8595-072	2026-03-09	LIBRAIRIE FOLIES D'ENCRE	P08	1	Téléphone
+BPF-8595-073	2026-03-10	agence mercier immobilier  	P08	3	Magasin
+BPF-8595-074	2026-03-11	Agence Mercier Immobilier	P04	1	Magasin
+BPF-8595-075	2026-03-11	Transports Kaya	P02	2	Site web
+BPF-8595-076	2026-03-17	Restaurant Le Saint-Do	P03	2	Téléphone
+BPF-8595-077	2026-03-21	TRANSPORTS  KAYA  	P01	10	Site web
+BPF-8595-078	2026-03-22	 FLEURS ET COMPAGNIE	P07	2	Magasin
+BPF-8595-079	2026-03-23	PRESSING MODERNE	P10	5	Magasin
+BPF-8595-080	2026-03-24	CRÈCHE LES PETITS PAS	P01	10	Site web
+BPF-8595-081	2026-03-25	LIBRAIRIE FOLIES  D'ENCRE	P07	1	Site web
+BPF-8595-082	2026-03-26	FERREIRA  RÉNOVATION	P06	2	Magasin
+BPF-8595-083	2026-03-26	Clinique Vétérinaire Du Canal	P03	10	Magasin
+BPF-8595-084	2026-03-29	Pressing Moderne	P06	2	Site web
+BPF-8595-085	2026-03-30	RESTAURANT LE  saint-do  	P07	5	Site web
+BPF-8595-086	2026-03-31	Librairie Folies D'encre	P03	3	Magasin
+BPF-8595-087	2026-03-31	RESTAURANT LE saint-do	P09	6	Téléphone
+BPF-8595-088	2026-04-01	 FLEURS ET  COMPAGNIE	P04	2	Magasin
+BPF-8595-089	2026-04-01	Pressing Moderne	P03	1	Téléphone
+BPF-8595-090	2026-04-01	librairie  folies d'encre  	P05	4	Magasin
+BPF-8595-091	2026-04-04	Boulangerie Le Fournil	P06	4	Site web
+BPF-8595-092	2026-04-04	LIBRAIRIE FOLIES  D'ENCRE	P07	2	Site web
+BPF-8595-093	2026-04-04	ferreira rénovation	P01	50	Magasin
+BPF-8595-094	2026-04-05	BOULANGERIE LE  FOURNIL	P10	5	Site web
+BPF-8595-095	2026-04-05	Cabinet Haddad Conseil	P07	3	Téléphone
+BPF-8595-096	2026-04-06	 agence mercier immobilier  	P06	2	Magasin
+BPF-8595-097	2026-04-06	Fleurs Et Compagnie	P01	10	Magasin
+BPF-8595-098	2026-04-07	 CLINIQUE VÉTÉRINAIRE du  CANAL	P04	4	Site web
+BPF-8595-099	2026-04-07	AGENCE mercier  IMMOBILIER  	P02	4	Magasin
+BPF-8595-100	2026-04-10	Librairie Folies D'encre	P09	4	Magasin
+BPF-8595-101	2026-04-10	Boulangerie Le Fournil	P09	2	Téléphone
+BPF-8595-102	2026-04-10	CLINIQUE VÉTÉRINAIRE DU CANAL	P06	2	Magasin
+BPF-8595-103	2026-04-11	Pressing Moderne	P09	8	Magasin
+BPF-8595-104	2026-04-12	restaurant le SAINT-DO	P04	1	Magasin
+BPF-8595-105	2026-04-13	Librairie Folies D'encre	P10	10	Site web
+BPF-8595-106	2026-04-14	Agence Mercier Immobilier	P07	2	Magasin
+BPF-8595-107	2026-04-15	PRESSING  MODERNE	P02	2	Magasin
+BPF-8595-108	2026-04-17	Restaurant Le Saint-Do	P07	1	Téléphone
+BPF-8595-109	2026-04-18	BOULANGERIE  LE fournil	P10	10	Site web
+BPF-8595-110	2026-04-20	Clinique Vétérinaire Du Canal	P11	50	Magasin
+BPF-8595-111	2026-04-20	 LIBRAIRIE FOLIES  d'encre  	P09	2	Magasin
+BPF-8595-112	2026-04-21	Crèche Les Petits Pas	P08	8	Site web
+BPF-8595-113	2026-04-21	 transports  kaya	P08	2	Magasin
+BPF-8595-114	2026-04-22	 RESTAURANT LE SAINT-DO	P07	3	Site web
+BPF-8595-115	2026-04-22	 librairie folies  d'encre	P04	2	Magasin
+BPF-8595-116	2026-04-22	Transports Kaya	P07	2	Téléphone
+BPF-8595-117	2026-04-23	Boulangerie Le Fournil	P05	1	Site web
+BPF-8595-118	2026-04-24	boulangerie le  fournil  	P05	2	Téléphone
+BPF-8595-119	2026-04-24	 agence mercier immobilier	P03	4	Site web
+BPF-8595-120	2026-04-25	TRANSPORTS  KAYA	P06	2	Site web
+BPF-8595-121	2026-04-25	librairie FOLIES  d'encre	P04	1	Téléphone
+BPF-8595-122	2026-04-25	 boulangerie le fournil  	P03	10	Site web
+BPF-8595-123	2026-04-27	 AGENCE  mercier immobilier	P03	3	Site web
+BPF-8595-124	2026-04-28	Clinique Vétérinaire Du Canal	P06	4	Magasin
+BPF-8595-125	2026-04-29	transports kaya	P08	2	Magasin
+BPF-8595-126	2026-04-29	Boulangerie Le Fournil	P07	5	Magasin
+BPF-8595-127	2026-04-29	Boulangerie Le Fournil	P10	20	Magasin
+BPF-8595-128	2026-05-01	Pressing Moderne	P09	6	Site web
+BPF-8595-129	2026-05-03	clinique vétérinaire du canal	P01	25	Magasin
+BPF-8595-130	2026-05-07	CABINET HADDAD  CONSEIL  	P06	2	Site web
+BPF-8595-131	2026-05-08	Pressing Moderne	P05	2	Téléphone
+BPF-8595-132	2026-05-08	Boulangerie Le Fournil	P07	3	Magasin
+BPF-8595-133	2026-05-09	 IMPRIMERIE DU  STADE	P03	2	Site web
+BPF-8595-134	2026-05-10	restaurant LE  saint-do	P06	3	Téléphone
+BPF-8595-135	2026-05-10	 FERREIRA RÉNOVATION	P02	5	Magasin
+BPF-8595-136	2026-05-12	Clinique Vétérinaire Du Canal	P03	5	Magasin
+BPF-8595-137	2026-05-12	 PRESSING MODERNE	P01	25	Magasin
+BPF-8595-138	2026-05-13	Transports Kaya	P03	5	Téléphone
+BPF-8595-139	2026-05-14	Crèche Les Petits Pas	P10	5	Site web
+BPF-8595-140	2026-05-15	boulangerie le fournil	P05	1	Magasin
+BPF-8595-141	2026-05-15	Transports Kaya	P02	5	Magasin
+BPF-8595-142	2026-05-16	Cabinet Haddad Conseil	P07	5	Site web
+BPF-8595-143	2026-05-16	Restaurant Le Saint-Do	P06	2	Magasin
+BPF-8595-144	2026-05-17	FLEURS et  compagnie	P07	2	Téléphone
+BPF-8595-145	2026-05-18	Librairie Folies D'encre	P01	10	Magasin
+BPF-8595-146	2026-05-19	Fleurs Et Compagnie	P02	1	Site web
+BPF-8595-147	2026-05-19	 AGENCE MERCIER IMMOBILIER	P02	5	Site web
+BPF-8595-148	2026-05-20	Clinique Vétérinaire Du Canal	P02	2	Magasin
+BPF-8595-149	2026-05-20	Boulangerie Le Fournil	P07	2	Site web
+BPF-8595-150	2026-05-20	RESTAURANT  LE SAINT-DO	P05	4	Magasin
+BPF-8595-151	2026-05-22	Pressing Moderne	P02	10	Site web
+BPF-8595-152	2026-05-24	Clinique Vétérinaire Du Canal	P09	8	Magasin
+BPF-8595-153	2026-05-24	Ferreira Rénovation	P09	8	Site web
+BPF-8595-154	2026-05-25	Crèche Les Petits Pas	P01	25	Magasin
+BPF-8595-155	2026-05-26	cabinet haddad  conseil  	P07	1	Site web
+BPF-8595-156	2026-05-26	Librairie Folies D'encre	P08	2	Site web
+BPF-8595-157	2026-05-26	Agence Mercier Immobilier	P02	5	Téléphone
+BPF-8595-158	2026-05-27	boulangerie le fournil  	P10	2	Magasin
+BPF-8595-159	2026-05-27	clinique  vétérinaire du canal	P01	50	Magasin
+BPF-8595-160	2026-05-27	librairie  folies d'encre  	P02	5	Téléphone
+BPF-8595-161	2026-05-27	boulangerie le  fournil  	P03	4	Site web
+BPF-8595-162	2026-05-27	Imprimerie Du Stade	P07	2	Téléphone
+BPF-8595-163	2026-05-28	Pressing Moderne	P08	5	Magasin
+BPF-8595-164	2026-05-29	Librairie Folies D'encre	P11	20	Magasin
+BPF-8595-165	2026-05-30	CLINIQUE VÉTÉRINAIRE DU CANAL  	P08	2	Téléphone
+BPF-8595-166	2026-05-31	Agence Mercier Immobilier	P10	20	Magasin
+BPF-8595-167	2026-06-01	Crèche Les Petits Pas	P01	10	Site web
+BPF-8595-168	2026-06-02	Clinique Vétérinaire Du Canal	P11	5	Magasin
+BPF-8595-169	2026-06-03	CRÈCHE LES PETITS  PAS	P08	5	Magasin
+BPF-8595-170	2026-06-04	 librairie  FOLIES D'ENCRE  	P08	10	Magasin
+BPF-8595-171	2026-06-04	 FLEURS ET COMPAGNIE	P01	25	Téléphone
+BPF-8595-172	2026-06-04	PRESSING  MODERNE	P02	2	Magasin
+BPF-8595-173	2026-06-04	LIBRAIRIE FOLIES D'ENCRE	P11	40	Téléphone
+BPF-8595-174	2026-06-04	boulangerie le fournil  	P10	10	Magasin
+BPF-8595-175	2026-06-09	Restaurant Le Saint-Do	P07	2	Site web
+BPF-8595-176	2026-06-09	Clinique Vétérinaire Du Canal	P02	1	Téléphone
+BPF-8595-177	2026-06-09	Librairie Folies D'encre	P01	100	Site web
+BPF-8595-178	2026-06-10	Restaurant Le Saint-Do	P11	50	Site web
+BPF-8595-179	2026-06-10	Crèche Les Petits Pas	P02	1	Téléphone
+BPF-8595-180	2026-06-10	Crèche Les Petits Pas	P06	4	Magasin
+BPF-8595-181	2026-06-11	Transports Kaya	P05	1	Site web
+BPF-8595-182	2026-06-12	PRESSING moderne	P09	2	Site web
+BPF-8595-183	2026-06-12	 FLEURS ET COMPAGNIE	P08	10	Site web
+BPF-8595-184	2026-06-12	CABINET  HADDAD CONSEIL  	P02	4	Magasin
+BPF-8595-185	2026-06-13	FLEURS ET compagnie	P05	4	Téléphone
+BPF-8595-186	2026-06-14	Pressing Moderne	P07	3	Site web
+BPF-8595-187	2026-06-14	CABINET HADDAD CONSEIL	P07	3	Magasin
+BPF-8595-188	2026-06-14	CABINET  HADDAD CONSEIL	P10	10	Magasin
+BPF-8595-189	2026-06-14	CLINIQUE VÉTÉRINAIRE DU CANAL	P08	8	Téléphone
+BPF-8595-190	2026-06-16	Agence Mercier Immobilier	P07	5	Magasin
+BPF-8595-191	2026-06-17	agence mercier  immobilier	P01	50	Site web
+BPF-8595-192	2026-06-17	crèche les  petits pas	P07	3	Téléphone
+BPF-8595-193	2026-06-20	ferreira  RÉNOVATION	P10	5	Téléphone
+BPF-8595-194	2026-06-20	Pressing Moderne	P03	3	Magasin
+BPF-8595-195	2026-06-20	Agence Mercier Immobilier	P08	1	Téléphone
+BPF-8595-196	2026-06-21	Fleurs Et Compagnie	P05	1	Site web
+BPF-8595-197	2026-06-21	Agence Mercier Immobilier	P05	1	Magasin
+BPF-8595-198	2026-06-23	cabinet HADDAD CONSEIL	P11	20	Magasin
+BPF-8595-199	2026-06-23	AGENCE MERCIER IMMOBILIER	P08	2	Site web
+BPF-8595-200	2026-06-23	 cabinet  haddad CONSEIL  	P07	2	Téléphone
+BPF-8595-201	2026-06-25	Clinique Vétérinaire Du Canal	P02	5	Site web
+BPF-8595-202	2026-06-25	fleurs  ET compagnie	P10	2	Magasin
+BPF-8595-203	2026-06-26	crèche les petits pas  	P02	2	Téléphone
+BPF-8595-204	2026-06-27	PRESSING  MODERNE	P08	2	Magasin
+BPF-8595-205	2026-06-28	 librairie folies d'encre  	P02	2	Site web
+BPF-8595-206	2026-06-29	TRANSPORTS kaya  	P10	20	Site web
+BPF-8595-207	2026-06-29	Librairie Folies D'encre	P11	20	Téléphone
+BPF-8595-208	2026-06-29	 librairie folies d'encre  	P06	4	Magasin

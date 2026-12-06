@@ -1,0 +1,186 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6234-001	2026-01-02	TRAITEUR SAVEURS D'ASIE	P11	5	Site web
+BPF-6234-002	2026-01-03	Coiffure L'instant	P11	40	Téléphone
+BPF-6234-003	2026-01-05	 BOULANGERIE  LE FOURNIL	P08	1	Téléphone
+BPF-6234-004	2026-01-09	LABORATOIRE analyses PLUS	P02	4	Site web
+BPF-6234-005	2026-01-09	 traiteur saveurs d'asie	P03	2	Site web
+BPF-6234-006	2026-01-10	Auto-École Camara	P09	6	Magasin
+BPF-6234-007	2026-01-11	Laboratoire Analyses Plus	P05	2	Site web
+BPF-6234-008	2026-01-12	Épicerie Nguyen Et Fils	P03	10	Magasin
+BPF-6234-009	2026-01-13	COIFFURE  L'INSTANT	P08	8	Magasin
+BPF-6234-010	2026-01-15	Menuiserie Bouzid	P03	6	Magasin
+BPF-6234-011	2026-01-15	Coiffure L'instant	P11	50	Magasin
+BPF-6234-012	2026-01-16	COIFFURE L'INSTANT  	P04	1	Téléphone
+BPF-6234-013	2026-01-17	BOULANGERIE LE  FOURNIL	P02	5	Magasin
+BPF-6234-014	2026-01-17	Boulangerie Le Fournil	P09	1	Magasin
+BPF-6234-015	2026-01-17	LABORATOIRE ANALYSES  PLUS	P07	1	Site web
+BPF-6234-016	2026-01-18	coiffure L'INSTANT  	P07	1	Magasin
+BPF-6234-017	2026-01-18	Laboratoire Analyses Plus	P06	1	Téléphone
+BPF-6234-018	2026-01-19	 boulangerie LE fournil	P06	1	Magasin
+BPF-6234-019	2026-01-20	Crèche Les Petits Pas	P03	2	Magasin
+BPF-6234-020	2026-01-21	Coiffure L'instant	P09	1	Site web
+BPF-6234-021	2026-01-21	CRÈCHE LES PETITS  PAS  	P02	2	Site web
+BPF-6234-022	2026-01-22	Menuiserie Bouzid	P05	2	Magasin
+BPF-6234-023	2026-01-22	optique  rousseau	P08	2	Site web
+BPF-6234-024	2026-01-23	Taxi Plaine Express	P08	3	Site web
+BPF-6234-025	2026-01-26	 menuiserie  BOUZID	P01	10	Magasin
+BPF-6234-026	2026-01-27	 pharmacie de la basilique  	P03	5	Magasin
+BPF-6234-027	2026-01-27	Boulangerie Le Fournil	P01	40	Magasin
+BPF-6234-028	2026-01-28	Crèche Les Petits Pas	P05	1	Site web
+BPF-6234-029	2026-01-30	coiffure L'INSTANT  	P04	4	Magasin
+BPF-6234-030	2026-01-30	 boulangerie le  fournil	P01	20	Magasin
+BPF-6234-031	2026-01-31	Crèche Les Petits Pas	P02	10	Magasin
+BPF-6234-032	2026-01-31	menuiserie bouzid	P02	5	Site web
+BPF-6234-033	2026-01-31	Pharmacie De La Basilique	P08	1	Magasin
+BPF-6234-034	2026-02-01	HÔTEL  LES tilleuls	P08	5	Site web
+BPF-6234-035	2026-02-01	Laboratoire Analyses Plus	P11	20	Magasin
+BPF-6234-036	2026-02-05	TRAITEUR SAVEURS D'ASIE	P11	20	Téléphone
+BPF-6234-037	2026-02-06	Coiffure L'instant	P08	2	Site web
+BPF-6234-038	2026-02-07	taxi PLAINE EXPRESS	P08	2	Magasin
+BPF-6234-039	2026-02-10	 COIFFURE L'INSTANT	P01	20	Téléphone
+BPF-6234-040	2026-02-10	OPTIQUE  ROUSSEAU	P07	1	Magasin
+BPF-6234-041	2026-02-10	Laboratoire Analyses Plus	P08	1	Site web
+BPF-6234-042	2026-02-11	 ÉPICERIE NGUYEN ET FILS	P07	2	Magasin
+BPF-6234-043	2026-02-12	Boulangerie Le Fournil	P02	10	Magasin
+BPF-6234-044	2026-02-13	TAXI PLAINE EXPRESS	P07	2	Site web
+BPF-6234-045	2026-02-13	Taxi Plaine Express	P09	2	Magasin
+BPF-6234-046	2026-02-14	Coiffure L'instant	P09	8	Site web
+BPF-6234-047	2026-02-14	Épicerie Nguyen Et Fils	P09	4	Magasin
+BPF-6234-048	2026-02-19	BOULANGERIE  LE FOURNIL  	P08	5	Magasin
+BPF-6234-049	2026-02-20	ÉPICERIE  NGUYEN ET FILS	P01	50	Magasin
+BPF-6234-050	2026-02-20	Crèche Les Petits Pas	P02	2	Magasin
+BPF-6234-051	2026-02-20	 AUTO-ÉCOLE CAMARA	P02	10	Magasin
+BPF-6234-052	2026-02-21	 auto-école  camara	P07	2	Magasin
+BPF-6234-053	2026-02-22	MENUISERIE bouzid	P11	20	Magasin
+BPF-6234-054	2026-02-23	TRAITEUR SAVEURS D'ASIE  	P02	4	Magasin
+BPF-6234-055	2026-02-25	BOULANGERIE  LE FOURNIL	P11	20	Magasin
+BPF-6234-056	2026-02-27	Taxi Plaine Express	P07	1	Site web
+BPF-6234-057	2026-02-27	 TAXI PLAINE EXPRESS	P08	10	Site web
+BPF-6234-058	2026-03-02	épicerie nguyen et  fils	P07	3	Site web
+BPF-6234-059	2026-03-04	Épicerie Nguyen Et Fils	P03	10	Site web
+BPF-6234-060	2026-03-06	 BOULANGERIE LE  FOURNIL	P02	1	Magasin
+BPF-6234-061	2026-03-07	boulangerie le fournil	P02	1	Magasin
+BPF-6234-062	2026-03-08	Boulangerie Le Fournil	P11	10	Magasin
+BPF-6234-063	2026-03-10	AUTO-ÉCOLE camara  	P07	2	Site web
+BPF-6234-064	2026-03-11	pharmacie de la  basilique	P08	10	Téléphone
+BPF-6234-065	2026-03-12	coiffure l'instant	P03	3	Magasin
+BPF-6234-066	2026-03-13	Menuiserie Bouzid	P03	5	Magasin
+BPF-6234-067	2026-03-13	BOULANGERIE LE  FOURNIL  	P09	6	Magasin
+BPF-6234-068	2026-03-14	Hôtel Les Tilleuls	P11	40	Magasin
+BPF-6234-069	2026-03-15	traiteur SAVEURS d'asie  	P02	2	Magasin
+BPF-6234-070	2026-03-16	Boulangerie Le Fournil	P11	10	Site web
+BPF-6234-071	2026-03-17	PHARMACIE DE LA  BASILIQUE  	P09	2	Site web
+BPF-6234-072	2026-03-17	Taxi Plaine Express	P09	4	Magasin
+BPF-6234-073	2026-03-17	Épicerie Nguyen Et Fils	P08	2	Magasin
+BPF-6234-074	2026-03-18	Traiteur Saveurs D'asie	P11	10	Magasin
+BPF-6234-075	2026-03-20	MENUISERIE BOUZID	P09	2	Site web
+BPF-6234-076	2026-03-20	Menuiserie Bouzid	P09	8	Magasin
+BPF-6234-077	2026-03-21	TRAITEUR SAVEURS D'ASIE	P08	5	Magasin
+BPF-6234-078	2026-03-21	hôtel les tilleuls  	P07	2	Magasin
+BPF-6234-079	2026-03-21	Taxi Plaine Express	P04	2	Site web
+BPF-6234-080	2026-03-22	Boulangerie Le Fournil	P11	20	Site web
+BPF-6234-081	2026-03-22	Taxi Plaine Express	P08	8	Magasin
+BPF-6234-082	2026-03-24	 BOULANGERIE  LE FOURNIL  	P07	2	Magasin
+BPF-6234-083	2026-03-25	Menuiserie Bouzid	P10	2	Site web
+BPF-6234-084	2026-03-26	Crèche Les Petits Pas	P01	10	Magasin
+BPF-6234-085	2026-03-26	Auto-École Camara	P06	2	Téléphone
+BPF-6234-086	2026-03-26	 traiteur saveurs d'asie	P04	3	Magasin
+BPF-6234-087	2026-03-31	Épicerie Nguyen Et Fils	P03	4	Magasin
+BPF-6234-088	2026-03-31	menuiserie bouzid  	P05	2	Téléphone
+BPF-6234-089	2026-04-01	auto-école camara	P01	10	Magasin
+BPF-6234-090	2026-04-02	ÉPICERIE  nguyen et FILS	P02	4	Téléphone
+BPF-6234-091	2026-04-03	crèche les petits pas  	P08	8	Site web
+BPF-6234-092	2026-04-04	coiffure L'INSTANT  	P06	4	Magasin
+BPF-6234-093	2026-04-05	coiffure L'INSTANT	P02	3	Magasin
+BPF-6234-094	2026-04-07	menuiserie  BOUZID  	P04	2	Magasin
+BPF-6234-095	2026-04-09	Crèche Les Petits Pas	P11	20	Site web
+BPF-6234-096	2026-04-10	ÉPICERIE NGUYEN  et FILS	P01	10	Magasin
+BPF-6234-097	2026-04-11	Traiteur Saveurs D'asie	P09	1	Site web
+BPF-6234-098	2026-04-11	Auto-École Camara	P01	40	Site web
+BPF-6234-099	2026-04-11	MENUISERIE BOUZID	P05	2	Magasin
+BPF-6234-100	2026-04-16	coiffure  l'instant	P04	1	Site web
+BPF-6234-101	2026-04-16	COIFFURE L'INSTANT  	P11	5	Magasin
+BPF-6234-102	2026-04-18	Laboratoire Analyses Plus	P10	5	Site web
+BPF-6234-103	2026-04-18	TRAITEUR SAVEURS D'ASIE  	P01	5	Magasin
+BPF-6234-104	2026-04-20	Auto-École Camara	P02	4	Magasin
+BPF-6234-105	2026-04-20	Coiffure L'instant	P09	2	Magasin
+BPF-6234-106	2026-04-20	AUTO-ÉCOLE  CAMARA	P08	2	Magasin
+BPF-6234-107	2026-04-21	 BOULANGERIE  le fournil  	P07	1	Magasin
+BPF-6234-108	2026-04-24	crèche les  petits pas	P07	1	Magasin
+BPF-6234-109	2026-04-26	 épicerie nguyen et  fils  	P02	10	Magasin
+BPF-6234-110	2026-04-30	BOULANGERIE  le fournil	P09	6	Magasin
+BPF-6234-111	2026-05-02	hôtel les tilleuls	P03	6	Téléphone
+BPF-6234-112	2026-05-02	 ÉPICERIE NGUYEN ET FILS	P03	6	Téléphone
+BPF-6234-113	2026-05-02	LABORATOIRE ANALYSES  PLUS	P09	6	Magasin
+BPF-6234-114	2026-05-03	COIFFURE L'INSTANT	P11	20	Magasin
+BPF-6234-115	2026-05-03	 pharmacie de la basilique	P11	5	Magasin
+BPF-6234-116	2026-05-04	COIFFURE l'instant	P11	20	Magasin
+BPF-6234-117	2026-05-06	coiffure l'instant	P09	6	Site web
+BPF-6234-118	2026-05-07	Taxi Plaine Express	P11	20	Magasin
+BPF-6234-119	2026-05-07	Crèche Les Petits Pas	P05	4	Magasin
+BPF-6234-120	2026-05-07	Crèche Les Petits Pas	P07	2	Téléphone
+BPF-6234-121	2026-05-07	CRÈCHE LES PETITS PAS	P07	3	Site web
+BPF-6234-122	2026-05-07	Laboratoire Analyses Plus	P07	3	Téléphone
+BPF-6234-123	2026-05-10	Menuiserie Bouzid	P11	10	Magasin
+BPF-6234-124	2026-05-12	menuiserie bouzid	P08	8	Site web
+BPF-6234-125	2026-05-14	 laboratoire analyses plus	P09	2	Téléphone
+BPF-6234-126	2026-05-15	 épicerie nguyen  et fils  	P10	10	Site web
+BPF-6234-127	2026-05-16	Coiffure L'instant	P08	2	Site web
+BPF-6234-128	2026-05-16	BOULANGERIE LE FOURNIL	P01	25	Magasin
+BPF-6234-129	2026-05-18	 traiteur  SAVEURS d'asie	P06	1	Téléphone
+BPF-6234-130	2026-05-19	CRÈCHE LES PETITS PAS  	P07	1	Magasin
+BPF-6234-131	2026-05-20	Taxi Plaine Express	P07	1	Site web
+BPF-6234-132	2026-05-22	Auto-École Camara	P07	3	Téléphone
+BPF-6234-133	2026-05-23	auto-école camara	P01	50	Magasin
+BPF-6234-134	2026-05-23	COIFFURE L'INSTANT	P07	1	Magasin
+BPF-6234-135	2026-05-25	BOULANGERIE LE FOURNIL  	P07	2	Magasin
+BPF-6234-136	2026-05-25	 taxi  plaine express	P02	4	Magasin
+BPF-6234-137	2026-05-25	Menuiserie Bouzid	P07	1	Téléphone
+BPF-6234-138	2026-05-26	boulangerie le fournil	P02	4	Magasin
+BPF-6234-139	2026-05-26	 COIFFURE L'INSTANT  	P01	50	Magasin
+BPF-6234-140	2026-05-27	laboratoire analyses plus  	P10	2	Site web
+BPF-6234-141	2026-05-27	MENUISERIE bouzid	P01	10	Téléphone
+BPF-6234-142	2026-05-28	menuiserie bouzid  	P09	4	Magasin
+BPF-6234-143	2026-05-28	épicerie nguyen et fils	P10	10	Téléphone
+BPF-6234-144	2026-05-29	ÉPICERIE  NGUYEN ET FILS	P07	5	Site web
+BPF-6234-145	2026-05-31	 menuiserie bouzid	P01	10	Téléphone
+BPF-6234-146	2026-06-01	Menuiserie Bouzid	P07	1	Site web
+BPF-6234-147	2026-06-02	crèche les petits pas  	P06	1	Site web
+BPF-6234-148	2026-06-02	COIFFURE L'INSTANT	P07	2	Magasin
+BPF-6234-149	2026-06-02	Menuiserie Bouzid	P07	1	Magasin
+BPF-6234-150	2026-06-02	boulangerie le fournil	P09	2	Site web
+BPF-6234-151	2026-06-03	 LABORATOIRE analyses  PLUS	P08	5	Téléphone
+BPF-6234-152	2026-06-03	Boulangerie Le Fournil	P05	3	Téléphone
+BPF-6234-153	2026-06-03	 LABORATOIRE ANALYSES PLUS	P08	5	Magasin
+BPF-6234-154	2026-06-03	épicerie nguyen  et fils	P06	4	Téléphone
+BPF-6234-155	2026-06-03	 LABORATOIRE ANALYSES  PLUS  	P07	1	Magasin
+BPF-6234-156	2026-06-04	 traiteur saveurs d'asie	P02	2	Magasin
+BPF-6234-157	2026-06-05	BOULANGERIE LE FOURNIL	P08	5	Téléphone
+BPF-6234-158	2026-06-05	 hôtel les  tilleuls	P01	5	Magasin
+BPF-6234-159	2026-06-06	AUTO-ÉCOLE camara	P07	1	Site web
+BPF-6234-160	2026-06-07	Auto-École Camara	P04	1	Site web
+BPF-6234-161	2026-06-09	LABORATOIRE ANALYSES plus	P04	3	Site web
+BPF-6234-162	2026-06-10	Auto-École Camara	P07	2	Site web
+BPF-6234-163	2026-06-11	épicerie nguyen et fils	P09	6	Téléphone
+BPF-6234-164	2026-06-11	Menuiserie Bouzid	P09	2	Magasin
+BPF-6234-165	2026-06-12	Taxi Plaine Express	P03	3	Magasin
+BPF-6234-166	2026-06-12	menuiserie  bouzid	P09	2	Magasin
+BPF-6234-167	2026-06-14	LABORATOIRE  ANALYSES PLUS	P08	2	Téléphone
+BPF-6234-168	2026-06-15	crèche les petits pas  	P02	4	Téléphone
+BPF-6234-169	2026-06-15	Boulangerie Le Fournil	P07	5	Site web
+BPF-6234-170	2026-06-15	auto-école camara  	P02	4	Site web
+BPF-6234-171	2026-06-15	 laboratoire analyses  plus  	P11	50	Magasin
+BPF-6234-172	2026-06-16	Boulangerie Le Fournil	P08	10	Téléphone
+BPF-6234-173	2026-06-17	Boulangerie Le Fournil	P07	1	Téléphone
+BPF-6234-174	2026-06-17	Menuiserie Bouzid	P03	5	Magasin
+BPF-6234-175	2026-06-18	Menuiserie Bouzid	P05	1	Magasin
+BPF-6234-176	2026-06-18	Épicerie Nguyen Et Fils	P01	20	Magasin
+BPF-6234-177	2026-06-19	 MENUISERIE BOUZID	P09	1	Magasin
+BPF-6234-178	2026-06-22	Auto-École Camara	P09	8	Site web
+BPF-6234-179	2026-06-22	BOULANGERIE LE FOURNIL  	P07	3	Magasin
+BPF-6234-180	2026-06-24	Menuiserie Bouzid	P07	3	Site web
+BPF-6234-181	2026-06-24	AUTO-ÉCOLE  CAMARA	P04	2	Magasin
+BPF-6234-182	2026-06-25	 CRÈCHE LES PETITS PAS	P11	5	Téléphone
+BPF-6234-183	2026-06-27	crèche LES PETITS PAS  	P06	3	Magasin
+BPF-6234-184	2026-06-28	Épicerie Nguyen Et Fils	P08	3	Site web
+BPF-6234-185	2026-06-29	boulangerie le fournil	P02	3	Magasin

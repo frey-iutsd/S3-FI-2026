@@ -1,0 +1,197 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-5707-001	2026-01-03	Traiteur Saveurs D'asie	P02	4	Magasin
+BPF-5707-002	2026-01-03	 librairie folies d'encre  	P06	3	Magasin
+BPF-5707-003	2026-01-06	Crèche Les Petits Pas	P05	3	Magasin
+BPF-5707-004	2026-01-08	Librairie Folies D'encre	P04	6	Site web
+BPF-5707-005	2026-01-08	Taxi Plaine Express	P09	6	Téléphone
+BPF-5707-006	2026-01-08	TAXI PLAINE EXPRESS  	P08	2	Site web
+BPF-5707-007	2026-01-09	Fleurs Et Compagnie	P01	10	Site web
+BPF-5707-008	2026-01-09	Imprimerie Du Stade	P09	8	Téléphone
+BPF-5707-009	2026-01-10	TAXI PLAINE  EXPRESS  	P08	3	Site web
+BPF-5707-010	2026-01-11	Crèche Les Petits Pas	P02	2	Téléphone
+BPF-5707-011	2026-01-13	Taxi Plaine Express	P05	1	Site web
+BPF-5707-012	2026-01-14	Traiteur Saveurs D'asie	P06	4	Magasin
+BPF-5707-013	2026-01-14	 taxi plaine express  	P06	1	Magasin
+BPF-5707-014	2026-01-15	Taxi Plaine Express	P10	2	Site web
+BPF-5707-015	2026-01-16	Crèche Les Petits Pas	P07	2	Magasin
+BPF-5707-016	2026-01-16	FLEURS  ET COMPAGNIE	P06	4	Magasin
+BPF-5707-017	2026-01-17	Crèche Les Petits Pas	P10	10	Site web
+BPF-5707-018	2026-01-18	AGENCE MERCIER immobilier  	P04	1	Magasin
+BPF-5707-019	2026-01-21	Traiteur Saveurs D'asie	P09	6	Magasin
+BPF-5707-020	2026-01-21	Crèche Les Petits Pas	P05	3	Téléphone
+BPF-5707-021	2026-01-22	traiteur  SAVEURS D'ASIE  	P03	3	Téléphone
+BPF-5707-022	2026-01-22	Agence Mercier Immobilier	P07	2	Site web
+BPF-5707-023	2026-01-24	Pharmacie De La Basilique	P07	2	Site web
+BPF-5707-024	2026-01-24	Crèche Les Petits Pas	P07	2	Site web
+BPF-5707-025	2026-01-24	pharmacie DE la basilique	P01	25	Site web
+BPF-5707-026	2026-01-25	 traiteur saveurs d'asie	P10	10	Téléphone
+BPF-5707-027	2026-01-25	IMPRIMERIE DU STADE	P06	3	Site web
+BPF-5707-028	2026-01-25	Taxi Plaine Express	P06	4	Magasin
+BPF-5707-029	2026-01-25	taxi plaine express	P05	3	Magasin
+BPF-5707-030	2026-01-26	bureau d'études lambert	P09	6	Magasin
+BPF-5707-031	2026-01-26	Bureau D'études Lambert	P01	20	Site web
+BPF-5707-032	2026-01-26	TAXI PLAINE EXPRESS	P10	30	Magasin
+BPF-5707-033	2026-01-27	Agence Mercier Immobilier	P11	20	Téléphone
+BPF-5707-034	2026-01-30	Taxi Plaine Express	P06	1	Téléphone
+BPF-5707-035	2026-01-31	Pressing Moderne	P06	3	Site web
+BPF-5707-036	2026-01-31	taxi PLAINE EXPRESS  	P05	2	Magasin
+BPF-5707-037	2026-02-01	Crèche Les Petits Pas	P06	1	Site web
+BPF-5707-038	2026-02-03	 CRÈCHE LES  PETITS PAS	P05	4	Téléphone
+BPF-5707-039	2026-02-04	Taxi Plaine Express	P04	2	Téléphone
+BPF-5707-040	2026-02-05	librairie folies d'encre	P09	2	Magasin
+BPF-5707-041	2026-02-05	PHARMACIE  DE LA BASILIQUE	P11	20	Site web
+BPF-5707-042	2026-02-07	Taxi Plaine Express	P08	1	Site web
+BPF-5707-043	2026-02-08	Bureau D'études Lambert	P02	1	Magasin
+BPF-5707-044	2026-02-09	OPTIQUE  ROUSSEAU	P07	2	Magasin
+BPF-5707-045	2026-02-09	Imprimerie Du Stade	P08	2	Magasin
+BPF-5707-046	2026-02-11	 menuiserie bouzid	P08	2	Site web
+BPF-5707-047	2026-02-12	TAXI  PLAINE EXPRESS  	P02	3	Site web
+BPF-5707-048	2026-02-13	traiteur SAVEURS d'asie	P09	8	Magasin
+BPF-5707-049	2026-02-14	BUREAU  D'ÉTUDES LAMBERT	P08	1	Site web
+BPF-5707-050	2026-02-16	Taxi Plaine Express	P06	4	Téléphone
+BPF-5707-051	2026-02-17	TAXI PLAINE EXPRESS  	P10	10	Magasin
+BPF-5707-052	2026-02-18	PHARMACIE  DE LA BASILIQUE	P09	4	Site web
+BPF-5707-053	2026-02-18	Taxi Plaine Express	P08	2	Magasin
+BPF-5707-054	2026-02-19	 pharmacie de la basilique  	P02	2	Téléphone
+BPF-5707-055	2026-02-19	taxi plaine express	P10	10	Magasin
+BPF-5707-056	2026-02-19	traiteur  saveurs d'asie	P10	30	Téléphone
+BPF-5707-057	2026-02-20	Bureau D'études Lambert	P02	5	Site web
+BPF-5707-058	2026-02-21	 CRÈCHE LES petits  PAS	P04	6	Site web
+BPF-5707-059	2026-02-22	OPTIQUE ROUSSEAU  	P04	1	Magasin
+BPF-5707-060	2026-02-23	Pharmacie De La Basilique	P02	10	Téléphone
+BPF-5707-061	2026-02-24	 LIBRAIRIE FOLIES  D'ENCRE	P09	2	Site web
+BPF-5707-062	2026-02-24	Agence Mercier Immobilier	P08	1	Magasin
+BPF-5707-063	2026-02-26	Taxi Plaine Express	P09	6	Téléphone
+BPF-5707-064	2026-02-26	 BUREAU d'études lambert  	P05	3	Site web
+BPF-5707-065	2026-02-27	Traiteur Saveurs D'asie	P05	1	Site web
+BPF-5707-066	2026-02-28	agence  MERCIER IMMOBILIER  	P04	4	Téléphone
+BPF-5707-067	2026-02-28	 TAXI PLAINE EXPRESS	P11	50	Magasin
+BPF-5707-068	2026-03-03	Traiteur Saveurs D'asie	P02	5	Magasin
+BPF-5707-069	2026-03-11	AGENCE  MERCIER IMMOBILIER	P05	3	Téléphone
+BPF-5707-070	2026-03-11	TAXI PLAINE EXPRESS	P10	10	Téléphone
+BPF-5707-071	2026-03-11	Bureau D'études Lambert	P06	1	Site web
+BPF-5707-072	2026-03-14	Bureau D'études Lambert	P09	2	Site web
+BPF-5707-073	2026-03-14	taxi plaine express	P01	50	Magasin
+BPF-5707-074	2026-03-14	OPTIQUE ROUSSEAU	P04	2	Magasin
+BPF-5707-075	2026-03-14	Optique Rousseau	P04	1	Site web
+BPF-5707-076	2026-03-14	AGENCE  MERCIER IMMOBILIER  	P10	10	Site web
+BPF-5707-077	2026-03-15	Librairie Folies D'encre	P01	10	Téléphone
+BPF-5707-078	2026-03-16	 TAXI PLAINE EXPRESS	P04	2	Site web
+BPF-5707-079	2026-03-25	PHARMACIE DE LA BASILIQUE	P04	1	Magasin
+BPF-5707-080	2026-03-25	Optique Rousseau	P05	3	Site web
+BPF-5707-081	2026-03-25	Traiteur Saveurs D'asie	P10	20	Site web
+BPF-5707-082	2026-03-25	Traiteur Saveurs D'asie	P01	5	Site web
+BPF-5707-083	2026-03-26	OPTIQUE rousseau	P10	30	Site web
+BPF-5707-084	2026-03-27	Fleurs Et Compagnie	P05	4	Magasin
+BPF-5707-085	2026-03-29	CRÈCHE LES PETITS PAS	P06	1	Magasin
+BPF-5707-086	2026-03-29	TRAITEUR SAVEURS D'ASIE	P04	6	Site web
+BPF-5707-087	2026-03-31	fleurs et compagnie	P01	100	Magasin
+BPF-5707-088	2026-03-31	TAXI  PLAINE EXPRESS  	P06	1	Site web
+BPF-5707-089	2026-03-31	bureau d'études  lambert	P04	2	Site web
+BPF-5707-090	2026-04-01	 CRÈCHE les petits  PAS	P07	1	Magasin
+BPF-5707-091	2026-04-03	Bureau D'études Lambert	P05	2	Magasin
+BPF-5707-092	2026-04-03	imprimerie du  stade	P08	3	Magasin
+BPF-5707-093	2026-04-04	Imprimerie Du Stade	P04	2	Téléphone
+BPF-5707-094	2026-04-07	taxi PLAINE express	P06	3	Site web
+BPF-5707-095	2026-04-08	 AGENCE  MERCIER IMMOBILIER	P02	10	Site web
+BPF-5707-096	2026-04-09	TRAITEUR SAVEURS D'ASIE	P11	50	Téléphone
+BPF-5707-097	2026-04-11	TAXI PLAINE EXPRESS	P11	10	Site web
+BPF-5707-098	2026-04-11	 pressing  moderne	P05	1	Magasin
+BPF-5707-099	2026-04-12	optique  rousseau	P08	1	Magasin
+BPF-5707-100	2026-04-14	 TAXI PLAINE EXPRESS  	P11	20	Site web
+BPF-5707-101	2026-04-14	Imprimerie Du Stade	P01	50	Site web
+BPF-5707-102	2026-04-14	optique  rousseau	P06	2	Site web
+BPF-5707-103	2026-04-14	TAXI  PLAINE EXPRESS  	P03	2	Téléphone
+BPF-5707-104	2026-04-16	PHARMACIE  DE LA BASILIQUE	P01	20	Site web
+BPF-5707-105	2026-04-18	imprimerie DU stade	P02	10	Magasin
+BPF-5707-106	2026-04-18	Crèche Les Petits Pas	P02	10	Magasin
+BPF-5707-107	2026-04-18	Crèche Les Petits Pas	P11	50	Site web
+BPF-5707-108	2026-04-19	Bureau D'études Lambert	P09	2	Magasin
+BPF-5707-109	2026-04-20	pharmacie de la  basilique	P01	10	Magasin
+BPF-5707-110	2026-04-21	 taxi plaine express	P06	1	Site web
+BPF-5707-111	2026-04-21	traiteur  saveurs d'asie	P06	4	Site web
+BPF-5707-112	2026-04-25	Traiteur Saveurs D'asie	P01	25	Magasin
+BPF-5707-113	2026-04-26	Bureau D'études Lambert	P09	8	Site web
+BPF-5707-114	2026-04-27	crèche les petits pas  	P11	10	Site web
+BPF-5707-115	2026-04-27	Imprimerie Du Stade	P03	10	Magasin
+BPF-5707-116	2026-04-27	taxi PLAINE EXPRESS  	P08	1	Site web
+BPF-5707-117	2026-04-28	 taxi plaine express	P04	1	Site web
+BPF-5707-118	2026-04-29	Optique Rousseau	P07	2	Site web
+BPF-5707-119	2026-04-30	Crèche Les Petits Pas	P01	5	Site web
+BPF-5707-120	2026-05-02	 PHARMACIE DE LA BASILIQUE	P09	2	Site web
+BPF-5707-121	2026-05-02	 IMPRIMERIE DU STADE  	P06	3	Magasin
+BPF-5707-122	2026-05-03	TRAITEUR SAVEURS D'ASIE  	P06	1	Téléphone
+BPF-5707-123	2026-05-03	pressing  moderne	P02	10	Magasin
+BPF-5707-124	2026-05-03	BUREAU d'études LAMBERT	P10	20	Magasin
+BPF-5707-125	2026-05-03	 OPTIQUE ROUSSEAU	P01	25	Téléphone
+BPF-5707-126	2026-05-04	BUREAU D'ÉTUDES  LAMBERT  	P06	3	Magasin
+BPF-5707-127	2026-05-04	AGENCE mercier immobilier  	P05	4	Site web
+BPF-5707-128	2026-05-05	 TAXI  PLAINE EXPRESS  	P02	10	Site web
+BPF-5707-129	2026-05-07	Crèche Les Petits Pas	P02	3	Téléphone
+BPF-5707-130	2026-05-07	Menuiserie Bouzid	P04	2	Téléphone
+BPF-5707-131	2026-05-07	CRÈCHE LES PETITS PAS	P09	2	Site web
+BPF-5707-132	2026-05-08	crèche les petits pas	P08	2	Magasin
+BPF-5707-133	2026-05-09	Traiteur Saveurs D'asie	P06	4	Magasin
+BPF-5707-134	2026-05-11	TAXI PLAINE EXPRESS	P11	50	Magasin
+BPF-5707-135	2026-05-12	 traiteur saveurs d'asie	P09	6	Magasin
+BPF-5707-136	2026-05-12	optique  rousseau	P04	2	Magasin
+BPF-5707-137	2026-05-13	optique ROUSSEAU  	P08	3	Site web
+BPF-5707-138	2026-05-14	Optique Rousseau	P06	1	Magasin
+BPF-5707-139	2026-05-15	pharmacie de la basilique  	P08	2	Site web
+BPF-5707-140	2026-05-16	Menuiserie Bouzid	P04	2	Site web
+BPF-5707-141	2026-05-16	taxi plaine  express  	P08	3	Téléphone
+BPF-5707-142	2026-05-19	Librairie Folies D'encre	P11	10	Site web
+BPF-5707-143	2026-05-20	Traiteur Saveurs D'asie	P05	1	Site web
+BPF-5707-144	2026-05-21	 pharmacie de la basilique  	P09	2	Site web
+BPF-5707-145	2026-05-22	 menuiserie  bouzid	P09	4	Site web
+BPF-5707-146	2026-05-23	Traiteur Saveurs D'asie	P02	2	Téléphone
+BPF-5707-147	2026-05-25	 traiteur  saveurs D'ASIE	P02	4	Téléphone
+BPF-5707-148	2026-05-25	 FLEURS et COMPAGNIE	P05	4	Magasin
+BPF-5707-149	2026-05-25	imprimerie du stade  	P06	1	Magasin
+BPF-5707-150	2026-05-26	menuiserie bouzid	P04	3	Magasin
+BPF-5707-151	2026-05-27	imprimerie DU STADE	P06	1	Téléphone
+BPF-5707-152	2026-05-28	librairie  folies d'encre	P08	2	Site web
+BPF-5707-153	2026-05-28	traiteur  SAVEURS D'ASIE	P08	2	Magasin
+BPF-5707-154	2026-05-29	BUREAU D'ÉTUDES LAMBERT	P10	2	Site web
+BPF-5707-155	2026-05-30	Imprimerie Du Stade	P08	1	Magasin
+BPF-5707-156	2026-05-31	IMPRIMERIE DU  stade	P05	3	Magasin
+BPF-5707-157	2026-05-31	IMPRIMERIE du STADE	P01	40	Téléphone
+BPF-5707-158	2026-05-31	fleurs ET compagnie	P04	4	Site web
+BPF-5707-159	2026-06-01	 TRAITEUR SAVEURS d'asie	P10	10	Magasin
+BPF-5707-160	2026-06-02	TRAITEUR SAVEURS D'ASIE	P02	2	Magasin
+BPF-5707-161	2026-06-02	imprimerie du stade	P03	5	Téléphone
+BPF-5707-162	2026-06-04	 traiteur saveurs d'asie	P11	5	Magasin
+BPF-5707-163	2026-06-04	PHARMACIE DE LA BASILIQUE	P04	1	Site web
+BPF-5707-164	2026-06-04	AGENCE MERCIER IMMOBILIER  	P03	2	Site web
+BPF-5707-165	2026-06-04	 CRÈCHE LES PETITS PAS  	P10	20	Téléphone
+BPF-5707-166	2026-06-05	Crèche Les Petits Pas	P11	20	Magasin
+BPF-5707-167	2026-06-06	imprimerie  DU stade	P08	1	Magasin
+BPF-5707-168	2026-06-07	CRÈCHE  LES PETITS PAS	P06	1	Téléphone
+BPF-5707-169	2026-06-08	TRAITEUR SAVEURS  D'ASIE	P03	5	Site web
+BPF-5707-170	2026-06-09	Optique Rousseau	P01	100	Magasin
+BPF-5707-171	2026-06-11	Librairie Folies D'encre	P09	2	Magasin
+BPF-5707-172	2026-06-11	BUREAU D'ÉTUDES LAMBERT  	P05	3	Magasin
+BPF-5707-173	2026-06-11	taxi plaine express  	P11	50	Site web
+BPF-5707-174	2026-06-12	Traiteur Saveurs D'asie	P05	1	Magasin
+BPF-5707-175	2026-06-13	FLEURS ET COMPAGNIE	P08	10	Site web
+BPF-5707-176	2026-06-15	Crèche Les Petits Pas	P05	4	Site web
+BPF-5707-177	2026-06-16	 PRESSING MODERNE  	P03	4	Téléphone
+BPF-5707-178	2026-06-16	 PRESSING MODERNE  	P04	6	Site web
+BPF-5707-179	2026-06-17	 crèche les petits  pas	P06	2	Magasin
+BPF-5707-180	2026-06-17	Imprimerie Du Stade	P04	1	Site web
+BPF-5707-181	2026-06-19	Traiteur Saveurs D'asie	P09	1	Magasin
+BPF-5707-182	2026-06-19	 optique rousseau	P10	10	Magasin
+BPF-5707-183	2026-06-21	Traiteur Saveurs D'asie	P06	2	Téléphone
+BPF-5707-184	2026-06-23	Traiteur Saveurs D'asie	P05	1	Site web
+BPF-5707-185	2026-06-23	 OPTIQUE rousseau	P11	5	Magasin
+BPF-5707-186	2026-06-23	Traiteur Saveurs D'asie	P05	1	Site web
+BPF-5707-187	2026-06-23	 crèche les petits  pas  	P02	1	Téléphone
+BPF-5707-188	2026-06-24	MENUISERIE BOUZID	P04	3	Site web
+BPF-5707-189	2026-06-25	Bureau D'études Lambert	P07	3	Magasin
+BPF-5707-190	2026-06-26	FLEURS ET  COMPAGNIE  	P03	5	Magasin
+BPF-5707-191	2026-06-28	Agence Mercier Immobilier	P04	3	Site web
+BPF-5707-192	2026-06-28	Crèche Les Petits Pas	P05	1	Magasin
+BPF-5707-193	2026-06-29	bureau d'études lambert  	P11	50	Téléphone
+BPF-5707-194	2026-06-29	 TRAITEUR SAVEURS  d'asie	P08	5	Téléphone
+BPF-5707-195	2026-06-30	Traiteur Saveurs D'asie	P06	3	Site web
+BPF-5707-196	2026-06-30	taxi  plaine express	P09	2	Site web

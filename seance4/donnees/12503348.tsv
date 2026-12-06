@@ -1,0 +1,186 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3785-001	2026-01-02	Transports Kaya	P07	3	Magasin
+BPF-3785-002	2026-01-02	laboratoire analyses plus  	P11	40	Site web
+BPF-3785-003	2026-01-03	boulangerie LE FOURNIL  	P11	20	Site web
+BPF-3785-004	2026-01-06	Boulangerie Le Fournil	P07	2	Téléphone
+BPF-3785-005	2026-01-06	Transports Kaya	P09	4	Magasin
+BPF-3785-006	2026-01-06	TRAITEUR saveurs D'ASIE  	P06	3	Magasin
+BPF-3785-007	2026-01-06	TRANSPORTS KAYA	P05	1	Magasin
+BPF-3785-008	2026-01-07	 BOULANGERIE le fournil  	P11	10	Magasin
+BPF-3785-009	2026-01-08	Boulangerie Le Fournil	P06	1	Magasin
+BPF-3785-010	2026-01-08	Imprimerie Du Stade	P01	10	Site web
+BPF-3785-011	2026-01-09	Pressing Moderne	P07	2	Magasin
+BPF-3785-012	2026-01-10	BOULANGERIE  LE FOURNIL  	P05	1	Magasin
+BPF-3785-013	2026-01-10	épicerie NGUYEN ET FILS	P04	6	Magasin
+BPF-3785-014	2026-01-11	TRAITEUR SAVEURS  D'ASIE  	P11	40	Site web
+BPF-3785-015	2026-01-11	taxi plaine express	P03	3	Téléphone
+BPF-3785-016	2026-01-11	clinique vétérinaire du canal	P08	2	Site web
+BPF-3785-017	2026-01-12	 optique rousseau	P08	1	Magasin
+BPF-3785-018	2026-01-12	Traiteur Saveurs D'asie	P06	4	Téléphone
+BPF-3785-019	2026-01-13	 traiteur  saveurs d'asie  	P06	2	Magasin
+BPF-3785-020	2026-01-13	 LABORATOIRE ANALYSES plus	P02	2	Magasin
+BPF-3785-021	2026-01-13	 taxi plaine  express	P04	4	Site web
+BPF-3785-022	2026-01-15	Clinique Vétérinaire Du Canal	P08	2	Magasin
+BPF-3785-023	2026-01-16	 imprimerie  DU stade	P07	5	Téléphone
+BPF-3785-024	2026-01-16	transports kaya	P08	5	Magasin
+BPF-3785-025	2026-01-17	transports  KAYA	P02	4	Téléphone
+BPF-3785-026	2026-01-18	Optique Rousseau	P08	8	Téléphone
+BPF-3785-027	2026-01-18	épicerie nguyen et fils  	P10	10	Téléphone
+BPF-3785-028	2026-01-20	Taxi Plaine Express	P06	2	Site web
+BPF-3785-029	2026-01-21	Taxi Plaine Express	P04	6	Magasin
+BPF-3785-030	2026-01-22	TRAITEUR SAVEURS D'ASIE	P01	40	Téléphone
+BPF-3785-031	2026-01-22	Optique Rousseau	P04	1	Site web
+BPF-3785-032	2026-01-22	COIFFURE l'instant	P06	2	Téléphone
+BPF-3785-033	2026-01-22	TRANSPORTS  KAYA	P02	5	Site web
+BPF-3785-034	2026-01-24	Taxi Plaine Express	P02	5	Site web
+BPF-3785-035	2026-01-25	PHARMACIE  DE LA BASILIQUE	P09	2	Magasin
+BPF-3785-036	2026-01-26	ÉPICERIE NGUYEN  ET FILS  	P05	4	Magasin
+BPF-3785-037	2026-01-26	TRAITEUR saveurs D'ASIE  	P08	1	Téléphone
+BPF-3785-038	2026-01-27	Pressing Moderne	P04	1	Site web
+BPF-3785-039	2026-01-27	transports kaya	P05	1	Site web
+BPF-3785-040	2026-01-27	taxi plaine express	P08	5	Magasin
+BPF-3785-041	2026-01-28	taxi plaine express	P04	2	Magasin
+BPF-3785-042	2026-01-30	Traiteur Saveurs D'asie	P04	1	Site web
+BPF-3785-043	2026-01-31	 boulangerie le fournil	P08	8	Téléphone
+BPF-3785-044	2026-02-01	Boulangerie Le Fournil	P05	3	Magasin
+BPF-3785-045	2026-02-01	Traiteur Saveurs D'asie	P11	10	Magasin
+BPF-3785-046	2026-02-01	Traiteur Saveurs D'asie	P11	50	Magasin
+BPF-3785-047	2026-02-02	clinique vétérinaire du canal	P11	5	Téléphone
+BPF-3785-048	2026-02-02	imprimerie du stade	P03	2	Site web
+BPF-3785-049	2026-02-04	Épicerie Nguyen Et Fils	P05	1	Magasin
+BPF-3785-050	2026-02-04	Pressing Moderne	P07	2	Téléphone
+BPF-3785-051	2026-02-05	Taxi Plaine Express	P09	2	Magasin
+BPF-3785-052	2026-02-05	Épicerie Nguyen Et Fils	P08	2	Site web
+BPF-3785-053	2026-02-05	OPTIQUE ROUSSEAU	P07	3	Site web
+BPF-3785-054	2026-02-05	Épicerie Nguyen Et Fils	P06	3	Magasin
+BPF-3785-055	2026-02-06	TAXI PLAINE EXPRESS  	P08	1	Magasin
+BPF-3785-056	2026-02-09	Épicerie Nguyen Et Fils	P04	2	Magasin
+BPF-3785-057	2026-02-09	Optique Rousseau	P10	2	Site web
+BPF-3785-058	2026-02-13	 CLINIQUE VÉTÉRINAIRE DU CANAL  	P07	5	Magasin
+BPF-3785-059	2026-02-16	Traiteur Saveurs D'asie	P06	4	Site web
+BPF-3785-060	2026-02-16	TRAITEUR SAVEURS D'ASIE	P06	2	Site web
+BPF-3785-061	2026-02-16	taxi plaine express	P08	2	Magasin
+BPF-3785-062	2026-02-17	Transports Kaya	P11	40	Site web
+BPF-3785-063	2026-02-18	TRANSPORTS KAYA	P03	4	Site web
+BPF-3785-064	2026-02-19	Laboratoire Analyses Plus	P08	2	Site web
+BPF-3785-065	2026-02-22	 ÉPICERIE NGUYEN ET FILS	P02	4	Site web
+BPF-3785-066	2026-02-23	Coiffure L'instant	P06	2	Magasin
+BPF-3785-067	2026-02-24	transports  kaya	P01	100	Téléphone
+BPF-3785-068	2026-02-25	Taxi Plaine Express	P10	30	Téléphone
+BPF-3785-069	2026-02-26	BOULANGERIE LE  FOURNIL	P09	2	Site web
+BPF-3785-070	2026-02-28	Épicerie Nguyen Et Fils	P11	40	Site web
+BPF-3785-071	2026-03-02	Pharmacie De La Basilique	P05	3	Magasin
+BPF-3785-072	2026-03-02	TAXI  PLAINE EXPRESS	P04	6	Site web
+BPF-3785-073	2026-03-02	OPTIQUE ROUSSEAU	P06	4	Magasin
+BPF-3785-074	2026-03-03	PHARMACIE DE LA BASILIQUE  	P02	5	Magasin
+BPF-3785-075	2026-03-04	ÉPICERIE NGUYEN ET FILS	P03	3	Magasin
+BPF-3785-076	2026-03-06	 boulangerie  le fournil	P08	10	Téléphone
+BPF-3785-077	2026-03-06	Imprimerie Du Stade	P04	2	Magasin
+BPF-3785-078	2026-03-06	Traiteur Saveurs D'asie	P01	20	Site web
+BPF-3785-079	2026-03-07	épicerie nguyen  et fils  	P04	6	Site web
+BPF-3785-080	2026-03-08	Clinique Vétérinaire Du Canal	P11	20	Téléphone
+BPF-3785-081	2026-03-08	transports KAYA  	P10	30	Site web
+BPF-3785-082	2026-03-08	imprimerie du  stade	P10	10	Site web
+BPF-3785-083	2026-03-11	Épicerie Nguyen Et Fils	P06	2	Téléphone
+BPF-3785-084	2026-03-12	clinique  VÉTÉRINAIRE DU canal	P02	2	Magasin
+BPF-3785-085	2026-03-13	 TRAITEUR SAVEURS D'ASIE	P06	4	Téléphone
+BPF-3785-086	2026-03-13	CLINIQUE VÉTÉRINAIRE  du canal	P04	3	Magasin
+BPF-3785-087	2026-03-15	Imprimerie Du Stade	P06	2	Magasin
+BPF-3785-088	2026-03-17	Traiteur Saveurs D'asie	P09	4	Magasin
+BPF-3785-089	2026-03-18	Clinique Vétérinaire Du Canal	P01	5	Magasin
+BPF-3785-090	2026-03-18	ÉPICERIE NGUYEN  ET FILS  	P06	3	Téléphone
+BPF-3785-091	2026-03-18	 pharmacie de la  basilique  	P04	4	Magasin
+BPF-3785-092	2026-03-21	taxi plaine express	P10	10	Téléphone
+BPF-3785-093	2026-03-24	Laboratoire Analyses Plus	P05	1	Site web
+BPF-3785-094	2026-03-25	Optique Rousseau	P01	20	Magasin
+BPF-3785-095	2026-03-26	PHARMACIE DE LA BASILIQUE	P08	5	Magasin
+BPF-3785-096	2026-03-26	Optique Rousseau	P10	5	Site web
+BPF-3785-097	2026-03-27	 TAXI PLAINE express  	P03	10	Magasin
+BPF-3785-098	2026-03-28	 traiteur  saveurs d'asie  	P08	2	Site web
+BPF-3785-099	2026-03-28	OPTIQUE ROUSSEAU	P04	2	Magasin
+BPF-3785-100	2026-03-29	Transports Kaya	P08	5	Magasin
+BPF-3785-101	2026-03-29	imprimerie du stade	P05	1	Site web
+BPF-3785-102	2026-03-31	Transports Kaya	P10	10	Site web
+BPF-3785-103	2026-03-31	Épicerie Nguyen Et Fils	P02	2	Téléphone
+BPF-3785-104	2026-04-03	Pressing Moderne	P05	1	Site web
+BPF-3785-105	2026-04-04	Taxi Plaine Express	P05	1	Téléphone
+BPF-3785-106	2026-04-04	Optique Rousseau	P02	2	Magasin
+BPF-3785-107	2026-04-04	 pressing MODERNE	P02	5	Magasin
+BPF-3785-108	2026-04-05	Clinique Vétérinaire Du Canal	P08	1	Site web
+BPF-3785-109	2026-04-05	Pressing Moderne	P05	2	Magasin
+BPF-3785-110	2026-04-06	Clinique Vétérinaire Du Canal	P05	2	Magasin
+BPF-3785-111	2026-04-07	Pharmacie De La Basilique	P09	1	Magasin
+BPF-3785-112	2026-04-08	Optique Rousseau	P08	3	Téléphone
+BPF-3785-113	2026-04-08	TRANSPORTS  kaya	P04	2	Site web
+BPF-3785-114	2026-04-09	 LABORATOIRE ANALYSES PLUS	P05	4	Magasin
+BPF-3785-115	2026-04-10	TRAITEUR SAVEURS  D'ASIE	P11	10	Magasin
+BPF-3785-116	2026-04-11	Épicerie Nguyen Et Fils	P08	2	Magasin
+BPF-3785-117	2026-04-11	Pressing Moderne	P04	6	Magasin
+BPF-3785-118	2026-04-12	ÉPICERIE NGUYEN ET FILS  	P04	4	Téléphone
+BPF-3785-119	2026-04-12	coiffure l'instant	P05	1	Magasin
+BPF-3785-120	2026-04-13	boulangerie le fournil	P02	2	Magasin
+BPF-3785-121	2026-04-15	Épicerie Nguyen Et Fils	P02	4	Site web
+BPF-3785-122	2026-04-16	LABORATOIRE ANALYSES plus	P07	5	Site web
+BPF-3785-123	2026-04-17	taxi plaine express	P02	2	Site web
+BPF-3785-124	2026-04-18	épicerie nguyen et fils	P06	1	Site web
+BPF-3785-125	2026-04-18	Transports Kaya	P07	3	Site web
+BPF-3785-126	2026-04-18	Transports Kaya	P06	3	Magasin
+BPF-3785-127	2026-04-19	ÉPICERIE NGUYEN ET FILS	P01	40	Téléphone
+BPF-3785-128	2026-04-19	Laboratoire Analyses Plus	P11	20	Magasin
+BPF-3785-129	2026-04-19	Coiffure L'instant	P11	20	Site web
+BPF-3785-130	2026-04-20	 CLINIQUE VÉTÉRINAIRE  du canal	P01	100	Téléphone
+BPF-3785-131	2026-04-21	Boulangerie Le Fournil	P02	1	Magasin
+BPF-3785-132	2026-04-24	TRANSPORTS KAYA  	P01	20	Site web
+BPF-3785-133	2026-04-26	transports kaya	P01	100	Site web
+BPF-3785-134	2026-04-26	TAXI  PLAINE EXPRESS	P06	2	Téléphone
+BPF-3785-135	2026-04-28	Traiteur Saveurs D'asie	P04	2	Magasin
+BPF-3785-136	2026-04-28	Optique Rousseau	P04	6	Magasin
+BPF-3785-137	2026-04-30	 TAXI PLAINE EXPRESS	P02	4	Magasin
+BPF-3785-138	2026-04-30	Épicerie Nguyen Et Fils	P05	3	Magasin
+BPF-3785-139	2026-04-30	épicerie nguyen et fils	P11	20	Magasin
+BPF-3785-140	2026-05-02	COIFFURE  l'instant  	P04	2	Magasin
+BPF-3785-141	2026-05-03	Boulangerie Le Fournil	P05	3	Magasin
+BPF-3785-142	2026-05-03	Optique Rousseau	P02	10	Téléphone
+BPF-3785-143	2026-05-04	Traiteur Saveurs D'asie	P01	100	Magasin
+BPF-3785-144	2026-05-05	PRESSING  MODERNE  	P05	3	Magasin
+BPF-3785-145	2026-05-06	Boulangerie Le Fournil	P05	2	Site web
+BPF-3785-146	2026-05-07	imprimerie du stade  	P03	6	Magasin
+BPF-3785-147	2026-05-09	Taxi Plaine Express	P06	2	Site web
+BPF-3785-148	2026-05-09	TRANSPORTS kaya  	P02	2	Magasin
+BPF-3785-149	2026-05-16	Optique Rousseau	P06	3	Site web
+BPF-3785-150	2026-05-18	Coiffure L'instant	P06	2	Téléphone
+BPF-3785-151	2026-05-23	Traiteur Saveurs D'asie	P03	5	Téléphone
+BPF-3785-152	2026-05-23	Transports Kaya	P07	2	Site web
+BPF-3785-153	2026-05-24	coiffure  l'instant	P02	4	Téléphone
+BPF-3785-154	2026-05-25	Laboratoire Analyses Plus	P11	50	Téléphone
+BPF-3785-155	2026-05-25	Traiteur Saveurs D'asie	P06	1	Magasin
+BPF-3785-156	2026-05-25	 IMPRIMERIE DU STADE  	P05	3	Magasin
+BPF-3785-157	2026-05-27	TRANSPORTS  KAYA	P08	2	Magasin
+BPF-3785-158	2026-05-29	pharmacie  de la basilique	P09	4	Téléphone
+BPF-3785-159	2026-05-30	Épicerie Nguyen Et Fils	P10	30	Magasin
+BPF-3785-160	2026-05-31	 boulangerie le fournil	P05	4	Magasin
+BPF-3785-161	2026-05-31	Coiffure L'instant	P09	4	Téléphone
+BPF-3785-162	2026-06-02	Clinique Vétérinaire Du Canal	P06	1	Téléphone
+BPF-3785-163	2026-06-05	COIFFURE L'INSTANT	P04	1	Magasin
+BPF-3785-164	2026-06-05	TRANSPORTS kaya  	P02	10	Magasin
+BPF-3785-165	2026-06-05	 TRANSPORTS  KAYA	P01	40	Magasin
+BPF-3785-166	2026-06-06	 PRESSING moderne	P08	3	Magasin
+BPF-3785-167	2026-06-07	Clinique Vétérinaire Du Canal	P11	20	Magasin
+BPF-3785-168	2026-06-08	Taxi Plaine Express	P06	2	Magasin
+BPF-3785-169	2026-06-10	 BOULANGERIE LE FOURNIL	P09	2	Site web
+BPF-3785-170	2026-06-12	TRAITEUR SAVEURS d'asie  	P07	2	Magasin
+BPF-3785-171	2026-06-14	CLINIQUE VÉTÉRINAIRE DU  CANAL	P05	2	Téléphone
+BPF-3785-172	2026-06-17	TAXI PLAINE EXPRESS  	P03	4	Magasin
+BPF-3785-173	2026-06-18	Optique Rousseau	P11	5	Site web
+BPF-3785-174	2026-06-20	transports  KAYA	P09	2	Magasin
+BPF-3785-175	2026-06-23	 LABORATOIRE ANALYSES plus  	P08	10	Site web
+BPF-3785-176	2026-06-23	 TRANSPORTS KAYA	P03	10	Magasin
+BPF-3785-177	2026-06-24	Imprimerie Du Stade	P06	3	Site web
+BPF-3785-178	2026-06-24	Épicerie Nguyen Et Fils	P06	1	Site web
+BPF-3785-179	2026-06-24	TAXI PLAINE EXPRESS  	P07	1	Site web
+BPF-3785-180	2026-06-25	Traiteur Saveurs D'asie	P07	2	Site web
+BPF-3785-181	2026-06-26	Épicerie Nguyen Et Fils	P09	2	Magasin
+BPF-3785-182	2026-06-27	BOULANGERIE LE FOURNIL	P06	4	Site web
+BPF-3785-183	2026-06-28	ÉPICERIE nguyen et fils	P02	10	Magasin
+BPF-3785-184	2026-06-29	Transports Kaya	P04	2	Magasin
+BPF-3785-185	2026-06-30	PHARMACIE DE LA BASILIQUE	P01	20	Magasin

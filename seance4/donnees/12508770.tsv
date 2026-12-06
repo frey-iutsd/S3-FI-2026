@@ -1,0 +1,212 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2370-001	2026-01-02	clinique VÉTÉRINAIRE du canal	P08	8	Magasin
+BPF-2370-002	2026-01-02	Auto-École Camara	P04	6	Site web
+BPF-2370-003	2026-01-03	LABORATOIRE  ANALYSES PLUS	P04	6	Site web
+BPF-2370-004	2026-01-04	boulangerie  le fournil	P04	2	Téléphone
+BPF-2370-005	2026-01-07	 taxi PLAINE express	P11	10	Magasin
+BPF-2370-006	2026-01-08	clinique vétérinaire  du canal	P04	2	Magasin
+BPF-2370-007	2026-01-09	imprimerie du stade	P01	5	Site web
+BPF-2370-008	2026-01-10	clinique vétérinaire  du canal  	P02	2	Site web
+BPF-2370-009	2026-01-12	auto-école camara	P11	50	Magasin
+BPF-2370-010	2026-01-12	Auto-École Camara	P08	8	Site web
+BPF-2370-011	2026-01-13	AGENCE  MERCIER IMMOBILIER	P11	10	Magasin
+BPF-2370-012	2026-01-15	 IMPRIMERIE DU STADE	P08	2	Site web
+BPF-2370-013	2026-01-16	 LABORATOIRE  ANALYSES PLUS	P01	50	Site web
+BPF-2370-014	2026-01-17	 GARAGE DIALLO AUTO  	P11	10	Site web
+BPF-2370-015	2026-01-18	garage  diallo auto  	P08	3	Magasin
+BPF-2370-016	2026-01-18	Laboratoire Analyses Plus	P02	1	Téléphone
+BPF-2370-017	2026-01-18	garage diallo  auto	P07	2	Site web
+BPF-2370-018	2026-01-18	Auto-École Camara	P01	10	Site web
+BPF-2370-019	2026-01-19	 GARAGE DIALLO AUTO	P07	5	Site web
+BPF-2370-020	2026-01-20	BOULANGERIE LE FOURNIL  	P08	8	Magasin
+BPF-2370-021	2026-01-20	Agence Mercier Immobilier	P09	8	Magasin
+BPF-2370-022	2026-01-22	 CRÈCHE les  PETITS PAS	P11	50	Magasin
+BPF-2370-023	2026-01-22	 agence mercier immobilier	P09	1	Magasin
+BPF-2370-024	2026-01-23	Épicerie Nguyen Et Fils	P01	40	Magasin
+BPF-2370-025	2026-01-23	Boulangerie Le Fournil	P03	4	Magasin
+BPF-2370-026	2026-01-23	laboratoire  analyses plus	P06	1	Magasin
+BPF-2370-027	2026-01-24	 garage diallo  auto	P04	1	Magasin
+BPF-2370-028	2026-01-25	 TAXI PLAINE express	P04	6	Magasin
+BPF-2370-029	2026-01-25	Auto-École Camara	P05	3	Site web
+BPF-2370-030	2026-01-25	GARAGE DIALLO AUTO  	P09	1	Magasin
+BPF-2370-031	2026-01-26	 fleurs et  compagnie	P03	4	Site web
+BPF-2370-032	2026-01-27	CLINIQUE VÉTÉRINAIRE DU  CANAL	P06	4	Site web
+BPF-2370-033	2026-01-28	 garage diallo auto	P01	5	Site web
+BPF-2370-034	2026-01-28	ÉPICERIE NGUYEN ET FILS	P06	2	Site web
+BPF-2370-035	2026-01-28	Boulangerie Le Fournil	P06	4	Site web
+BPF-2370-036	2026-01-30	taxi plaine express	P04	1	Site web
+BPF-2370-037	2026-01-31	Épicerie Nguyen Et Fils	P10	10	Site web
+BPF-2370-038	2026-02-02	Garage Diallo Auto	P04	1	Magasin
+BPF-2370-039	2026-02-02	Imprimerie Du Stade	P07	1	Site web
+BPF-2370-040	2026-02-03	 crèche  les petits pas	P04	1	Site web
+BPF-2370-041	2026-02-04	agence mercier immobilier	P02	10	Magasin
+BPF-2370-042	2026-02-04	Boulangerie Le Fournil	P03	4	Site web
+BPF-2370-043	2026-02-06	Laboratoire Analyses Plus	P03	6	Site web
+BPF-2370-044	2026-02-07	Épicerie Nguyen Et Fils	P04	6	Site web
+BPF-2370-045	2026-02-07	CRÈCHE LES PETITS PAS  	P07	2	Téléphone
+BPF-2370-046	2026-02-07	Agence Mercier Immobilier	P11	10	Magasin
+BPF-2370-047	2026-02-11	boulangerie le FOURNIL	P03	3	Site web
+BPF-2370-048	2026-02-11	Épicerie Nguyen Et Fils	P08	2	Magasin
+BPF-2370-049	2026-02-13	taxi plaine express	P02	2	Magasin
+BPF-2370-050	2026-02-13	CRÈCHE LES PETITS  PAS  	P04	4	Téléphone
+BPF-2370-051	2026-02-13	AUTO-ÉCOLE CAMARA	P03	10	Magasin
+BPF-2370-052	2026-02-15	Imprimerie Du Stade	P05	2	Site web
+BPF-2370-053	2026-02-15	 CLINIQUE vétérinaire DU CANAL	P08	2	Site web
+BPF-2370-054	2026-02-15	CRÈCHE les PETITS PAS	P01	100	Téléphone
+BPF-2370-055	2026-02-18	clinique vétérinaire du  canal	P05	2	Site web
+BPF-2370-056	2026-02-18	Boulangerie Le Fournil	P02	2	Site web
+BPF-2370-057	2026-02-20	ÉPICERIE NGUYEN ET FILS  	P06	2	Site web
+BPF-2370-058	2026-02-21	ÉPICERIE NGUYEN ET  FILS  	P10	10	Site web
+BPF-2370-059	2026-02-23	 clinique VÉTÉRINAIRE DU canal	P05	2	Site web
+BPF-2370-060	2026-02-24	LIBRAIRIE FOLIES  D'ENCRE	P10	10	Site web
+BPF-2370-061	2026-02-25	imprimerie  du stade	P02	10	Magasin
+BPF-2370-062	2026-02-25	AUTO-ÉCOLE  CAMARA	P06	2	Téléphone
+BPF-2370-063	2026-02-26	 auto-école  camara	P07	1	Magasin
+BPF-2370-064	2026-02-27	imprimerie du stade  	P01	40	Magasin
+BPF-2370-065	2026-02-28	agence  mercier immobilier	P04	6	Téléphone
+BPF-2370-066	2026-02-28	Clinique Vétérinaire Du Canal	P04	1	Magasin
+BPF-2370-067	2026-02-28	Librairie Folies D'encre	P10	30	Magasin
+BPF-2370-068	2026-03-01	 AUTO-ÉCOLE camara	P09	6	Magasin
+BPF-2370-069	2026-03-02	Boulangerie Le Fournil	P05	2	Magasin
+BPF-2370-070	2026-03-02	Auto-École Camara	P09	6	Téléphone
+BPF-2370-071	2026-03-04	 boulangerie LE  fournil  	P11	50	Site web
+BPF-2370-072	2026-03-06	 LABORATOIRE  ANALYSES plus	P06	2	Site web
+BPF-2370-073	2026-03-09	Agence Mercier Immobilier	P05	2	Site web
+BPF-2370-074	2026-03-11	Boulangerie Le Fournil	P11	20	Site web
+BPF-2370-075	2026-03-11	Garage Diallo Auto	P05	4	Site web
+BPF-2370-076	2026-03-11	 épicerie  NGUYEN et fils	P01	20	Site web
+BPF-2370-077	2026-03-11	 BOULANGERIE LE FOURNIL	P04	4	Magasin
+BPF-2370-078	2026-03-12	laboratoire analyses plus	P05	2	Magasin
+BPF-2370-079	2026-03-12	Laboratoire Analyses Plus	P10	5	Magasin
+BPF-2370-080	2026-03-12	Auto-École Camara	P04	1	Site web
+BPF-2370-081	2026-03-15	Agence Mercier Immobilier	P05	3	Magasin
+BPF-2370-082	2026-03-17	AGENCE mercier  immobilier	P04	1	Téléphone
+BPF-2370-083	2026-03-17	Boulangerie Le Fournil	P08	2	Téléphone
+BPF-2370-084	2026-03-19	Crèche Les Petits Pas	P10	10	Magasin
+BPF-2370-085	2026-03-19	crèche les  petits pas  	P03	10	Magasin
+BPF-2370-086	2026-03-20	ÉPICERIE NGUYEN  ET FILS	P07	3	Magasin
+BPF-2370-087	2026-03-20	LABORATOIRE analyses  plus  	P10	10	Magasin
+BPF-2370-088	2026-03-20	 LABORATOIRE ANALYSES  PLUS	P01	40	Magasin
+BPF-2370-089	2026-03-21	Épicerie Nguyen Et Fils	P05	2	Magasin
+BPF-2370-090	2026-03-21	Auto-École Camara	P10	10	Téléphone
+BPF-2370-091	2026-03-22	Auto-École Camara	P06	2	Téléphone
+BPF-2370-092	2026-03-22	AUTO-ÉCOLE  CAMARA  	P04	3	Téléphone
+BPF-2370-093	2026-03-23	Crèche Les Petits Pas	P10	30	Site web
+BPF-2370-094	2026-03-23	AUTO-ÉCOLE camara  	P11	5	Magasin
+BPF-2370-095	2026-03-24	Boulangerie Le Fournil	P07	1	Téléphone
+BPF-2370-096	2026-03-25	agence mercier  immobilier	P09	8	Téléphone
+BPF-2370-097	2026-03-26	épicerie nguyen et  fils	P06	1	Magasin
+BPF-2370-098	2026-03-26	Épicerie Nguyen Et Fils	P10	20	Téléphone
+BPF-2370-099	2026-03-26	AUTO-ÉCOLE camara	P04	3	Site web
+BPF-2370-100	2026-03-28	GARAGE  DIALLO AUTO  	P01	25	Magasin
+BPF-2370-101	2026-03-28	Fleurs Et Compagnie	P01	25	Téléphone
+BPF-2370-102	2026-03-30	Garage Diallo Auto	P03	1	Site web
+BPF-2370-103	2026-03-31	Agence Mercier Immobilier	P07	3	Téléphone
+BPF-2370-104	2026-04-01	boulangerie le fournil	P11	20	Magasin
+BPF-2370-105	2026-04-01	Épicerie Nguyen Et Fils	P04	2	Site web
+BPF-2370-106	2026-04-03	Clinique Vétérinaire Du Canal	P10	2	Site web
+BPF-2370-107	2026-04-03	auto-école camara	P03	6	Magasin
+BPF-2370-108	2026-04-05	 CRÈCHE LES  PETITS PAS	P01	100	Magasin
+BPF-2370-109	2026-04-05	Épicerie Nguyen Et Fils	P01	100	Site web
+BPF-2370-110	2026-04-05	Clinique Vétérinaire Du Canal	P10	10	Site web
+BPF-2370-111	2026-04-07	Épicerie Nguyen Et Fils	P09	4	Magasin
+BPF-2370-112	2026-04-10	Laboratoire Analyses Plus	P06	3	Téléphone
+BPF-2370-113	2026-04-10	 FLEURS et  compagnie	P03	5	Site web
+BPF-2370-114	2026-04-11	boulangerie le fournil	P09	2	Magasin
+BPF-2370-115	2026-04-12	BOULANGERIE LE FOURNIL  	P10	10	Téléphone
+BPF-2370-116	2026-04-14	Agence Mercier Immobilier	P11	20	Magasin
+BPF-2370-117	2026-04-14	Fleurs Et Compagnie	P03	1	Téléphone
+BPF-2370-118	2026-04-15	fleurs ET COMPAGNIE	P06	1	Site web
+BPF-2370-119	2026-04-16	librairie folies d'encre	P07	2	Site web
+BPF-2370-120	2026-04-16	garage diallo auto	P10	2	Site web
+BPF-2370-121	2026-04-16	épicerie nguyen et fils	P03	1	Site web
+BPF-2370-122	2026-04-16	Boulangerie Le Fournil	P08	1	Magasin
+BPF-2370-123	2026-04-17	 LABORATOIRE ANALYSES plus	P09	2	Site web
+BPF-2370-124	2026-04-17	Agence Mercier Immobilier	P08	2	Magasin
+BPF-2370-125	2026-04-19	auto-école  camara  	P04	2	Site web
+BPF-2370-126	2026-04-21	Taxi Plaine Express	P02	3	Magasin
+BPF-2370-127	2026-04-22	Auto-École Camara	P01	10	Magasin
+BPF-2370-128	2026-04-23	IMPRIMERIE du stade	P11	40	Site web
+BPF-2370-129	2026-04-24	Laboratoire Analyses Plus	P09	4	Magasin
+BPF-2370-130	2026-04-24	Clinique Vétérinaire Du Canal	P01	10	Site web
+BPF-2370-131	2026-04-25	 librairie folies d'encre	P03	6	Magasin
+BPF-2370-132	2026-04-26	 épicerie nguyen et fils	P03	1	Magasin
+BPF-2370-133	2026-04-26	Agence Mercier Immobilier	P06	4	Site web
+BPF-2370-134	2026-04-26	Librairie Folies D'encre	P02	3	Site web
+BPF-2370-135	2026-04-26	Garage Diallo Auto	P06	2	Magasin
+BPF-2370-136	2026-04-27	 LABORATOIRE  ANALYSES PLUS	P03	10	Magasin
+BPF-2370-137	2026-04-28	Garage Diallo Auto	P03	2	Site web
+BPF-2370-138	2026-04-28	Boulangerie Le Fournil	P10	10	Magasin
+BPF-2370-139	2026-04-30	librairie folies D'ENCRE	P09	1	Magasin
+BPF-2370-140	2026-04-30	Laboratoire Analyses Plus	P03	5	Magasin
+BPF-2370-141	2026-05-02	AUTO-ÉCOLE camara  	P02	10	Site web
+BPF-2370-142	2026-05-06	Crèche Les Petits Pas	P09	2	Site web
+BPF-2370-143	2026-05-07	 CRÈCHE LES PETITS  pas	P08	8	Site web
+BPF-2370-144	2026-05-08	Clinique Vétérinaire Du Canal	P04	2	Téléphone
+BPF-2370-145	2026-05-09	Épicerie Nguyen Et Fils	P07	1	Magasin
+BPF-2370-146	2026-05-10	Épicerie Nguyen Et Fils	P08	10	Magasin
+BPF-2370-147	2026-05-10	 AUTO-ÉCOLE CAMARA  	P04	2	Téléphone
+BPF-2370-148	2026-05-14	ÉPICERIE  NGUYEN ET FILS	P01	10	Magasin
+BPF-2370-149	2026-05-14	laboratoire analyses plus	P10	20	Magasin
+BPF-2370-150	2026-05-15	ÉPICERIE NGUYEN ET  FILS	P03	3	Site web
+BPF-2370-151	2026-05-16	boulangerie  le fournil	P10	5	Site web
+BPF-2370-152	2026-05-16	Agence Mercier Immobilier	P02	1	Magasin
+BPF-2370-153	2026-05-16	Clinique Vétérinaire Du Canal	P03	6	Téléphone
+BPF-2370-154	2026-05-17	BOULANGERIE LE  FOURNIL  	P03	4	Magasin
+BPF-2370-155	2026-05-17	Laboratoire Analyses Plus	P05	3	Site web
+BPF-2370-156	2026-05-18	 épicerie nguyen et fils	P04	1	Site web
+BPF-2370-157	2026-05-18	 boulangerie le fournil  	P10	5	Site web
+BPF-2370-158	2026-05-19	Laboratoire Analyses Plus	P11	10	Magasin
+BPF-2370-159	2026-05-19	 AGENCE MERCIER IMMOBILIER  	P02	5	Magasin
+BPF-2370-160	2026-05-20	 CLINIQUE VÉTÉRINAIRE  DU CANAL  	P09	6	Site web
+BPF-2370-161	2026-05-20	Imprimerie Du Stade	P09	6	Magasin
+BPF-2370-162	2026-05-21	 BOULANGERIE le fournil	P09	8	Site web
+BPF-2370-163	2026-05-22	 BOULANGERIE LE  FOURNIL	P04	2	Site web
+BPF-2370-164	2026-05-23	BOULANGERIE  LE FOURNIL	P07	1	Téléphone
+BPF-2370-165	2026-05-24	Librairie Folies D'encre	P08	1	Magasin
+BPF-2370-166	2026-05-26	Agence Mercier Immobilier	P08	10	Téléphone
+BPF-2370-167	2026-05-26	Laboratoire Analyses Plus	P04	3	Magasin
+BPF-2370-168	2026-05-27	 LABORATOIRE ANALYSES  PLUS	P08	1	Site web
+BPF-2370-169	2026-05-29	Boulangerie Le Fournil	P04	3	Téléphone
+BPF-2370-170	2026-05-29	Épicerie Nguyen Et Fils	P03	6	Magasin
+BPF-2370-171	2026-05-29	Auto-École Camara	P10	20	Site web
+BPF-2370-172	2026-05-29	 auto-école  camara	P03	5	Site web
+BPF-2370-173	2026-05-29	Garage Diallo Auto	P01	50	Magasin
+BPF-2370-174	2026-05-30	LIBRAIRIE folies D'ENCRE  	P01	40	Site web
+BPF-2370-175	2026-05-31	 épicerie nguyen et fils	P08	5	Magasin
+BPF-2370-176	2026-05-31	Garage Diallo Auto	P04	2	Magasin
+BPF-2370-177	2026-06-01	Garage Diallo Auto	P07	2	Magasin
+BPF-2370-178	2026-06-03	LIBRAIRIE FOLIES D'ENCRE	P02	5	Site web
+BPF-2370-179	2026-06-03	 LIBRAIRIE FOLIES  D'ENCRE	P01	25	Site web
+BPF-2370-180	2026-06-03	Auto-École Camara	P10	10	Site web
+BPF-2370-181	2026-06-04	clinique vétérinaire du canal  	P10	10	Magasin
+BPF-2370-182	2026-06-04	Librairie Folies D'encre	P04	1	Site web
+BPF-2370-183	2026-06-04	Garage Diallo Auto	P02	10	Site web
+BPF-2370-184	2026-06-05	 épicerie nguyen et fils	P10	5	Site web
+BPF-2370-185	2026-06-06	imprimerie du STADE  	P04	1	Site web
+BPF-2370-186	2026-06-07	Boulangerie Le Fournil	P10	10	Site web
+BPF-2370-187	2026-06-07	ÉPICERIE NGUYEN ET FILS	P06	1	Magasin
+BPF-2370-188	2026-06-09	Laboratoire Analyses Plus	P02	10	Magasin
+BPF-2370-189	2026-06-11	Garage Diallo Auto	P03	10	Téléphone
+BPF-2370-190	2026-06-13	FLEURS et  COMPAGNIE	P02	3	Site web
+BPF-2370-191	2026-06-13	Garage Diallo Auto	P09	2	Site web
+BPF-2370-192	2026-06-14	 garage diallo auto	P05	1	Magasin
+BPF-2370-193	2026-06-15	Auto-École Camara	P08	5	Magasin
+BPF-2370-194	2026-06-16	BOULANGERIE le FOURNIL	P04	4	Site web
+BPF-2370-195	2026-06-16	auto-école  CAMARA  	P03	3	Magasin
+BPF-2370-196	2026-06-17	TAXI PLAINE express	P04	6	Téléphone
+BPF-2370-197	2026-06-18	taxi  PLAINE express  	P06	4	Magasin
+BPF-2370-198	2026-06-19	taxi plaine express  	P11	40	Magasin
+BPF-2370-199	2026-06-22	 ÉPICERIE NGUYEN et FILS	P03	3	Téléphone
+BPF-2370-200	2026-06-23	 BOULANGERIE  LE FOURNIL	P03	1	Téléphone
+BPF-2370-201	2026-06-24	Laboratoire Analyses Plus	P03	2	Magasin
+BPF-2370-202	2026-06-25	Agence Mercier Immobilier	P07	1	Site web
+BPF-2370-203	2026-06-26	Boulangerie Le Fournil	P03	2	Magasin
+BPF-2370-204	2026-06-26	clinique vétérinaire du canal	P07	2	Téléphone
+BPF-2370-205	2026-06-26	 CLINIQUE VÉTÉRINAIRE  DU CANAL	P09	6	Magasin
+BPF-2370-206	2026-06-27	 AGENCE MERCIER IMMOBILIER	P03	5	Magasin
+BPF-2370-207	2026-06-27	LABORATOIRE ANALYSES  PLUS  	P04	2	Magasin
+BPF-2370-208	2026-06-28	Laboratoire Analyses Plus	P01	100	Magasin
+BPF-2370-209	2026-06-28	AUTO-ÉCOLE CAMARA  	P04	1	Magasin
+BPF-2370-210	2026-06-29	 LIBRAIRIE FOLIES  D'ENCRE	P03	2	Magasin
+BPF-2370-211	2026-06-29	Épicerie Nguyen Et Fils	P09	1	Site web

@@ -1,0 +1,199 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6228-001	2026-01-02	Ferreira Rénovation	P08	10	Site web
+BPF-6228-002	2026-01-02	Bureau D'études Lambert	P07	2	Magasin
+BPF-6228-003	2026-01-02	ferreira rénovation	P06	2	Téléphone
+BPF-6228-004	2026-01-03	Auto-École Camara	P07	1	Magasin
+BPF-6228-005	2026-01-04	PHARMACIE DE  LA BASILIQUE	P07	3	Téléphone
+BPF-6228-006	2026-01-06	bureau d'études  lambert  	P07	1	Magasin
+BPF-6228-007	2026-01-06	 CRÈCHE les  PETITS pas	P08	2	Site web
+BPF-6228-008	2026-01-08	Pharmacie De La Basilique	P11	20	Téléphone
+BPF-6228-009	2026-01-08	AUTO-ÉCOLE  CAMARA	P02	3	Site web
+BPF-6228-010	2026-01-10	AUTO-ÉCOLE CAMARA  	P11	40	Site web
+BPF-6228-011	2026-01-10	PRESSING  MODERNE  	P10	30	Magasin
+BPF-6228-012	2026-01-10	Bureau D'études Lambert	P11	50	Téléphone
+BPF-6228-013	2026-01-12	Pharmacie De La Basilique	P11	40	Magasin
+BPF-6228-014	2026-01-14	 GARAGE DIALLO AUTO	P01	5	Magasin
+BPF-6228-015	2026-01-14	Bureau D'études Lambert	P06	4	Téléphone
+BPF-6228-016	2026-01-14	Pharmacie De La Basilique	P03	10	Magasin
+BPF-6228-017	2026-01-18	pressing moderne	P02	2	Magasin
+BPF-6228-018	2026-01-18	Auto-École Camara	P05	1	Magasin
+BPF-6228-019	2026-01-19	 IMPRIMERIE DU STADE	P02	1	Magasin
+BPF-6228-020	2026-01-20	Bureau D'études Lambert	P02	3	Site web
+BPF-6228-021	2026-01-20	Auto-École Camara	P11	5	Site web
+BPF-6228-022	2026-01-21	PHARMACIE DE LA BASILIQUE	P08	10	Magasin
+BPF-6228-023	2026-01-22	 IMPRIMERIE  DU STADE  	P08	5	Site web
+BPF-6228-024	2026-01-22	bureau  d'études lambert	P04	1	Téléphone
+BPF-6228-025	2026-01-24	 bureau d'études lambert	P11	20	Téléphone
+BPF-6228-026	2026-01-25	Bureau D'études Lambert	P09	6	Magasin
+BPF-6228-027	2026-01-25	crèche les petits  pas	P06	1	Site web
+BPF-6228-028	2026-01-25	Restaurant Le Saint-Do	P02	4	Site web
+BPF-6228-029	2026-01-26	Auto-École Camara	P11	20	Magasin
+BPF-6228-030	2026-01-26	 AUTO-ÉCOLE CAMARA	P07	2	Site web
+BPF-6228-031	2026-01-26	pharmacie de la basilique  	P11	20	Magasin
+BPF-6228-032	2026-01-27	PRESSING  MODERNE	P10	20	Téléphone
+BPF-6228-033	2026-01-29	Garage Diallo Auto	P11	5	Site web
+BPF-6228-034	2026-01-31	Traiteur Saveurs D'asie	P11	20	Site web
+BPF-6228-035	2026-01-31	pressing moderne	P09	1	Magasin
+BPF-6228-036	2026-02-01	FERREIRA RÉNOVATION	P11	20	Site web
+BPF-6228-037	2026-02-01	Restaurant Le Saint-Do	P05	2	Téléphone
+BPF-6228-038	2026-02-02	restaurant LE  saint-do  	P06	2	Téléphone
+BPF-6228-039	2026-02-03	Restaurant Le Saint-Do	P07	1	Site web
+BPF-6228-040	2026-02-04	Auto-École Camara	P01	10	Site web
+BPF-6228-041	2026-02-05	 traiteur saveurs d'asie	P02	4	Magasin
+BPF-6228-042	2026-02-05	pressing  moderne  	P06	1	Téléphone
+BPF-6228-043	2026-02-06	Transports Kaya	P02	2	Magasin
+BPF-6228-044	2026-02-07	Coiffure L'instant	P06	2	Magasin
+BPF-6228-045	2026-02-08	Crèche Les Petits Pas	P05	1	Magasin
+BPF-6228-046	2026-02-09	TRANSPORTS  kaya	P08	2	Site web
+BPF-6228-047	2026-02-10	PHARMACIE DE LA  BASILIQUE  	P07	1	Magasin
+BPF-6228-048	2026-02-13	Bureau D'études Lambert	P07	2	Téléphone
+BPF-6228-049	2026-02-13	ferreira rénovation	P06	2	Magasin
+BPF-6228-050	2026-02-15	Bureau D'études Lambert	P11	50	Site web
+BPF-6228-051	2026-02-17	Restaurant Le Saint-Do	P08	2	Magasin
+BPF-6228-052	2026-02-19	imprimerie  du stade  	P02	1	Site web
+BPF-6228-053	2026-02-20	pharmacie de la  basilique	P06	1	Site web
+BPF-6228-054	2026-02-22	pharmacie de la basilique	P06	1	Téléphone
+BPF-6228-055	2026-02-24	Coiffure L'instant	P08	3	Site web
+BPF-6228-056	2026-02-25	Restaurant Le Saint-Do	P03	3	Magasin
+BPF-6228-057	2026-02-26	Auto-École Camara	P09	6	Site web
+BPF-6228-058	2026-02-26	auto-école camara	P09	6	Site web
+BPF-6228-059	2026-02-28	Transports Kaya	P07	2	Site web
+BPF-6228-060	2026-03-01	Garage Diallo Auto	P05	1	Magasin
+BPF-6228-061	2026-03-02	restaurant le saint-do  	P11	20	Site web
+BPF-6228-062	2026-03-02	Ferreira Rénovation	P06	1	Site web
+BPF-6228-063	2026-03-02	bureau d'études  LAMBERT  	P08	10	Magasin
+BPF-6228-064	2026-03-03	Ferreira Rénovation	P06	4	Magasin
+BPF-6228-065	2026-03-05	AUTO-ÉCOLE CAMARA  	P07	1	Magasin
+BPF-6228-066	2026-03-07	Coiffure L'instant	P07	5	Magasin
+BPF-6228-067	2026-03-08	Pharmacie De La Basilique	P08	10	Magasin
+BPF-6228-068	2026-03-09	 pharmacie de la  basilique  	P09	2	Magasin
+BPF-6228-069	2026-03-10	pressing  moderne	P06	1	Site web
+BPF-6228-070	2026-03-10	 auto-école camara	P08	3	Site web
+BPF-6228-071	2026-03-11	FERREIRA RÉNOVATION  	P01	10	Magasin
+BPF-6228-072	2026-03-11	Restaurant Le Saint-Do	P05	1	Site web
+BPF-6228-073	2026-03-11	pharmacie de  la basilique	P03	3	Magasin
+BPF-6228-074	2026-03-14	 PRESSING MODERNE	P11	5	Magasin
+BPF-6228-075	2026-03-15	 pharmacie  de la basilique	P06	2	Site web
+BPF-6228-076	2026-03-16	 traiteur  saveurs d'asie	P11	50	Magasin
+BPF-6228-077	2026-03-16	auto-école CAMARA	P06	3	Site web
+BPF-6228-078	2026-03-17	Restaurant Le Saint-Do	P09	1	Téléphone
+BPF-6228-079	2026-03-17	restaurant LE SAINT-DO  	P07	2	Téléphone
+BPF-6228-080	2026-03-17	Pressing Moderne	P08	10	Magasin
+BPF-6228-081	2026-03-18	Pharmacie De La Basilique	P01	25	Magasin
+BPF-6228-082	2026-03-20	coiffure l'instant	P05	2	Site web
+BPF-6228-083	2026-03-20	Bureau D'études Lambert	P08	8	Magasin
+BPF-6228-084	2026-03-20	 PHARMACIE DE LA  BASILIQUE	P11	50	Magasin
+BPF-6228-085	2026-03-21	Transports Kaya	P10	10	Magasin
+BPF-6228-086	2026-03-22	Auto-École Camara	P11	5	Site web
+BPF-6228-087	2026-03-23	ferreira rénovation	P07	5	Site web
+BPF-6228-088	2026-03-24	pharmacie de la  basilique  	P06	1	Téléphone
+BPF-6228-089	2026-03-25	Auto-École Camara	P04	1	Magasin
+BPF-6228-090	2026-03-26	Auto-École Camara	P10	10	Site web
+BPF-6228-091	2026-03-26	coiffure  l'instant	P07	2	Site web
+BPF-6228-092	2026-03-27	 PHARMACIE  DE LA BASILIQUE	P06	3	Site web
+BPF-6228-093	2026-03-27	bureau d'études lambert	P03	2	Site web
+BPF-6228-094	2026-03-27	 FERREIRA RÉNOVATION  	P11	10	Site web
+BPF-6228-095	2026-03-27	coiffure  L'INSTANT	P11	20	Téléphone
+BPF-6228-096	2026-03-27	restaurant  le saint-do	P07	2	Magasin
+BPF-6228-097	2026-03-28	Transports Kaya	P10	10	Site web
+BPF-6228-098	2026-03-29	pharmacie de la basilique  	P06	2	Magasin
+BPF-6228-099	2026-04-03	ferreira rénovation	P05	1	Site web
+BPF-6228-100	2026-04-03	Pharmacie De La Basilique	P10	5	Magasin
+BPF-6228-101	2026-04-05	PRESSING  MODERNE	P08	5	Téléphone
+BPF-6228-102	2026-04-06	TRAITEUR SAVEURS D'ASIE	P10	20	Magasin
+BPF-6228-103	2026-04-07	garage DIALLO AUTO	P08	1	Site web
+BPF-6228-104	2026-04-07	garage diallo auto	P10	10	Site web
+BPF-6228-105	2026-04-08	Pressing Moderne	P11	50	Magasin
+BPF-6228-106	2026-04-11	restaurant le saint-do	P07	1	Magasin
+BPF-6228-107	2026-04-11	Pharmacie De La Basilique	P02	10	Magasin
+BPF-6228-108	2026-04-13	Pharmacie De La Basilique	P08	2	Magasin
+BPF-6228-109	2026-04-13	FERREIRA RÉNOVATION  	P09	2	Téléphone
+BPF-6228-110	2026-04-13	Auto-École Camara	P06	2	Téléphone
+BPF-6228-111	2026-04-15	Traiteur Saveurs D'asie	P03	1	Magasin
+BPF-6228-112	2026-04-16	COIFFURE  L'INSTANT	P01	5	Site web
+BPF-6228-113	2026-04-18	ferreira  rénovation  	P05	3	Site web
+BPF-6228-114	2026-04-19	PHARMACIE DE LA BASILIQUE  	P11	40	Site web
+BPF-6228-115	2026-04-20	Coiffure L'instant	P02	3	Site web
+BPF-6228-116	2026-04-22	coiffure l'instant	P08	10	Site web
+BPF-6228-117	2026-04-23	imprimerie du STADE	P05	1	Magasin
+BPF-6228-118	2026-04-24	RESTAURANT le SAINT-DO	P11	10	Magasin
+BPF-6228-119	2026-04-28	BUREAU D'ÉTUDES  LAMBERT	P01	40	Magasin
+BPF-6228-120	2026-04-29	PHARMACIE DE  LA BASILIQUE  	P05	4	Téléphone
+BPF-6228-121	2026-04-29	Auto-École Camara	P06	4	Magasin
+BPF-6228-122	2026-04-30	Pharmacie De La Basilique	P08	2	Site web
+BPF-6228-123	2026-05-01	Pressing Moderne	P08	8	Magasin
+BPF-6228-124	2026-05-01	PHARMACIE de la BASILIQUE	P11	10	Magasin
+BPF-6228-125	2026-05-01	Garage Diallo Auto	P02	10	Magasin
+BPF-6228-126	2026-05-02	pharmacie de la basilique	P02	4	Site web
+BPF-6228-127	2026-05-03	coiffure l'instant  	P09	2	Magasin
+BPF-6228-128	2026-05-03	 PHARMACIE DE la BASILIQUE	P01	10	Magasin
+BPF-6228-129	2026-05-03	auto-école camara	P04	4	Téléphone
+BPF-6228-130	2026-05-03	Transports Kaya	P06	2	Téléphone
+BPF-6228-131	2026-05-04	Pharmacie De La Basilique	P02	1	Magasin
+BPF-6228-132	2026-05-04	 PRESSING MODERNE	P09	1	Téléphone
+BPF-6228-133	2026-05-04	 traiteur saveurs D'ASIE	P03	3	Site web
+BPF-6228-134	2026-05-04	Auto-École Camara	P10	20	Site web
+BPF-6228-135	2026-05-05	Auto-École Camara	P02	2	Magasin
+BPF-6228-136	2026-05-07	 coiffure l'instant  	P03	6	Site web
+BPF-6228-137	2026-05-08	 AUTO-ÉCOLE CAMARA  	P01	20	Site web
+BPF-6228-138	2026-05-08	RESTAURANT  le saint-do  	P08	3	Magasin
+BPF-6228-139	2026-05-08	Pharmacie De La Basilique	P07	1	Magasin
+BPF-6228-140	2026-05-09	Transports Kaya	P10	20	Magasin
+BPF-6228-141	2026-05-11	imprimerie du  stade	P10	5	Site web
+BPF-6228-142	2026-05-11	Imprimerie Du Stade	P08	2	Site web
+BPF-6228-143	2026-05-12	FERREIRA RÉNOVATION  	P07	1	Magasin
+BPF-6228-144	2026-05-13	PHARMACIE DE LA  BASILIQUE	P02	2	Site web
+BPF-6228-145	2026-05-14	Traiteur Saveurs D'asie	P05	3	Magasin
+BPF-6228-146	2026-05-16	Garage Diallo Auto	P08	2	Magasin
+BPF-6228-147	2026-05-17	 pressing  moderne	P05	1	Site web
+BPF-6228-148	2026-05-20	Coiffure L'instant	P06	1	Téléphone
+BPF-6228-149	2026-05-21	Auto-École Camara	P09	2	Magasin
+BPF-6228-150	2026-05-21	 garage DIALLO auto	P08	8	Magasin
+BPF-6228-151	2026-05-22	PHARMACIE DE LA BASILIQUE	P10	2	Magasin
+BPF-6228-152	2026-05-24	Pressing Moderne	P03	3	Site web
+BPF-6228-153	2026-05-25	auto-école  camara  	P02	1	Magasin
+BPF-6228-154	2026-05-25	transports  KAYA	P06	1	Magasin
+BPF-6228-155	2026-05-26	bureau  d'études lambert	P04	3	Site web
+BPF-6228-156	2026-05-27	bureau d'études lambert	P10	5	Magasin
+BPF-6228-157	2026-05-27	Transports Kaya	P07	2	Magasin
+BPF-6228-158	2026-05-27	Ferreira Rénovation	P10	2	Magasin
+BPF-6228-159	2026-05-28	BUREAU D'ÉTUDES LAMBERT  	P08	1	Magasin
+BPF-6228-160	2026-05-28	Imprimerie Du Stade	P02	10	Magasin
+BPF-6228-161	2026-05-30	TRAITEUR  SAVEURS d'asie  	P06	1	Magasin
+BPF-6228-162	2026-05-30	 PHARMACIE DE LA  BASILIQUE	P07	2	Téléphone
+BPF-6228-163	2026-06-03	Auto-École Camara	P05	1	Magasin
+BPF-6228-164	2026-06-03	transports  kaya	P05	1	Magasin
+BPF-6228-165	2026-06-03	Transports Kaya	P02	5	Site web
+BPF-6228-166	2026-06-03	pharmacie de la basilique	P03	1	Site web
+BPF-6228-167	2026-06-03	Pharmacie De La Basilique	P05	2	Site web
+BPF-6228-168	2026-06-05	traiteur SAVEURS d'asie  	P03	3	Téléphone
+BPF-6228-169	2026-06-06	 pressing moderne	P10	10	Magasin
+BPF-6228-170	2026-06-06	pharmacie de  la basilique	P08	1	Magasin
+BPF-6228-171	2026-06-07	Ferreira Rénovation	P06	1	Magasin
+BPF-6228-172	2026-06-08	Imprimerie Du Stade	P05	2	Téléphone
+BPF-6228-173	2026-06-08	Pressing Moderne	P06	1	Site web
+BPF-6228-174	2026-06-10	Pressing Moderne	P07	5	Site web
+BPF-6228-175	2026-06-11	 BUREAU D'ÉTUDES LAMBERT  	P11	5	Magasin
+BPF-6228-176	2026-06-11	 transports kaya	P09	4	Magasin
+BPF-6228-177	2026-06-13	 BUREAU d'études lambert	P10	10	Téléphone
+BPF-6228-178	2026-06-13	 auto-école  camara  	P06	2	Site web
+BPF-6228-179	2026-06-15	Restaurant Le Saint-Do	P04	3	Magasin
+BPF-6228-180	2026-06-15	restaurant  LE saint-do	P08	2	Site web
+BPF-6228-181	2026-06-16	transports kaya	P11	50	Magasin
+BPF-6228-182	2026-06-17	TRANSPORTS KAYA	P04	1	Site web
+BPF-6228-183	2026-06-18	Auto-École Camara	P09	1	Site web
+BPF-6228-184	2026-06-19	Pressing Moderne	P02	2	Magasin
+BPF-6228-185	2026-06-19	Transports Kaya	P09	4	Site web
+BPF-6228-186	2026-06-20	Auto-École Camara	P11	50	Magasin
+BPF-6228-187	2026-06-21	Coiffure L'instant	P01	40	Site web
+BPF-6228-188	2026-06-21	Coiffure L'instant	P09	6	Site web
+BPF-6228-189	2026-06-21	Restaurant Le Saint-Do	P02	10	Site web
+BPF-6228-190	2026-06-23	Restaurant Le Saint-Do	P11	20	Site web
+BPF-6228-191	2026-06-24	TRANSPORTS  kaya  	P06	4	Magasin
+BPF-6228-192	2026-06-24	garage diallo auto  	P09	2	Magasin
+BPF-6228-193	2026-06-25	Pressing Moderne	P04	3	Site web
+BPF-6228-194	2026-06-25	imprimerie  du stade	P01	100	Magasin
+BPF-6228-195	2026-06-25	Pressing Moderne	P02	4	Magasin
+BPF-6228-196	2026-06-26	coiffure L'INSTANT	P09	8	Téléphone
+BPF-6228-197	2026-06-26	bureau  d'études lambert	P02	1	Magasin
+BPF-6228-198	2026-06-29	 RESTAURANT  LE SAINT-DO  	P06	1	Magasin

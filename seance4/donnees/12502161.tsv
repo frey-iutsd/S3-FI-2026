@@ -1,0 +1,193 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6230-001	2026-01-02	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-6230-002	2026-01-02	Crèche Les Petits Pas	P02	2	Magasin
+BPF-6230-003	2026-01-03	Optique Rousseau	P09	8	Magasin
+BPF-6230-004	2026-01-05	Épicerie Nguyen Et Fils	P03	3	Magasin
+BPF-6230-005	2026-01-06	Coiffure L'instant	P03	5	Site web
+BPF-6230-006	2026-01-08	épicerie nguyen et  FILS	P03	2	Magasin
+BPF-6230-007	2026-01-09	Hôtel Les Tilleuls	P07	3	Site web
+BPF-6230-008	2026-01-12	TRAITEUR  SAVEURS D'ASIE	P09	6	Magasin
+BPF-6230-009	2026-01-12	Crèche Les Petits Pas	P09	6	Site web
+BPF-6230-010	2026-01-12	HÔTEL les tilleuls	P05	3	Magasin
+BPF-6230-011	2026-01-15	Traiteur Saveurs D'asie	P08	5	Téléphone
+BPF-6230-012	2026-01-16	Pressing Moderne	P10	5	Téléphone
+BPF-6230-013	2026-01-17	Optique Rousseau	P04	6	Magasin
+BPF-6230-014	2026-01-18	garage  diallo auto  	P10	20	Site web
+BPF-6230-015	2026-01-19	Épicerie Nguyen Et Fils	P05	2	Téléphone
+BPF-6230-016	2026-01-19	Fleurs Et Compagnie	P01	10	Site web
+BPF-6230-017	2026-01-21	Épicerie Nguyen Et Fils	P11	40	Site web
+BPF-6230-018	2026-01-21	Épicerie Nguyen Et Fils	P07	1	Téléphone
+BPF-6230-019	2026-01-22	Pressing Moderne	P09	4	Magasin
+BPF-6230-020	2026-01-22	restaurant LE  SAINT-DO  	P06	4	Site web
+BPF-6230-021	2026-01-22	Fleurs Et Compagnie	P10	30	Magasin
+BPF-6230-022	2026-01-23	Hôtel Les Tilleuls	P05	1	Site web
+BPF-6230-023	2026-01-23	Imprimerie Du Stade	P11	10	Site web
+BPF-6230-024	2026-01-24	restaurant le SAINT-DO  	P08	8	Téléphone
+BPF-6230-025	2026-01-24	garage diallo auto	P09	2	Magasin
+BPF-6230-026	2026-01-25	Ferreira Rénovation	P11	5	Site web
+BPF-6230-027	2026-01-26	traiteur saveurs  d'asie	P11	5	Magasin
+BPF-6230-028	2026-01-28	Hôtel Les Tilleuls	P01	50	Site web
+BPF-6230-029	2026-01-30	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-6230-030	2026-02-01	CRÈCHE LES PETITS  PAS	P07	3	Téléphone
+BPF-6230-031	2026-02-02	Garage Diallo Auto	P04	3	Magasin
+BPF-6230-032	2026-02-02	 ÉPICERIE NGUYEN ET FILS  	P03	1	Magasin
+BPF-6230-033	2026-02-02	GARAGE DIALLO  auto	P08	10	Site web
+BPF-6230-034	2026-02-03	fleurs ET compagnie	P08	3	Site web
+BPF-6230-035	2026-02-03	optique rousseau	P09	6	Magasin
+BPF-6230-036	2026-02-04	 HÔTEL les TILLEULS	P06	2	Site web
+BPF-6230-037	2026-02-04	Optique Rousseau	P04	2	Site web
+BPF-6230-038	2026-02-05	 ÉPICERIE NGUYEN ET FILS	P07	3	Site web
+BPF-6230-039	2026-02-06	Épicerie Nguyen Et Fils	P05	1	Magasin
+BPF-6230-040	2026-02-07	crèche LES petits pas	P09	4	Magasin
+BPF-6230-041	2026-02-07	Restaurant Le Saint-Do	P07	1	Magasin
+BPF-6230-042	2026-02-08	Traiteur Saveurs D'asie	P07	5	Magasin
+BPF-6230-043	2026-02-11	Épicerie Nguyen Et Fils	P02	4	Site web
+BPF-6230-044	2026-02-11	Traiteur Saveurs D'asie	P09	1	Magasin
+BPF-6230-045	2026-02-11	épicerie NGUYEN  ET FILS  	P08	5	Magasin
+BPF-6230-046	2026-02-11	Garage Diallo Auto	P08	3	Site web
+BPF-6230-047	2026-02-12	Pressing Moderne	P06	2	Site web
+BPF-6230-048	2026-02-13	Imprimerie Du Stade	P09	4	Magasin
+BPF-6230-049	2026-02-14	imprimerie du stade  	P07	3	Magasin
+BPF-6230-050	2026-02-14	Traiteur Saveurs D'asie	P09	4	Téléphone
+BPF-6230-051	2026-02-16	Crèche Les Petits Pas	P04	1	Site web
+BPF-6230-052	2026-02-17	Restaurant Le Saint-Do	P02	2	Site web
+BPF-6230-053	2026-02-21	coiffure L'INSTANT	P04	1	Magasin
+BPF-6230-054	2026-02-23	Épicerie Nguyen Et Fils	P09	2	Magasin
+BPF-6230-055	2026-02-23	COIFFURE L'INSTANT	P04	2	Site web
+BPF-6230-056	2026-02-25	Restaurant Le Saint-Do	P03	4	Magasin
+BPF-6230-057	2026-02-25	GARAGE DIALLO AUTO	P09	4	Magasin
+BPF-6230-058	2026-02-26	CRÈCHE les petits pas	P09	4	Téléphone
+BPF-6230-059	2026-02-26	Imprimerie Du Stade	P04	1	Magasin
+BPF-6230-060	2026-02-28	Optique Rousseau	P09	4	Site web
+BPF-6230-061	2026-02-28	GARAGE DIALLO AUTO	P07	1	Magasin
+BPF-6230-062	2026-03-01	hôtel les  tilleuls  	P07	1	Magasin
+BPF-6230-063	2026-03-01	COIFFURE  L'INSTANT	P04	6	Site web
+BPF-6230-064	2026-03-01	Hôtel Les Tilleuls	P03	3	Téléphone
+BPF-6230-065	2026-03-02	TRAITEUR saveurs D'ASIE	P06	1	Site web
+BPF-6230-066	2026-03-02	Ferreira Rénovation	P07	3	Site web
+BPF-6230-067	2026-03-03	Hôtel Les Tilleuls	P09	6	Magasin
+BPF-6230-068	2026-03-04	crèche LES PETITS PAS  	P07	3	Téléphone
+BPF-6230-069	2026-03-05	OPTIQUE rousseau  	P06	1	Téléphone
+BPF-6230-070	2026-03-06	 IMPRIMERIE DU STADE	P03	3	Magasin
+BPF-6230-071	2026-03-06	Restaurant Le Saint-Do	P06	1	Téléphone
+BPF-6230-072	2026-03-08	Fleurs Et Compagnie	P11	20	Téléphone
+BPF-6230-073	2026-03-09	GARAGE DIALLO AUTO	P03	2	Magasin
+BPF-6230-074	2026-03-10	traiteur  saveurs d'asie	P03	4	Site web
+BPF-6230-075	2026-03-10	hôtel les tilleuls	P09	8	Téléphone
+BPF-6230-076	2026-03-10	 ferreira RÉNOVATION	P03	2	Magasin
+BPF-6230-077	2026-03-12	Ferreira Rénovation	P02	10	Magasin
+BPF-6230-078	2026-03-13	 CRÈCHE LES PETITS PAS	P07	1	Site web
+BPF-6230-079	2026-03-13	GARAGE diallo AUTO  	P09	4	Site web
+BPF-6230-080	2026-03-14	COIFFURE L'INSTANT	P08	1	Magasin
+BPF-6230-081	2026-03-14	Hôtel Les Tilleuls	P06	2	Site web
+BPF-6230-082	2026-03-14	Ferreira Rénovation	P02	2	Téléphone
+BPF-6230-083	2026-03-16	TRAITEUR SAVEURS D'ASIE	P03	10	Site web
+BPF-6230-084	2026-03-17	traiteur saveurs  d'asie	P09	6	Magasin
+BPF-6230-085	2026-03-18	Optique Rousseau	P09	4	Magasin
+BPF-6230-086	2026-03-19	RESTAURANT le SAINT-DO	P07	1	Magasin
+BPF-6230-087	2026-03-20	Ferreira Rénovation	P10	10	Téléphone
+BPF-6230-088	2026-03-20	IMPRIMERIE DU stade	P11	10	Site web
+BPF-6230-089	2026-03-20	fleurs et compagnie  	P03	5	Magasin
+BPF-6230-090	2026-03-27	FLEURS et COMPAGNIE  	P02	2	Magasin
+BPF-6230-091	2026-03-27	Imprimerie Du Stade	P03	6	Magasin
+BPF-6230-092	2026-03-29	crèche les petits pas	P01	25	Site web
+BPF-6230-093	2026-03-30	Imprimerie Du Stade	P04	2	Magasin
+BPF-6230-094	2026-03-30	coiffure  L'INSTANT  	P07	2	Téléphone
+BPF-6230-095	2026-03-30	PRESSING  MODERNE	P02	3	Magasin
+BPF-6230-096	2026-03-30	COIFFURE  L'INSTANT	P03	4	Magasin
+BPF-6230-097	2026-04-01	Épicerie Nguyen Et Fils	P11	10	Magasin
+BPF-6230-098	2026-04-03	garage diallo  auto	P11	20	Magasin
+BPF-6230-099	2026-04-03	IMPRIMERIE DU  STADE	P09	2	Téléphone
+BPF-6230-100	2026-04-04	Imprimerie Du Stade	P09	4	Magasin
+BPF-6230-101	2026-04-06	OPTIQUE rousseau	P07	2	Téléphone
+BPF-6230-102	2026-04-08	Coiffure L'instant	P04	3	Site web
+BPF-6230-103	2026-04-09	Restaurant Le Saint-Do	P06	3	Magasin
+BPF-6230-104	2026-04-10	GARAGE  DIALLO auto	P04	2	Site web
+BPF-6230-105	2026-04-11	Restaurant Le Saint-Do	P11	20	Site web
+BPF-6230-106	2026-04-11	 garage diallo auto	P08	2	Site web
+BPF-6230-107	2026-04-12	Coiffure L'instant	P02	2	Magasin
+BPF-6230-108	2026-04-12	Optique Rousseau	P11	10	Magasin
+BPF-6230-109	2026-04-14	Hôtel Les Tilleuls	P02	5	Magasin
+BPF-6230-110	2026-04-16	COIFFURE L'INSTANT	P04	4	Magasin
+BPF-6230-111	2026-04-17	 garage diallo AUTO  	P08	2	Téléphone
+BPF-6230-112	2026-04-18	Garage Diallo Auto	P07	2	Site web
+BPF-6230-113	2026-04-20	hôtel les tilleuls	P07	1	Site web
+BPF-6230-114	2026-04-22	hôtel LES TILLEULS	P07	2	Site web
+BPF-6230-115	2026-04-24	COIFFURE L'INSTANT	P03	4	Magasin
+BPF-6230-116	2026-04-27	GARAGE DIALLO AUTO	P06	1	Téléphone
+BPF-6230-117	2026-04-28	Crèche Les Petits Pas	P11	10	Téléphone
+BPF-6230-118	2026-04-28	Imprimerie Du Stade	P11	20	Magasin
+BPF-6230-119	2026-04-29	Imprimerie Du Stade	P02	3	Site web
+BPF-6230-120	2026-04-29	Ferreira Rénovation	P10	30	Site web
+BPF-6230-121	2026-04-29	 ÉPICERIE NGUYEN  ET FILS	P10	2	Magasin
+BPF-6230-122	2026-04-29	Fleurs Et Compagnie	P09	6	Magasin
+BPF-6230-123	2026-04-30	OPTIQUE ROUSSEAU  	P10	10	Magasin
+BPF-6230-124	2026-05-02	 GARAGE DIALLO auto	P04	2	Téléphone
+BPF-6230-125	2026-05-03	Traiteur Saveurs D'asie	P04	3	Site web
+BPF-6230-126	2026-05-04	épicerie NGUYEN  et FILS	P08	3	Magasin
+BPF-6230-127	2026-05-04	Ferreira Rénovation	P06	2	Magasin
+BPF-6230-128	2026-05-05	Ferreira Rénovation	P02	4	Téléphone
+BPF-6230-129	2026-05-05	 hôtel les tilleuls	P06	1	Magasin
+BPF-6230-130	2026-05-07	Ferreira Rénovation	P07	2	Magasin
+BPF-6230-131	2026-05-08	Épicerie Nguyen Et Fils	P01	50	Magasin
+BPF-6230-132	2026-05-09	COIFFURE L'INSTANT  	P09	2	Magasin
+BPF-6230-133	2026-05-10	fleurs  et compagnie  	P02	2	Site web
+BPF-6230-134	2026-05-11	Restaurant Le Saint-Do	P07	5	Site web
+BPF-6230-135	2026-05-11	 traiteur saveurs d'asie	P07	2	Magasin
+BPF-6230-136	2026-05-13	IMPRIMERIE DU STADE	P05	1	Site web
+BPF-6230-137	2026-05-14	COIFFURE  L'INSTANT	P09	2	Magasin
+BPF-6230-138	2026-05-15	 TRAITEUR SAVEURS D'ASIE  	P11	10	Magasin
+BPF-6230-139	2026-05-17	 PRESSING MODERNE	P04	2	Site web
+BPF-6230-140	2026-05-17	Hôtel Les Tilleuls	P04	2	Magasin
+BPF-6230-141	2026-05-17	RESTAURANT  LE SAINT-DO	P05	1	Site web
+BPF-6230-142	2026-05-17	Traiteur Saveurs D'asie	P11	5	Téléphone
+BPF-6230-143	2026-05-17	GARAGE DIALLO AUTO	P02	1	Magasin
+BPF-6230-144	2026-05-17	HÔTEL LES TILLEULS	P05	3	Magasin
+BPF-6230-145	2026-05-18	Hôtel Les Tilleuls	P09	8	Magasin
+BPF-6230-146	2026-05-18	 TRAITEUR saveurs  d'asie  	P09	4	Site web
+BPF-6230-147	2026-05-20	Crèche Les Petits Pas	P07	3	Magasin
+BPF-6230-148	2026-05-20	Fleurs Et Compagnie	P06	1	Téléphone
+BPF-6230-149	2026-05-20	FLEURS ET  COMPAGNIE	P10	20	Magasin
+BPF-6230-150	2026-05-21	Traiteur Saveurs D'asie	P03	5	Magasin
+BPF-6230-151	2026-05-27	IMPRIMERIE du stade  	P05	1	Magasin
+BPF-6230-152	2026-05-27	Crèche Les Petits Pas	P09	4	Site web
+BPF-6230-153	2026-05-27	ferreira  rénovation	P02	2	Site web
+BPF-6230-154	2026-05-28	Ferreira Rénovation	P05	2	Magasin
+BPF-6230-155	2026-05-28	Ferreira Rénovation	P04	1	Magasin
+BPF-6230-156	2026-05-29	crèche les  petits pas	P03	2	Magasin
+BPF-6230-157	2026-05-29	ÉPICERIE NGUYEN ET FILS	P01	25	Site web
+BPF-6230-158	2026-05-29	Restaurant Le Saint-Do	P04	4	Site web
+BPF-6230-159	2026-05-30	Pressing Moderne	P06	1	Magasin
+BPF-6230-160	2026-05-31	Hôtel Les Tilleuls	P02	4	Magasin
+BPF-6230-161	2026-06-02	coiffure l'instant  	P01	10	Magasin
+BPF-6230-162	2026-06-04	Restaurant Le Saint-Do	P07	5	Téléphone
+BPF-6230-163	2026-06-04	Imprimerie Du Stade	P07	2	Site web
+BPF-6230-164	2026-06-05	TRAITEUR saveurs D'ASIE  	P05	2	Téléphone
+BPF-6230-165	2026-06-05	Hôtel Les Tilleuls	P06	1	Téléphone
+BPF-6230-166	2026-06-06	hôtel les tilleuls  	P09	8	Magasin
+BPF-6230-167	2026-06-06	imprimerie du stade  	P05	1	Site web
+BPF-6230-168	2026-06-09	Garage Diallo Auto	P07	1	Magasin
+BPF-6230-169	2026-06-10	 FERREIRA  RÉNOVATION  	P05	2	Site web
+BPF-6230-170	2026-06-10	 traiteur SAVEURS D'ASIE  	P02	2	Magasin
+BPF-6230-171	2026-06-11	 crèche les  PETITS pas	P04	1	Magasin
+BPF-6230-172	2026-06-11	optique rousseau	P10	10	Magasin
+BPF-6230-173	2026-06-11	COIFFURE L'INSTANT	P06	2	Magasin
+BPF-6230-174	2026-06-11	Imprimerie Du Stade	P04	3	Magasin
+BPF-6230-175	2026-06-11	 CRÈCHE LES PETITS PAS  	P04	2	Magasin
+BPF-6230-176	2026-06-13	Coiffure L'instant	P01	10	Magasin
+BPF-6230-177	2026-06-16	Coiffure L'instant	P07	2	Magasin
+BPF-6230-178	2026-06-16	OPTIQUE  ROUSSEAU  	P02	2	Magasin
+BPF-6230-179	2026-06-18	Ferreira Rénovation	P10	5	Site web
+BPF-6230-180	2026-06-20	Optique Rousseau	P09	2	Magasin
+BPF-6230-181	2026-06-21	Fleurs Et Compagnie	P03	4	Site web
+BPF-6230-182	2026-06-22	Crèche Les Petits Pas	P06	1	Magasin
+BPF-6230-183	2026-06-22	TRAITEUR SAVEURS D'ASIE	P04	3	Magasin
+BPF-6230-184	2026-06-23	 IMPRIMERIE DU STADE  	P02	2	Téléphone
+BPF-6230-185	2026-06-23	Crèche Les Petits Pas	P05	4	Magasin
+BPF-6230-186	2026-06-23	HÔTEL LES TILLEULS	P04	1	Site web
+BPF-6230-187	2026-06-24	optique  rousseau	P09	1	Magasin
+BPF-6230-188	2026-06-25	hôtel LES tilleuls  	P11	5	Magasin
+BPF-6230-189	2026-06-27	Imprimerie Du Stade	P06	2	Magasin
+BPF-6230-190	2026-06-29	hôtel les tilleuls  	P06	1	Magasin
+BPF-6230-191	2026-06-29	garage  diallo auto  	P08	1	Site web
+BPF-6230-192	2026-06-30	OPTIQUE rousseau	P03	4	Magasin

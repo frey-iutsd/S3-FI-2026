@@ -1,0 +1,199 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2351-001	2026-01-03	 HÔTEL LES TILLEULS	P10	5	Magasin
+BPF-2351-002	2026-01-05	Pressing Moderne	P04	1	Magasin
+BPF-2351-003	2026-01-06	imprimerie du stade  	P04	2	Magasin
+BPF-2351-004	2026-01-07	Pressing Moderne	P09	6	Magasin
+BPF-2351-005	2026-01-08	épicerie nguyen  et fils	P08	2	Site web
+BPF-2351-006	2026-01-09	 imprimerie du stade	P07	1	Site web
+BPF-2351-007	2026-01-10	Librairie Folies D'encre	P04	2	Magasin
+BPF-2351-008	2026-01-10	 imprimerie  du stade  	P06	1	Magasin
+BPF-2351-009	2026-01-11	FERREIRA  RÉNOVATION  	P08	10	Téléphone
+BPF-2351-010	2026-01-11	Traiteur Saveurs D'asie	P01	5	Magasin
+BPF-2351-011	2026-01-13	Traiteur Saveurs D'asie	P01	5	Site web
+BPF-2351-012	2026-01-16	librairie folies d'encre	P07	1	Magasin
+BPF-2351-013	2026-01-16	 PRESSING MODERNE  	P09	4	Magasin
+BPF-2351-014	2026-01-17	Menuiserie Bouzid	P11	50	Site web
+BPF-2351-015	2026-01-17	Boulangerie Le Fournil	P11	5	Magasin
+BPF-2351-016	2026-01-20	agence  mercier immobilier  	P07	1	Site web
+BPF-2351-017	2026-01-20	AGENCE MERCIER IMMOBILIER	P10	5	Site web
+BPF-2351-018	2026-01-20	Pressing Moderne	P04	2	Magasin
+BPF-2351-019	2026-01-22	Boulangerie Le Fournil	P07	2	Site web
+BPF-2351-020	2026-01-22	 fleurs et compagnie	P04	2	Site web
+BPF-2351-021	2026-01-23	 AGENCE  mercier IMMOBILIER  	P10	20	Magasin
+BPF-2351-022	2026-01-23	boulangerie le  fournil	P06	3	Magasin
+BPF-2351-023	2026-01-24	 FLEURS  ET COMPAGNIE	P08	1	Magasin
+BPF-2351-024	2026-01-25	fleurs et COMPAGNIE  	P08	10	Site web
+BPF-2351-025	2026-01-26	traiteur saveurs d'asie	P08	2	Magasin
+BPF-2351-026	2026-01-27	Menuiserie Bouzid	P01	10	Site web
+BPF-2351-027	2026-01-27	 agence MERCIER IMMOBILIER  	P11	50	Site web
+BPF-2351-028	2026-01-31	hôtel les  tilleuls  	P07	1	Magasin
+BPF-2351-029	2026-01-31	IMPRIMERIE du STADE	P08	3	Magasin
+BPF-2351-030	2026-02-01	épicerie nguyen et fils	P05	1	Magasin
+BPF-2351-031	2026-02-02	imprimerie du stade	P03	4	Magasin
+BPF-2351-032	2026-02-03	Hôtel Les Tilleuls	P04	6	Téléphone
+BPF-2351-033	2026-02-04	Hôtel Les Tilleuls	P08	3	Site web
+BPF-2351-034	2026-02-04	Menuiserie Bouzid	P04	4	Magasin
+BPF-2351-035	2026-02-04	traiteur SAVEURS d'asie  	P06	4	Magasin
+BPF-2351-036	2026-02-05	AGENCE MERCIER IMMOBILIER	P01	40	Magasin
+BPF-2351-037	2026-02-06	Librairie Folies D'encre	P08	2	Magasin
+BPF-2351-038	2026-02-07	 IMPRIMERIE DU STADE	P09	4	Magasin
+BPF-2351-039	2026-02-09	 FLEURS ET  COMPAGNIE	P02	5	Magasin
+BPF-2351-040	2026-02-11	boulangerie  le fournil	P06	1	Magasin
+BPF-2351-041	2026-02-11	Ferreira Rénovation	P09	4	Magasin
+BPF-2351-042	2026-02-13	garage diallo  auto	P06	4	Site web
+BPF-2351-043	2026-02-13	Garage Diallo Auto	P07	1	Magasin
+BPF-2351-044	2026-02-15	Hôtel Les Tilleuls	P01	40	Magasin
+BPF-2351-045	2026-02-15	HÔTEL  LES TILLEULS	P06	3	Magasin
+BPF-2351-046	2026-02-16	 agence mercier IMMOBILIER	P06	1	Site web
+BPF-2351-047	2026-02-17	Pressing Moderne	P02	2	Magasin
+BPF-2351-048	2026-02-19	Pressing Moderne	P09	8	Magasin
+BPF-2351-049	2026-02-19	fleurs et compagnie	P04	1	Magasin
+BPF-2351-050	2026-02-20	fleurs et compagnie	P08	3	Site web
+BPF-2351-051	2026-02-20	Ferreira Rénovation	P10	10	Magasin
+BPF-2351-052	2026-02-20	pressing moderne	P07	5	Téléphone
+BPF-2351-053	2026-02-21	Fleurs Et Compagnie	P11	40	Téléphone
+BPF-2351-054	2026-02-21	Agence Mercier Immobilier	P01	10	Magasin
+BPF-2351-055	2026-02-22	 pressing moderne  	P06	4	Magasin
+BPF-2351-056	2026-02-22	 pressing MODERNE  	P02	3	Site web
+BPF-2351-057	2026-02-22	menuiserie bouzid	P02	1	Site web
+BPF-2351-058	2026-02-22	Fleurs Et Compagnie	P03	2	Magasin
+BPF-2351-059	2026-02-23	Menuiserie Bouzid	P06	1	Magasin
+BPF-2351-060	2026-02-27	Fleurs Et Compagnie	P11	40	Site web
+BPF-2351-061	2026-03-01	PRESSING  MODERNE	P04	1	Magasin
+BPF-2351-062	2026-03-01	HÔTEL les tilleuls	P10	10	Téléphone
+BPF-2351-063	2026-03-03	Agence Mercier Immobilier	P04	2	Site web
+BPF-2351-064	2026-03-03	Fleurs Et Compagnie	P08	2	Site web
+BPF-2351-065	2026-03-03	Agence Mercier Immobilier	P03	5	Site web
+BPF-2351-066	2026-03-04	FERREIRA RÉNOVATION	P11	20	Magasin
+BPF-2351-067	2026-03-04	 FLEURS ET COMPAGNIE	P01	50	Site web
+BPF-2351-068	2026-03-05	 IMPRIMERIE DU  STADE  	P04	1	Magasin
+BPF-2351-069	2026-03-05	pressing MODERNE	P07	1	Téléphone
+BPF-2351-070	2026-03-07	Pressing Moderne	P06	4	Téléphone
+BPF-2351-071	2026-03-07	hôtel LES TILLEULS	P08	2	Téléphone
+BPF-2351-072	2026-03-13	 LIBRAIRIE FOLIES D'ENCRE	P02	10	Magasin
+BPF-2351-073	2026-03-14	menuiserie  bouzid	P06	1	Téléphone
+BPF-2351-074	2026-03-18	pressing  moderne  	P03	1	Site web
+BPF-2351-075	2026-03-18	épicerie nguyen ET fils	P11	40	Magasin
+BPF-2351-076	2026-03-19	HÔTEL  LES tilleuls	P07	2	Téléphone
+BPF-2351-077	2026-03-19	HÔTEL LES TILLEULS	P01	40	Site web
+BPF-2351-078	2026-03-21	Fleurs Et Compagnie	P01	10	Site web
+BPF-2351-079	2026-03-21	Hôtel Les Tilleuls	P08	2	Site web
+BPF-2351-080	2026-03-23	 ÉPICERIE NGUYEN ET  FILS  	P01	10	Magasin
+BPF-2351-081	2026-03-24	MENUISERIE bouzid	P04	6	Site web
+BPF-2351-082	2026-03-24	FLEURS ET compagnie  	P07	5	Site web
+BPF-2351-083	2026-03-25	Fleurs Et Compagnie	P06	2	Téléphone
+BPF-2351-084	2026-03-26	Hôtel Les Tilleuls	P03	6	Téléphone
+BPF-2351-085	2026-03-28	TRAITEUR SAVEURS  D'ASIE  	P02	4	Site web
+BPF-2351-086	2026-03-28	BOULANGERIE le fournil	P04	6	Site web
+BPF-2351-087	2026-03-29	pressing moderne  	P01	50	Magasin
+BPF-2351-088	2026-03-30	FERREIRA rénovation  	P01	100	Site web
+BPF-2351-089	2026-03-30	Hôtel Les Tilleuls	P01	10	Téléphone
+BPF-2351-090	2026-03-30	Hôtel Les Tilleuls	P11	5	Magasin
+BPF-2351-091	2026-04-01	 ferreira rénovation	P07	1	Magasin
+BPF-2351-092	2026-04-03	Fleurs Et Compagnie	P04	1	Magasin
+BPF-2351-093	2026-04-03	fleurs et compagnie	P02	4	Magasin
+BPF-2351-094	2026-04-03	MENUISERIE BOUZID	P04	2	Magasin
+BPF-2351-095	2026-04-03	Menuiserie Bouzid	P04	4	Site web
+BPF-2351-096	2026-04-04	Agence Mercier Immobilier	P06	2	Téléphone
+BPF-2351-097	2026-04-05	hôtel les tilleuls	P03	1	Site web
+BPF-2351-098	2026-04-05	Menuiserie Bouzid	P11	20	Téléphone
+BPF-2351-099	2026-04-07	boulangerie le fournil	P10	10	Magasin
+BPF-2351-100	2026-04-08	 agence  mercier immobilier  	P07	1	Site web
+BPF-2351-101	2026-04-08	Garage Diallo Auto	P01	100	Site web
+BPF-2351-102	2026-04-09	Boulangerie Le Fournil	P03	5	Magasin
+BPF-2351-103	2026-04-09	PRESSING  MODERNE	P08	2	Site web
+BPF-2351-104	2026-04-11	 GARAGE DIALLO AUTO	P03	3	Site web
+BPF-2351-105	2026-04-13	Épicerie Nguyen Et Fils	P10	2	Téléphone
+BPF-2351-106	2026-04-14	Pressing Moderne	P01	40	Téléphone
+BPF-2351-107	2026-04-16	agence  mercier immobilier	P04	1	Magasin
+BPF-2351-108	2026-04-18	Boulangerie Le Fournil	P08	3	Magasin
+BPF-2351-109	2026-04-20	ferreira  rénovation	P10	2	Téléphone
+BPF-2351-110	2026-04-20	Agence Mercier Immobilier	P08	5	Magasin
+BPF-2351-111	2026-04-20	 FLEURS ET COMPAGNIE  	P06	3	Magasin
+BPF-2351-112	2026-04-21	garage diallo auto  	P08	8	Magasin
+BPF-2351-113	2026-04-22	Boulangerie Le Fournil	P08	8	Magasin
+BPF-2351-114	2026-04-25	Agence Mercier Immobilier	P07	1	Téléphone
+BPF-2351-115	2026-04-26	FLEURS ET COMPAGNIE	P03	6	Magasin
+BPF-2351-116	2026-04-26	Boulangerie Le Fournil	P07	3	Téléphone
+BPF-2351-117	2026-04-27	BOULANGERIE le fournil	P02	1	Magasin
+BPF-2351-118	2026-04-29	HÔTEL  les tilleuls	P04	6	Téléphone
+BPF-2351-119	2026-05-01	IMPRIMERIE  du stade	P07	1	Magasin
+BPF-2351-120	2026-05-01	FERREIRA  rénovation	P04	2	Magasin
+BPF-2351-121	2026-05-01	Pressing Moderne	P05	2	Téléphone
+BPF-2351-122	2026-05-02	Fleurs Et Compagnie	P04	4	Site web
+BPF-2351-123	2026-05-04	AGENCE MERCIER  IMMOBILIER	P06	2	Site web
+BPF-2351-124	2026-05-05	Fleurs Et Compagnie	P06	4	Magasin
+BPF-2351-125	2026-05-06	 pressing  MODERNE	P11	40	Site web
+BPF-2351-126	2026-05-07	 IMPRIMERIE DU  STADE  	P01	50	Site web
+BPF-2351-127	2026-05-08	fleurs ET compagnie	P01	100	Site web
+BPF-2351-128	2026-05-09	 BOULANGERIE  LE FOURNIL	P02	2	Magasin
+BPF-2351-129	2026-05-09	 GARAGE diallo AUTO  	P11	5	Magasin
+BPF-2351-130	2026-05-10	FERREIRA RÉNOVATION  	P01	10	Magasin
+BPF-2351-131	2026-05-10	Boulangerie Le Fournil	P06	2	Site web
+BPF-2351-132	2026-05-10	Fleurs Et Compagnie	P07	1	Téléphone
+BPF-2351-133	2026-05-11	Boulangerie Le Fournil	P04	2	Magasin
+BPF-2351-134	2026-05-11	 TRAITEUR SAVEURS D'ASIE	P01	5	Site web
+BPF-2351-135	2026-05-12	Traiteur Saveurs D'asie	P11	20	Magasin
+BPF-2351-136	2026-05-12	Imprimerie Du Stade	P06	3	Magasin
+BPF-2351-137	2026-05-12	BOULANGERIE le  FOURNIL	P01	5	Magasin
+BPF-2351-138	2026-05-12	MENUISERIE  BOUZID  	P02	4	Site web
+BPF-2351-139	2026-05-12	GARAGE DIALLO  AUTO	P05	2	Site web
+BPF-2351-140	2026-05-13	Ferreira Rénovation	P02	5	Site web
+BPF-2351-141	2026-05-14	Agence Mercier Immobilier	P01	25	Magasin
+BPF-2351-142	2026-05-15	Fleurs Et Compagnie	P03	5	Magasin
+BPF-2351-143	2026-05-15	BOULANGERIE LE fournil	P06	4	Site web
+BPF-2351-144	2026-05-16	imprimerie du stade  	P06	1	Site web
+BPF-2351-145	2026-05-16	 fleurs  et compagnie	P11	40	Magasin
+BPF-2351-146	2026-05-17	ferreira  rénovation	P04	1	Site web
+BPF-2351-147	2026-05-17	LIBRAIRIE FOLIES D'ENCRE  	P01	25	Magasin
+BPF-2351-148	2026-05-18	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-2351-149	2026-05-19	IMPRIMERIE DU STADE	P10	10	Site web
+BPF-2351-150	2026-05-21	Boulangerie Le Fournil	P01	25	Magasin
+BPF-2351-151	2026-05-21	BOULANGERIE LE FOURNIL  	P10	5	Téléphone
+BPF-2351-152	2026-05-21	imprimerie du stade	P06	4	Site web
+BPF-2351-153	2026-05-22	 PRESSING MODERNE	P01	25	Magasin
+BPF-2351-154	2026-05-22	 imprimerie DU STADE  	P06	1	Magasin
+BPF-2351-155	2026-05-22	Agence Mercier Immobilier	P10	10	Magasin
+BPF-2351-156	2026-05-22	PRESSING MODERNE	P08	5	Téléphone
+BPF-2351-157	2026-05-23	FERREIRA  RÉNOVATION	P10	5	Téléphone
+BPF-2351-158	2026-05-23	 menuiserie  bouzid	P04	6	Site web
+BPF-2351-159	2026-05-24	 HÔTEL  LES TILLEULS	P02	5	Téléphone
+BPF-2351-160	2026-05-26	Boulangerie Le Fournil	P04	2	Téléphone
+BPF-2351-161	2026-05-26	 garage DIALLO AUTO	P01	10	Magasin
+BPF-2351-162	2026-05-26	 fleurs et compagnie  	P01	100	Site web
+BPF-2351-163	2026-05-28	hôtel les tilleuls	P11	50	Magasin
+BPF-2351-164	2026-05-29	FLEURS ET COMPAGNIE	P03	1	Magasin
+BPF-2351-165	2026-05-30	ferreira rénovation  	P10	10	Magasin
+BPF-2351-166	2026-05-31	Librairie Folies D'encre	P09	8	Magasin
+BPF-2351-167	2026-06-03	Agence Mercier Immobilier	P10	10	Site web
+BPF-2351-168	2026-06-03	Hôtel Les Tilleuls	P09	2	Magasin
+BPF-2351-169	2026-06-04	TRAITEUR SAVEURS D'ASIE	P07	2	Magasin
+BPF-2351-170	2026-06-04	AGENCE  MERCIER IMMOBILIER  	P04	2	Site web
+BPF-2351-171	2026-06-06	FLEURS ET COMPAGNIE	P09	6	Site web
+BPF-2351-172	2026-06-07	Imprimerie Du Stade	P10	30	Téléphone
+BPF-2351-173	2026-06-07	Fleurs Et Compagnie	P03	6	Site web
+BPF-2351-174	2026-06-09	Traiteur Saveurs D'asie	P07	2	Site web
+BPF-2351-175	2026-06-09	imprimerie du stade	P07	1	Magasin
+BPF-2351-176	2026-06-11	 agence mercier  immobilier	P11	5	Site web
+BPF-2351-177	2026-06-12	 menuiserie bouzid  	P06	2	Magasin
+BPF-2351-178	2026-06-12	Fleurs Et Compagnie	P02	5	Site web
+BPF-2351-179	2026-06-13	hôtel les  tilleuls	P01	40	Magasin
+BPF-2351-180	2026-06-14	 hôtel les tilleuls	P05	4	Site web
+BPF-2351-181	2026-06-17	Ferreira Rénovation	P10	10	Magasin
+BPF-2351-182	2026-06-17	ÉPICERIE NGUYEN ET FILS	P08	10	Téléphone
+BPF-2351-183	2026-06-18	Hôtel Les Tilleuls	P01	5	Magasin
+BPF-2351-184	2026-06-18	Boulangerie Le Fournil	P08	1	Site web
+BPF-2351-185	2026-06-20	PRESSING  MODERNE	P10	5	Magasin
+BPF-2351-186	2026-06-22	Traiteur Saveurs D'asie	P01	100	Magasin
+BPF-2351-187	2026-06-22	Pressing Moderne	P09	2	Magasin
+BPF-2351-188	2026-06-22	 HÔTEL les TILLEULS  	P05	1	Téléphone
+BPF-2351-189	2026-06-25	Hôtel Les Tilleuls	P01	10	Magasin
+BPF-2351-190	2026-06-26	HÔTEL LES TILLEULS	P01	50	Magasin
+BPF-2351-191	2026-06-26	 imprimerie du stade	P02	1	Magasin
+BPF-2351-192	2026-06-27	PRESSING MODERNE	P06	3	Magasin
+BPF-2351-193	2026-06-27	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-2351-194	2026-06-27	Hôtel Les Tilleuls	P11	20	Magasin
+BPF-2351-195	2026-06-27	Traiteur Saveurs D'asie	P04	4	Site web
+BPF-2351-196	2026-06-27	Imprimerie Du Stade	P07	2	Site web
+BPF-2351-197	2026-06-28	Ferreira Rénovation	P01	50	Téléphone
+BPF-2351-198	2026-06-30	Garage Diallo Auto	P01	40	Magasin

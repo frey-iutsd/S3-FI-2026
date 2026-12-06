@@ -1,0 +1,214 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3314-001	2026-01-03	fleurs et  compagnie	P03	6	Site web
+BPF-3314-002	2026-01-03	HÔTEL LES TILLEULS	P03	5	Site web
+BPF-3314-003	2026-01-07	 FLEURS ET COMPAGNIE  	P03	5	Magasin
+BPF-3314-004	2026-01-07	Taxi Plaine Express	P02	5	Site web
+BPF-3314-005	2026-01-08	Hôtel Les Tilleuls	P09	8	Magasin
+BPF-3314-006	2026-01-08	Imprimerie Du Stade	P05	2	Magasin
+BPF-3314-007	2026-01-08	 hôtel les  tilleuls  	P03	4	Magasin
+BPF-3314-008	2026-01-09	auto-école  camara  	P11	20	Magasin
+BPF-3314-009	2026-01-09	 AUTO-ÉCOLE CAMARA  	P05	1	Téléphone
+BPF-3314-010	2026-01-09	transports  KAYA	P06	4	Site web
+BPF-3314-011	2026-01-10	taxi plaine express	P10	5	Magasin
+BPF-3314-012	2026-01-12	 coiffure  l'instant  	P11	20	Site web
+BPF-3314-013	2026-01-14	IMPRIMERIE DU STADE	P05	2	Magasin
+BPF-3314-014	2026-01-14	PRESSING moderne	P03	1	Magasin
+BPF-3314-015	2026-01-15	 traiteur saveurs  d'asie	P06	4	Téléphone
+BPF-3314-016	2026-01-15	auto-école camara	P04	2	Site web
+BPF-3314-017	2026-01-16	ferreira  rénovation	P05	1	Magasin
+BPF-3314-018	2026-01-16	Ferreira Rénovation	P05	4	Site web
+BPF-3314-019	2026-01-17	Taxi Plaine Express	P05	2	Téléphone
+BPF-3314-020	2026-01-17	auto-école  camara  	P06	1	Magasin
+BPF-3314-021	2026-01-18	Auto-École Camara	P06	4	Téléphone
+BPF-3314-022	2026-01-19	ferreira rénovation  	P06	4	Magasin
+BPF-3314-023	2026-01-19	transports kaya  	P08	2	Téléphone
+BPF-3314-024	2026-01-19	IMPRIMERIE  DU STADE	P05	4	Magasin
+BPF-3314-025	2026-01-20	Taxi Plaine Express	P09	2	Magasin
+BPF-3314-026	2026-01-20	 hôtel  les tilleuls	P01	10	Site web
+BPF-3314-027	2026-01-22	taxi plaine express	P01	50	Magasin
+BPF-3314-028	2026-01-22	pressing MODERNE  	P06	1	Site web
+BPF-3314-029	2026-01-22	auto-école camara	P02	5	Site web
+BPF-3314-030	2026-01-23	Taxi Plaine Express	P02	4	Téléphone
+BPF-3314-031	2026-01-24	taxi  plaine EXPRESS	P10	10	Magasin
+BPF-3314-032	2026-01-24	Pressing Moderne	P03	5	Site web
+BPF-3314-033	2026-01-24	ferreira  rénovation	P05	2	Téléphone
+BPF-3314-034	2026-01-25	TRAITEUR  SAVEURS D'ASIE  	P07	3	Site web
+BPF-3314-035	2026-01-27	Taxi Plaine Express	P06	3	Magasin
+BPF-3314-036	2026-01-27	auto-école  camara  	P04	4	Magasin
+BPF-3314-037	2026-01-28	IMPRIMERIE  du STADE	P02	5	Magasin
+BPF-3314-038	2026-01-29	 ferreira rénovation  	P01	40	Site web
+BPF-3314-039	2026-01-29	 auto-école camara	P04	2	Site web
+BPF-3314-040	2026-02-02	Auto-École Camara	P02	2	Magasin
+BPF-3314-041	2026-02-03	 coiffure l'instant	P08	2	Téléphone
+BPF-3314-042	2026-02-03	Cabinet Haddad Conseil	P06	3	Magasin
+BPF-3314-043	2026-02-04	 pressing MODERNE  	P03	6	Site web
+BPF-3314-044	2026-02-04	hôtel les  tilleuls	P01	20	Téléphone
+BPF-3314-045	2026-02-04	Hôtel Les Tilleuls	P03	10	Magasin
+BPF-3314-046	2026-02-06	imprimerie du stade	P02	1	Site web
+BPF-3314-047	2026-02-06	 FLEURS ET compagnie	P02	4	Magasin
+BPF-3314-048	2026-02-07	Coiffure L'instant	P05	2	Site web
+BPF-3314-049	2026-02-08	Imprimerie Du Stade	P02	2	Téléphone
+BPF-3314-050	2026-02-08	Optique Rousseau	P01	10	Site web
+BPF-3314-051	2026-02-10	Cabinet Haddad Conseil	P05	2	Site web
+BPF-3314-052	2026-02-10	Pressing Moderne	P05	1	Magasin
+BPF-3314-053	2026-02-13	TRAITEUR  SAVEURS D'ASIE	P06	3	Site web
+BPF-3314-054	2026-02-13	TAXI PLAINE EXPRESS	P10	20	Magasin
+BPF-3314-055	2026-02-14	coiffure  L'INSTANT	P04	4	Site web
+BPF-3314-056	2026-02-17	PRESSING  MODERNE	P05	4	Magasin
+BPF-3314-057	2026-02-17	Cabinet Haddad Conseil	P05	4	Téléphone
+BPF-3314-058	2026-02-18	fleurs et compagnie	P02	2	Magasin
+BPF-3314-059	2026-02-18	 fleurs et compagnie	P04	2	Téléphone
+BPF-3314-060	2026-02-21	AUTO-ÉCOLE  CAMARA  	P05	1	Site web
+BPF-3314-061	2026-02-21	Ferreira Rénovation	P05	2	Site web
+BPF-3314-062	2026-02-22	FERREIRA RÉNOVATION	P06	1	Magasin
+BPF-3314-063	2026-02-24	traiteur saveurs D'ASIE	P11	20	Magasin
+BPF-3314-064	2026-02-24	Cabinet Haddad Conseil	P08	2	Site web
+BPF-3314-065	2026-02-25	Ferreira Rénovation	P05	2	Magasin
+BPF-3314-066	2026-02-25	COIFFURE  L'INSTANT  	P03	6	Magasin
+BPF-3314-067	2026-02-26	Coiffure L'instant	P05	4	Magasin
+BPF-3314-068	2026-02-26	cabinet HADDAD conseil	P06	2	Magasin
+BPF-3314-069	2026-02-27	Hôtel Les Tilleuls	P04	2	Téléphone
+BPF-3314-070	2026-02-28	Hôtel Les Tilleuls	P05	1	Site web
+BPF-3314-071	2026-02-28	Fleurs Et Compagnie	P02	10	Magasin
+BPF-3314-072	2026-03-01	Traiteur Saveurs D'asie	P07	2	Téléphone
+BPF-3314-073	2026-03-01	 hôtel les tilleuls	P06	3	Téléphone
+BPF-3314-074	2026-03-01	Coiffure L'instant	P02	10	Magasin
+BPF-3314-075	2026-03-01	FERREIRA RÉNOVATION	P02	2	Site web
+BPF-3314-076	2026-03-05	ferreira  rénovation	P08	2	Site web
+BPF-3314-077	2026-03-05	Fleurs Et Compagnie	P02	4	Magasin
+BPF-3314-078	2026-03-06	taxi plaine EXPRESS	P07	3	Magasin
+BPF-3314-079	2026-03-09	Optique Rousseau	P05	2	Site web
+BPF-3314-080	2026-03-10	Traiteur Saveurs D'asie	P10	20	Magasin
+BPF-3314-081	2026-03-11	cabinet haddad conseil  	P05	2	Magasin
+BPF-3314-082	2026-03-12	Cabinet Haddad Conseil	P06	3	Magasin
+BPF-3314-083	2026-03-12	 traiteur saveurs  d'asie	P01	50	Site web
+BPF-3314-084	2026-03-12	Cabinet Haddad Conseil	P11	50	Magasin
+BPF-3314-085	2026-03-14	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-3314-086	2026-03-14	 hôtel les tilleuls	P02	10	Magasin
+BPF-3314-087	2026-03-16	Hôtel Les Tilleuls	P11	40	Magasin
+BPF-3314-088	2026-03-17	 PRESSING  MODERNE	P10	30	Site web
+BPF-3314-089	2026-03-17	TRAITEUR SAVEURS D'ASIE	P08	2	Site web
+BPF-3314-090	2026-03-17	fleurs et  compagnie	P05	1	Magasin
+BPF-3314-091	2026-03-18	 hôtel les tilleuls  	P02	2	Magasin
+BPF-3314-092	2026-03-18	ferreira rénovation	P06	3	Magasin
+BPF-3314-093	2026-03-18	 COIFFURE L'INSTANT	P05	2	Magasin
+BPF-3314-094	2026-03-19	TAXI PLAINE EXPRESS  	P02	2	Magasin
+BPF-3314-095	2026-03-19	CABINET HADDAD  CONSEIL	P01	5	Magasin
+BPF-3314-096	2026-03-20	HÔTEL LES TILLEULS	P11	10	Téléphone
+BPF-3314-097	2026-03-20	Ferreira Rénovation	P11	20	Téléphone
+BPF-3314-098	2026-03-21	imprimerie du stade	P06	1	Magasin
+BPF-3314-099	2026-03-23	Cabinet Haddad Conseil	P04	4	Magasin
+BPF-3314-100	2026-03-23	hôtel LES tilleuls	P03	1	Magasin
+BPF-3314-101	2026-03-25	Traiteur Saveurs D'asie	P08	2	Magasin
+BPF-3314-102	2026-03-26	traiteur saveurs d'asie	P10	30	Magasin
+BPF-3314-103	2026-03-26	auto-école camara  	P01	20	Téléphone
+BPF-3314-104	2026-03-26	hôtel LES TILLEULS	P08	1	Téléphone
+BPF-3314-105	2026-03-27	Auto-École Camara	P01	10	Magasin
+BPF-3314-106	2026-03-28	Traiteur Saveurs D'asie	P10	10	Téléphone
+BPF-3314-107	2026-03-29	traiteur saveurs d'asie	P02	10	Magasin
+BPF-3314-108	2026-03-30	Hôtel Les Tilleuls	P05	4	Téléphone
+BPF-3314-109	2026-03-31	Coiffure L'instant	P07	2	Site web
+BPF-3314-110	2026-03-31	Optique Rousseau	P06	4	Site web
+BPF-3314-111	2026-03-31	Transports Kaya	P05	2	Téléphone
+BPF-3314-112	2026-04-01	Fleurs Et Compagnie	P10	20	Site web
+BPF-3314-113	2026-04-01	Taxi Plaine Express	P08	10	Site web
+BPF-3314-114	2026-04-02	Pressing Moderne	P06	2	Magasin
+BPF-3314-115	2026-04-02	Fleurs Et Compagnie	P01	50	Site web
+BPF-3314-116	2026-04-03	Ferreira Rénovation	P10	10	Site web
+BPF-3314-117	2026-04-03	cabinet HADDAD conseil  	P05	3	Site web
+BPF-3314-118	2026-04-03	Taxi Plaine Express	P10	10	Téléphone
+BPF-3314-119	2026-04-04	CABINET haddad conseil	P10	20	Magasin
+BPF-3314-120	2026-04-05	Pressing Moderne	P05	1	Magasin
+BPF-3314-121	2026-04-08	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-3314-122	2026-04-08	Coiffure L'instant	P04	1	Site web
+BPF-3314-123	2026-04-09	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-3314-124	2026-04-09	Pressing Moderne	P09	4	Téléphone
+BPF-3314-125	2026-04-09	 FERREIRA RÉNOVATION	P02	4	Site web
+BPF-3314-126	2026-04-10	Fleurs Et Compagnie	P02	1	Magasin
+BPF-3314-127	2026-04-16	Optique Rousseau	P01	50	Site web
+BPF-3314-128	2026-04-16	PRESSING  MODERNE  	P05	4	Téléphone
+BPF-3314-129	2026-04-18	Coiffure L'instant	P09	2	Magasin
+BPF-3314-130	2026-04-18	Taxi Plaine Express	P05	4	Téléphone
+BPF-3314-131	2026-04-19	FLEURS ET COMPAGNIE	P01	5	Téléphone
+BPF-3314-132	2026-04-20	Transports Kaya	P05	1	Site web
+BPF-3314-133	2026-04-20	hôtel les  tilleuls	P03	4	Magasin
+BPF-3314-134	2026-04-21	Pressing Moderne	P03	3	Site web
+BPF-3314-135	2026-04-21	hôtel les tilleuls	P08	5	Site web
+BPF-3314-136	2026-04-21	hôtel les  tilleuls	P02	1	Site web
+BPF-3314-137	2026-04-22	 taxi plaine  express  	P03	6	Magasin
+BPF-3314-138	2026-04-22	auto-école camara	P10	2	Téléphone
+BPF-3314-139	2026-04-23	FERREIRA RÉNOVATION	P01	40	Magasin
+BPF-3314-140	2026-04-23	hôtel les tilleuls  	P03	4	Magasin
+BPF-3314-141	2026-04-28	hôtel les tilleuls  	P01	5	Site web
+BPF-3314-142	2026-04-30	Coiffure L'instant	P06	3	Magasin
+BPF-3314-143	2026-04-30	Hôtel Les Tilleuls	P10	20	Magasin
+BPF-3314-144	2026-05-03	Ferreira Rénovation	P07	1	Magasin
+BPF-3314-145	2026-05-04	Taxi Plaine Express	P05	1	Magasin
+BPF-3314-146	2026-05-04	 TAXI PLAINE express	P03	10	Magasin
+BPF-3314-147	2026-05-04	Taxi Plaine Express	P04	6	Site web
+BPF-3314-148	2026-05-05	auto-école  CAMARA  	P08	8	Site web
+BPF-3314-149	2026-05-05	Transports Kaya	P09	1	Magasin
+BPF-3314-150	2026-05-07	Hôtel Les Tilleuls	P07	2	Magasin
+BPF-3314-151	2026-05-07	COIFFURE L'INSTANT	P03	10	Site web
+BPF-3314-152	2026-05-07	HÔTEL les  tilleuls	P05	1	Magasin
+BPF-3314-153	2026-05-07	 HÔTEL  les TILLEULS  	P07	2	Magasin
+BPF-3314-154	2026-05-10	Taxi Plaine Express	P01	25	Magasin
+BPF-3314-155	2026-05-10	AUTO-ÉCOLE CAMARA  	P05	2	Site web
+BPF-3314-156	2026-05-12	TAXI PLAINE EXPRESS  	P01	50	Téléphone
+BPF-3314-157	2026-05-12	imprimerie du stade	P02	2	Téléphone
+BPF-3314-158	2026-05-14	FLEURS ET  COMPAGNIE	P05	2	Magasin
+BPF-3314-159	2026-05-14	Taxi Plaine Express	P09	2	Site web
+BPF-3314-160	2026-05-15	Hôtel Les Tilleuls	P06	2	Téléphone
+BPF-3314-161	2026-05-15	imprimerie du stade	P06	4	Magasin
+BPF-3314-162	2026-05-18	TAXI PLAINE EXPRESS  	P08	3	Téléphone
+BPF-3314-163	2026-05-19	Fleurs Et Compagnie	P02	2	Téléphone
+BPF-3314-164	2026-05-20	 IMPRIMERIE DU STADE	P10	2	Site web
+BPF-3314-165	2026-05-20	Coiffure L'instant	P10	5	Site web
+BPF-3314-166	2026-05-21	traiteur SAVEURS D'ASIE	P11	50	Magasin
+BPF-3314-167	2026-05-21	Imprimerie Du Stade	P03	5	Magasin
+BPF-3314-168	2026-05-21	 hôtel  les tilleuls	P11	20	Magasin
+BPF-3314-169	2026-05-21	Traiteur Saveurs D'asie	P09	1	Magasin
+BPF-3314-170	2026-05-22	Traiteur Saveurs D'asie	P08	1	Site web
+BPF-3314-171	2026-05-23	HÔTEL LES  TILLEULS	P01	50	Magasin
+BPF-3314-172	2026-05-24	Coiffure L'instant	P01	100	Magasin
+BPF-3314-173	2026-05-25	Optique Rousseau	P09	2	Magasin
+BPF-3314-174	2026-05-25	hôtel les  tilleuls	P01	100	Site web
+BPF-3314-175	2026-05-27	Ferreira Rénovation	P06	2	Magasin
+BPF-3314-176	2026-05-27	taxi plaine express	P02	1	Magasin
+BPF-3314-177	2026-05-27	Fleurs Et Compagnie	P02	2	Téléphone
+BPF-3314-178	2026-05-28	cabinet haddad conseil	P08	2	Site web
+BPF-3314-179	2026-05-28	Hôtel Les Tilleuls	P05	1	Site web
+BPF-3314-180	2026-05-29	Taxi Plaine Express	P02	5	Téléphone
+BPF-3314-181	2026-05-29	taxi plaine EXPRESS	P08	3	Site web
+BPF-3314-182	2026-05-30	Coiffure L'instant	P08	1	Magasin
+BPF-3314-183	2026-05-31	Optique Rousseau	P01	10	Site web
+BPF-3314-184	2026-06-02	 fleurs et compagnie	P07	1	Magasin
+BPF-3314-185	2026-06-03	Transports Kaya	P05	1	Téléphone
+BPF-3314-186	2026-06-03	HÔTEL LES  TILLEULS	P10	5	Téléphone
+BPF-3314-187	2026-06-04	Taxi Plaine Express	P03	4	Magasin
+BPF-3314-188	2026-06-05	Hôtel Les Tilleuls	P03	2	Magasin
+BPF-3314-189	2026-06-05	traiteur  saveurs d'asie	P03	2	Magasin
+BPF-3314-190	2026-06-05	Auto-École Camara	P10	5	Magasin
+BPF-3314-191	2026-06-05	PRESSING MODERNE	P08	8	Magasin
+BPF-3314-192	2026-06-06	Traiteur Saveurs D'asie	P04	2	Site web
+BPF-3314-193	2026-06-08	hôtel les  tilleuls	P01	40	Site web
+BPF-3314-194	2026-06-09	Coiffure L'instant	P04	6	Téléphone
+BPF-3314-195	2026-06-09	Auto-École Camara	P01	25	Site web
+BPF-3314-196	2026-06-10	ferreira  rénovation  	P08	10	Site web
+BPF-3314-197	2026-06-11	Pressing Moderne	P05	1	Magasin
+BPF-3314-198	2026-06-11	 TRANSPORTS KAYA	P08	8	Site web
+BPF-3314-199	2026-06-12	 traiteur saveurs d'asie	P07	2	Magasin
+BPF-3314-200	2026-06-14	 HÔTEL LES  TILLEULS  	P03	3	Téléphone
+BPF-3314-201	2026-06-15	AUTO-ÉCOLE  CAMARA	P01	40	Magasin
+BPF-3314-202	2026-06-17	 traiteur saveurs d'asie	P01	10	Téléphone
+BPF-3314-203	2026-06-17	Cabinet Haddad Conseil	P11	20	Magasin
+BPF-3314-204	2026-06-19	hôtel  les tilleuls  	P02	2	Magasin
+BPF-3314-205	2026-06-19	TRAITEUR  saveurs D'ASIE	P02	1	Magasin
+BPF-3314-206	2026-06-19	 coiffure l'instant	P06	4	Magasin
+BPF-3314-207	2026-06-20	Taxi Plaine Express	P04	1	Site web
+BPF-3314-208	2026-06-22	Ferreira Rénovation	P03	6	Site web
+BPF-3314-209	2026-06-25	optique  ROUSSEAU	P10	30	Magasin
+BPF-3314-210	2026-06-26	Traiteur Saveurs D'asie	P02	2	Site web
+BPF-3314-211	2026-06-26	 optique rousseau	P11	50	Site web
+BPF-3314-212	2026-06-27	Ferreira Rénovation	P02	3	Magasin
+BPF-3314-213	2026-06-29	 TRAITEUR saveurs  d'asie  	P11	20	Magasin

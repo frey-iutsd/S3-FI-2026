@@ -1,0 +1,171 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-1470-001	2026-01-02	transports kaya	P04	1	Magasin
+BPF-1470-002	2026-01-02	ferreira rénovation  	P06	3	Site web
+BPF-1470-003	2026-01-02	Fleurs Et Compagnie	P04	2	Magasin
+BPF-1470-004	2026-01-03	Imprimerie Du Stade	P03	5	Site web
+BPF-1470-005	2026-01-03	coiffure L'INSTANT  	P02	10	Téléphone
+BPF-1470-006	2026-01-08	TAXI PLAINE  EXPRESS  	P03	4	Magasin
+BPF-1470-007	2026-01-08	Transports Kaya	P02	10	Magasin
+BPF-1470-008	2026-01-09	CABINET HADDAD conseil	P04	1	Site web
+BPF-1470-009	2026-01-10	agence mercier  immobilier	P09	2	Site web
+BPF-1470-010	2026-01-11	Ferreira Rénovation	P06	3	Magasin
+BPF-1470-011	2026-01-13	AGENCE  MERCIER IMMOBILIER	P06	1	Magasin
+BPF-1470-012	2026-01-14	 menuiserie bouzid  	P10	5	Site web
+BPF-1470-013	2026-01-16	Transports Kaya	P01	40	Magasin
+BPF-1470-014	2026-01-16	cabinet haddad  conseil	P03	1	Magasin
+BPF-1470-015	2026-01-17	cabinet haddad CONSEIL	P05	1	Magasin
+BPF-1470-016	2026-01-17	agence mercier immobilier  	P08	1	Site web
+BPF-1470-017	2026-01-18	TRANSPORTS KAYA	P01	10	Magasin
+BPF-1470-018	2026-01-19	Restaurant Le Saint-Do	P04	2	Magasin
+BPF-1470-019	2026-01-19	Coiffure L'instant	P06	1	Téléphone
+BPF-1470-020	2026-01-19	Pharmacie De La Basilique	P01	5	Téléphone
+BPF-1470-021	2026-01-19	Ferreira Rénovation	P05	2	Site web
+BPF-1470-022	2026-01-19	Taxi Plaine Express	P08	2	Magasin
+BPF-1470-023	2026-01-20	TAXI PLAINE express  	P09	6	Magasin
+BPF-1470-024	2026-01-20	 CABINET haddad conseil	P07	1	Magasin
+BPF-1470-025	2026-01-21	 IMPRIMERIE DU  STADE	P09	4	Site web
+BPF-1470-026	2026-01-22	TRANSPORTS KAYA  	P03	5	Magasin
+BPF-1470-027	2026-01-23	 agence mercier immobilier	P02	2	Magasin
+BPF-1470-028	2026-01-24	Ferreira Rénovation	P04	1	Magasin
+BPF-1470-029	2026-01-25	Cabinet Haddad Conseil	P01	50	Magasin
+BPF-1470-030	2026-01-26	coiffure  l'instant  	P06	3	Site web
+BPF-1470-031	2026-01-31	fleurs  et compagnie	P01	100	Téléphone
+BPF-1470-032	2026-01-31	ÉPICERIE nguyen ET fils	P01	5	Site web
+BPF-1470-033	2026-01-31	agence  mercier immobilier  	P06	2	Téléphone
+BPF-1470-034	2026-02-02	 transports kaya	P03	1	Magasin
+BPF-1470-035	2026-02-03	imprimerie du stade	P09	8	Magasin
+BPF-1470-036	2026-02-05	fleurs et compagnie	P01	40	Magasin
+BPF-1470-037	2026-02-06	 ferreira rénovation	P02	5	Site web
+BPF-1470-038	2026-02-07	 ÉPICERIE NGUYEN ET FILS	P03	10	Magasin
+BPF-1470-039	2026-02-07	 RESTAURANT LE saint-do  	P07	2	Magasin
+BPF-1470-040	2026-02-08	Cabinet Haddad Conseil	P04	2	Magasin
+BPF-1470-041	2026-02-09	Taxi Plaine Express	P04	6	Magasin
+BPF-1470-042	2026-02-09	Épicerie Nguyen Et Fils	P03	6	Magasin
+BPF-1470-043	2026-02-09	TAXI PLAINE  EXPRESS  	P02	2	Magasin
+BPF-1470-044	2026-02-12	IMPRIMERIE  DU STADE	P06	1	Magasin
+BPF-1470-045	2026-02-13	ferreira rénovation	P11	20	Site web
+BPF-1470-046	2026-02-13	 menuiserie bouzid	P02	5	Magasin
+BPF-1470-047	2026-02-15	Agence Mercier Immobilier	P08	2	Magasin
+BPF-1470-048	2026-02-16	Épicerie Nguyen Et Fils	P11	20	Téléphone
+BPF-1470-049	2026-02-17	Épicerie Nguyen Et Fils	P09	2	Magasin
+BPF-1470-050	2026-02-20	TAXI PLAINE EXPRESS	P01	20	Téléphone
+BPF-1470-051	2026-02-20	TRANSPORTS kaya	P05	2	Magasin
+BPF-1470-052	2026-02-20	Imprimerie Du Stade	P03	3	Site web
+BPF-1470-053	2026-02-22	IMPRIMERIE DU STADE	P03	6	Site web
+BPF-1470-054	2026-02-23	transports KAYA	P08	5	Magasin
+BPF-1470-055	2026-02-26	CABINET HADDAD CONSEIL	P03	6	Site web
+BPF-1470-056	2026-02-27	IMPRIMERIE DU STADE	P06	2	Magasin
+BPF-1470-057	2026-02-28	Épicerie Nguyen Et Fils	P09	2	Téléphone
+BPF-1470-058	2026-03-01	Agence Mercier Immobilier	P10	5	Site web
+BPF-1470-059	2026-03-04	ferreira rénovation	P01	5	Site web
+BPF-1470-060	2026-03-05	cabinet  haddad conseil	P09	4	Magasin
+BPF-1470-061	2026-03-06	Imprimerie Du Stade	P05	2	Magasin
+BPF-1470-062	2026-03-07	Agence Mercier Immobilier	P01	50	Site web
+BPF-1470-063	2026-03-07	agence  mercier immobilier  	P08	10	Magasin
+BPF-1470-064	2026-03-07	Cabinet Haddad Conseil	P07	5	Site web
+BPF-1470-065	2026-03-09	coiffure L'INSTANT	P02	10	Téléphone
+BPF-1470-066	2026-03-09	taxi  plaine express	P02	5	Magasin
+BPF-1470-067	2026-03-10	agence mercier immobilier	P02	1	Téléphone
+BPF-1470-068	2026-03-11	ferreira  RÉNOVATION  	P08	10	Site web
+BPF-1470-069	2026-03-12	Agence Mercier Immobilier	P01	20	Magasin
+BPF-1470-070	2026-03-13	TAXI PLAINE  EXPRESS	P09	2	Site web
+BPF-1470-071	2026-03-14	ferreira  rénovation	P09	2	Magasin
+BPF-1470-072	2026-03-14	Taxi Plaine Express	P08	1	Site web
+BPF-1470-073	2026-03-16	agence mercier immobilier	P02	1	Site web
+BPF-1470-074	2026-03-17	FERREIRA RÉNOVATION	P11	40	Site web
+BPF-1470-075	2026-03-17	Ferreira Rénovation	P08	5	Téléphone
+BPF-1470-076	2026-03-18	 transports kaya	P06	1	Site web
+BPF-1470-077	2026-03-20	taxi PLAINE  EXPRESS	P10	5	Magasin
+BPF-1470-078	2026-03-22	 MENUISERIE  BOUZID	P07	2	Téléphone
+BPF-1470-079	2026-03-24	Menuiserie Bouzid	P03	1	Téléphone
+BPF-1470-080	2026-03-24	RESTAURANT LE  SAINT-DO	P09	4	Site web
+BPF-1470-081	2026-03-24	Taxi Plaine Express	P06	1	Magasin
+BPF-1470-082	2026-03-24	agence MERCIER immobilier	P06	3	Magasin
+BPF-1470-083	2026-03-26	Taxi Plaine Express	P01	50	Site web
+BPF-1470-084	2026-03-29	épicerie  nguyen et fils	P01	10	Téléphone
+BPF-1470-085	2026-03-29	fleurs et compagnie	P02	5	Magasin
+BPF-1470-086	2026-03-31	ferreira rénovation  	P02	2	Magasin
+BPF-1470-087	2026-04-02	 CABINET haddad conseil	P02	5	Site web
+BPF-1470-088	2026-04-03	TAXI PLAINE EXPRESS	P03	5	Magasin
+BPF-1470-089	2026-04-04	PHARMACIE DE la  BASILIQUE  	P04	1	Magasin
+BPF-1470-090	2026-04-05	 CABINET haddad  CONSEIL  	P04	2	Site web
+BPF-1470-091	2026-04-06	pharmacie de la  basilique	P01	5	Magasin
+BPF-1470-092	2026-04-07	imprimerie du stade	P06	3	Magasin
+BPF-1470-093	2026-04-07	Transports Kaya	P03	5	Magasin
+BPF-1470-094	2026-04-09	Transports Kaya	P09	2	Téléphone
+BPF-1470-095	2026-04-10	PHARMACIE de la  BASILIQUE  	P01	10	Magasin
+BPF-1470-096	2026-04-10	 imprimerie du  stade	P08	2	Magasin
+BPF-1470-097	2026-04-11	FLEURS et  compagnie  	P08	8	Site web
+BPF-1470-098	2026-04-11	ÉPICERIE NGUYEN ET  FILS	P10	10	Site web
+BPF-1470-099	2026-04-13	transports  kaya  	P09	4	Site web
+BPF-1470-100	2026-04-15	IMPRIMERIE DU STADE	P08	3	Site web
+BPF-1470-101	2026-04-17	CABINET haddad CONSEIL	P05	1	Magasin
+BPF-1470-102	2026-04-19	Transports Kaya	P07	1	Site web
+BPF-1470-103	2026-04-19	 IMPRIMERIE  DU STADE  	P08	2	Magasin
+BPF-1470-104	2026-04-23	CABINET HADDAD CONSEIL  	P02	2	Magasin
+BPF-1470-105	2026-04-23	Ferreira Rénovation	P01	5	Magasin
+BPF-1470-106	2026-04-24	cabinet haddad conseil	P11	40	Magasin
+BPF-1470-107	2026-04-25	Épicerie Nguyen Et Fils	P10	2	Site web
+BPF-1470-108	2026-04-25	Agence Mercier Immobilier	P03	5	Téléphone
+BPF-1470-109	2026-04-26	 coiffure  l'instant	P04	6	Magasin
+BPF-1470-110	2026-04-26	Transports Kaya	P04	3	Site web
+BPF-1470-111	2026-04-26	Imprimerie Du Stade	P01	40	Magasin
+BPF-1470-112	2026-05-03	Taxi Plaine Express	P01	5	Magasin
+BPF-1470-113	2026-05-03	agence mercier  immobilier  	P03	5	Magasin
+BPF-1470-114	2026-05-04	Fleurs Et Compagnie	P10	2	Téléphone
+BPF-1470-115	2026-05-05	Restaurant Le Saint-Do	P03	5	Site web
+BPF-1470-116	2026-05-06	MENUISERIE BOUZID	P06	4	Magasin
+BPF-1470-117	2026-05-07	 transports kaya  	P06	1	Magasin
+BPF-1470-118	2026-05-07	 RESTAURANT LE  SAINT-DO	P06	4	Site web
+BPF-1470-119	2026-05-09	Épicerie Nguyen Et Fils	P06	1	Magasin
+BPF-1470-120	2026-05-10	Restaurant Le Saint-Do	P06	1	Magasin
+BPF-1470-121	2026-05-10	Taxi Plaine Express	P06	3	Site web
+BPF-1470-122	2026-05-11	MENUISERIE BOUZID	P06	1	Magasin
+BPF-1470-123	2026-05-12	Coiffure L'instant	P08	5	Magasin
+BPF-1470-124	2026-05-13	RESTAURANT LE SAINT-DO  	P04	2	Site web
+BPF-1470-125	2026-05-13	Agence Mercier Immobilier	P08	1	Site web
+BPF-1470-126	2026-05-14	FERREIRA RÉNOVATION	P08	2	Téléphone
+BPF-1470-127	2026-05-14	CABINET HADDAD  CONSEIL	P04	1	Magasin
+BPF-1470-128	2026-05-16	Épicerie Nguyen Et Fils	P03	6	Magasin
+BPF-1470-129	2026-05-17	 CABINET HADDAD CONSEIL	P05	3	Magasin
+BPF-1470-130	2026-05-18	Fleurs Et Compagnie	P06	2	Magasin
+BPF-1470-131	2026-05-20	cabinet haddad conseil	P07	5	Magasin
+BPF-1470-132	2026-05-21	ferreira rénovation	P01	100	Magasin
+BPF-1470-133	2026-05-21	 PHARMACIE DE LA BASILIQUE	P02	5	Magasin
+BPF-1470-134	2026-05-22	Cabinet Haddad Conseil	P04	3	Site web
+BPF-1470-135	2026-05-22	ÉPICERIE NGUYEN  ET FILS	P02	10	Site web
+BPF-1470-136	2026-05-24	Coiffure L'instant	P03	6	Site web
+BPF-1470-137	2026-05-25	CABINET  HADDAD CONSEIL  	P01	40	Magasin
+BPF-1470-138	2026-05-27	Taxi Plaine Express	P04	2	Magasin
+BPF-1470-139	2026-05-27	 RESTAURANT LE SAINT-DO	P04	1	Site web
+BPF-1470-140	2026-05-28	 menuiserie  bouzid	P08	8	Magasin
+BPF-1470-141	2026-05-31	menuiserie  bouzid	P09	6	Site web
+BPF-1470-142	2026-06-01	Taxi Plaine Express	P01	10	Téléphone
+BPF-1470-143	2026-06-02	Cabinet Haddad Conseil	P03	2	Site web
+BPF-1470-144	2026-06-02	IMPRIMERIE DU STADE	P01	50	Téléphone
+BPF-1470-145	2026-06-03	COIFFURE L'INSTANT	P09	2	Site web
+BPF-1470-146	2026-06-03	AGENCE MERCIER immobilier	P06	2	Site web
+BPF-1470-147	2026-06-03	Taxi Plaine Express	P10	5	Site web
+BPF-1470-148	2026-06-06	TRANSPORTS  KAYA	P02	2	Magasin
+BPF-1470-149	2026-06-06	Cabinet Haddad Conseil	P01	20	Site web
+BPF-1470-150	2026-06-08	Épicerie Nguyen Et Fils	P09	4	Magasin
+BPF-1470-151	2026-06-09	Ferreira Rénovation	P02	4	Téléphone
+BPF-1470-152	2026-06-11	Cabinet Haddad Conseil	P04	1	Site web
+BPF-1470-153	2026-06-15	Ferreira Rénovation	P08	5	Site web
+BPF-1470-154	2026-06-16	Transports Kaya	P09	6	Magasin
+BPF-1470-155	2026-06-17	Taxi Plaine Express	P09	6	Magasin
+BPF-1470-156	2026-06-19	Pharmacie De La Basilique	P01	25	Magasin
+BPF-1470-157	2026-06-20	MENUISERIE bouzid	P04	1	Magasin
+BPF-1470-158	2026-06-22	MENUISERIE  BOUZID	P02	5	Magasin
+BPF-1470-159	2026-06-22	Imprimerie Du Stade	P02	10	Site web
+BPF-1470-160	2026-06-23	 ferreira  rénovation	P04	2	Magasin
+BPF-1470-161	2026-06-24	Menuiserie Bouzid	P06	2	Magasin
+BPF-1470-162	2026-06-24	Agence Mercier Immobilier	P10	10	Téléphone
+BPF-1470-163	2026-06-25	ferreira  rénovation	P06	4	Site web
+BPF-1470-164	2026-06-25	Agence Mercier Immobilier	P09	4	Téléphone
+BPF-1470-165	2026-06-26	FERREIRA RÉNOVATION	P10	2	Site web
+BPF-1470-166	2026-06-27	RESTAURANT LE SAINT-DO	P04	4	Magasin
+BPF-1470-167	2026-06-28	AGENCE  MERCIER IMMOBILIER	P08	3	Site web
+BPF-1470-168	2026-06-28	Ferreira Rénovation	P08	2	Magasin
+BPF-1470-169	2026-06-29	cabinet haddad  conseil	P09	1	Magasin
+BPF-1470-170	2026-06-30	Taxi Plaine Express	P05	2	Site web

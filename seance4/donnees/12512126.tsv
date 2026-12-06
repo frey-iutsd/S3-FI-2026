@@ -1,0 +1,220 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8601-001	2026-01-03	épicerie nguyen  et fils  	P08	3	Magasin
+BPF-8601-002	2026-01-04	Agence Mercier Immobilier	P04	1	Magasin
+BPF-8601-003	2026-01-05	Optique Rousseau	P06	3	Magasin
+BPF-8601-004	2026-01-05	Taxi Plaine Express	P06	3	Magasin
+BPF-8601-005	2026-01-06	Pressing Moderne	P04	1	Site web
+BPF-8601-006	2026-01-06	 menuiserie bouzid	P11	5	Site web
+BPF-8601-007	2026-01-07	Agence Mercier Immobilier	P06	1	Magasin
+BPF-8601-008	2026-01-08	Pressing Moderne	P05	1	Magasin
+BPF-8601-009	2026-01-08	Imprimerie Du Stade	P10	30	Téléphone
+BPF-8601-010	2026-01-09	ÉPICERIE NGUYEN et fils	P03	2	Magasin
+BPF-8601-011	2026-01-10	 taxi plaine  express	P03	6	Magasin
+BPF-8601-012	2026-01-10	 PRESSING  MODERNE  	P04	4	Site web
+BPF-8601-013	2026-01-10	 CRÈCHE LES PETITS PAS  	P07	2	Magasin
+BPF-8601-014	2026-01-11	épicerie nguyen et fils	P10	2	Magasin
+BPF-8601-015	2026-01-13	ÉPICERIE NGUYEN ET FILS	P07	5	Site web
+BPF-8601-016	2026-01-13	optique rousseau	P04	1	Magasin
+BPF-8601-017	2026-01-15	PRESSING  moderne  	P04	2	Site web
+BPF-8601-018	2026-01-15	Taxi Plaine Express	P06	2	Magasin
+BPF-8601-019	2026-01-16	Crèche Les Petits Pas	P06	2	Téléphone
+BPF-8601-020	2026-01-16	Épicerie Nguyen Et Fils	P03	4	Téléphone
+BPF-8601-021	2026-01-16	Crèche Les Petits Pas	P02	1	Magasin
+BPF-8601-022	2026-01-17	Crèche Les Petits Pas	P08	5	Site web
+BPF-8601-023	2026-01-19	Agence Mercier Immobilier	P05	4	Site web
+BPF-8601-024	2026-01-19	 PRESSING  MODERNE	P05	1	Site web
+BPF-8601-025	2026-01-20	 CRÈCHE LES PETITS PAS	P07	1	Magasin
+BPF-8601-026	2026-01-20	ÉPICERIE nguyen  et fils	P05	3	Site web
+BPF-8601-027	2026-01-21	 IMPRIMERIE DU  STADE	P04	1	Magasin
+BPF-8601-028	2026-01-21	imprimerie du  stade  	P01	20	Magasin
+BPF-8601-029	2026-01-21	 laboratoire ANALYSES plus	P06	2	Téléphone
+BPF-8601-030	2026-01-22	CRÈCHE LES  petits PAS  	P06	2	Téléphone
+BPF-8601-031	2026-01-22	agence mercier immobilier  	P09	2	Site web
+BPF-8601-032	2026-01-24	Épicerie Nguyen Et Fils	P10	5	Magasin
+BPF-8601-033	2026-01-26	HÔTEL LES TILLEULS	P11	40	Magasin
+BPF-8601-034	2026-01-26	LABORATOIRE ANALYSES  PLUS	P09	6	Téléphone
+BPF-8601-035	2026-01-27	 HÔTEL LES TILLEULS  	P04	2	Site web
+BPF-8601-036	2026-01-30	Épicerie Nguyen Et Fils	P03	5	Téléphone
+BPF-8601-037	2026-01-31	Optique Rousseau	P07	2	Magasin
+BPF-8601-038	2026-02-02	taxi plaine express	P07	2	Magasin
+BPF-8601-039	2026-02-03	PRESSING MODERNE	P05	1	Téléphone
+BPF-8601-040	2026-02-04	menuiserie bouzid	P07	1	Magasin
+BPF-8601-041	2026-02-04	RESTAURANT LE SAINT-DO	P05	4	Site web
+BPF-8601-042	2026-02-06	Crèche Les Petits Pas	P05	1	Magasin
+BPF-8601-043	2026-02-08	 AGENCE MERCIER  IMMOBILIER	P06	4	Site web
+BPF-8601-044	2026-02-08	 épicerie  nguyen et fils	P04	4	Site web
+BPF-8601-045	2026-02-08	Traiteur Saveurs D'asie	P04	2	Magasin
+BPF-8601-046	2026-02-08	Pressing Moderne	P11	40	Site web
+BPF-8601-047	2026-02-09	AGENCE mercier  immobilier  	P05	4	Téléphone
+BPF-8601-048	2026-02-09	crèche les petits pas	P04	2	Magasin
+BPF-8601-049	2026-02-10	Taxi Plaine Express	P11	50	Site web
+BPF-8601-050	2026-02-10	Restaurant Le Saint-Do	P09	2	Site web
+BPF-8601-051	2026-02-10	Restaurant Le Saint-Do	P07	1	Site web
+BPF-8601-052	2026-02-12	Crèche Les Petits Pas	P06	4	Téléphone
+BPF-8601-053	2026-02-13	agence mercier  immobilier	P02	3	Site web
+BPF-8601-054	2026-02-13	ÉPICERIE NGUYEN ET FILS  	P04	4	Site web
+BPF-8601-055	2026-02-14	Crèche Les Petits Pas	P11	10	Magasin
+BPF-8601-056	2026-02-15	 épicerie NGUYEN  ET FILS	P01	5	Site web
+BPF-8601-057	2026-02-15	 CRÈCHE les  petits PAS	P05	3	Site web
+BPF-8601-058	2026-02-15	restaurant le saint-do	P01	20	Site web
+BPF-8601-059	2026-02-16	Laboratoire Analyses Plus	P07	2	Site web
+BPF-8601-060	2026-02-17	Restaurant Le Saint-Do	P06	3	Site web
+BPF-8601-061	2026-02-19	LABORATOIRE ANALYSES PLUS	P01	10	Magasin
+BPF-8601-062	2026-02-21	imprimerie du  stade  	P11	5	Magasin
+BPF-8601-063	2026-02-23	Agence Mercier Immobilier	P09	2	Téléphone
+BPF-8601-064	2026-02-23	IMPRIMERIE  DU STADE	P03	1	Téléphone
+BPF-8601-065	2026-02-24	épicerie NGUYEN ET  FILS	P04	1	Magasin
+BPF-8601-066	2026-02-25	MENUISERIE BOUZID	P03	5	Magasin
+BPF-8601-067	2026-02-27	Imprimerie Du Stade	P06	4	Magasin
+BPF-8601-068	2026-02-27	Hôtel Les Tilleuls	P05	1	Site web
+BPF-8601-069	2026-02-27	Pressing Moderne	P04	1	Site web
+BPF-8601-070	2026-02-28	 IMPRIMERIE du stade	P07	3	Magasin
+BPF-8601-071	2026-02-28	taxi plaine express	P04	6	Magasin
+BPF-8601-072	2026-03-01	laboratoire analyses plus  	P11	40	Site web
+BPF-8601-073	2026-03-02	pressing moderne	P03	6	Téléphone
+BPF-8601-074	2026-03-02	Épicerie Nguyen Et Fils	P11	50	Téléphone
+BPF-8601-075	2026-03-05	RESTAURANT LE SAINT-DO	P04	2	Téléphone
+BPF-8601-076	2026-03-06	CRÈCHE LES petits PAS	P05	2	Magasin
+BPF-8601-077	2026-03-09	MENUISERIE  BOUZID	P04	4	Site web
+BPF-8601-078	2026-03-09	Imprimerie Du Stade	P08	2	Magasin
+BPF-8601-079	2026-03-09	Agence Mercier Immobilier	P01	25	Téléphone
+BPF-8601-080	2026-03-12	Optique Rousseau	P05	2	Site web
+BPF-8601-081	2026-03-13	ÉPICERIE NGUYEN  ET FILS	P11	10	Magasin
+BPF-8601-082	2026-03-13	CRÈCHE LES PETITS PAS	P04	4	Site web
+BPF-8601-083	2026-03-14	Menuiserie Bouzid	P04	2	Magasin
+BPF-8601-084	2026-03-15	 CRÈCHE LES petits  PAS  	P09	2	Téléphone
+BPF-8601-085	2026-03-15	Agence Mercier Immobilier	P08	2	Téléphone
+BPF-8601-086	2026-03-17	agence MERCIER immobilier	P07	1	Magasin
+BPF-8601-087	2026-03-17	Épicerie Nguyen Et Fils	P01	40	Site web
+BPF-8601-088	2026-03-18	PRESSING MODERNE	P07	1	Téléphone
+BPF-8601-089	2026-03-19	 imprimerie du stade  	P01	10	Site web
+BPF-8601-090	2026-03-19	 traiteur saveurs  d'asie  	P06	2	Téléphone
+BPF-8601-091	2026-03-20	Imprimerie Du Stade	P11	20	Magasin
+BPF-8601-092	2026-03-20	MENUISERIE bouzid	P09	1	Magasin
+BPF-8601-093	2026-03-22	ÉPICERIE NGUYEN ET FILS  	P04	2	Site web
+BPF-8601-094	2026-03-23	restaurant le SAINT-DO	P02	1	Magasin
+BPF-8601-095	2026-03-23	OPTIQUE  ROUSSEAU	P11	20	Téléphone
+BPF-8601-096	2026-03-25	Pressing Moderne	P05	4	Magasin
+BPF-8601-097	2026-03-28	imprimerie  du stade	P04	2	Magasin
+BPF-8601-098	2026-03-28	Crèche Les Petits Pas	P08	10	Site web
+BPF-8601-099	2026-03-29	Épicerie Nguyen Et Fils	P03	3	Magasin
+BPF-8601-100	2026-03-30	Crèche Les Petits Pas	P08	3	Site web
+BPF-8601-101	2026-03-31	RESTAURANT LE SAINT-DO	P07	3	Site web
+BPF-8601-102	2026-04-02	 RESTAURANT le  saint-do  	P09	8	Magasin
+BPF-8601-103	2026-04-02	 menuiserie  BOUZID	P10	30	Site web
+BPF-8601-104	2026-04-02	 crèche LES PETITS PAS	P08	3	Magasin
+BPF-8601-105	2026-04-03	Imprimerie Du Stade	P03	2	Site web
+BPF-8601-106	2026-04-04	Épicerie Nguyen Et Fils	P01	25	Magasin
+BPF-8601-107	2026-04-04	Taxi Plaine Express	P03	6	Magasin
+BPF-8601-108	2026-04-05	 RESTAURANT le SAINT-DO  	P04	2	Magasin
+BPF-8601-109	2026-04-05	 pressing  moderne	P04	3	Téléphone
+BPF-8601-110	2026-04-07	Épicerie Nguyen Et Fils	P04	6	Magasin
+BPF-8601-111	2026-04-07	Menuiserie Bouzid	P05	3	Magasin
+BPF-8601-112	2026-04-08	Restaurant Le Saint-Do	P06	1	Magasin
+BPF-8601-113	2026-04-08	 PRESSING MODERNE  	P05	1	Magasin
+BPF-8601-114	2026-04-09	menuiserie bouzid	P07	2	Téléphone
+BPF-8601-115	2026-04-09	imprimerie DU  STADE	P01	10	Site web
+BPF-8601-116	2026-04-09	Agence Mercier Immobilier	P01	40	Site web
+BPF-8601-117	2026-04-10	 épicerie NGUYEN ET fils	P11	10	Site web
+BPF-8601-118	2026-04-11	PRESSING  MODERNE	P09	2	Téléphone
+BPF-8601-119	2026-04-12	Imprimerie Du Stade	P03	3	Magasin
+BPF-8601-120	2026-04-12	Agence Mercier Immobilier	P10	20	Site web
+BPF-8601-121	2026-04-12	AGENCE MERCIER IMMOBILIER	P04	2	Téléphone
+BPF-8601-122	2026-04-13	Hôtel Les Tilleuls	P04	1	Site web
+BPF-8601-123	2026-04-13	ÉPICERIE  NGUYEN ET FILS	P08	2	Magasin
+BPF-8601-124	2026-04-13	Crèche Les Petits Pas	P06	2	Magasin
+BPF-8601-125	2026-04-13	Optique Rousseau	P08	2	Magasin
+BPF-8601-126	2026-04-14	Imprimerie Du Stade	P02	5	Téléphone
+BPF-8601-127	2026-04-15	Pressing Moderne	P01	50	Téléphone
+BPF-8601-128	2026-04-15	Hôtel Les Tilleuls	P02	2	Site web
+BPF-8601-129	2026-04-16	Crèche Les Petits Pas	P06	3	Magasin
+BPF-8601-130	2026-04-17	Imprimerie Du Stade	P04	6	Magasin
+BPF-8601-131	2026-04-18	ÉPICERIE NGUYEN ET  fils	P05	2	Magasin
+BPF-8601-132	2026-04-18	Agence Mercier Immobilier	P03	2	Magasin
+BPF-8601-133	2026-04-20	Agence Mercier Immobilier	P03	4	Site web
+BPF-8601-134	2026-04-20	traiteur  saveurs d'asie	P07	2	Magasin
+BPF-8601-135	2026-04-20	Imprimerie Du Stade	P05	4	Magasin
+BPF-8601-136	2026-04-21	Imprimerie Du Stade	P10	20	Téléphone
+BPF-8601-137	2026-04-22	agence mercier immobilier	P09	1	Magasin
+BPF-8601-138	2026-04-22	crèche  les petits pas  	P07	2	Magasin
+BPF-8601-139	2026-04-22	 AGENCE MERCIER IMMOBILIER  	P03	1	Téléphone
+BPF-8601-140	2026-04-23	CRÈCHE LES PETITS PAS	P05	1	Magasin
+BPF-8601-141	2026-04-24	menuiserie bouzid	P04	6	Site web
+BPF-8601-142	2026-04-24	hôtel les tilleuls  	P03	10	Magasin
+BPF-8601-143	2026-04-25	 OPTIQUE  ROUSSEAU  	P05	2	Site web
+BPF-8601-144	2026-04-26	taxi PLAINE  EXPRESS	P08	8	Téléphone
+BPF-8601-145	2026-04-27	Agence Mercier Immobilier	P02	2	Magasin
+BPF-8601-146	2026-04-27	Imprimerie Du Stade	P02	10	Site web
+BPF-8601-147	2026-04-27	Épicerie Nguyen Et Fils	P10	30	Site web
+BPF-8601-148	2026-04-27	épicerie nguyen et fils  	P11	40	Téléphone
+BPF-8601-149	2026-04-29	menuiserie bouzid  	P05	1	Magasin
+BPF-8601-150	2026-04-29	 pressing moderne	P01	20	Téléphone
+BPF-8601-151	2026-04-30	Imprimerie Du Stade	P06	2	Magasin
+BPF-8601-152	2026-05-02	hôtel LES TILLEULS	P08	5	Téléphone
+BPF-8601-153	2026-05-05	Menuiserie Bouzid	P04	1	Téléphone
+BPF-8601-154	2026-05-05	PRESSING  moderne	P06	2	Site web
+BPF-8601-155	2026-05-06	Taxi Plaine Express	P05	1	Magasin
+BPF-8601-156	2026-05-08	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-8601-157	2026-05-09	AGENCE MERCIER IMMOBILIER	P09	6	Site web
+BPF-8601-158	2026-05-09	RESTAURANT LE SAINT-DO  	P01	5	Magasin
+BPF-8601-159	2026-05-09	CRÈCHE  LES PETITS PAS	P06	4	Magasin
+BPF-8601-160	2026-05-10	Agence Mercier Immobilier	P06	1	Téléphone
+BPF-8601-161	2026-05-11	 IMPRIMERIE  DU STADE	P07	3	Magasin
+BPF-8601-162	2026-05-13	Taxi Plaine Express	P02	4	Magasin
+BPF-8601-163	2026-05-13	ÉPICERIE nguyen et  fils  	P06	4	Téléphone
+BPF-8601-164	2026-05-15	épicerie  nguyen et fils  	P10	2	Magasin
+BPF-8601-165	2026-05-16	Pressing Moderne	P03	2	Magasin
+BPF-8601-166	2026-05-16	Agence Mercier Immobilier	P04	6	Site web
+BPF-8601-167	2026-05-17	 CRÈCHE LES petits PAS	P08	2	Magasin
+BPF-8601-168	2026-05-18	 RESTAURANT  le SAINT-DO	P03	1	Téléphone
+BPF-8601-169	2026-05-19	pressing moderne	P06	1	Magasin
+BPF-8601-170	2026-05-19	Laboratoire Analyses Plus	P03	3	Magasin
+BPF-8601-171	2026-05-20	 hôtel  les tilleuls  	P11	20	Magasin
+BPF-8601-172	2026-05-20	Laboratoire Analyses Plus	P08	10	Site web
+BPF-8601-173	2026-05-20	 hôtel les  tilleuls  	P05	1	Magasin
+BPF-8601-174	2026-05-22	HÔTEL les TILLEULS	P04	1	Magasin
+BPF-8601-175	2026-05-23	 menuiserie bouzid  	P03	1	Magasin
+BPF-8601-176	2026-05-23	CRÈCHE LES PETITS PAS	P09	4	Site web
+BPF-8601-177	2026-05-24	 AGENCE MERCIER IMMOBILIER  	P08	5	Téléphone
+BPF-8601-178	2026-05-25	 imprimerie du stade  	P06	3	Site web
+BPF-8601-179	2026-05-25	menuiserie bouzid	P05	3	Téléphone
+BPF-8601-180	2026-05-25	Crèche Les Petits Pas	P06	1	Magasin
+BPF-8601-181	2026-05-26	 MENUISERIE  BOUZID	P06	1	Téléphone
+BPF-8601-182	2026-05-26	Imprimerie Du Stade	P10	2	Magasin
+BPF-8601-183	2026-05-27	CRÈCHE  les petits pas	P01	10	Téléphone
+BPF-8601-184	2026-05-28	Imprimerie Du Stade	P07	5	Magasin
+BPF-8601-185	2026-05-29	 TAXI PLAINE EXPRESS	P09	2	Site web
+BPF-8601-186	2026-05-30	 AGENCE MERCIER IMMOBILIER	P11	50	Téléphone
+BPF-8601-187	2026-05-31	Épicerie Nguyen Et Fils	P06	4	Magasin
+BPF-8601-188	2026-05-31	Imprimerie Du Stade	P11	40	Site web
+BPF-8601-189	2026-05-31	agence  mercier IMMOBILIER	P05	1	Site web
+BPF-8601-190	2026-06-01	TRAITEUR SAVEURS D'ASIE  	P09	2	Magasin
+BPF-8601-191	2026-06-02	pressing moderne	P09	6	Téléphone
+BPF-8601-192	2026-06-03	CRÈCHE LES PETITS PAS	P03	5	Téléphone
+BPF-8601-193	2026-06-03	Restaurant Le Saint-Do	P04	4	Magasin
+BPF-8601-194	2026-06-03	Imprimerie Du Stade	P03	1	Téléphone
+BPF-8601-195	2026-06-06	 épicerie nguyen et FILS  	P04	6	Site web
+BPF-8601-196	2026-06-07	hôtel les  tilleuls	P06	1	Site web
+BPF-8601-197	2026-06-10	Imprimerie Du Stade	P05	2	Magasin
+BPF-8601-198	2026-06-11	pressing  moderne	P02	2	Magasin
+BPF-8601-199	2026-06-14	TAXI PLAINE EXPRESS  	P01	50	Téléphone
+BPF-8601-200	2026-06-14	Crèche Les Petits Pas	P11	40	Magasin
+BPF-8601-201	2026-06-15	Menuiserie Bouzid	P09	1	Magasin
+BPF-8601-202	2026-06-15	PRESSING MODERNE  	P09	8	Site web
+BPF-8601-203	2026-06-15	Hôtel Les Tilleuls	P05	4	Téléphone
+BPF-8601-204	2026-06-16	Hôtel Les Tilleuls	P10	30	Magasin
+BPF-8601-205	2026-06-16	ÉPICERIE NGUYEN ET  FILS  	P01	10	Magasin
+BPF-8601-206	2026-06-16	 menuiserie  bouzid  	P11	20	Site web
+BPF-8601-207	2026-06-16	 AGENCE MERCIER IMMOBILIER  	P01	100	Téléphone
+BPF-8601-208	2026-06-16	Crèche Les Petits Pas	P04	2	Magasin
+BPF-8601-209	2026-06-16	Restaurant Le Saint-Do	P11	5	Magasin
+BPF-8601-210	2026-06-16	imprimerie du  stade  	P03	2	Magasin
+BPF-8601-211	2026-06-17	 AGENCE MERCIER IMMOBILIER	P03	5	Magasin
+BPF-8601-212	2026-06-19	AGENCE MERCIER IMMOBILIER	P10	5	Magasin
+BPF-8601-213	2026-06-20	agence mercier immobilier	P06	2	Magasin
+BPF-8601-214	2026-06-20	Épicerie Nguyen Et Fils	P08	2	Site web
+BPF-8601-215	2026-06-23	Épicerie Nguyen Et Fils	P04	1	Magasin
+BPF-8601-216	2026-06-24	laboratoire analyses plus	P03	2	Site web
+BPF-8601-217	2026-06-24	Imprimerie Du Stade	P08	10	Magasin
+BPF-8601-218	2026-06-27	Épicerie Nguyen Et Fils	P02	5	Site web
+BPF-8601-219	2026-06-28	Pressing Moderne	P05	2	Magasin

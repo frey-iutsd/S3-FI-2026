@@ -1,0 +1,182 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3096-001	2026-01-02	agence  mercier immobilier	P11	5	Magasin
+BPF-3096-002	2026-01-04	crèche les  petits pas	P03	2	Téléphone
+BPF-3096-003	2026-01-05	Fleurs Et Compagnie	P03	4	Site web
+BPF-3096-004	2026-01-06	 fleurs et  compagnie	P04	4	Magasin
+BPF-3096-005	2026-01-06	 HÔTEL LES TILLEULS	P07	2	Téléphone
+BPF-3096-006	2026-01-08	FLEURS ET compagnie	P04	1	Site web
+BPF-3096-007	2026-01-08	Optique Rousseau	P08	8	Site web
+BPF-3096-008	2026-01-09	fleurs et  compagnie	P05	4	Site web
+BPF-3096-009	2026-01-10	restaurant le saint-do	P05	2	Téléphone
+BPF-3096-010	2026-01-11	Optique Rousseau	P02	3	Site web
+BPF-3096-011	2026-01-13	optique  ROUSSEAU  	P05	4	Site web
+BPF-3096-012	2026-01-14	Menuiserie Bouzid	P09	4	Magasin
+BPF-3096-013	2026-01-14	Restaurant Le Saint-Do	P05	1	Magasin
+BPF-3096-014	2026-01-15	Optique Rousseau	P03	4	Site web
+BPF-3096-015	2026-01-16	optique rousseau	P10	2	Magasin
+BPF-3096-016	2026-01-17	FLEURS et COMPAGNIE  	P01	10	Magasin
+BPF-3096-017	2026-01-17	PRESSING  MODERNE  	P09	8	Magasin
+BPF-3096-018	2026-01-17	crèche les petits  pas	P09	6	Magasin
+BPF-3096-019	2026-01-19	GARAGE DIALLO AUTO	P11	20	Téléphone
+BPF-3096-020	2026-01-19	 GARAGE DIALLO  auto  	P07	2	Magasin
+BPF-3096-021	2026-01-19	FLEURS  ET COMPAGNIE	P08	3	Téléphone
+BPF-3096-022	2026-01-20	HÔTEL LES TILLEULS  	P05	3	Téléphone
+BPF-3096-023	2026-01-21	TRAITEUR SAVEURS D'ASIE	P01	25	Magasin
+BPF-3096-024	2026-01-22	optique  rousseau	P11	20	Magasin
+BPF-3096-025	2026-01-23	Menuiserie Bouzid	P04	4	Magasin
+BPF-3096-026	2026-01-23	Garage Diallo Auto	P02	1	Site web
+BPF-3096-027	2026-01-24	hôtel les TILLEULS	P03	3	Site web
+BPF-3096-028	2026-01-24	Optique Rousseau	P05	1	Téléphone
+BPF-3096-029	2026-01-24	Optique Rousseau	P09	8	Magasin
+BPF-3096-030	2026-01-26	 GARAGE DIALLO  AUTO	P09	8	Magasin
+BPF-3096-031	2026-01-27	AGENCE  MERCIER IMMOBILIER	P02	3	Site web
+BPF-3096-032	2026-01-28	Optique Rousseau	P02	2	Magasin
+BPF-3096-033	2026-01-30	Agence Mercier Immobilier	P10	5	Site web
+BPF-3096-034	2026-01-30	Garage Diallo Auto	P10	20	Magasin
+BPF-3096-035	2026-01-30	FLEURS ET  compagnie	P10	10	Magasin
+BPF-3096-036	2026-02-01	MENUISERIE  BOUZID	P09	2	Magasin
+BPF-3096-037	2026-02-01	Hôtel Les Tilleuls	P05	2	Téléphone
+BPF-3096-038	2026-02-04	Fleurs Et Compagnie	P06	1	Magasin
+BPF-3096-039	2026-02-04	Hôtel Les Tilleuls	P10	30	Magasin
+BPF-3096-040	2026-02-05	FLEURS ET COMPAGNIE  	P01	5	Magasin
+BPF-3096-041	2026-02-06	hôtel les tilleuls  	P08	3	Magasin
+BPF-3096-042	2026-02-06	HÔTEL  LES TILLEULS	P01	50	Magasin
+BPF-3096-043	2026-02-07	PRESSING MODERNE	P01	10	Magasin
+BPF-3096-044	2026-02-08	Fleurs Et Compagnie	P03	5	Site web
+BPF-3096-045	2026-02-08	Crèche Les Petits Pas	P04	1	Site web
+BPF-3096-046	2026-02-08	crèche les petits pas  	P06	2	Site web
+BPF-3096-047	2026-02-09	Fleurs Et Compagnie	P05	2	Site web
+BPF-3096-048	2026-02-09	restaurant  le saint-do	P10	30	Magasin
+BPF-3096-049	2026-02-14	agence MERCIER immobilier	P02	4	Site web
+BPF-3096-050	2026-02-14	Agence Mercier Immobilier	P05	1	Site web
+BPF-3096-051	2026-02-15	Pressing Moderne	P02	2	Site web
+BPF-3096-052	2026-02-15	GARAGE DIALLO AUTO	P02	1	Site web
+BPF-3096-053	2026-02-16	Hôtel Les Tilleuls	P11	10	Site web
+BPF-3096-054	2026-02-16	Garage Diallo Auto	P05	3	Site web
+BPF-3096-055	2026-02-18	 garage diallo auto	P02	10	Magasin
+BPF-3096-056	2026-02-20	PRESSING MODERNE  	P05	2	Magasin
+BPF-3096-057	2026-02-20	OPTIQUE  ROUSSEAU	P03	4	Site web
+BPF-3096-058	2026-02-23	bureau d'études  lambert	P04	1	Site web
+BPF-3096-059	2026-02-25	hôtel  les tilleuls	P04	2	Téléphone
+BPF-3096-060	2026-02-25	Restaurant Le Saint-Do	P06	2	Magasin
+BPF-3096-061	2026-02-28	Bureau D'études Lambert	P11	20	Magasin
+BPF-3096-062	2026-02-28	Hôtel Les Tilleuls	P05	2	Magasin
+BPF-3096-063	2026-03-01	RESTAURANT LE  SAINT-DO  	P10	20	Site web
+BPF-3096-064	2026-03-01	 HÔTEL LES TILLEULS	P01	40	Site web
+BPF-3096-065	2026-03-02	Pressing Moderne	P03	3	Magasin
+BPF-3096-066	2026-03-03	garage diallo  auto	P07	3	Site web
+BPF-3096-067	2026-03-05	 AGENCE MERCIER IMMOBILIER  	P05	3	Magasin
+BPF-3096-068	2026-03-06	PRESSING  moderne  	P11	50	Magasin
+BPF-3096-069	2026-03-12	Hôtel Les Tilleuls	P11	10	Magasin
+BPF-3096-070	2026-03-13	 agence mercier immobilier	P05	1	Magasin
+BPF-3096-071	2026-03-14	HÔTEL LES TILLEULS  	P01	25	Magasin
+BPF-3096-072	2026-03-16	FLEURS  ET COMPAGNIE  	P06	4	Magasin
+BPF-3096-073	2026-03-16	 hôtel les tilleuls	P05	1	Magasin
+BPF-3096-074	2026-03-17	Pressing Moderne	P01	10	Magasin
+BPF-3096-075	2026-03-18	Pressing Moderne	P09	6	Magasin
+BPF-3096-076	2026-03-18	Restaurant Le Saint-Do	P08	2	Magasin
+BPF-3096-077	2026-03-19	 garage diallo auto	P02	10	Site web
+BPF-3096-078	2026-03-19	 RESTAURANT le  SAINT-DO	P09	6	Magasin
+BPF-3096-079	2026-03-21	 PRESSING MODERNE  	P01	50	Magasin
+BPF-3096-080	2026-03-21	Fleurs Et Compagnie	P05	2	Magasin
+BPF-3096-081	2026-03-22	 pressing moderne  	P02	3	Site web
+BPF-3096-082	2026-03-22	Optique Rousseau	P03	3	Magasin
+BPF-3096-083	2026-03-23	Crèche Les Petits Pas	P09	2	Magasin
+BPF-3096-084	2026-03-23	RESTAURANT LE saint-do	P11	20	Site web
+BPF-3096-085	2026-03-26	Traiteur Saveurs D'asie	P06	2	Magasin
+BPF-3096-086	2026-03-26	Crèche Les Petits Pas	P08	2	Site web
+BPF-3096-087	2026-03-28	Pressing Moderne	P07	3	Magasin
+BPF-3096-088	2026-03-29	GARAGE DIALLO AUTO	P02	3	Site web
+BPF-3096-089	2026-03-29	menuiserie  bouzid	P08	8	Magasin
+BPF-3096-090	2026-03-30	fleurs  et compagnie  	P06	4	Téléphone
+BPF-3096-091	2026-03-30	Agence Mercier Immobilier	P08	2	Site web
+BPF-3096-092	2026-03-31	hôtel les tilleuls	P05	1	Magasin
+BPF-3096-093	2026-03-31	GARAGE diallo auto	P01	10	Téléphone
+BPF-3096-094	2026-03-31	 fleurs ET COMPAGNIE	P08	8	Site web
+BPF-3096-095	2026-04-01	Optique Rousseau	P04	1	Magasin
+BPF-3096-096	2026-04-02	 BUREAU D'ÉTUDES LAMBERT	P01	10	Magasin
+BPF-3096-097	2026-04-03	Optique Rousseau	P03	2	Site web
+BPF-3096-098	2026-04-04	Fleurs Et Compagnie	P04	6	Téléphone
+BPF-3096-099	2026-04-05	optique rousseau	P02	10	Magasin
+BPF-3096-100	2026-04-05	Bureau D'études Lambert	P08	8	Site web
+BPF-3096-101	2026-04-07	OPTIQUE ROUSSEAU  	P05	2	Magasin
+BPF-3096-102	2026-04-07	Agence Mercier Immobilier	P04	2	Site web
+BPF-3096-103	2026-04-08	 GARAGE  DIALLO AUTO	P05	1	Magasin
+BPF-3096-104	2026-04-08	Optique Rousseau	P08	2	Site web
+BPF-3096-105	2026-04-10	Bureau D'études Lambert	P01	25	Site web
+BPF-3096-106	2026-04-11	garage DIALLO AUTO	P09	4	Site web
+BPF-3096-107	2026-04-12	Coiffure L'instant	P11	20	Magasin
+BPF-3096-108	2026-04-12	Traiteur Saveurs D'asie	P10	2	Magasin
+BPF-3096-109	2026-04-13	Optique Rousseau	P07	1	Site web
+BPF-3096-110	2026-04-13	Pressing Moderne	P05	1	Site web
+BPF-3096-111	2026-04-15	agence MERCIER IMMOBILIER	P08	5	Site web
+BPF-3096-112	2026-04-16	MENUISERIE  bouzid	P06	4	Magasin
+BPF-3096-113	2026-04-17	restaurant  le saint-do	P10	10	Magasin
+BPF-3096-114	2026-04-19	garage diallo  auto  	P09	4	Site web
+BPF-3096-115	2026-04-21	Coiffure L'instant	P09	1	Téléphone
+BPF-3096-116	2026-04-22	 COIFFURE L'INSTANT	P03	6	Magasin
+BPF-3096-117	2026-04-24	restaurant le saint-do	P05	1	Magasin
+BPF-3096-118	2026-04-24	FLEURS ET  COMPAGNIE	P04	2	Magasin
+BPF-3096-119	2026-04-24	Menuiserie Bouzid	P05	4	Magasin
+BPF-3096-120	2026-04-25	HÔTEL LES  TILLEULS	P11	40	Téléphone
+BPF-3096-121	2026-04-28	Traiteur Saveurs D'asie	P08	2	Site web
+BPF-3096-122	2026-04-29	Fleurs Et Compagnie	P04	1	Magasin
+BPF-3096-123	2026-05-03	menuiserie bouzid	P05	2	Site web
+BPF-3096-124	2026-05-03	Garage Diallo Auto	P11	10	Magasin
+BPF-3096-125	2026-05-04	 FLEURS ET COMPAGNIE	P09	2	Magasin
+BPF-3096-126	2026-05-05	OPTIQUE  ROUSSEAU  	P02	3	Magasin
+BPF-3096-127	2026-05-06	Bureau D'études Lambert	P05	2	Téléphone
+BPF-3096-128	2026-05-09	Traiteur Saveurs D'asie	P08	10	Site web
+BPF-3096-129	2026-05-09	garage diallo auto	P07	1	Site web
+BPF-3096-130	2026-05-10	Pressing Moderne	P02	5	Magasin
+BPF-3096-131	2026-05-10	RESTAURANT LE SAINT-DO	P01	40	Site web
+BPF-3096-132	2026-05-13	 COIFFURE L'INSTANT	P01	10	Magasin
+BPF-3096-133	2026-05-13	MENUISERIE BOUZID	P02	2	Téléphone
+BPF-3096-134	2026-05-14	agence mercier immobilier	P01	100	Téléphone
+BPF-3096-135	2026-05-17	CRÈCHE LES PETITS PAS	P04	3	Magasin
+BPF-3096-136	2026-05-19	hôtel les tilleuls	P06	1	Magasin
+BPF-3096-137	2026-05-21	Fleurs Et Compagnie	P11	20	Site web
+BPF-3096-138	2026-05-23	Hôtel Les Tilleuls	P05	3	Téléphone
+BPF-3096-139	2026-05-23	Hôtel Les Tilleuls	P02	2	Magasin
+BPF-3096-140	2026-05-24	HÔTEL LES TILLEULS  	P09	6	Magasin
+BPF-3096-141	2026-05-29	 hôtel les  tilleuls	P05	1	Magasin
+BPF-3096-142	2026-05-30	Pressing Moderne	P07	1	Site web
+BPF-3096-143	2026-05-31	Pressing Moderne	P07	5	Magasin
+BPF-3096-144	2026-05-31	Agence Mercier Immobilier	P05	1	Magasin
+BPF-3096-145	2026-06-01	BUREAU  D'ÉTUDES LAMBERT	P08	5	Magasin
+BPF-3096-146	2026-06-01	Hôtel Les Tilleuls	P08	8	Site web
+BPF-3096-147	2026-06-03	restaurant le saint-do	P07	1	Magasin
+BPF-3096-148	2026-06-03	TRAITEUR SAVEURS D'ASIE  	P05	2	Site web
+BPF-3096-149	2026-06-04	HÔTEL les tilleuls	P07	5	Magasin
+BPF-3096-150	2026-06-05	OPTIQUE ROUSSEAU  	P04	6	Magasin
+BPF-3096-151	2026-06-06	Hôtel Les Tilleuls	P02	2	Site web
+BPF-3096-152	2026-06-10	HÔTEL LES  TILLEULS  	P05	1	Site web
+BPF-3096-153	2026-06-10	 bureau d'études LAMBERT	P02	4	Site web
+BPF-3096-154	2026-06-10	RESTAURANT LE SAINT-DO  	P07	1	Magasin
+BPF-3096-155	2026-06-11	Fleurs Et Compagnie	P04	1	Site web
+BPF-3096-156	2026-06-12	 agence mercier immobilier	P04	1	Magasin
+BPF-3096-157	2026-06-12	 agence MERCIER IMMOBILIER	P01	10	Site web
+BPF-3096-158	2026-06-14	HÔTEL LES TILLEULS  	P08	1	Téléphone
+BPF-3096-159	2026-06-14	 GARAGE DIALLO AUTO	P11	20	Téléphone
+BPF-3096-160	2026-06-14	fleurs  et compagnie	P06	2	Téléphone
+BPF-3096-161	2026-06-15	RESTAURANT LE saint-do	P07	5	Téléphone
+BPF-3096-162	2026-06-18	Garage Diallo Auto	P05	4	Site web
+BPF-3096-163	2026-06-19	Hôtel Les Tilleuls	P07	2	Site web
+BPF-3096-164	2026-06-20	Pressing Moderne	P07	2	Magasin
+BPF-3096-165	2026-06-20	Bureau D'études Lambert	P09	4	Téléphone
+BPF-3096-166	2026-06-22	CRÈCHE LES PETITS PAS	P05	1	Site web
+BPF-3096-167	2026-06-22	Agence Mercier Immobilier	P01	40	Magasin
+BPF-3096-168	2026-06-25	Traiteur Saveurs D'asie	P06	1	Site web
+BPF-3096-169	2026-06-25	 HÔTEL LES TILLEULS	P09	2	Magasin
+BPF-3096-170	2026-06-26	PRESSING MODERNE	P02	10	Magasin
+BPF-3096-171	2026-06-26	restaurant le  saint-do	P03	5	Magasin
+BPF-3096-172	2026-06-26	Garage Diallo Auto	P11	5	Magasin
+BPF-3096-173	2026-06-27	Restaurant Le Saint-Do	P05	4	Magasin
+BPF-3096-174	2026-06-27	BUREAU D'ÉTUDES lambert	P08	10	Magasin
+BPF-3096-175	2026-06-28	coiffure  l'instant	P11	40	Magasin
+BPF-3096-176	2026-06-28	 MENUISERIE BOUZID	P09	6	Site web
+BPF-3096-177	2026-06-28	RESTAURANT LE SAINT-DO	P09	6	Site web
+BPF-3096-178	2026-06-29	pressing  moderne	P05	4	Magasin
+BPF-3096-179	2026-06-29	RESTAURANT LE saint-do	P10	20	Site web
+BPF-3096-180	2026-06-30	 RESTAURANT LE SAINT-DO	P06	4	Site web
+BPF-3096-181	2026-06-30	Agence Mercier Immobilier	P01	25	Magasin

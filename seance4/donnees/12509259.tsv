@@ -1,0 +1,189 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4618-001	2026-01-02	Imprimerie Du Stade	P11	20	Magasin
+BPF-4618-002	2026-01-03	Boulangerie Le Fournil	P11	20	Magasin
+BPF-4618-003	2026-01-03	 RESTAURANT LE  SAINT-DO	P11	50	Magasin
+BPF-4618-004	2026-01-04	hôtel les tilleuls	P05	4	Téléphone
+BPF-4618-005	2026-01-04	Boulangerie Le Fournil	P01	100	Site web
+BPF-4618-006	2026-01-07	agence  mercier immobilier  	P06	3	Site web
+BPF-4618-007	2026-01-07	 HÔTEL LES TILLEULS	P09	2	Site web
+BPF-4618-008	2026-01-11	 hôtel les tilleuls	P11	10	Téléphone
+BPF-4618-009	2026-01-12	auto-école  camara	P05	2	Téléphone
+BPF-4618-010	2026-01-13	HÔTEL les  tilleuls  	P02	10	Magasin
+BPF-4618-011	2026-01-13	RESTAURANT LE SAINT-DO	P10	30	Site web
+BPF-4618-012	2026-01-14	Agence Mercier Immobilier	P04	2	Magasin
+BPF-4618-013	2026-01-14	Crèche Les Petits Pas	P04	1	Site web
+BPF-4618-014	2026-01-15	Hôtel Les Tilleuls	P06	3	Magasin
+BPF-4618-015	2026-01-15	Transports Kaya	P02	2	Magasin
+BPF-4618-016	2026-01-16	 transports kaya	P01	100	Site web
+BPF-4618-017	2026-01-17	RESTAURANT  le saint-do  	P10	2	Magasin
+BPF-4618-018	2026-01-19	Crèche Les Petits Pas	P10	30	Site web
+BPF-4618-019	2026-01-19	agence mercier immobilier  	P04	2	Site web
+BPF-4618-020	2026-01-20	Restaurant Le Saint-Do	P01	40	Magasin
+BPF-4618-021	2026-01-20	Transports Kaya	P10	20	Magasin
+BPF-4618-022	2026-01-21	Auto-École Camara	P04	2	Site web
+BPF-4618-023	2026-01-21	 AUTO-ÉCOLE CAMARA	P04	1	Téléphone
+BPF-4618-024	2026-01-21	AUTO-ÉCOLE CAMARA	P10	20	Site web
+BPF-4618-025	2026-01-22	Laboratoire Analyses Plus	P08	5	Magasin
+BPF-4618-026	2026-01-22	HÔTEL les tilleuls	P10	30	Téléphone
+BPF-4618-027	2026-01-23	Crèche Les Petits Pas	P01	10	Téléphone
+BPF-4618-028	2026-01-26	coiffure  l'instant	P11	20	Site web
+BPF-4618-029	2026-01-29	 transports kaya  	P01	50	Site web
+BPF-4618-030	2026-01-29	TAXI PLAINE  EXPRESS	P01	5	Téléphone
+BPF-4618-031	2026-01-30	TAXI PLAINE EXPRESS	P01	10	Magasin
+BPF-4618-032	2026-01-31	Auto-École Camara	P11	40	Magasin
+BPF-4618-033	2026-01-31	AUTO-ÉCOLE CAMARA	P09	2	Site web
+BPF-4618-034	2026-02-02	Crèche Les Petits Pas	P11	40	Téléphone
+BPF-4618-035	2026-02-03	Boulangerie Le Fournil	P07	1	Magasin
+BPF-4618-036	2026-02-04	Crèche Les Petits Pas	P02	1	Site web
+BPF-4618-037	2026-02-08	imprimerie DU  stade  	P10	10	Magasin
+BPF-4618-038	2026-02-08	Boulangerie Le Fournil	P10	20	Magasin
+BPF-4618-039	2026-02-09	Transports Kaya	P02	4	Magasin
+BPF-4618-040	2026-02-12	Agence Mercier Immobilier	P02	5	Magasin
+BPF-4618-041	2026-02-12	Imprimerie Du Stade	P05	1	Magasin
+BPF-4618-042	2026-02-12	Hôtel Les Tilleuls	P01	40	Magasin
+BPF-4618-043	2026-02-13	Auto-École Camara	P11	10	Magasin
+BPF-4618-044	2026-02-14	Hôtel Les Tilleuls	P11	20	Magasin
+BPF-4618-045	2026-02-14	Taxi Plaine Express	P02	10	Site web
+BPF-4618-046	2026-02-15	Auto-École Camara	P10	2	Magasin
+BPF-4618-047	2026-02-15	Transports Kaya	P10	30	Site web
+BPF-4618-048	2026-02-15	coiffure  l'instant  	P02	2	Magasin
+BPF-4618-049	2026-02-18	librairie folies d'encre	P09	6	Site web
+BPF-4618-050	2026-02-19	Boulangerie Le Fournil	P04	4	Magasin
+BPF-4618-051	2026-02-20	Hôtel Les Tilleuls	P06	3	Magasin
+BPF-4618-052	2026-02-20	RESTAURANT LE  SAINT-DO	P03	2	Magasin
+BPF-4618-053	2026-02-21	AGENCE  MERCIER IMMOBILIER	P01	20	Site web
+BPF-4618-054	2026-02-21	TRANSPORTS KAYA	P07	1	Magasin
+BPF-4618-055	2026-02-22	Imprimerie Du Stade	P08	3	Site web
+BPF-4618-056	2026-02-23	Laboratoire Analyses Plus	P02	3	Magasin
+BPF-4618-057	2026-02-24	Auto-École Camara	P10	5	Magasin
+BPF-4618-058	2026-02-24	coiffure l'instant	P02	3	Site web
+BPF-4618-059	2026-02-27	Librairie Folies D'encre	P02	5	Magasin
+BPF-4618-060	2026-02-28	Boulangerie Le Fournil	P02	1	Magasin
+BPF-4618-061	2026-02-28	Imprimerie Du Stade	P09	2	Site web
+BPF-4618-062	2026-03-02	AUTO-ÉCOLE CAMARA	P05	4	Téléphone
+BPF-4618-063	2026-03-05	TRANSPORTS  KAYA	P03	2	Téléphone
+BPF-4618-064	2026-03-05	BOULANGERIE LE  FOURNIL	P10	30	Téléphone
+BPF-4618-065	2026-03-05	COIFFURE  L'INSTANT  	P04	2	Magasin
+BPF-4618-066	2026-03-05	CRÈCHE LES  PETITS PAS	P06	1	Site web
+BPF-4618-067	2026-03-06	Hôtel Les Tilleuls	P10	2	Magasin
+BPF-4618-068	2026-03-09	Restaurant Le Saint-Do	P08	5	Téléphone
+BPF-4618-069	2026-03-10	Imprimerie Du Stade	P05	2	Magasin
+BPF-4618-070	2026-03-13	Imprimerie Du Stade	P10	10	Magasin
+BPF-4618-071	2026-03-13	TRANSPORTS KAYA	P04	2	Site web
+BPF-4618-072	2026-03-14	Imprimerie Du Stade	P01	20	Site web
+BPF-4618-073	2026-03-14	Boulangerie Le Fournil	P03	1	Téléphone
+BPF-4618-074	2026-03-16	restaurant  le saint-do  	P03	6	Magasin
+BPF-4618-075	2026-03-16	IMPRIMERIE DU STADE  	P04	6	Site web
+BPF-4618-076	2026-03-18	imprimerie du stade	P06	3	Site web
+BPF-4618-077	2026-03-20	Boulangerie Le Fournil	P04	2	Site web
+BPF-4618-078	2026-03-20	 restaurant  le saint-do	P10	5	Magasin
+BPF-4618-079	2026-03-20	hôtel les tilleuls	P10	10	Magasin
+BPF-4618-080	2026-03-21	AGENCE MERCIER  IMMOBILIER	P07	1	Site web
+BPF-4618-081	2026-03-22	 transports  kaya  	P01	40	Magasin
+BPF-4618-082	2026-03-23	Imprimerie Du Stade	P06	2	Site web
+BPF-4618-083	2026-03-25	Boulangerie Le Fournil	P05	2	Site web
+BPF-4618-084	2026-03-26	TAXI PLAINE  EXPRESS	P01	10	Téléphone
+BPF-4618-085	2026-03-27	hôtel les tilleuls  	P10	2	Site web
+BPF-4618-086	2026-03-28	TRANSPORTS  KAYA	P05	4	Téléphone
+BPF-4618-087	2026-03-29	AUTO-ÉCOLE CAMARA  	P11	20	Téléphone
+BPF-4618-088	2026-03-29	Restaurant Le Saint-Do	P05	1	Site web
+BPF-4618-089	2026-04-03	TRANSPORTS KAYA  	P05	3	Site web
+BPF-4618-090	2026-04-04	Transports Kaya	P07	1	Téléphone
+BPF-4618-091	2026-04-05	 restaurant le saint-do  	P05	2	Magasin
+BPF-4618-092	2026-04-05	librairie folies d'encre	P04	1	Téléphone
+BPF-4618-093	2026-04-05	Coiffure L'instant	P02	5	Site web
+BPF-4618-094	2026-04-09	Librairie Folies D'encre	P06	4	Téléphone
+BPF-4618-095	2026-04-09	Auto-École Camara	P02	1	Téléphone
+BPF-4618-096	2026-04-11	RESTAURANT LE SAINT-DO	P08	1	Site web
+BPF-4618-097	2026-04-11	Restaurant Le Saint-Do	P11	20	Magasin
+BPF-4618-098	2026-04-12	transports kaya	P10	10	Site web
+BPF-4618-099	2026-04-12	 hôtel les  tilleuls	P09	8	Téléphone
+BPF-4618-100	2026-04-12	Agence Mercier Immobilier	P01	10	Magasin
+BPF-4618-101	2026-04-13	 HÔTEL LES TILLEULS	P06	1	Site web
+BPF-4618-102	2026-04-13	restaurant le saint-do	P04	6	Site web
+BPF-4618-103	2026-04-13	Coiffure L'instant	P10	2	Magasin
+BPF-4618-104	2026-04-15	 RESTAURANT LE SAINT-DO	P09	2	Téléphone
+BPF-4618-105	2026-04-15	 TAXI plaine EXPRESS	P03	1	Site web
+BPF-4618-106	2026-04-17	 AGENCE MERCIER IMMOBILIER  	P06	4	Magasin
+BPF-4618-107	2026-04-18	 agence MERCIER IMMOBILIER	P02	1	Site web
+BPF-4618-108	2026-04-21	Agence Mercier Immobilier	P04	3	Téléphone
+BPF-4618-109	2026-04-21	 crèche LES PETITS pas  	P02	10	Site web
+BPF-4618-110	2026-04-22	COIFFURE L'INSTANT	P02	2	Magasin
+BPF-4618-111	2026-04-22	COIFFURE  L'INSTANT	P04	2	Site web
+BPF-4618-112	2026-04-23	 AGENCE MERCIER IMMOBILIER  	P06	1	Magasin
+BPF-4618-113	2026-04-27	Auto-École Camara	P04	3	Téléphone
+BPF-4618-114	2026-04-28	Restaurant Le Saint-Do	P02	2	Téléphone
+BPF-4618-115	2026-05-01	 crèche les petits PAS	P01	10	Site web
+BPF-4618-116	2026-05-01	Restaurant Le Saint-Do	P09	6	Téléphone
+BPF-4618-117	2026-05-01	Librairie Folies D'encre	P02	3	Magasin
+BPF-4618-118	2026-05-02	Hôtel Les Tilleuls	P09	2	Magasin
+BPF-4618-119	2026-05-06	AUTO-ÉCOLE  CAMARA	P07	1	Téléphone
+BPF-4618-120	2026-05-06	AGENCE  MERCIER IMMOBILIER	P04	2	Site web
+BPF-4618-121	2026-05-06	Crèche Les Petits Pas	P06	4	Site web
+BPF-4618-122	2026-05-07	restaurant le saint-do  	P11	50	Site web
+BPF-4618-123	2026-05-07	 COIFFURE L'INSTANT	P06	2	Site web
+BPF-4618-124	2026-05-08	restaurant  le saint-do	P01	100	Téléphone
+BPF-4618-125	2026-05-08	Coiffure L'instant	P10	2	Téléphone
+BPF-4618-126	2026-05-09	Agence Mercier Immobilier	P08	5	Téléphone
+BPF-4618-127	2026-05-09	AUTO-ÉCOLE CAMARA	P04	1	Téléphone
+BPF-4618-128	2026-05-10	agence mercier  immobilier	P01	40	Magasin
+BPF-4618-129	2026-05-11	 imprimerie du stade	P02	1	Site web
+BPF-4618-130	2026-05-14	imprimerie du  stade  	P02	2	Magasin
+BPF-4618-131	2026-05-16	AUTO-ÉCOLE  CAMARA	P05	1	Magasin
+BPF-4618-132	2026-05-16	Hôtel Les Tilleuls	P03	10	Site web
+BPF-4618-133	2026-05-16	IMPRIMERIE DU STADE  	P04	2	Magasin
+BPF-4618-134	2026-05-16	auto-école camara	P07	2	Magasin
+BPF-4618-135	2026-05-18	Transports Kaya	P10	10	Site web
+BPF-4618-136	2026-05-18	RESTAURANT LE SAINT-DO	P05	1	Magasin
+BPF-4618-137	2026-05-20	Auto-École Camara	P02	1	Site web
+BPF-4618-138	2026-05-20	 TRANSPORTS  KAYA	P02	3	Téléphone
+BPF-4618-139	2026-05-22	Restaurant Le Saint-Do	P04	4	Site web
+BPF-4618-140	2026-05-22	 CRÈCHE  LES PETITS pas	P11	20	Téléphone
+BPF-4618-141	2026-05-23	Crèche Les Petits Pas	P01	40	Site web
+BPF-4618-142	2026-05-24	crèche  les petits pas	P01	50	Magasin
+BPF-4618-143	2026-05-25	Restaurant Le Saint-Do	P08	2	Magasin
+BPF-4618-144	2026-05-25	 RESTAURANT  LE saint-do  	P03	2	Magasin
+BPF-4618-145	2026-05-25	IMPRIMERIE  DU STADE  	P07	1	Magasin
+BPF-4618-146	2026-05-26	 IMPRIMERIE DU stade	P02	3	Site web
+BPF-4618-147	2026-05-26	Transports Kaya	P07	2	Site web
+BPF-4618-148	2026-05-27	 auto-école camara  	P01	100	Téléphone
+BPF-4618-149	2026-05-27	AUTO-ÉCOLE CAMARA	P02	2	Magasin
+BPF-4618-150	2026-05-27	 LIBRAIRIE FOLIES D'ENCRE	P01	10	Magasin
+BPF-4618-151	2026-05-28	Transports Kaya	P11	20	Magasin
+BPF-4618-152	2026-05-28	Taxi Plaine Express	P02	2	Site web
+BPF-4618-153	2026-05-30	 LABORATOIRE ANALYSES PLUS	P08	1	Site web
+BPF-4618-154	2026-05-31	Agence Mercier Immobilier	P02	2	Magasin
+BPF-4618-155	2026-06-01	Hôtel Les Tilleuls	P01	10	Téléphone
+BPF-4618-156	2026-06-02	Auto-École Camara	P05	1	Magasin
+BPF-4618-157	2026-06-04	 auto-école CAMARA	P11	5	Magasin
+BPF-4618-158	2026-06-05	Restaurant Le Saint-Do	P08	5	Site web
+BPF-4618-159	2026-06-06	COIFFURE l'instant	P09	8	Magasin
+BPF-4618-160	2026-06-06	Crèche Les Petits Pas	P04	1	Magasin
+BPF-4618-161	2026-06-06	laboratoire analyses plus	P04	4	Magasin
+BPF-4618-162	2026-06-06	Crèche Les Petits Pas	P10	30	Téléphone
+BPF-4618-163	2026-06-08	TRANSPORTS  KAYA  	P09	2	Magasin
+BPF-4618-164	2026-06-09	auto-école camara  	P09	2	Site web
+BPF-4618-165	2026-06-10	Hôtel Les Tilleuls	P03	6	Site web
+BPF-4618-166	2026-06-13	Imprimerie Du Stade	P04	2	Site web
+BPF-4618-167	2026-06-14	librairie folies  d'encre	P11	5	Site web
+BPF-4618-168	2026-06-15	RESTAURANT LE SAINT-DO	P01	40	Magasin
+BPF-4618-169	2026-06-16	IMPRIMERIE DU STADE	P08	2	Site web
+BPF-4618-170	2026-06-16	agence mercier immobilier	P04	2	Site web
+BPF-4618-171	2026-06-17	 imprimerie du stade	P11	10	Site web
+BPF-4618-172	2026-06-17	BOULANGERIE LE FOURNIL	P06	2	Magasin
+BPF-4618-173	2026-06-17	Auto-École Camara	P10	10	Site web
+BPF-4618-174	2026-06-19	Imprimerie Du Stade	P11	5	Magasin
+BPF-4618-175	2026-06-19	Imprimerie Du Stade	P02	2	Magasin
+BPF-4618-176	2026-06-21	 restaurant LE saint-do  	P03	10	Site web
+BPF-4618-177	2026-06-23	Restaurant Le Saint-Do	P08	3	Magasin
+BPF-4618-178	2026-06-25	imprimerie DU stade	P11	10	Téléphone
+BPF-4618-179	2026-06-25	AUTO-ÉCOLE  CAMARA  	P03	4	Magasin
+BPF-4618-180	2026-06-25	COIFFURE L'INSTANT  	P04	6	Site web
+BPF-4618-181	2026-06-25	TAXI PLAINE EXPRESS	P03	1	Magasin
+BPF-4618-182	2026-06-26	IMPRIMERIE  DU STADE	P05	1	Site web
+BPF-4618-183	2026-06-26	 transports kaya  	P09	2	Magasin
+BPF-4618-184	2026-06-27	Coiffure L'instant	P10	10	Magasin
+BPF-4618-185	2026-06-28	TAXI PLAINE EXPRESS	P05	2	Site web
+BPF-4618-186	2026-06-28	CRÈCHE LES PETITS pas	P02	5	Site web
+BPF-4618-187	2026-06-28	Boulangerie Le Fournil	P08	2	Magasin
+BPF-4618-188	2026-06-29	restaurant le  saint-do  	P10	30	Site web

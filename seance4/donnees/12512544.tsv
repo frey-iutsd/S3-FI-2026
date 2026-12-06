@@ -1,0 +1,208 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-5890-001	2026-01-02	 épicerie nguyen et fils	P08	5	Magasin
+BPF-5890-002	2026-01-03	 laboratoire analyses plus	P09	2	Site web
+BPF-5890-003	2026-01-03	Boulangerie Le Fournil	P11	10	Site web
+BPF-5890-004	2026-01-03	Transports Kaya	P07	2	Site web
+BPF-5890-005	2026-01-03	Épicerie Nguyen Et Fils	P06	2	Magasin
+BPF-5890-006	2026-01-03	 auto-école  camara	P01	10	Magasin
+BPF-5890-007	2026-01-04	BOULANGERIE  LE FOURNIL	P10	30	Site web
+BPF-5890-008	2026-01-04	 CLINIQUE VÉTÉRINAIRE  DU CANAL	P04	2	Magasin
+BPF-5890-009	2026-01-05	 garage diallo auto	P10	30	Magasin
+BPF-5890-010	2026-01-07	clinique vétérinaire DU canal	P10	30	Magasin
+BPF-5890-011	2026-01-08	Menuiserie Bouzid	P07	2	Site web
+BPF-5890-012	2026-01-10	Boulangerie Le Fournil	P07	5	Magasin
+BPF-5890-013	2026-01-11	 boulangerie LE FOURNIL	P09	1	Téléphone
+BPF-5890-014	2026-01-11	Pressing Moderne	P01	10	Magasin
+BPF-5890-015	2026-01-11	 boulangerie le  fournil  	P07	2	Magasin
+BPF-5890-016	2026-01-13	Clinique Vétérinaire Du Canal	P06	1	Magasin
+BPF-5890-017	2026-01-13	 clinique vétérinaire du canal	P10	20	Magasin
+BPF-5890-018	2026-01-14	ÉPICERIE NGUYEN ET FILS  	P07	1	Téléphone
+BPF-5890-019	2026-01-15	 transports kaya  	P11	5	Site web
+BPF-5890-020	2026-01-17	 CLINIQUE VÉTÉRINAIRE DU CANAL	P10	20	Site web
+BPF-5890-021	2026-01-18	CLINIQUE VÉTÉRINAIRE DU CANAL	P10	10	Téléphone
+BPF-5890-022	2026-01-19	Garage Diallo Auto	P10	10	Magasin
+BPF-5890-023	2026-01-21	Pressing Moderne	P07	2	Site web
+BPF-5890-024	2026-01-22	Boulangerie Le Fournil	P05	2	Magasin
+BPF-5890-025	2026-01-22	Boulangerie Le Fournil	P08	3	Magasin
+BPF-5890-026	2026-01-23	Clinique Vétérinaire Du Canal	P06	3	Magasin
+BPF-5890-027	2026-01-24	boulangerie le fournil  	P11	10	Magasin
+BPF-5890-028	2026-01-24	Garage Diallo Auto	P05	4	Magasin
+BPF-5890-029	2026-01-25	Transports Kaya	P08	8	Magasin
+BPF-5890-030	2026-01-25	 laboratoire analyses  plus  	P11	20	Magasin
+BPF-5890-031	2026-01-27	CLINIQUE  VÉTÉRINAIRE DU CANAL	P11	20	Magasin
+BPF-5890-032	2026-01-27	Librairie Folies D'encre	P10	30	Magasin
+BPF-5890-033	2026-01-28	transports kaya	P07	2	Magasin
+BPF-5890-034	2026-01-28	Auto-École Camara	P11	5	Magasin
+BPF-5890-035	2026-01-28	Boulangerie Le Fournil	P01	10	Magasin
+BPF-5890-036	2026-01-28	Pressing Moderne	P04	1	Téléphone
+BPF-5890-037	2026-01-29	Clinique Vétérinaire Du Canal	P07	1	Site web
+BPF-5890-038	2026-01-30	 CLINIQUE VÉTÉRINAIRE DU  CANAL	P04	4	Magasin
+BPF-5890-039	2026-01-30	Ferreira Rénovation	P07	3	Magasin
+BPF-5890-040	2026-01-30	 BOULANGERIE LE FOURNIL	P08	2	Magasin
+BPF-5890-041	2026-02-01	Pressing Moderne	P09	8	Site web
+BPF-5890-042	2026-02-01	 TRANSPORTS KAYA	P03	1	Site web
+BPF-5890-043	2026-02-03	auto-école CAMARA	P02	3	Magasin
+BPF-5890-044	2026-02-04	Clinique Vétérinaire Du Canal	P10	10	Téléphone
+BPF-5890-045	2026-02-05	auto-école CAMARA	P03	10	Magasin
+BPF-5890-046	2026-02-06	fleurs et compagnie  	P07	2	Magasin
+BPF-5890-047	2026-02-06	 TRANSPORTS KAYA	P06	2	Site web
+BPF-5890-048	2026-02-09	Auto-École Camara	P05	1	Site web
+BPF-5890-049	2026-02-10	Garage Diallo Auto	P04	3	Site web
+BPF-5890-050	2026-02-12	Laboratoire Analyses Plus	P11	20	Magasin
+BPF-5890-051	2026-02-12	AUTO-ÉCOLE CAMARA	P06	1	Site web
+BPF-5890-052	2026-02-13	Pressing Moderne	P03	6	Téléphone
+BPF-5890-053	2026-02-13	Épicerie Nguyen Et Fils	P09	8	Téléphone
+BPF-5890-054	2026-02-14	Librairie Folies D'encre	P11	40	Site web
+BPF-5890-055	2026-02-14	Clinique Vétérinaire Du Canal	P10	30	Magasin
+BPF-5890-056	2026-02-16	Clinique Vétérinaire Du Canal	P05	3	Magasin
+BPF-5890-057	2026-02-16	Pressing Moderne	P10	10	Site web
+BPF-5890-058	2026-02-17	Boulangerie Le Fournil	P03	3	Magasin
+BPF-5890-059	2026-02-18	Librairie Folies D'encre	P11	20	Magasin
+BPF-5890-060	2026-02-20	Garage Diallo Auto	P07	3	Magasin
+BPF-5890-061	2026-02-22	Transports Kaya	P08	1	Site web
+BPF-5890-062	2026-02-22	Fleurs Et Compagnie	P11	5	Site web
+BPF-5890-063	2026-02-24	Épicerie Nguyen Et Fils	P11	50	Site web
+BPF-5890-064	2026-02-24	Boulangerie Le Fournil	P05	1	Site web
+BPF-5890-065	2026-02-27	menuiserie  bouzid	P05	1	Magasin
+BPF-5890-066	2026-02-27	librairie  folies D'ENCRE	P09	1	Magasin
+BPF-5890-067	2026-02-28	auto-école  camara	P10	5	Site web
+BPF-5890-068	2026-02-28	 laboratoire analyses plus	P04	1	Magasin
+BPF-5890-069	2026-03-06	Transports Kaya	P05	1	Site web
+BPF-5890-070	2026-03-06	Épicerie Nguyen Et Fils	P11	40	Magasin
+BPF-5890-071	2026-03-06	Clinique Vétérinaire Du Canal	P04	2	Site web
+BPF-5890-072	2026-03-06	clinique vétérinaire du canal	P10	2	Site web
+BPF-5890-073	2026-03-09	 menuiserie BOUZID	P04	2	Magasin
+BPF-5890-074	2026-03-13	Librairie Folies D'encre	P04	3	Site web
+BPF-5890-075	2026-03-14	laboratoire analyses plus	P06	2	Site web
+BPF-5890-076	2026-03-16	Boulangerie Le Fournil	P07	1	Magasin
+BPF-5890-077	2026-03-16	Boulangerie Le Fournil	P04	4	Site web
+BPF-5890-078	2026-03-16	Auto-École Camara	P02	10	Site web
+BPF-5890-079	2026-03-16	menuiserie  bouzid  	P08	2	Magasin
+BPF-5890-080	2026-03-17	librairie folies D'ENCRE  	P11	5	Site web
+BPF-5890-081	2026-03-17	auto-école camara  	P05	2	Magasin
+BPF-5890-082	2026-03-17	 transports kaya  	P09	6	Magasin
+BPF-5890-083	2026-03-17	LIBRAIRIE folies  D'ENCRE	P05	1	Site web
+BPF-5890-084	2026-03-18	Transports Kaya	P05	1	Téléphone
+BPF-5890-085	2026-03-19	auto-école CAMARA	P10	30	Téléphone
+BPF-5890-086	2026-03-21	Boulangerie Le Fournil	P11	40	Magasin
+BPF-5890-087	2026-03-24	Laboratoire Analyses Plus	P05	1	Magasin
+BPF-5890-088	2026-03-24	garage DIALLO auto	P09	1	Site web
+BPF-5890-089	2026-03-25	transports kaya  	P06	2	Magasin
+BPF-5890-090	2026-03-25	TRANSPORTS KAYA  	P05	3	Magasin
+BPF-5890-091	2026-03-25	Clinique Vétérinaire Du Canal	P03	3	Site web
+BPF-5890-092	2026-03-27	PRESSING moderne  	P11	20	Magasin
+BPF-5890-093	2026-03-28	Boulangerie Le Fournil	P02	10	Magasin
+BPF-5890-094	2026-03-29	Fleurs Et Compagnie	P07	5	Site web
+BPF-5890-095	2026-03-29	Garage Diallo Auto	P06	1	Magasin
+BPF-5890-096	2026-03-30	FLEURS ET COMPAGNIE  	P06	1	Magasin
+BPF-5890-097	2026-04-01	Boulangerie Le Fournil	P02	2	Téléphone
+BPF-5890-098	2026-04-02	boulangerie le  fournil	P05	2	Magasin
+BPF-5890-099	2026-04-02	 transports kaya	P07	2	Site web
+BPF-5890-100	2026-04-04	 AUTO-ÉCOLE CAMARA	P10	10	Magasin
+BPF-5890-101	2026-04-04	laboratoire analyses  plus	P11	50	Téléphone
+BPF-5890-102	2026-04-06	FLEURS  ET COMPAGNIE	P11	50	Magasin
+BPF-5890-103	2026-04-06	Laboratoire Analyses Plus	P10	2	Téléphone
+BPF-5890-104	2026-04-08	auto-école camara  	P05	2	Magasin
+BPF-5890-105	2026-04-08	clinique vétérinaire du canal  	P04	2	Site web
+BPF-5890-106	2026-04-08	laboratoire analyses plus	P07	2	Site web
+BPF-5890-107	2026-04-10	Menuiserie Bouzid	P04	1	Téléphone
+BPF-5890-108	2026-04-13	Fleurs Et Compagnie	P11	20	Site web
+BPF-5890-109	2026-04-13	BOULANGERIE  LE FOURNIL	P01	40	Site web
+BPF-5890-110	2026-04-14	 clinique vétérinaire  du canal	P06	4	Téléphone
+BPF-5890-111	2026-04-14	LIBRAIRIE FOLIES D'ENCRE	P10	2	Magasin
+BPF-5890-112	2026-04-16	CLINIQUE  VÉTÉRINAIRE DU CANAL	P01	40	Téléphone
+BPF-5890-113	2026-04-17	GARAGE DIALLO  AUTO	P10	30	Magasin
+BPF-5890-114	2026-04-18	Clinique Vétérinaire Du Canal	P03	3	Site web
+BPF-5890-115	2026-04-20	GARAGE diallo auto	P11	50	Site web
+BPF-5890-116	2026-04-21	Épicerie Nguyen Et Fils	P03	5	Magasin
+BPF-5890-117	2026-04-22	garage diallo auto  	P11	40	Magasin
+BPF-5890-118	2026-04-24	Fleurs Et Compagnie	P10	10	Téléphone
+BPF-5890-119	2026-04-25	boulangerie le  fournil  	P04	2	Magasin
+BPF-5890-120	2026-04-26	Boulangerie Le Fournil	P10	2	Site web
+BPF-5890-121	2026-04-27	FLEURS ET COMPAGNIE	P05	3	Site web
+BPF-5890-122	2026-04-28	LIBRAIRIE FOLIES  D'ENCRE	P10	20	Magasin
+BPF-5890-123	2026-04-28	CLINIQUE  VÉTÉRINAIRE du canal	P05	3	Téléphone
+BPF-5890-124	2026-04-29	épicerie nguyen et fils  	P02	10	Magasin
+BPF-5890-125	2026-04-29	Laboratoire Analyses Plus	P07	2	Magasin
+BPF-5890-126	2026-04-29	ÉPICERIE  NGUYEN ET FILS	P03	6	Téléphone
+BPF-5890-127	2026-05-01	ferreira rénovation	P11	50	Magasin
+BPF-5890-128	2026-05-01	Transports Kaya	P07	3	Magasin
+BPF-5890-129	2026-05-03	garage  DIALLO AUTO	P11	5	Magasin
+BPF-5890-130	2026-05-03	Clinique Vétérinaire Du Canal	P09	2	Site web
+BPF-5890-131	2026-05-05	 TRANSPORTS  KAYA  	P02	2	Magasin
+BPF-5890-132	2026-05-05	AUTO-ÉCOLE  CAMARA  	P05	2	Téléphone
+BPF-5890-133	2026-05-06	Pressing Moderne	P11	40	Site web
+BPF-5890-134	2026-05-06	Auto-École Camara	P01	40	Magasin
+BPF-5890-135	2026-05-07	Épicerie Nguyen Et Fils	P04	4	Site web
+BPF-5890-136	2026-05-08	Laboratoire Analyses Plus	P05	3	Magasin
+BPF-5890-137	2026-05-10	Transports Kaya	P07	5	Magasin
+BPF-5890-138	2026-05-11	GARAGE  DIALLO auto	P02	1	Téléphone
+BPF-5890-139	2026-05-11	Auto-École Camara	P10	10	Téléphone
+BPF-5890-140	2026-05-12	Auto-École Camara	P11	50	Site web
+BPF-5890-141	2026-05-12	Transports Kaya	P01	5	Magasin
+BPF-5890-142	2026-05-12	 TRANSPORTS  KAYA	P06	1	Magasin
+BPF-5890-143	2026-05-12	AUTO-ÉCOLE CAMARA	P02	2	Téléphone
+BPF-5890-144	2026-05-13	FERREIRA  RÉNOVATION	P08	3	Site web
+BPF-5890-145	2026-05-14	AUTO-ÉCOLE  CAMARA	P09	2	Magasin
+BPF-5890-146	2026-05-14	Garage Diallo Auto	P04	3	Magasin
+BPF-5890-147	2026-05-14	CLINIQUE VÉTÉRINAIRE DU CANAL	P01	25	Site web
+BPF-5890-148	2026-05-15	Fleurs Et Compagnie	P06	1	Téléphone
+BPF-5890-149	2026-05-16	FERREIRA RÉNOVATION  	P01	20	Magasin
+BPF-5890-150	2026-05-17	laboratoire analyses  plus	P10	30	Téléphone
+BPF-5890-151	2026-05-19	Laboratoire Analyses Plus	P05	2	Site web
+BPF-5890-152	2026-05-19	Fleurs Et Compagnie	P01	10	Site web
+BPF-5890-153	2026-05-20	Garage Diallo Auto	P11	5	Téléphone
+BPF-5890-154	2026-05-20	LABORATOIRE ANALYSES  PLUS  	P07	1	Magasin
+BPF-5890-155	2026-05-21	Boulangerie Le Fournil	P07	5	Site web
+BPF-5890-156	2026-05-21	 fleurs et COMPAGNIE	P03	4	Site web
+BPF-5890-157	2026-05-22	Boulangerie Le Fournil	P07	2	Téléphone
+BPF-5890-158	2026-05-22	 laboratoire analyses plus	P11	10	Magasin
+BPF-5890-159	2026-05-24	Fleurs Et Compagnie	P03	4	Magasin
+BPF-5890-160	2026-05-25	 TRANSPORTS  KAYA	P04	4	Site web
+BPF-5890-161	2026-05-26	pressing moderne	P03	6	Site web
+BPF-5890-162	2026-05-26	Boulangerie Le Fournil	P10	2	Magasin
+BPF-5890-163	2026-05-26	Garage Diallo Auto	P11	10	Magasin
+BPF-5890-164	2026-05-27	laboratoire analyses  plus	P02	2	Site web
+BPF-5890-165	2026-05-27	Laboratoire Analyses Plus	P11	40	Site web
+BPF-5890-166	2026-05-28	Clinique Vétérinaire Du Canal	P10	10	Téléphone
+BPF-5890-167	2026-05-30	Épicerie Nguyen Et Fils	P11	5	Magasin
+BPF-5890-168	2026-05-30	MENUISERIE BOUZID  	P09	2	Magasin
+BPF-5890-169	2026-05-31	Boulangerie Le Fournil	P10	10	Téléphone
+BPF-5890-170	2026-06-01	 transports KAYA  	P02	10	Magasin
+BPF-5890-171	2026-06-02	BOULANGERIE  LE FOURNIL	P02	10	Magasin
+BPF-5890-172	2026-06-02	 AUTO-ÉCOLE CAMARA	P10	10	Site web
+BPF-5890-173	2026-06-02	Pressing Moderne	P06	2	Site web
+BPF-5890-174	2026-06-03	Boulangerie Le Fournil	P05	1	Magasin
+BPF-5890-175	2026-06-03	Clinique Vétérinaire Du Canal	P10	2	Site web
+BPF-5890-176	2026-06-04	Auto-École Camara	P02	5	Site web
+BPF-5890-177	2026-06-05	 auto-école camara  	P11	20	Magasin
+BPF-5890-178	2026-06-05	PRESSING MODERNE	P02	2	Téléphone
+BPF-5890-179	2026-06-06	Auto-École Camara	P04	4	Magasin
+BPF-5890-180	2026-06-07	Transports Kaya	P04	2	Téléphone
+BPF-5890-181	2026-06-07	Clinique Vétérinaire Du Canal	P06	3	Site web
+BPF-5890-182	2026-06-09	Laboratoire Analyses Plus	P07	5	Magasin
+BPF-5890-183	2026-06-10	Clinique Vétérinaire Du Canal	P07	5	Site web
+BPF-5890-184	2026-06-11	clinique VÉTÉRINAIRE DU  canal	P11	5	Magasin
+BPF-5890-185	2026-06-13	Fleurs Et Compagnie	P04	3	Téléphone
+BPF-5890-186	2026-06-13	laboratoire analyses plus	P02	2	Téléphone
+BPF-5890-187	2026-06-14	Clinique Vétérinaire Du Canal	P07	1	Magasin
+BPF-5890-188	2026-06-14	 librairie folies d'encre  	P01	25	Téléphone
+BPF-5890-189	2026-06-15	Ferreira Rénovation	P11	40	Site web
+BPF-5890-190	2026-06-15	Pressing Moderne	P11	40	Téléphone
+BPF-5890-191	2026-06-17	fleurs et compagnie  	P10	20	Site web
+BPF-5890-192	2026-06-18	transports kaya	P06	1	Site web
+BPF-5890-193	2026-06-20	Pressing Moderne	P05	3	Site web
+BPF-5890-194	2026-06-20	CLINIQUE VÉTÉRINAIRE du CANAL	P06	2	Magasin
+BPF-5890-195	2026-06-21	Boulangerie Le Fournil	P10	20	Magasin
+BPF-5890-196	2026-06-23	 boulangerie le  fournil	P07	3	Magasin
+BPF-5890-197	2026-06-25	laboratoire  analyses plus  	P02	5	Site web
+BPF-5890-198	2026-06-25	CLINIQUE VÉTÉRINAIRE DU CANAL	P10	10	Magasin
+BPF-5890-199	2026-06-25	Auto-École Camara	P11	20	Site web
+BPF-5890-200	2026-06-26	Pressing Moderne	P08	8	Site web
+BPF-5890-201	2026-06-26	PRESSING MODERNE	P04	1	Site web
+BPF-5890-202	2026-06-27	Clinique Vétérinaire Du Canal	P05	2	Site web
+BPF-5890-203	2026-06-27	AUTO-ÉCOLE  CAMARA	P09	1	Magasin
+BPF-5890-204	2026-06-28	Boulangerie Le Fournil	P01	100	Site web
+BPF-5890-205	2026-06-29	Menuiserie Bouzid	P05	1	Magasin
+BPF-5890-206	2026-06-30	Pressing Moderne	P06	2	Site web
+BPF-5890-207	2026-06-30	AUTO-ÉCOLE  CAMARA	P05	2	Téléphone

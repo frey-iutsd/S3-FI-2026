@@ -1,0 +1,198 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2216-001	2026-01-02	Clinique Vétérinaire Du Canal	P01	5	Magasin
+BPF-2216-002	2026-01-03	GARAGE diallo AUTO  	P10	2	Magasin
+BPF-2216-003	2026-01-04	GARAGE DIALLO AUTO  	P10	30	Magasin
+BPF-2216-004	2026-01-05	Laboratoire Analyses Plus	P07	3	Site web
+BPF-2216-005	2026-01-05	 HÔTEL LES TILLEULS	P09	1	Magasin
+BPF-2216-006	2026-01-06	PRESSING MODERNE	P03	2	Téléphone
+BPF-2216-007	2026-01-06	 ferreira rénovation	P04	4	Site web
+BPF-2216-008	2026-01-07	 fleurs et  compagnie  	P09	1	Site web
+BPF-2216-009	2026-01-07	Restaurant Le Saint-Do	P05	3	Site web
+BPF-2216-010	2026-01-09	FERREIRA RÉNOVATION	P10	10	Magasin
+BPF-2216-011	2026-01-09	 HÔTEL LES  TILLEULS	P05	4	Magasin
+BPF-2216-012	2026-01-14	Clinique Vétérinaire Du Canal	P04	2	Magasin
+BPF-2216-013	2026-01-14	Auto-École Camara	P07	3	Site web
+BPF-2216-014	2026-01-16	 HÔTEL LES tilleuls	P11	20	Magasin
+BPF-2216-015	2026-01-17	Auto-École Camara	P08	2	Magasin
+BPF-2216-016	2026-01-19	PRESSING MODERNE  	P05	2	Téléphone
+BPF-2216-017	2026-01-19	Laboratoire Analyses Plus	P05	4	Téléphone
+BPF-2216-018	2026-01-23	AUTO-ÉCOLE CAMARA	P10	10	Téléphone
+BPF-2216-019	2026-01-24	Pressing Moderne	P11	20	Magasin
+BPF-2216-020	2026-01-24	librairie folies  d'encre	P02	1	Site web
+BPF-2216-021	2026-01-26	MENUISERIE BOUZID	P02	10	Magasin
+BPF-2216-022	2026-01-27	GARAGE DIALLO AUTO	P02	1	Magasin
+BPF-2216-023	2026-01-29	Pressing Moderne	P05	3	Site web
+BPF-2216-024	2026-01-30	garage diallo auto	P04	1	Magasin
+BPF-2216-025	2026-01-30	laboratoire  analyses plus	P01	10	Site web
+BPF-2216-026	2026-01-30	Hôtel Les Tilleuls	P10	10	Magasin
+BPF-2216-027	2026-02-01	Laboratoire Analyses Plus	P07	5	Magasin
+BPF-2216-028	2026-02-03	Traiteur Saveurs D'asie	P05	4	Magasin
+BPF-2216-029	2026-02-03	traiteur SAVEURS  d'asie	P09	6	Magasin
+BPF-2216-030	2026-02-04	 MENUISERIE bouzid  	P02	2	Magasin
+BPF-2216-031	2026-02-05	 traiteur saveurs d'asie  	P05	1	Téléphone
+BPF-2216-032	2026-02-06	Laboratoire Analyses Plus	P04	2	Magasin
+BPF-2216-033	2026-02-07	 LIBRAIRIE FOLIES  D'ENCRE  	P02	4	Téléphone
+BPF-2216-034	2026-02-07	PRESSING MODERNE  	P10	10	Site web
+BPF-2216-035	2026-02-08	librairie folies d'encre  	P03	10	Site web
+BPF-2216-036	2026-02-08	clinique vétérinaire  du canal	P11	10	Téléphone
+BPF-2216-037	2026-02-08	Hôtel Les Tilleuls	P04	1	Magasin
+BPF-2216-038	2026-02-09	clinique vétérinaire du canal  	P09	2	Magasin
+BPF-2216-039	2026-02-09	laboratoire analyses  plus  	P05	2	Magasin
+BPF-2216-040	2026-02-09	Garage Diallo Auto	P04	1	Téléphone
+BPF-2216-041	2026-02-10	traiteur saveurs d'asie	P10	10	Magasin
+BPF-2216-042	2026-02-11	Pressing Moderne	P04	6	Téléphone
+BPF-2216-043	2026-02-11	 hôtel les TILLEULS	P05	4	Site web
+BPF-2216-044	2026-02-12	 HÔTEL LES TILLEULS  	P11	10	Magasin
+BPF-2216-045	2026-02-13	Traiteur Saveurs D'asie	P01	20	Magasin
+BPF-2216-046	2026-02-14	Librairie Folies D'encre	P04	1	Téléphone
+BPF-2216-047	2026-02-14	Clinique Vétérinaire Du Canal	P08	5	Téléphone
+BPF-2216-048	2026-02-16	 LIBRAIRIE folies D'ENCRE  	P03	1	Magasin
+BPF-2216-049	2026-02-17	 MENUISERIE  BOUZID	P09	2	Site web
+BPF-2216-050	2026-02-17	laboratoire  analyses PLUS  	P08	8	Magasin
+BPF-2216-051	2026-02-18	 GARAGE DIALLO AUTO	P09	2	Site web
+BPF-2216-052	2026-02-18	GARAGE DIALLO AUTO	P02	4	Site web
+BPF-2216-053	2026-02-18	LIBRAIRIE FOLIES D'ENCRE	P02	10	Site web
+BPF-2216-054	2026-02-19	Pressing Moderne	P02	10	Magasin
+BPF-2216-055	2026-02-19	TRAITEUR saveurs D'ASIE	P05	2	Site web
+BPF-2216-056	2026-02-22	Auto-École Camara	P01	5	Magasin
+BPF-2216-057	2026-02-25	auto-école  camara	P08	10	Téléphone
+BPF-2216-058	2026-02-26	hôtel LES  TILLEULS	P01	100	Magasin
+BPF-2216-059	2026-02-26	garage  diallo auto	P07	2	Magasin
+BPF-2216-060	2026-02-27	 laboratoire analyses  plus	P11	40	Site web
+BPF-2216-061	2026-02-27	 HÔTEL les tilleuls	P05	2	Magasin
+BPF-2216-062	2026-03-02	Pressing Moderne	P01	10	Magasin
+BPF-2216-063	2026-03-02	menuiserie bouzid	P11	5	Téléphone
+BPF-2216-064	2026-03-04	 HÔTEL LES TILLEULS	P02	5	Magasin
+BPF-2216-065	2026-03-04	 fleurs ET  COMPAGNIE	P11	10	Site web
+BPF-2216-066	2026-03-04	Restaurant Le Saint-Do	P11	50	Magasin
+BPF-2216-067	2026-03-05	Auto-École Camara	P02	10	Site web
+BPF-2216-068	2026-03-07	hôtel les tilleuls	P01	10	Magasin
+BPF-2216-069	2026-03-08	Pressing Moderne	P09	2	Site web
+BPF-2216-070	2026-03-09	MENUISERIE  BOUZID	P10	30	Site web
+BPF-2216-071	2026-03-10	LIBRAIRIE  FOLIES D'ENCRE	P11	20	Téléphone
+BPF-2216-072	2026-03-11	AUTO-ÉCOLE CAMARA	P10	20	Magasin
+BPF-2216-073	2026-03-11	Garage Diallo Auto	P02	10	Site web
+BPF-2216-074	2026-03-12	HÔTEL les TILLEULS	P05	2	Magasin
+BPF-2216-075	2026-03-13	TRAITEUR SAVEURS D'ASIE	P05	3	Site web
+BPF-2216-076	2026-03-13	 hôtel LES TILLEULS  	P01	20	Magasin
+BPF-2216-077	2026-03-13	 auto-école camara	P01	20	Site web
+BPF-2216-078	2026-03-14	Clinique Vétérinaire Du Canal	P07	2	Magasin
+BPF-2216-079	2026-03-14	 traiteur saveurs d'asie	P01	10	Magasin
+BPF-2216-080	2026-03-15	Ferreira Rénovation	P01	100	Magasin
+BPF-2216-081	2026-03-16	Garage Diallo Auto	P10	20	Magasin
+BPF-2216-082	2026-03-17	Pressing Moderne	P03	5	Site web
+BPF-2216-083	2026-03-18	Menuiserie Bouzid	P03	6	Téléphone
+BPF-2216-084	2026-03-18	Fleurs Et Compagnie	P03	5	Téléphone
+BPF-2216-085	2026-03-19	menuiserie  bouzid  	P07	2	Téléphone
+BPF-2216-086	2026-03-19	Hôtel Les Tilleuls	P08	2	Site web
+BPF-2216-087	2026-03-22	Laboratoire Analyses Plus	P01	100	Téléphone
+BPF-2216-088	2026-03-22	Hôtel Les Tilleuls	P09	8	Magasin
+BPF-2216-089	2026-03-23	Auto-École Camara	P01	40	Site web
+BPF-2216-090	2026-03-23	Traiteur Saveurs D'asie	P05	3	Magasin
+BPF-2216-091	2026-03-23	Auto-École Camara	P04	1	Magasin
+BPF-2216-092	2026-03-24	Pressing Moderne	P08	1	Magasin
+BPF-2216-093	2026-03-25	Fleurs Et Compagnie	P03	2	Magasin
+BPF-2216-094	2026-03-26	PRESSING  MODERNE	P08	2	Magasin
+BPF-2216-095	2026-03-26	 RESTAURANT LE SAINT-DO	P02	5	Site web
+BPF-2216-096	2026-03-26	Fleurs Et Compagnie	P01	10	Magasin
+BPF-2216-097	2026-03-26	 garage diallo auto  	P01	40	Site web
+BPF-2216-098	2026-03-27	garage diallo auto	P02	1	Magasin
+BPF-2216-099	2026-03-28	garage diallo auto	P05	4	Magasin
+BPF-2216-100	2026-03-28	Fleurs Et Compagnie	P07	5	Téléphone
+BPF-2216-101	2026-03-29	Pressing Moderne	P08	2	Téléphone
+BPF-2216-102	2026-03-29	restaurant le saint-do  	P06	1	Magasin
+BPF-2216-103	2026-04-01	Ferreira Rénovation	P11	10	Magasin
+BPF-2216-104	2026-04-01	Librairie Folies D'encre	P07	1	Téléphone
+BPF-2216-105	2026-04-02	Garage Diallo Auto	P11	20	Magasin
+BPF-2216-106	2026-04-03	Menuiserie Bouzid	P01	40	Site web
+BPF-2216-107	2026-04-03	Garage Diallo Auto	P07	1	Site web
+BPF-2216-108	2026-04-05	GARAGE diallo auto	P02	3	Téléphone
+BPF-2216-109	2026-04-06	Librairie Folies D'encre	P01	5	Site web
+BPF-2216-110	2026-04-06	auto-école  camara  	P05	2	Magasin
+BPF-2216-111	2026-04-08	Clinique Vétérinaire Du Canal	P09	1	Téléphone
+BPF-2216-112	2026-04-08	Traiteur Saveurs D'asie	P05	3	Site web
+BPF-2216-113	2026-04-09	CLINIQUE VÉTÉRINAIRE DU CANAL  	P10	10	Site web
+BPF-2216-114	2026-04-09	LIBRAIRIE FOLIES D'ENCRE	P10	30	Site web
+BPF-2216-115	2026-04-09	Garage Diallo Auto	P08	3	Magasin
+BPF-2216-116	2026-04-12	Hôtel Les Tilleuls	P09	2	Magasin
+BPF-2216-117	2026-04-13	Ferreira Rénovation	P08	10	Site web
+BPF-2216-118	2026-04-14	 hôtel les  tilleuls	P02	4	Magasin
+BPF-2216-119	2026-04-15	AUTO-ÉCOLE CAMARA	P02	1	Magasin
+BPF-2216-120	2026-04-16	FLEURS et COMPAGNIE	P01	25	Site web
+BPF-2216-121	2026-04-17	Ferreira Rénovation	P08	1	Site web
+BPF-2216-122	2026-04-20	garage diallo auto  	P01	25	Site web
+BPF-2216-123	2026-04-22	Hôtel Les Tilleuls	P04	6	Téléphone
+BPF-2216-124	2026-04-22	laboratoire analyses plus	P08	2	Téléphone
+BPF-2216-125	2026-04-23	Traiteur Saveurs D'asie	P04	2	Magasin
+BPF-2216-126	2026-04-24	 GARAGE DIALLO auto  	P07	1	Magasin
+BPF-2216-127	2026-04-24	 librairie folies d'encre  	P07	1	Téléphone
+BPF-2216-128	2026-04-28	 CLINIQUE VÉTÉRINAIRE DU CANAL	P10	20	Magasin
+BPF-2216-129	2026-04-28	laboratoire analyses plus	P11	40	Site web
+BPF-2216-130	2026-04-29	TRAITEUR saveurs  d'asie	P08	3	Magasin
+BPF-2216-131	2026-05-01	Garage Diallo Auto	P01	50	Site web
+BPF-2216-132	2026-05-02	LIBRAIRIE  FOLIES D'ENCRE	P06	1	Site web
+BPF-2216-133	2026-05-02	Clinique Vétérinaire Du Canal	P07	2	Site web
+BPF-2216-134	2026-05-03	Menuiserie Bouzid	P01	50	Téléphone
+BPF-2216-135	2026-05-03	Laboratoire Analyses Plus	P02	10	Magasin
+BPF-2216-136	2026-05-05	AUTO-ÉCOLE  CAMARA	P03	2	Site web
+BPF-2216-137	2026-05-07	Ferreira Rénovation	P05	2	Magasin
+BPF-2216-138	2026-05-07	 FERREIRA RÉNOVATION  	P05	2	Magasin
+BPF-2216-139	2026-05-08	Hôtel Les Tilleuls	P05	4	Site web
+BPF-2216-140	2026-05-09	Auto-École Camara	P01	10	Site web
+BPF-2216-141	2026-05-10	laboratoire analyses  plus	P04	1	Site web
+BPF-2216-142	2026-05-10	PRESSING moderne  	P10	10	Téléphone
+BPF-2216-143	2026-05-10	 traiteur saveurs d'asie	P03	2	Magasin
+BPF-2216-144	2026-05-12	Traiteur Saveurs D'asie	P09	4	Site web
+BPF-2216-145	2026-05-14	Clinique Vétérinaire Du Canal	P05	2	Magasin
+BPF-2216-146	2026-05-15	CLINIQUE vétérinaire DU canal  	P01	10	Site web
+BPF-2216-147	2026-05-15	 HÔTEL LES TILLEULS	P01	20	Magasin
+BPF-2216-148	2026-05-16	pressing  moderne  	P05	1	Site web
+BPF-2216-149	2026-05-16	hôtel les tilleuls	P04	6	Magasin
+BPF-2216-150	2026-05-16	pressing moderne	P01	5	Téléphone
+BPF-2216-151	2026-05-17	Menuiserie Bouzid	P02	2	Magasin
+BPF-2216-152	2026-05-17	Traiteur Saveurs D'asie	P09	1	Site web
+BPF-2216-153	2026-05-17	 hôtel les tilleuls	P01	50	Magasin
+BPF-2216-154	2026-05-18	Laboratoire Analyses Plus	P10	20	Site web
+BPF-2216-155	2026-05-20	Ferreira Rénovation	P05	2	Magasin
+BPF-2216-156	2026-05-21	HÔTEL  LES TILLEULS	P07	3	Téléphone
+BPF-2216-157	2026-05-21	 auto-école CAMARA	P08	3	Téléphone
+BPF-2216-158	2026-05-22	Librairie Folies D'encre	P02	3	Téléphone
+BPF-2216-159	2026-05-22	Pressing Moderne	P01	100	Magasin
+BPF-2216-160	2026-05-24	Clinique Vétérinaire Du Canal	P07	1	Magasin
+BPF-2216-161	2026-05-24	Clinique Vétérinaire Du Canal	P01	25	Téléphone
+BPF-2216-162	2026-05-24	Laboratoire Analyses Plus	P07	3	Téléphone
+BPF-2216-163	2026-05-25	 FERREIRA RÉNOVATION	P11	10	Site web
+BPF-2216-164	2026-05-26	LIBRAIRIE FOLIES D'ENCRE	P04	1	Magasin
+BPF-2216-165	2026-05-27	Laboratoire Analyses Plus	P11	5	Téléphone
+BPF-2216-166	2026-05-29	LABORATOIRE analyses plus	P02	2	Site web
+BPF-2216-167	2026-05-30	 GARAGE  DIALLO AUTO	P08	5	Magasin
+BPF-2216-168	2026-06-01	Hôtel Les Tilleuls	P05	3	Magasin
+BPF-2216-169	2026-06-01	Laboratoire Analyses Plus	P11	10	Magasin
+BPF-2216-170	2026-06-01	hôtel les tilleuls  	P11	10	Site web
+BPF-2216-171	2026-06-02	 pressing moderne  	P10	2	Téléphone
+BPF-2216-172	2026-06-09	 pressing moderne	P10	10	Site web
+BPF-2216-173	2026-06-10	Fleurs Et Compagnie	P03	3	Magasin
+BPF-2216-174	2026-06-10	Menuiserie Bouzid	P02	10	Téléphone
+BPF-2216-175	2026-06-12	GARAGE DIALLO  AUTO	P05	1	Magasin
+BPF-2216-176	2026-06-12	 fleurs et  compagnie  	P07	1	Magasin
+BPF-2216-177	2026-06-12	Garage Diallo Auto	P07	2	Site web
+BPF-2216-178	2026-06-14	Garage Diallo Auto	P01	100	Site web
+BPF-2216-179	2026-06-15	Laboratoire Analyses Plus	P04	2	Magasin
+BPF-2216-180	2026-06-15	laboratoire analyses plus  	P01	10	Site web
+BPF-2216-181	2026-06-16	traiteur saveurs d'asie  	P09	6	Magasin
+BPF-2216-182	2026-06-18	Clinique Vétérinaire Du Canal	P10	10	Magasin
+BPF-2216-183	2026-06-18	laboratoire analyses  plus	P03	6	Magasin
+BPF-2216-184	2026-06-19	laboratoire analyses plus	P06	2	Magasin
+BPF-2216-185	2026-06-20	Auto-École Camara	P02	10	Magasin
+BPF-2216-186	2026-06-21	Auto-École Camara	P05	3	Site web
+BPF-2216-187	2026-06-22	Traiteur Saveurs D'asie	P06	1	Site web
+BPF-2216-188	2026-06-22	hôtel les  tilleuls	P01	5	Site web
+BPF-2216-189	2026-06-23	 LIBRAIRIE FOLIES D'ENCRE	P07	1	Site web
+BPF-2216-190	2026-06-23	 fleurs et  compagnie	P11	20	Magasin
+BPF-2216-191	2026-06-24	Pressing Moderne	P04	2	Téléphone
+BPF-2216-192	2026-06-25	Laboratoire Analyses Plus	P09	6	Site web
+BPF-2216-193	2026-06-25	FERREIRA RÉNOVATION	P07	2	Magasin
+BPF-2216-194	2026-06-26	Auto-École Camara	P05	2	Magasin
+BPF-2216-195	2026-06-28	traiteur saveurs d'asie  	P07	3	Site web
+BPF-2216-196	2026-06-29	Hôtel Les Tilleuls	P07	5	Téléphone
+BPF-2216-197	2026-06-29	Restaurant Le Saint-Do	P11	10	Site web

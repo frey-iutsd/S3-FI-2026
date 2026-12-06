@@ -1,0 +1,220 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3084-001	2026-01-02	 imprimerie du stade	P03	1	Site web
+BPF-3084-002	2026-01-03	 IMPRIMERIE DU STADE	P08	8	Magasin
+BPF-3084-003	2026-01-04	Ferreira Rénovation	P06	2	Magasin
+BPF-3084-004	2026-01-06	Pharmacie De La Basilique	P11	10	Téléphone
+BPF-3084-005	2026-01-06	CABINET HADDAD  CONSEIL	P03	3	Site web
+BPF-3084-006	2026-01-06	Menuiserie Bouzid	P11	40	Site web
+BPF-3084-007	2026-01-10	 CLINIQUE VÉTÉRINAIRE DU CANAL	P03	6	Téléphone
+BPF-3084-008	2026-01-10	Boulangerie Le Fournil	P04	4	Magasin
+BPF-3084-009	2026-01-11	IMPRIMERIE DU STADE	P02	2	Site web
+BPF-3084-010	2026-01-13	Ferreira Rénovation	P09	2	Téléphone
+BPF-3084-011	2026-01-13	Cabinet Haddad Conseil	P03	2	Téléphone
+BPF-3084-012	2026-01-14	Cabinet Haddad Conseil	P02	3	Magasin
+BPF-3084-013	2026-01-15	Menuiserie Bouzid	P09	1	Site web
+BPF-3084-014	2026-01-16	CABINET HADDAD CONSEIL	P05	1	Magasin
+BPF-3084-015	2026-01-16	FERREIRA  RÉNOVATION	P02	3	Téléphone
+BPF-3084-016	2026-01-17	 ÉPICERIE  NGUYEN ET FILS	P02	5	Magasin
+BPF-3084-017	2026-01-20	pharmacie de la basilique	P03	4	Magasin
+BPF-3084-018	2026-01-20	cabinet haddad CONSEIL	P07	2	Téléphone
+BPF-3084-019	2026-01-20	Boulangerie Le Fournil	P11	50	Magasin
+BPF-3084-020	2026-01-21	Pressing Moderne	P08	2	Téléphone
+BPF-3084-021	2026-01-22	Imprimerie Du Stade	P11	50	Magasin
+BPF-3084-022	2026-01-24	PHARMACIE de la basilique	P07	2	Téléphone
+BPF-3084-023	2026-01-25	 boulangerie le fournil	P08	10	Site web
+BPF-3084-024	2026-01-27	Imprimerie Du Stade	P05	1	Magasin
+BPF-3084-025	2026-01-29	 ferreira rénovation	P08	2	Téléphone
+BPF-3084-026	2026-01-29	BOULANGERIE  le FOURNIL	P02	2	Site web
+BPF-3084-027	2026-01-30	ferreira rénovation	P08	2	Téléphone
+BPF-3084-028	2026-01-31	 menuiserie bouzid	P06	1	Magasin
+BPF-3084-029	2026-02-01	 CABINET HADDAD  CONSEIL	P11	20	Magasin
+BPF-3084-030	2026-02-02	épicerie NGUYEN  ET fils	P03	6	Téléphone
+BPF-3084-031	2026-02-03	Boulangerie Le Fournil	P03	3	Magasin
+BPF-3084-032	2026-02-04	Ferreira Rénovation	P03	4	Téléphone
+BPF-3084-033	2026-02-04	 pressing  moderne	P04	1	Magasin
+BPF-3084-034	2026-02-04	menuiserie bouzid  	P10	5	Magasin
+BPF-3084-035	2026-02-04	BUREAU D'ÉTUDES LAMBERT	P01	100	Magasin
+BPF-3084-036	2026-02-05	 FERREIRA RÉNOVATION	P05	2	Magasin
+BPF-3084-037	2026-02-08	Pressing Moderne	P10	20	Magasin
+BPF-3084-038	2026-02-08	Cabinet Haddad Conseil	P01	20	Magasin
+BPF-3084-039	2026-02-09	MENUISERIE BOUZID	P09	2	Téléphone
+BPF-3084-040	2026-02-10	menuiserie bouzid	P07	3	Magasin
+BPF-3084-041	2026-02-11	 FERREIRA  RÉNOVATION	P08	1	Site web
+BPF-3084-042	2026-02-12	boulangerie LE FOURNIL  	P04	6	Magasin
+BPF-3084-043	2026-02-12	Imprimerie Du Stade	P09	2	Site web
+BPF-3084-044	2026-02-13	Ferreira Rénovation	P04	1	Magasin
+BPF-3084-045	2026-02-13	 PRESSING  MODERNE  	P07	1	Magasin
+BPF-3084-046	2026-02-14	 cabinet  HADDAD conseil	P10	5	Magasin
+BPF-3084-047	2026-02-14	IMPRIMERIE DU STADE	P03	3	Magasin
+BPF-3084-048	2026-02-15	BOULANGERIE LE FOURNIL	P07	2	Magasin
+BPF-3084-049	2026-02-16	coiffure L'INSTANT	P09	4	Magasin
+BPF-3084-050	2026-02-16	PHARMACIE DE LA BASILIQUE	P10	20	Téléphone
+BPF-3084-051	2026-02-16	ÉPICERIE NGUYEN  ET FILS	P07	2	Magasin
+BPF-3084-052	2026-02-16	Hôtel Les Tilleuls	P07	1	Magasin
+BPF-3084-053	2026-02-17	Clinique Vétérinaire Du Canal	P06	3	Magasin
+BPF-3084-054	2026-02-18	 HÔTEL LES TILLEULS  	P03	2	Magasin
+BPF-3084-055	2026-02-19	pharmacie de la basilique	P09	8	Magasin
+BPF-3084-056	2026-02-19	Menuiserie Bouzid	P08	10	Magasin
+BPF-3084-057	2026-02-19	Menuiserie Bouzid	P03	6	Magasin
+BPF-3084-058	2026-02-19	Bureau D'études Lambert	P10	10	Site web
+BPF-3084-059	2026-02-20	 épicerie nguyen et fils  	P05	2	Site web
+BPF-3084-060	2026-02-20	Menuiserie Bouzid	P02	1	Magasin
+BPF-3084-061	2026-02-20	Cabinet Haddad Conseil	P01	5	Magasin
+BPF-3084-062	2026-02-20	pressing moderne	P02	5	Magasin
+BPF-3084-063	2026-02-21	PHARMACIE DE LA  BASILIQUE	P03	3	Site web
+BPF-3084-064	2026-02-22	 FERREIRA RÉNOVATION  	P04	2	Site web
+BPF-3084-065	2026-02-23	clinique vétérinaire du canal	P07	1	Téléphone
+BPF-3084-066	2026-02-25	PHARMACIE de LA BASILIQUE	P06	4	Magasin
+BPF-3084-067	2026-02-26	Ferreira Rénovation	P07	2	Magasin
+BPF-3084-068	2026-02-27	Clinique Vétérinaire Du Canal	P02	4	Magasin
+BPF-3084-069	2026-02-27	 menuiserie  bouzid	P04	4	Magasin
+BPF-3084-070	2026-02-28	 BUREAU  D'ÉTUDES lambert	P04	1	Magasin
+BPF-3084-071	2026-02-28	PRESSING MODERNE	P10	20	Site web
+BPF-3084-072	2026-03-01	Pressing Moderne	P08	5	Site web
+BPF-3084-073	2026-03-01	MENUISERIE  BOUZID	P06	2	Site web
+BPF-3084-074	2026-03-02	PHARMACIE DE la BASILIQUE	P02	5	Site web
+BPF-3084-075	2026-03-02	Pharmacie De La Basilique	P10	5	Téléphone
+BPF-3084-076	2026-03-03	Pressing Moderne	P02	4	Magasin
+BPF-3084-077	2026-03-04	Pressing Moderne	P05	1	Téléphone
+BPF-3084-078	2026-03-08	Pharmacie De La Basilique	P10	5	Téléphone
+BPF-3084-079	2026-03-08	 cabinet haddad conseil	P04	3	Magasin
+BPF-3084-080	2026-03-09	FERREIRA RÉNOVATION	P10	20	Site web
+BPF-3084-081	2026-03-09	 pressing  moderne	P01	10	Magasin
+BPF-3084-082	2026-03-09	cabinet haddad conseil	P02	1	Magasin
+BPF-3084-083	2026-03-10	MENUISERIE BOUZID  	P03	2	Magasin
+BPF-3084-084	2026-03-11	Pharmacie De La Basilique	P09	6	Site web
+BPF-3084-085	2026-03-12	 PHARMACIE DE LA BASILIQUE	P07	1	Site web
+BPF-3084-086	2026-03-12	Pressing Moderne	P07	2	Magasin
+BPF-3084-087	2026-03-12	 pharmacie  de la basilique	P08	2	Magasin
+BPF-3084-088	2026-03-13	Ferreira Rénovation	P07	1	Site web
+BPF-3084-089	2026-03-14	Clinique Vétérinaire Du Canal	P01	40	Magasin
+BPF-3084-090	2026-03-16	PRESSING MODERNE	P03	6	Site web
+BPF-3084-091	2026-03-16	Clinique Vétérinaire Du Canal	P02	10	Magasin
+BPF-3084-092	2026-03-18	BOULANGERIE LE  FOURNIL	P03	2	Magasin
+BPF-3084-093	2026-03-18	 ferreira  rénovation	P01	10	Téléphone
+BPF-3084-094	2026-03-18	ferreira rénovation	P07	1	Magasin
+BPF-3084-095	2026-03-19	 imprimerie du STADE	P01	40	Site web
+BPF-3084-096	2026-03-20	Boulangerie Le Fournil	P07	3	Magasin
+BPF-3084-097	2026-03-21	Ferreira Rénovation	P10	20	Magasin
+BPF-3084-098	2026-03-22	ferreira rénovation	P07	2	Magasin
+BPF-3084-099	2026-03-22	 boulangerie le fournil	P05	1	Site web
+BPF-3084-100	2026-03-23	Ferreira Rénovation	P11	40	Magasin
+BPF-3084-101	2026-03-25	boulangerie LE FOURNIL	P09	6	Téléphone
+BPF-3084-102	2026-03-26	Clinique Vétérinaire Du Canal	P02	10	Magasin
+BPF-3084-103	2026-03-26	FERREIRA RÉNOVATION  	P03	2	Site web
+BPF-3084-104	2026-03-27	MENUISERIE  BOUZID	P04	2	Téléphone
+BPF-3084-105	2026-03-27	boulangerie le fournil  	P02	5	Site web
+BPF-3084-106	2026-03-27	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-3084-107	2026-03-28	ferreira  rénovation	P07	1	Téléphone
+BPF-3084-108	2026-03-30	 ferreira rénovation	P01	20	Site web
+BPF-3084-109	2026-03-30	BOULANGERIE LE FOURNIL	P03	6	Téléphone
+BPF-3084-110	2026-03-31	Boulangerie Le Fournil	P07	2	Magasin
+BPF-3084-111	2026-04-01	coiffure l'instant	P04	3	Magasin
+BPF-3084-112	2026-04-01	 FERREIRA RÉNOVATION	P06	1	Magasin
+BPF-3084-113	2026-04-02	 pharmacie de la basilique	P03	10	Téléphone
+BPF-3084-114	2026-04-04	Menuiserie Bouzid	P05	1	Téléphone
+BPF-3084-115	2026-04-06	CABINET haddad CONSEIL  	P11	50	Magasin
+BPF-3084-116	2026-04-07	Bureau D'études Lambert	P06	1	Téléphone
+BPF-3084-117	2026-04-08	 CLINIQUE VÉTÉRINAIRE DU CANAL	P07	1	Magasin
+BPF-3084-118	2026-04-08	cabinet  haddad conseil	P04	6	Magasin
+BPF-3084-119	2026-04-08	 MENUISERIE BOUZID  	P03	6	Magasin
+BPF-3084-120	2026-04-08	Ferreira Rénovation	P11	20	Magasin
+BPF-3084-121	2026-04-09	PRESSING  MODERNE  	P08	2	Site web
+BPF-3084-122	2026-04-12	PRESSING  MODERNE  	P08	10	Magasin
+BPF-3084-123	2026-04-13	épicerie nguyen ET FILS	P07	2	Site web
+BPF-3084-124	2026-04-14	Coiffure L'instant	P05	1	Téléphone
+BPF-3084-125	2026-04-14	ferreira rénovation  	P07	2	Magasin
+BPF-3084-126	2026-04-14	cabinet haddad CONSEIL  	P03	4	Magasin
+BPF-3084-127	2026-04-15	ferreira  rénovation	P08	5	Magasin
+BPF-3084-128	2026-04-16	menuiserie bouzid	P08	1	Magasin
+BPF-3084-129	2026-04-20	Cabinet Haddad Conseil	P07	2	Site web
+BPF-3084-130	2026-04-22	Pharmacie De La Basilique	P06	4	Magasin
+BPF-3084-131	2026-04-24	Imprimerie Du Stade	P11	5	Téléphone
+BPF-3084-132	2026-04-27	CLINIQUE VÉTÉRINAIRE DU CANAL  	P01	25	Magasin
+BPF-3084-133	2026-04-29	ferreira RÉNOVATION  	P07	2	Téléphone
+BPF-3084-134	2026-04-30	 PHARMACIE de LA  BASILIQUE	P02	3	Téléphone
+BPF-3084-135	2026-04-30	Pharmacie De La Basilique	P03	10	Site web
+BPF-3084-136	2026-04-30	cabinet haddad conseil	P07	1	Site web
+BPF-3084-137	2026-05-01	pharmacie de la  basilique	P02	3	Magasin
+BPF-3084-138	2026-05-02	PRESSING MODERNE	P05	2	Site web
+BPF-3084-139	2026-05-02	MENUISERIE bouzid	P01	25	Magasin
+BPF-3084-140	2026-05-02	Cabinet Haddad Conseil	P01	40	Magasin
+BPF-3084-141	2026-05-03	CABINET HADDAD  CONSEIL	P07	3	Magasin
+BPF-3084-142	2026-05-03	imprimerie DU stade	P04	4	Magasin
+BPF-3084-143	2026-05-06	Pharmacie De La Basilique	P02	2	Magasin
+BPF-3084-144	2026-05-07	Pharmacie De La Basilique	P07	3	Site web
+BPF-3084-145	2026-05-09	 CABINET HADDAD  CONSEIL	P11	10	Magasin
+BPF-3084-146	2026-05-09	Menuiserie Bouzid	P07	2	Téléphone
+BPF-3084-147	2026-05-10	ÉPICERIE NGUYEN ET FILS	P10	30	Magasin
+BPF-3084-148	2026-05-12	Pharmacie De La Basilique	P01	20	Site web
+BPF-3084-149	2026-05-12	 MENUISERIE BOUZID	P07	2	Site web
+BPF-3084-150	2026-05-14	Ferreira Rénovation	P09	1	Site web
+BPF-3084-151	2026-05-14	CABINET HADDAD CONSEIL	P04	2	Téléphone
+BPF-3084-152	2026-05-15	 imprimerie du stade  	P07	2	Site web
+BPF-3084-153	2026-05-15	HÔTEL les TILLEULS	P02	2	Magasin
+BPF-3084-154	2026-05-16	Clinique Vétérinaire Du Canal	P09	2	Magasin
+BPF-3084-155	2026-05-17	Menuiserie Bouzid	P02	2	Magasin
+BPF-3084-156	2026-05-18	Pharmacie De La Basilique	P01	10	Magasin
+BPF-3084-157	2026-05-18	 clinique vétérinaire du canal	P01	5	Site web
+BPF-3084-158	2026-05-19	Épicerie Nguyen Et Fils	P06	2	Site web
+BPF-3084-159	2026-05-19	Pharmacie De La Basilique	P06	1	Site web
+BPF-3084-160	2026-05-20	Menuiserie Bouzid	P08	2	Magasin
+BPF-3084-161	2026-05-20	 cabinet haddad conseil	P06	4	Téléphone
+BPF-3084-162	2026-05-21	BOULANGERIE LE FOURNIL  	P05	2	Téléphone
+BPF-3084-163	2026-05-21	Cabinet Haddad Conseil	P03	2	Magasin
+BPF-3084-164	2026-05-23	 BOULANGERIE LE FOURNIL	P08	5	Site web
+BPF-3084-165	2026-05-24	Clinique Vétérinaire Du Canal	P09	8	Magasin
+BPF-3084-166	2026-05-24	pharmacie de la basilique	P05	2	Téléphone
+BPF-3084-167	2026-05-24	Boulangerie Le Fournil	P02	10	Téléphone
+BPF-3084-168	2026-05-26	FERREIRA RÉNOVATION  	P07	1	Magasin
+BPF-3084-169	2026-05-26	FERREIRA  RÉNOVATION  	P03	6	Site web
+BPF-3084-170	2026-05-26	BUREAU D'ÉTUDES LAMBERT  	P04	3	Site web
+BPF-3084-171	2026-05-26	Ferreira Rénovation	P06	4	Magasin
+BPF-3084-172	2026-05-28	imprimerie du  STADE	P02	10	Site web
+BPF-3084-173	2026-05-28	IMPRIMERIE DU  STADE	P06	2	Site web
+BPF-3084-174	2026-05-29	Clinique Vétérinaire Du Canal	P03	1	Magasin
+BPF-3084-175	2026-05-29	 ÉPICERIE nguyen et fils	P11	40	Site web
+BPF-3084-176	2026-05-29	Cabinet Haddad Conseil	P04	1	Site web
+BPF-3084-177	2026-05-30	 menuiserie BOUZID	P03	3	Site web
+BPF-3084-178	2026-05-30	imprimerie  du stade	P07	1	Site web
+BPF-3084-179	2026-05-30	MENUISERIE  BOUZID	P03	4	Téléphone
+BPF-3084-180	2026-05-30	FERREIRA  rénovation	P08	5	Magasin
+BPF-3084-181	2026-06-03	imprimerie  DU stade	P10	5	Magasin
+BPF-3084-182	2026-06-03	Cabinet Haddad Conseil	P07	5	Site web
+BPF-3084-183	2026-06-03	coiffure l'instant	P07	1	Magasin
+BPF-3084-184	2026-06-03	Pharmacie De La Basilique	P02	3	Téléphone
+BPF-3084-185	2026-06-03	Pharmacie De La Basilique	P02	2	Magasin
+BPF-3084-186	2026-06-03	Bureau D'études Lambert	P09	4	Site web
+BPF-3084-187	2026-06-05	BUREAU D'ÉTUDES LAMBERT	P03	2	Site web
+BPF-3084-188	2026-06-06	bureau  d'études lambert	P01	20	Téléphone
+BPF-3084-189	2026-06-07	imprimerie du stade	P06	1	Magasin
+BPF-3084-190	2026-06-07	menuiserie  bouzid	P02	2	Magasin
+BPF-3084-191	2026-06-07	ÉPICERIE NGUYEN ET FILS  	P10	30	Site web
+BPF-3084-192	2026-06-10	Pressing Moderne	P01	40	Magasin
+BPF-3084-193	2026-06-11	Pharmacie De La Basilique	P07	2	Site web
+BPF-3084-194	2026-06-13	Pharmacie De La Basilique	P02	1	Téléphone
+BPF-3084-195	2026-06-13	pharmacie de la  basilique	P10	10	Magasin
+BPF-3084-196	2026-06-14	ÉPICERIE nguyen ET FILS  	P01	10	Magasin
+BPF-3084-197	2026-06-15	MENUISERIE BOUZID	P07	5	Magasin
+BPF-3084-198	2026-06-15	Pharmacie De La Basilique	P05	2	Site web
+BPF-3084-199	2026-06-16	BOULANGERIE LE FOURNIL  	P07	1	Magasin
+BPF-3084-200	2026-06-17	Ferreira Rénovation	P07	2	Magasin
+BPF-3084-201	2026-06-20	Pressing Moderne	P05	4	Magasin
+BPF-3084-202	2026-06-20	Pharmacie De La Basilique	P03	5	Téléphone
+BPF-3084-203	2026-06-20	PHARMACIE DE LA BASILIQUE	P08	2	Magasin
+BPF-3084-204	2026-06-21	FERREIRA RÉNOVATION	P01	20	Magasin
+BPF-3084-205	2026-06-21	boulangerie le  fournil	P09	2	Magasin
+BPF-3084-206	2026-06-22	 imprimerie du stade	P05	4	Téléphone
+BPF-3084-207	2026-06-23	Ferreira Rénovation	P06	4	Magasin
+BPF-3084-208	2026-06-23	pressing  moderne	P04	2	Magasin
+BPF-3084-209	2026-06-23	cabinet  haddad CONSEIL	P11	10	Magasin
+BPF-3084-210	2026-06-24	 clinique VÉTÉRINAIRE DU  CANAL	P07	5	Site web
+BPF-3084-211	2026-06-24	Cabinet Haddad Conseil	P08	2	Magasin
+BPF-3084-212	2026-06-25	Ferreira Rénovation	P11	40	Magasin
+BPF-3084-213	2026-06-26	Imprimerie Du Stade	P01	5	Site web
+BPF-3084-214	2026-06-26	pharmacie DE la basilique	P11	5	Magasin
+BPF-3084-215	2026-06-26	Pressing Moderne	P07	1	Magasin
+BPF-3084-216	2026-06-26	PRESSING moderne	P07	1	Magasin
+BPF-3084-217	2026-06-27	IMPRIMERIE DU STADE	P08	5	Magasin
+BPF-3084-218	2026-06-29	Boulangerie Le Fournil	P02	2	Site web
+BPF-3084-219	2026-06-30	IMPRIMERIE DU STADE	P03	5	Téléphone

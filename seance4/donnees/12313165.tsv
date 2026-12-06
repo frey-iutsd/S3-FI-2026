@@ -1,0 +1,199 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8379-001	2026-01-02	 MENUISERIE  BOUZID	P06	1	Magasin
+BPF-8379-002	2026-01-02	MENUISERIE  BOUZID	P01	10	Site web
+BPF-8379-003	2026-01-03	 LABORATOIRE ANALYSES PLUS	P09	1	Site web
+BPF-8379-004	2026-01-03	Librairie Folies D'encre	P04	6	Téléphone
+BPF-8379-005	2026-01-05	Menuiserie Bouzid	P09	2	Téléphone
+BPF-8379-006	2026-01-05	Auto-École Camara	P07	1	Téléphone
+BPF-8379-007	2026-01-05	Laboratoire Analyses Plus	P05	1	Magasin
+BPF-8379-008	2026-01-05	 MENUISERIE  BOUZID	P06	4	Téléphone
+BPF-8379-009	2026-01-05	librairie  folies d'encre  	P03	4	Magasin
+BPF-8379-010	2026-01-06	Boulangerie Le Fournil	P09	2	Site web
+BPF-8379-011	2026-01-06	TRANSPORTS  KAYA	P03	3	Téléphone
+BPF-8379-012	2026-01-06	Transports Kaya	P10	5	Site web
+BPF-8379-013	2026-01-07	Auto-École Camara	P11	40	Magasin
+BPF-8379-014	2026-01-08	Boulangerie Le Fournil	P10	10	Téléphone
+BPF-8379-015	2026-01-09	CLINIQUE vétérinaire du canal	P04	1	Téléphone
+BPF-8379-016	2026-01-10	coiffure  l'instant	P01	40	Site web
+BPF-8379-017	2026-01-12	Boulangerie Le Fournil	P02	3	Magasin
+BPF-8379-018	2026-01-13	 MENUISERIE BOUZID	P09	2	Téléphone
+BPF-8379-019	2026-01-14	 BOULANGERIE le fournil	P09	6	Site web
+BPF-8379-020	2026-01-14	laboratoire analyses plus	P10	30	Magasin
+BPF-8379-021	2026-01-15	Optique Rousseau	P11	20	Téléphone
+BPF-8379-022	2026-01-17	menuiserie  bouzid  	P11	5	Magasin
+BPF-8379-023	2026-01-17	Transports Kaya	P02	5	Magasin
+BPF-8379-024	2026-01-17	laboratoire analyses plus	P06	4	Magasin
+BPF-8379-025	2026-01-23	Auto-École Camara	P03	4	Téléphone
+BPF-8379-026	2026-01-24	laboratoire analyses plus  	P05	2	Magasin
+BPF-8379-027	2026-01-24	IMPRIMERIE DU STADE	P06	3	Téléphone
+BPF-8379-028	2026-01-26	Librairie Folies D'encre	P03	5	Magasin
+BPF-8379-029	2026-01-26	Auto-École Camara	P09	6	Site web
+BPF-8379-030	2026-01-26	 BUREAU D'ÉTUDES LAMBERT	P03	1	Site web
+BPF-8379-031	2026-01-29	auto-école camara	P04	4	Magasin
+BPF-8379-032	2026-01-30	Taxi Plaine Express	P07	2	Téléphone
+BPF-8379-033	2026-01-30	Librairie Folies D'encre	P03	6	Téléphone
+BPF-8379-034	2026-02-02	MENUISERIE bouzid	P05	2	Site web
+BPF-8379-035	2026-02-03	Coiffure L'instant	P06	4	Site web
+BPF-8379-036	2026-02-03	Optique Rousseau	P06	1	Site web
+BPF-8379-037	2026-02-05	LIBRAIRIE folies  D'ENCRE	P10	30	Magasin
+BPF-8379-038	2026-02-05	Laboratoire Analyses Plus	P08	5	Magasin
+BPF-8379-039	2026-02-06	LABORATOIRE  ANALYSES PLUS	P04	6	Magasin
+BPF-8379-040	2026-02-06	Menuiserie Bouzid	P10	10	Téléphone
+BPF-8379-041	2026-02-08	Menuiserie Bouzid	P04	3	Site web
+BPF-8379-042	2026-02-08	TAXI PLAINE EXPRESS  	P02	2	Téléphone
+BPF-8379-043	2026-02-08	 AUTO-ÉCOLE  CAMARA	P01	5	Magasin
+BPF-8379-044	2026-02-09	 BUREAU  D'ÉTUDES lambert	P11	50	Magasin
+BPF-8379-045	2026-02-11	Bureau D'études Lambert	P02	10	Téléphone
+BPF-8379-046	2026-02-12	coiffure  l'instant	P02	3	Magasin
+BPF-8379-047	2026-02-12	optique rousseau	P10	5	Téléphone
+BPF-8379-048	2026-02-12	AUTO-ÉCOLE CAMARA	P03	10	Magasin
+BPF-8379-049	2026-02-13	Auto-École Camara	P04	1	Magasin
+BPF-8379-050	2026-02-13	Bureau D'études Lambert	P09	6	Téléphone
+BPF-8379-051	2026-02-15	transports  kaya	P08	3	Magasin
+BPF-8379-052	2026-02-15	 LABORATOIRE analyses  PLUS	P03	3	Site web
+BPF-8379-053	2026-02-16	Boulangerie Le Fournil	P09	2	Magasin
+BPF-8379-054	2026-02-17	Clinique Vétérinaire Du Canal	P02	4	Magasin
+BPF-8379-055	2026-02-20	BOULANGERIE LE FOURNIL  	P01	20	Magasin
+BPF-8379-056	2026-02-20	 TRANSPORTS  KAYA	P08	10	Magasin
+BPF-8379-057	2026-02-21	MENUISERIE BOUZID	P04	1	Téléphone
+BPF-8379-058	2026-02-22	clinique vétérinaire DU canal  	P01	40	Magasin
+BPF-8379-059	2026-02-23	Transports Kaya	P05	2	Magasin
+BPF-8379-060	2026-02-23	 TRANSPORTS  KAYA	P11	10	Magasin
+BPF-8379-061	2026-02-23	Librairie Folies D'encre	P04	6	Site web
+BPF-8379-062	2026-02-23	MENUISERIE BOUZID  	P06	1	Téléphone
+BPF-8379-063	2026-02-23	Bureau D'études Lambert	P11	20	Magasin
+BPF-8379-064	2026-02-24	menuiserie  BOUZID  	P04	1	Magasin
+BPF-8379-065	2026-02-24	LABORATOIRE analyses  plus	P09	2	Site web
+BPF-8379-066	2026-02-25	 BOULANGERIE  LE fournil  	P05	4	Magasin
+BPF-8379-067	2026-02-26	Librairie Folies D'encre	P01	50	Magasin
+BPF-8379-068	2026-02-28	Imprimerie Du Stade	P08	1	Magasin
+BPF-8379-069	2026-03-01	Bureau D'études Lambert	P04	3	Site web
+BPF-8379-070	2026-03-02	Imprimerie Du Stade	P09	8	Site web
+BPF-8379-071	2026-03-02	Bureau D'études Lambert	P11	50	Magasin
+BPF-8379-072	2026-03-03	 BOULANGERIE LE FOURNIL  	P03	5	Téléphone
+BPF-8379-073	2026-03-04	Boulangerie Le Fournil	P06	3	Téléphone
+BPF-8379-074	2026-03-04	Transports Kaya	P01	5	Magasin
+BPF-8379-075	2026-03-05	Transports Kaya	P03	6	Site web
+BPF-8379-076	2026-03-06	imprimerie  du stade	P02	2	Site web
+BPF-8379-077	2026-03-07	 coiffure  l'instant	P10	20	Téléphone
+BPF-8379-078	2026-03-08	 bureau d'études lambert	P11	10	Téléphone
+BPF-8379-079	2026-03-10	transports kaya  	P02	2	Site web
+BPF-8379-080	2026-03-10	Librairie Folies D'encre	P04	2	Site web
+BPF-8379-081	2026-03-10	LABORATOIRE analyses plus	P10	10	Site web
+BPF-8379-082	2026-03-11	AUTO-ÉCOLE  CAMARA	P07	2	Site web
+BPF-8379-083	2026-03-13	BUREAU  d'études LAMBERT	P10	5	Site web
+BPF-8379-084	2026-03-13	Laboratoire Analyses Plus	P08	1	Magasin
+BPF-8379-085	2026-03-14	librairie folies D'ENCRE	P09	1	Site web
+BPF-8379-086	2026-03-14	boulangerie le fournil	P05	1	Magasin
+BPF-8379-087	2026-03-15	Menuiserie Bouzid	P04	2	Site web
+BPF-8379-088	2026-03-15	 menuiserie bouzid	P08	10	Site web
+BPF-8379-089	2026-03-16	laboratoire analyses plus	P03	1	Magasin
+BPF-8379-090	2026-03-16	Boulangerie Le Fournil	P02	1	Site web
+BPF-8379-091	2026-03-17	Imprimerie Du Stade	P08	3	Magasin
+BPF-8379-092	2026-03-17	 CLINIQUE VÉTÉRINAIRE DU CANAL  	P08	10	Magasin
+BPF-8379-093	2026-03-18	menuiserie bouzid	P11	10	Magasin
+BPF-8379-094	2026-03-19	Boulangerie Le Fournil	P10	20	Téléphone
+BPF-8379-095	2026-03-23	taxi  plaine express	P08	8	Téléphone
+BPF-8379-096	2026-03-25	Librairie Folies D'encre	P03	2	Téléphone
+BPF-8379-097	2026-03-28	Bureau D'études Lambert	P04	1	Téléphone
+BPF-8379-098	2026-03-28	CLINIQUE VÉTÉRINAIRE DU CANAL  	P07	2	Site web
+BPF-8379-099	2026-03-29	menuiserie BOUZID	P01	10	Téléphone
+BPF-8379-100	2026-03-29	 menuiserie  bouzid	P09	8	Téléphone
+BPF-8379-101	2026-03-29	Librairie Folies D'encre	P01	5	Téléphone
+BPF-8379-102	2026-03-30	laboratoire analyses plus	P09	2	Site web
+BPF-8379-103	2026-03-30	Menuiserie Bouzid	P04	1	Magasin
+BPF-8379-104	2026-04-01	Clinique Vétérinaire Du Canal	P09	6	Site web
+BPF-8379-105	2026-04-01	Optique Rousseau	P07	1	Magasin
+BPF-8379-106	2026-04-01	Transports Kaya	P08	1	Magasin
+BPF-8379-107	2026-04-02	COIFFURE l'instant	P08	1	Site web
+BPF-8379-108	2026-04-04	OPTIQUE ROUSSEAU	P03	10	Site web
+BPF-8379-109	2026-04-05	LIBRAIRIE FOLIES  D'ENCRE	P04	3	Site web
+BPF-8379-110	2026-04-05	Boulangerie Le Fournil	P08	3	Site web
+BPF-8379-111	2026-04-06	LABORATOIRE analyses plus	P11	20	Site web
+BPF-8379-112	2026-04-07	librairie folies d'encre	P09	8	Téléphone
+BPF-8379-113	2026-04-07	 auto-école camara  	P04	6	Site web
+BPF-8379-114	2026-04-07	 IMPRIMERIE DU STADE	P09	4	Magasin
+BPF-8379-115	2026-04-09	Menuiserie Bouzid	P07	2	Site web
+BPF-8379-116	2026-04-11	MENUISERIE  BOUZID  	P05	1	Magasin
+BPF-8379-117	2026-04-11	 librairie folies d'encre	P03	6	Site web
+BPF-8379-118	2026-04-11	clinique  vétérinaire du canal	P09	4	Site web
+BPF-8379-119	2026-04-11	CLINIQUE VÉTÉRINAIRE DU CANAL	P03	1	Site web
+BPF-8379-120	2026-04-11	BOULANGERIE  LE FOURNIL	P06	1	Magasin
+BPF-8379-121	2026-04-12	Clinique Vétérinaire Du Canal	P09	1	Magasin
+BPF-8379-122	2026-04-12	Auto-École Camara	P04	1	Téléphone
+BPF-8379-123	2026-04-12	 transports kaya  	P03	3	Magasin
+BPF-8379-124	2026-04-13	TAXI  PLAINE EXPRESS	P11	10	Magasin
+BPF-8379-125	2026-04-14	 menuiserie  BOUZID	P02	5	Téléphone
+BPF-8379-126	2026-04-15	Auto-École Camara	P04	1	Téléphone
+BPF-8379-127	2026-04-15	 coiffure  l'instant	P04	2	Magasin
+BPF-8379-128	2026-04-17	 LIBRAIRIE folies  D'ENCRE  	P01	10	Magasin
+BPF-8379-129	2026-04-19	TAXI PLAINE EXPRESS	P03	10	Magasin
+BPF-8379-130	2026-04-21	Clinique Vétérinaire Du Canal	P11	10	Téléphone
+BPF-8379-131	2026-04-23	Boulangerie Le Fournil	P09	8	Magasin
+BPF-8379-132	2026-04-24	Transports Kaya	P05	2	Site web
+BPF-8379-133	2026-04-24	librairie folies d'encre	P09	6	Site web
+BPF-8379-134	2026-04-26	BUREAU  D'ÉTUDES LAMBERT  	P10	10	Téléphone
+BPF-8379-135	2026-04-26	Auto-École Camara	P02	3	Magasin
+BPF-8379-136	2026-04-27	bureau D'ÉTUDES lambert	P06	1	Téléphone
+BPF-8379-137	2026-04-29	Boulangerie Le Fournil	P04	2	Téléphone
+BPF-8379-138	2026-04-30	imprimerie  du stade	P01	5	Site web
+BPF-8379-139	2026-05-01	menuiserie  bouzid	P07	5	Site web
+BPF-8379-140	2026-05-01	AUTO-ÉCOLE CAMARA	P08	2	Magasin
+BPF-8379-141	2026-05-02	Laboratoire Analyses Plus	P09	4	Téléphone
+BPF-8379-142	2026-05-04	Laboratoire Analyses Plus	P04	1	Magasin
+BPF-8379-143	2026-05-05	Boulangerie Le Fournil	P09	2	Magasin
+BPF-8379-144	2026-05-05	Auto-École Camara	P02	3	Site web
+BPF-8379-145	2026-05-06	Bureau D'études Lambert	P02	4	Téléphone
+BPF-8379-146	2026-05-06	Optique Rousseau	P11	10	Site web
+BPF-8379-147	2026-05-07	MENUISERIE BOUZID	P02	2	Magasin
+BPF-8379-148	2026-05-07	coiffure l'instant	P08	2	Site web
+BPF-8379-149	2026-05-08	MENUISERIE BOUZID	P09	2	Téléphone
+BPF-8379-150	2026-05-08	Librairie Folies D'encre	P05	1	Magasin
+BPF-8379-151	2026-05-08	AUTO-ÉCOLE  CAMARA	P06	1	Site web
+BPF-8379-152	2026-05-10	 LABORATOIRE ANALYSES  PLUS	P03	1	Magasin
+BPF-8379-153	2026-05-10	Coiffure L'instant	P10	10	Site web
+BPF-8379-154	2026-05-12	 LIBRAIRIE FOLIES D'ENCRE	P06	1	Téléphone
+BPF-8379-155	2026-05-12	TAXI PLAINE EXPRESS	P08	5	Magasin
+BPF-8379-156	2026-05-14	Coiffure L'instant	P11	50	Site web
+BPF-8379-157	2026-05-16	Coiffure L'instant	P04	2	Site web
+BPF-8379-158	2026-05-18	Auto-École Camara	P06	4	Magasin
+BPF-8379-159	2026-05-19	 TAXI  PLAINE EXPRESS	P03	6	Téléphone
+BPF-8379-160	2026-05-20	Laboratoire Analyses Plus	P05	1	Magasin
+BPF-8379-161	2026-05-20	Boulangerie Le Fournil	P09	4	Téléphone
+BPF-8379-162	2026-05-21	laboratoire ANALYSES PLUS	P04	2	Téléphone
+BPF-8379-163	2026-05-22	AUTO-ÉCOLE CAMARA	P10	10	Magasin
+BPF-8379-164	2026-05-23	laboratoire analyses plus	P04	3	Magasin
+BPF-8379-165	2026-05-26	BUREAU D'ÉTUDES lambert	P04	1	Site web
+BPF-8379-166	2026-05-26	 CLINIQUE VÉTÉRINAIRE DU CANAL	P10	20	Site web
+BPF-8379-167	2026-05-28	IMPRIMERIE DU STADE	P01	25	Magasin
+BPF-8379-168	2026-05-28	AUTO-ÉCOLE  CAMARA  	P02	4	Téléphone
+BPF-8379-169	2026-05-31	Auto-École Camara	P03	2	Magasin
+BPF-8379-170	2026-05-31	Bureau D'études Lambert	P09	2	Site web
+BPF-8379-171	2026-06-02	 boulangerie le  fournil	P10	10	Téléphone
+BPF-8379-172	2026-06-02	Menuiserie Bouzid	P04	3	Site web
+BPF-8379-173	2026-06-03	Imprimerie Du Stade	P04	1	Magasin
+BPF-8379-174	2026-06-03	Laboratoire Analyses Plus	P10	20	Site web
+BPF-8379-175	2026-06-04	Boulangerie Le Fournil	P08	3	Site web
+BPF-8379-176	2026-06-05	 laboratoire analyses plus	P02	10	Téléphone
+BPF-8379-177	2026-06-05	BUREAU D'ÉTUDES LAMBERT	P01	50	Site web
+BPF-8379-178	2026-06-07	Clinique Vétérinaire Du Canal	P01	20	Site web
+BPF-8379-179	2026-06-11	Imprimerie Du Stade	P09	2	Téléphone
+BPF-8379-180	2026-06-12	Coiffure L'instant	P11	5	Magasin
+BPF-8379-181	2026-06-13	Librairie Folies D'encre	P04	2	Magasin
+BPF-8379-182	2026-06-13	MENUISERIE  BOUZID	P04	2	Site web
+BPF-8379-183	2026-06-13	Auto-École Camara	P01	100	Magasin
+BPF-8379-184	2026-06-13	taxi PLAINE EXPRESS	P04	3	Téléphone
+BPF-8379-185	2026-06-14	IMPRIMERIE DU  STADE	P04	1	Magasin
+BPF-8379-186	2026-06-14	OPTIQUE  ROUSSEAU	P02	10	Site web
+BPF-8379-187	2026-06-15	 AUTO-ÉCOLE camara	P06	2	Site web
+BPF-8379-188	2026-06-16	Clinique Vétérinaire Du Canal	P06	1	Téléphone
+BPF-8379-189	2026-06-16	 transports kaya	P11	10	Site web
+BPF-8379-190	2026-06-16	BUREAU  D'ÉTUDES LAMBERT  	P10	10	Magasin
+BPF-8379-191	2026-06-18	CLINIQUE VÉTÉRINAIRE DU CANAL	P03	10	Site web
+BPF-8379-192	2026-06-19	Auto-École Camara	P10	2	Site web
+BPF-8379-193	2026-06-23	MENUISERIE BOUZID  	P02	4	Site web
+BPF-8379-194	2026-06-23	TAXI  PLAINE EXPRESS	P09	6	Site web
+BPF-8379-195	2026-06-24	auto-école  camara	P06	2	Téléphone
+BPF-8379-196	2026-06-27	Menuiserie Bouzid	P03	3	Magasin
+BPF-8379-197	2026-06-28	Bureau D'études Lambert	P03	4	Magasin
+BPF-8379-198	2026-06-30	menuiserie bouzid	P11	50	Site web

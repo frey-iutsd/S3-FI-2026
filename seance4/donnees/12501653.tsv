@@ -1,0 +1,177 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4320-001	2026-01-03	MENUISERIE BOUZID  	P10	20	Magasin
+BPF-4320-002	2026-01-04	Boulangerie Le Fournil	P03	4	Site web
+BPF-4320-003	2026-01-04	Librairie Folies D'encre	P03	6	Site web
+BPF-4320-004	2026-01-05	Menuiserie Bouzid	P11	5	Magasin
+BPF-4320-005	2026-01-06	traiteur saveurs D'ASIE	P02	3	Site web
+BPF-4320-006	2026-01-10	GARAGE DIALLO AUTO  	P10	20	Site web
+BPF-4320-007	2026-01-10	Taxi Plaine Express	P04	3	Magasin
+BPF-4320-008	2026-01-11	AGENCE  MERCIER IMMOBILIER	P11	20	Site web
+BPF-4320-009	2026-01-11	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-4320-010	2026-01-12	garage diallo auto	P10	5	Magasin
+BPF-4320-011	2026-01-12	Librairie Folies D'encre	P07	1	Téléphone
+BPF-4320-012	2026-01-13	TAXI PLAINE  express	P01	100	Magasin
+BPF-4320-013	2026-01-13	 AGENCE MERCIER IMMOBILIER  	P11	10	Magasin
+BPF-4320-014	2026-01-14	Cabinet Haddad Conseil	P06	3	Magasin
+BPF-4320-015	2026-01-14	Boulangerie Le Fournil	P02	4	Site web
+BPF-4320-016	2026-01-15	Menuiserie Bouzid	P06	4	Téléphone
+BPF-4320-017	2026-01-15	Clinique Vétérinaire Du Canal	P09	2	Magasin
+BPF-4320-018	2026-01-16	ferreira  rénovation	P10	10	Magasin
+BPF-4320-019	2026-01-16	LIBRAIRIE FOLIES D'ENCRE	P07	2	Site web
+BPF-4320-020	2026-01-20	 GARAGE  DIALLO AUTO	P07	2	Magasin
+BPF-4320-021	2026-01-21	Ferreira Rénovation	P04	2	Site web
+BPF-4320-022	2026-01-21	Taxi Plaine Express	P08	2	Téléphone
+BPF-4320-023	2026-01-21	Boulangerie Le Fournil	P07	5	Site web
+BPF-4320-024	2026-01-21	traiteur  SAVEURS d'asie	P07	2	Site web
+BPF-4320-025	2026-01-21	Agence Mercier Immobilier	P08	8	Site web
+BPF-4320-026	2026-01-22	cabinet  haddad conseil  	P06	2	Magasin
+BPF-4320-027	2026-01-23	CLINIQUE VÉTÉRINAIRE  du canal	P10	2	Téléphone
+BPF-4320-028	2026-01-24	 taxi PLAINE  EXPRESS  	P09	2	Magasin
+BPF-4320-029	2026-01-27	 GARAGE diallo AUTO	P02	2	Site web
+BPF-4320-030	2026-01-28	Garage Diallo Auto	P03	3	Site web
+BPF-4320-031	2026-01-28	Librairie Folies D'encre	P07	3	Téléphone
+BPF-4320-032	2026-01-29	agence mercier immobilier  	P02	2	Site web
+BPF-4320-033	2026-01-29	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-4320-034	2026-01-30	 CABINET HADDAD  CONSEIL	P07	2	Site web
+BPF-4320-035	2026-02-01	laboratoire  analyses plus	P09	2	Magasin
+BPF-4320-036	2026-02-01	librairie  folies d'encre	P06	2	Magasin
+BPF-4320-037	2026-02-02	Garage Diallo Auto	P06	1	Téléphone
+BPF-4320-038	2026-02-05	BOULANGERIE LE FOURNIL	P07	5	Site web
+BPF-4320-039	2026-02-06	Librairie Folies D'encre	P07	2	Magasin
+BPF-4320-040	2026-02-06	librairie  folies d'encre  	P04	1	Site web
+BPF-4320-041	2026-02-09	 agence mercier immobilier	P06	2	Magasin
+BPF-4320-042	2026-02-09	cabinet haddad conseil	P07	1	Téléphone
+BPF-4320-043	2026-02-09	Clinique Vétérinaire Du Canal	P04	4	Site web
+BPF-4320-044	2026-02-11	menuiserie bouzid	P10	10	Site web
+BPF-4320-045	2026-02-11	garage diallo auto	P07	1	Magasin
+BPF-4320-046	2026-02-12	Laboratoire Analyses Plus	P07	3	Site web
+BPF-4320-047	2026-02-13	Traiteur Saveurs D'asie	P02	2	Téléphone
+BPF-4320-048	2026-02-13	TAXI PLAINE EXPRESS	P01	100	Site web
+BPF-4320-049	2026-02-14	 TRAITEUR SAVEURS  D'ASIE	P07	1	Magasin
+BPF-4320-050	2026-02-14	BOULANGERIE LE  FOURNIL	P10	10	Site web
+BPF-4320-051	2026-02-14	Boulangerie Le Fournil	P01	25	Magasin
+BPF-4320-052	2026-02-16	Traiteur Saveurs D'asie	P08	5	Magasin
+BPF-4320-053	2026-02-18	Taxi Plaine Express	P07	5	Magasin
+BPF-4320-054	2026-02-18	Librairie Folies D'encre	P08	2	Magasin
+BPF-4320-055	2026-02-19	Clinique Vétérinaire Du Canal	P11	50	Magasin
+BPF-4320-056	2026-02-22	Librairie Folies D'encre	P10	10	Magasin
+BPF-4320-057	2026-02-24	Menuiserie Bouzid	P05	2	Magasin
+BPF-4320-058	2026-02-24	 CABINET HADDAD  CONSEIL	P05	3	Magasin
+BPF-4320-059	2026-02-26	Boulangerie Le Fournil	P05	1	Magasin
+BPF-4320-060	2026-03-03	GARAGE  DIALLO AUTO  	P05	1	Site web
+BPF-4320-061	2026-03-03	Boulangerie Le Fournil	P10	2	Téléphone
+BPF-4320-062	2026-03-06	Librairie Folies D'encre	P07	1	Magasin
+BPF-4320-063	2026-03-08	Cabinet Haddad Conseil	P09	2	Téléphone
+BPF-4320-064	2026-03-08	cabinet  HADDAD conseil  	P06	1	Magasin
+BPF-4320-065	2026-03-08	taxi plaine express  	P10	5	Magasin
+BPF-4320-066	2026-03-10	Agence Mercier Immobilier	P11	50	Magasin
+BPF-4320-067	2026-03-10	garage DIALLO  AUTO  	P11	40	Site web
+BPF-4320-068	2026-03-12	TAXI  PLAINE EXPRESS  	P07	2	Site web
+BPF-4320-069	2026-03-13	garage DIALLO auto  	P07	1	Site web
+BPF-4320-070	2026-03-13	Optique Rousseau	P09	4	Téléphone
+BPF-4320-071	2026-03-14	 agence mercier immobilier  	P10	30	Magasin
+BPF-4320-072	2026-03-14	optique ROUSSEAU  	P02	10	Téléphone
+BPF-4320-073	2026-03-14	 traiteur saveurs d'asie  	P06	3	Magasin
+BPF-4320-074	2026-03-15	boulangerie le fournil  	P05	3	Magasin
+BPF-4320-075	2026-03-15	Garage Diallo Auto	P10	10	Magasin
+BPF-4320-076	2026-03-16	Optique Rousseau	P01	20	Site web
+BPF-4320-077	2026-03-18	 AGENCE MERCIER IMMOBILIER	P04	1	Magasin
+BPF-4320-078	2026-03-18	MENUISERIE  BOUZID	P02	4	Magasin
+BPF-4320-079	2026-03-19	 CABINET haddad  conseil	P05	4	Magasin
+BPF-4320-080	2026-03-20	Ferreira Rénovation	P08	8	Magasin
+BPF-4320-081	2026-03-21	garage diallo  auto	P04	1	Magasin
+BPF-4320-082	2026-03-21	Clinique Vétérinaire Du Canal	P11	40	Site web
+BPF-4320-083	2026-03-21	Agence Mercier Immobilier	P04	2	Site web
+BPF-4320-084	2026-03-24	Cabinet Haddad Conseil	P07	3	Magasin
+BPF-4320-085	2026-03-26	LABORATOIRE ANALYSES  PLUS	P05	3	Magasin
+BPF-4320-086	2026-03-28	Taxi Plaine Express	P02	2	Site web
+BPF-4320-087	2026-03-29	garage  diallo auto	P11	50	Site web
+BPF-4320-088	2026-03-29	 laboratoire  analyses plus	P06	1	Site web
+BPF-4320-089	2026-03-30	Ferreira Rénovation	P10	20	Magasin
+BPF-4320-090	2026-04-01	CABINET  HADDAD CONSEIL  	P03	6	Téléphone
+BPF-4320-091	2026-04-04	Clinique Vétérinaire Du Canal	P01	10	Téléphone
+BPF-4320-092	2026-04-04	 OPTIQUE  ROUSSEAU	P03	2	Magasin
+BPF-4320-093	2026-04-04	 ferreira  rénovation  	P06	1	Magasin
+BPF-4320-094	2026-04-05	Boulangerie Le Fournil	P06	1	Magasin
+BPF-4320-095	2026-04-09	LIBRAIRIE FOLIES  D'ENCRE	P10	20	Magasin
+BPF-4320-096	2026-04-15	 TRAITEUR  SAVEURS D'ASIE	P06	1	Site web
+BPF-4320-097	2026-04-16	Menuiserie Bouzid	P03	1	Magasin
+BPF-4320-098	2026-04-16	Taxi Plaine Express	P11	10	Magasin
+BPF-4320-099	2026-04-17	FERREIRA  RÉNOVATION	P07	1	Magasin
+BPF-4320-100	2026-04-20	 librairie FOLIES  d'encre  	P01	100	Site web
+BPF-4320-101	2026-04-21	 taxi plaine express	P07	1	Téléphone
+BPF-4320-102	2026-04-22	 traiteur saveurs D'ASIE	P01	25	Téléphone
+BPF-4320-103	2026-04-22	Agence Mercier Immobilier	P11	40	Magasin
+BPF-4320-104	2026-04-23	 optique ROUSSEAU	P01	40	Site web
+BPF-4320-105	2026-04-24	Optique Rousseau	P02	3	Magasin
+BPF-4320-106	2026-04-24	Librairie Folies D'encre	P02	10	Magasin
+BPF-4320-107	2026-04-25	MENUISERIE bouzid	P04	6	Magasin
+BPF-4320-108	2026-04-26	Garage Diallo Auto	P10	2	Site web
+BPF-4320-109	2026-04-26	Traiteur Saveurs D'asie	P07	5	Téléphone
+BPF-4320-110	2026-04-28	Garage Diallo Auto	P10	10	Magasin
+BPF-4320-111	2026-04-29	Traiteur Saveurs D'asie	P09	2	Magasin
+BPF-4320-112	2026-04-30	garage diallo auto	P08	3	Site web
+BPF-4320-113	2026-04-30	CABINET haddad CONSEIL	P07	3	Magasin
+BPF-4320-114	2026-05-02	 CABINET HADDAD CONSEIL	P07	3	Téléphone
+BPF-4320-115	2026-05-03	LIBRAIRIE  FOLIES D'ENCRE  	P01	20	Magasin
+BPF-4320-116	2026-05-04	taxi  plaine express	P07	2	Site web
+BPF-4320-117	2026-05-05	garage DIALLO auto  	P10	10	Magasin
+BPF-4320-118	2026-05-05	Menuiserie Bouzid	P04	3	Magasin
+BPF-4320-119	2026-05-05	Cabinet Haddad Conseil	P06	1	Site web
+BPF-4320-120	2026-05-07	 menuiserie bouzid	P01	5	Magasin
+BPF-4320-121	2026-05-07	traiteur  saveurs d'asie	P10	5	Magasin
+BPF-4320-122	2026-05-08	TAXI PLAINE  EXPRESS	P03	5	Téléphone
+BPF-4320-123	2026-05-10	Taxi Plaine Express	P10	30	Site web
+BPF-4320-124	2026-05-10	Cabinet Haddad Conseil	P02	4	Site web
+BPF-4320-125	2026-05-14	Agence Mercier Immobilier	P03	3	Magasin
+BPF-4320-126	2026-05-15	Librairie Folies D'encre	P02	2	Magasin
+BPF-4320-127	2026-05-15	 CABINET HADDAD  CONSEIL  	P05	1	Magasin
+BPF-4320-128	2026-05-16	Taxi Plaine Express	P01	50	Téléphone
+BPF-4320-129	2026-05-16	 garage diallo auto	P05	4	Magasin
+BPF-4320-130	2026-05-16	cabinet haddad  conseil	P07	1	Magasin
+BPF-4320-131	2026-05-16	Librairie Folies D'encre	P08	3	Magasin
+BPF-4320-132	2026-05-17	garage  diallo auto  	P11	10	Magasin
+BPF-4320-133	2026-05-18	 clinique VÉTÉRINAIRE  DU canal	P04	4	Site web
+BPF-4320-134	2026-05-18	MENUISERIE bouzid  	P11	40	Site web
+BPF-4320-135	2026-05-19	 agence mercier immobilier	P10	10	Téléphone
+BPF-4320-136	2026-05-19	OPTIQUE ROUSSEAU  	P07	5	Téléphone
+BPF-4320-137	2026-05-21	Librairie Folies D'encre	P08	5	Magasin
+BPF-4320-138	2026-05-22	Garage Diallo Auto	P06	1	Site web
+BPF-4320-139	2026-05-23	 garage  diallo auto	P01	25	Magasin
+BPF-4320-140	2026-05-24	Clinique Vétérinaire Du Canal	P07	2	Site web
+BPF-4320-141	2026-05-28	garage diallo auto	P08	5	Site web
+BPF-4320-142	2026-05-29	FERREIRA  RÉNOVATION  	P06	1	Site web
+BPF-4320-143	2026-05-29	taxi plaine EXPRESS	P02	10	Magasin
+BPF-4320-144	2026-06-01	Librairie Folies D'encre	P04	3	Magasin
+BPF-4320-145	2026-06-01	LIBRAIRIE FOLIES D'ENCRE	P10	10	Site web
+BPF-4320-146	2026-06-01	TAXI PLAINE express  	P02	2	Magasin
+BPF-4320-147	2026-06-02	ferreira rénovation	P01	40	Téléphone
+BPF-4320-148	2026-06-02	TRAITEUR SAVEURS  D'ASIE	P02	3	Magasin
+BPF-4320-149	2026-06-03	Agence Mercier Immobilier	P05	1	Téléphone
+BPF-4320-150	2026-06-05	garage diallo  auto	P11	20	Téléphone
+BPF-4320-151	2026-06-05	BOULANGERIE  LE FOURNIL	P11	40	Magasin
+BPF-4320-152	2026-06-06	LIBRAIRIE FOLIES  D'ENCRE  	P06	2	Téléphone
+BPF-4320-153	2026-06-06	cabinet HADDAD CONSEIL	P08	2	Site web
+BPF-4320-154	2026-06-08	 garage diallo auto	P04	6	Magasin
+BPF-4320-155	2026-06-11	Clinique Vétérinaire Du Canal	P05	1	Magasin
+BPF-4320-156	2026-06-11	MENUISERIE  BOUZID	P02	10	Site web
+BPF-4320-157	2026-06-11	Ferreira Rénovation	P11	50	Téléphone
+BPF-4320-158	2026-06-12	cabinet HADDAD conseil	P06	1	Magasin
+BPF-4320-159	2026-06-13	Ferreira Rénovation	P01	40	Site web
+BPF-4320-160	2026-06-15	CABINET HADDAD  CONSEIL	P06	1	Téléphone
+BPF-4320-161	2026-06-16	TRAITEUR SAVEURS  d'asie	P11	40	Site web
+BPF-4320-162	2026-06-16	Traiteur Saveurs D'asie	P07	5	Magasin
+BPF-4320-163	2026-06-17	Traiteur Saveurs D'asie	P02	5	Site web
+BPF-4320-164	2026-06-17	Cabinet Haddad Conseil	P09	1	Magasin
+BPF-4320-165	2026-06-18	Agence Mercier Immobilier	P11	20	Magasin
+BPF-4320-166	2026-06-18	Laboratoire Analyses Plus	P04	1	Magasin
+BPF-4320-167	2026-06-18	 CABINET haddad conseil	P10	10	Site web
+BPF-4320-168	2026-06-19	taxi  PLAINE EXPRESS  	P05	3	Magasin
+BPF-4320-169	2026-06-21	Traiteur Saveurs D'asie	P06	4	Magasin
+BPF-4320-170	2026-06-23	Clinique Vétérinaire Du Canal	P04	1	Magasin
+BPF-4320-171	2026-06-23	agence mercier immobilier  	P07	5	Site web
+BPF-4320-172	2026-06-23	menuiserie bouzid	P10	5	Magasin
+BPF-4320-173	2026-06-26	GARAGE DIALLO AUTO	P11	50	Site web
+BPF-4320-174	2026-06-28	Menuiserie Bouzid	P07	1	Site web
+BPF-4320-175	2026-06-29	Librairie Folies D'encre	P06	4	Téléphone
+BPF-4320-176	2026-06-29	traiteur saveurs D'ASIE	P06	2	Magasin

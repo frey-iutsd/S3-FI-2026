@@ -1,0 +1,184 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2773-001	2026-01-02	Agence Mercier Immobilier	P01	20	Site web
+BPF-2773-002	2026-01-03	 bureau d'études lambert	P08	2	Magasin
+BPF-2773-003	2026-01-03	FERREIRA rénovation	P04	1	Magasin
+BPF-2773-004	2026-01-03	Traiteur Saveurs D'asie	P11	5	Magasin
+BPF-2773-005	2026-01-04	épicerie nguyen et fils	P09	6	Téléphone
+BPF-2773-006	2026-01-04	cabinet haddad conseil	P06	1	Magasin
+BPF-2773-007	2026-01-04	COIFFURE  L'INSTANT	P03	5	Site web
+BPF-2773-008	2026-01-06	Cabinet Haddad Conseil	P02	10	Site web
+BPF-2773-009	2026-01-08	Hôtel Les Tilleuls	P02	1	Magasin
+BPF-2773-010	2026-01-09	Traiteur Saveurs D'asie	P03	4	Magasin
+BPF-2773-011	2026-01-11	Ferreira Rénovation	P09	1	Site web
+BPF-2773-012	2026-01-12	Ferreira Rénovation	P03	6	Magasin
+BPF-2773-013	2026-01-15	CABINET HADDAD conseil	P05	1	Site web
+BPF-2773-014	2026-01-16	 agence mercier immobilier	P06	1	Site web
+BPF-2773-015	2026-01-18	LIBRAIRIE folies D'ENCRE	P10	2	Site web
+BPF-2773-016	2026-01-18	Hôtel Les Tilleuls	P08	3	Magasin
+BPF-2773-017	2026-01-19	 transports  kaya	P03	3	Magasin
+BPF-2773-018	2026-01-20	Hôtel Les Tilleuls	P03	10	Téléphone
+BPF-2773-019	2026-01-21	FLEURS ET COMPAGNIE  	P06	2	Magasin
+BPF-2773-020	2026-01-23	Ferreira Rénovation	P04	2	Site web
+BPF-2773-021	2026-01-24	BUREAU D'ÉTUDES LAMBERT  	P06	2	Site web
+BPF-2773-022	2026-01-25	CABINET haddad CONSEIL	P05	1	Site web
+BPF-2773-023	2026-01-28	Coiffure L'instant	P10	30	Magasin
+BPF-2773-024	2026-01-30	agence mercier immobilier  	P03	6	Magasin
+BPF-2773-025	2026-01-31	Cabinet Haddad Conseil	P08	1	Téléphone
+BPF-2773-026	2026-01-31	HÔTEL LES TILLEULS  	P09	2	Magasin
+BPF-2773-027	2026-01-31	Bureau D'études Lambert	P08	8	Magasin
+BPF-2773-028	2026-02-03	 ÉPICERIE NGUYEN ET FILS	P11	5	Magasin
+BPF-2773-029	2026-02-03	 librairie  folies d'encre	P05	1	Magasin
+BPF-2773-030	2026-02-04	BUREAU  d'études LAMBERT	P03	1	Téléphone
+BPF-2773-031	2026-02-05	fleurs et compagnie  	P05	1	Téléphone
+BPF-2773-032	2026-02-07	Coiffure L'instant	P10	5	Magasin
+BPF-2773-033	2026-02-08	AGENCE  MERCIER IMMOBILIER	P11	20	Téléphone
+BPF-2773-034	2026-02-11	BUREAU D'ÉTUDES  LAMBERT  	P01	20	Magasin
+BPF-2773-035	2026-02-13	Bureau D'études Lambert	P03	6	Téléphone
+BPF-2773-036	2026-02-16	Traiteur Saveurs D'asie	P09	2	Magasin
+BPF-2773-037	2026-02-17	HÔTEL LES TILLEULS  	P05	1	Téléphone
+BPF-2773-038	2026-02-17	ÉPICERIE NGUYEN ET FILS	P05	1	Magasin
+BPF-2773-039	2026-02-22	épicerie nguyen et fils	P10	10	Magasin
+BPF-2773-040	2026-02-24	Épicerie Nguyen Et Fils	P04	1	Site web
+BPF-2773-041	2026-02-26	Cabinet Haddad Conseil	P08	2	Téléphone
+BPF-2773-042	2026-02-27	 FLEURS ET  COMPAGNIE	P10	10	Magasin
+BPF-2773-043	2026-02-27	Librairie Folies D'encre	P03	5	Magasin
+BPF-2773-044	2026-03-01	Épicerie Nguyen Et Fils	P08	10	Site web
+BPF-2773-045	2026-03-01	Agence Mercier Immobilier	P08	8	Magasin
+BPF-2773-046	2026-03-01	Coiffure L'instant	P06	2	Magasin
+BPF-2773-047	2026-03-02	Agence Mercier Immobilier	P04	6	Magasin
+BPF-2773-048	2026-03-02	AGENCE MERCIER IMMOBILIER	P03	5	Magasin
+BPF-2773-049	2026-03-02	Bureau D'études Lambert	P08	5	Magasin
+BPF-2773-050	2026-03-04	BUREAU  D'ÉTUDES lambert	P08	2	Magasin
+BPF-2773-051	2026-03-05	HÔTEL LES TILLEULS	P01	10	Téléphone
+BPF-2773-052	2026-03-06	ferreira  rénovation  	P03	4	Téléphone
+BPF-2773-053	2026-03-06	 LIBRAIRIE FOLIES D'ENCRE  	P06	1	Magasin
+BPF-2773-054	2026-03-06	fleurs et COMPAGNIE	P10	2	Magasin
+BPF-2773-055	2026-03-07	ferreira rénovation	P03	5	Magasin
+BPF-2773-056	2026-03-09	 AGENCE  MERCIER IMMOBILIER	P03	4	Magasin
+BPF-2773-057	2026-03-10	Cabinet Haddad Conseil	P03	3	Site web
+BPF-2773-058	2026-03-12	librairie folies d'encre	P05	4	Téléphone
+BPF-2773-059	2026-03-12	Bureau D'études Lambert	P10	5	Téléphone
+BPF-2773-060	2026-03-13	hôtel les tilleuls	P02	1	Magasin
+BPF-2773-061	2026-03-14	FLEURS  ET COMPAGNIE	P09	8	Site web
+BPF-2773-062	2026-03-15	FLEURS ET COMPAGNIE	P10	2	Téléphone
+BPF-2773-063	2026-03-16	Librairie Folies D'encre	P06	1	Site web
+BPF-2773-064	2026-03-17	 épicerie NGUYEN  ET FILS  	P08	1	Magasin
+BPF-2773-065	2026-03-17	Agence Mercier Immobilier	P04	6	Site web
+BPF-2773-066	2026-03-18	CABINET HADDAD CONSEIL  	P03	3	Site web
+BPF-2773-067	2026-03-19	bureau D'ÉTUDES LAMBERT  	P03	6	Site web
+BPF-2773-068	2026-03-20	Épicerie Nguyen Et Fils	P08	5	Magasin
+BPF-2773-069	2026-03-20	traiteur saveurs  d'asie  	P03	6	Téléphone
+BPF-2773-070	2026-03-22	CABINET HADDAD CONSEIL	P03	5	Site web
+BPF-2773-071	2026-03-23	Coiffure L'instant	P11	20	Magasin
+BPF-2773-072	2026-03-23	Traiteur Saveurs D'asie	P04	6	Site web
+BPF-2773-073	2026-03-24	ferreira  rénovation  	P10	10	Magasin
+BPF-2773-074	2026-03-25	cabinet haddad conseil  	P05	2	Téléphone
+BPF-2773-075	2026-03-28	Traiteur Saveurs D'asie	P08	10	Téléphone
+BPF-2773-076	2026-03-28	Ferreira Rénovation	P09	6	Magasin
+BPF-2773-077	2026-03-29	fleurs et  compagnie	P07	1	Magasin
+BPF-2773-078	2026-03-31	BUREAU D'ÉTUDES  LAMBERT	P01	5	Téléphone
+BPF-2773-079	2026-04-01	 AGENCE MERCIER  IMMOBILIER	P08	2	Site web
+BPF-2773-080	2026-04-01	Bureau D'études Lambert	P03	4	Magasin
+BPF-2773-081	2026-04-03	bureau D'ÉTUDES  LAMBERT  	P06	4	Magasin
+BPF-2773-082	2026-04-05	 hôtel  les tilleuls	P03	2	Magasin
+BPF-2773-083	2026-04-10	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-2773-084	2026-04-10	 BUREAU d'études lambert  	P05	2	Magasin
+BPF-2773-085	2026-04-11	traiteur SAVEURS D'ASIE	P02	2	Magasin
+BPF-2773-086	2026-04-12	Ferreira Rénovation	P10	30	Téléphone
+BPF-2773-087	2026-04-13	épicerie nguyen ET fils	P09	1	Site web
+BPF-2773-088	2026-04-14	 ÉPICERIE nguyen et fils	P09	2	Site web
+BPF-2773-089	2026-04-15	Taxi Plaine Express	P10	10	Magasin
+BPF-2773-090	2026-04-15	 bureau d'études  lambert	P03	5	Magasin
+BPF-2773-091	2026-04-16	 TRAITEUR SAVEURS d'asie	P10	20	Magasin
+BPF-2773-092	2026-04-16	Épicerie Nguyen Et Fils	P08	1	Magasin
+BPF-2773-093	2026-04-16	épicerie nguyen et FILS	P04	6	Magasin
+BPF-2773-094	2026-04-17	cabinet HADDAD  CONSEIL  	P09	8	Site web
+BPF-2773-095	2026-04-19	épicerie nguyen et fils  	P03	5	Magasin
+BPF-2773-096	2026-04-21	 traiteur saveurs d'asie	P04	1	Site web
+BPF-2773-097	2026-04-24	Fleurs Et Compagnie	P08	1	Site web
+BPF-2773-098	2026-04-26	ferreira  rénovation  	P06	2	Magasin
+BPF-2773-099	2026-04-27	Fleurs Et Compagnie	P08	8	Site web
+BPF-2773-100	2026-04-27	Coiffure L'instant	P11	40	Téléphone
+BPF-2773-101	2026-04-28	traiteur saveurs d'asie	P10	20	Magasin
+BPF-2773-102	2026-04-29	Hôtel Les Tilleuls	P08	10	Site web
+BPF-2773-103	2026-04-29	Fleurs Et Compagnie	P11	20	Site web
+BPF-2773-104	2026-04-29	 hôtel  les tilleuls	P10	5	Magasin
+BPF-2773-105	2026-04-29	TRAITEUR SAVEURS d'asie	P01	20	Magasin
+BPF-2773-106	2026-04-29	ferreira rénovation	P06	2	Magasin
+BPF-2773-107	2026-04-30	Traiteur Saveurs D'asie	P01	20	Site web
+BPF-2773-108	2026-04-30	bureau D'ÉTUDES lambert  	P03	1	Magasin
+BPF-2773-109	2026-05-02	fleurs ET compagnie	P06	1	Magasin
+BPF-2773-110	2026-05-02	Ferreira Rénovation	P07	2	Téléphone
+BPF-2773-111	2026-05-02	fleurs et compagnie  	P02	1	Magasin
+BPF-2773-112	2026-05-03	 BUREAU D'ÉTUDES lambert	P05	3	Site web
+BPF-2773-113	2026-05-04	 coiffure  l'instant	P04	4	Magasin
+BPF-2773-114	2026-05-04	 TAXI PLAINE  EXPRESS	P03	5	Site web
+BPF-2773-115	2026-05-04	Agence Mercier Immobilier	P02	1	Magasin
+BPF-2773-116	2026-05-05	Ferreira Rénovation	P10	10	Téléphone
+BPF-2773-117	2026-05-06	 hôtel  LES TILLEULS	P06	2	Téléphone
+BPF-2773-118	2026-05-07	 BUREAU  D'ÉTUDES lambert	P09	2	Magasin
+BPF-2773-119	2026-05-07	Ferreira Rénovation	P05	3	Site web
+BPF-2773-120	2026-05-08	Coiffure L'instant	P06	2	Magasin
+BPF-2773-121	2026-05-08	 CABINET HADDAD CONSEIL	P03	6	Site web
+BPF-2773-122	2026-05-10	 bureau D'ÉTUDES LAMBERT  	P10	5	Magasin
+BPF-2773-123	2026-05-11	LIBRAIRIE FOLIES  D'ENCRE	P10	30	Téléphone
+BPF-2773-124	2026-05-13	agence mercier immobilier	P09	8	Téléphone
+BPF-2773-125	2026-05-13	Hôtel Les Tilleuls	P05	1	Magasin
+BPF-2773-126	2026-05-14	COIFFURE L'INSTANT	P03	10	Site web
+BPF-2773-127	2026-05-15	Fleurs Et Compagnie	P09	4	Téléphone
+BPF-2773-128	2026-05-16	Hôtel Les Tilleuls	P09	2	Site web
+BPF-2773-129	2026-05-16	TAXI PLAINE EXPRESS	P09	2	Magasin
+BPF-2773-130	2026-05-19	Épicerie Nguyen Et Fils	P08	3	Magasin
+BPF-2773-131	2026-05-20	Ferreira Rénovation	P08	3	Téléphone
+BPF-2773-132	2026-05-21	bureau d'études lambert  	P10	30	Site web
+BPF-2773-133	2026-05-23	Épicerie Nguyen Et Fils	P11	20	Téléphone
+BPF-2773-134	2026-05-23	traiteur saveurs d'asie	P05	1	Magasin
+BPF-2773-135	2026-05-24	agence  mercier immobilier  	P02	3	Magasin
+BPF-2773-136	2026-05-25	 bureau d'études lambert	P02	1	Magasin
+BPF-2773-137	2026-05-25	transports  kaya	P08	2	Téléphone
+BPF-2773-138	2026-05-26	coiffure  l'instant  	P07	1	Magasin
+BPF-2773-139	2026-05-26	FLEURS et  COMPAGNIE	P05	1	Magasin
+BPF-2773-140	2026-05-26	Cabinet Haddad Conseil	P03	5	Téléphone
+BPF-2773-141	2026-05-26	 ferreira rénovation	P10	10	Magasin
+BPF-2773-142	2026-05-27	Taxi Plaine Express	P06	1	Site web
+BPF-2773-143	2026-05-28	agence mercier  immobilier  	P10	5	Magasin
+BPF-2773-144	2026-05-29	TRAITEUR SAVEURS D'ASIE  	P09	6	Téléphone
+BPF-2773-145	2026-05-29	Cabinet Haddad Conseil	P11	40	Magasin
+BPF-2773-146	2026-05-29	taxi  plaine express	P02	10	Site web
+BPF-2773-147	2026-05-29	 CABINET HADDAD CONSEIL	P01	100	Magasin
+BPF-2773-148	2026-05-30	Coiffure L'instant	P08	10	Magasin
+BPF-2773-149	2026-05-30	Bureau D'études Lambert	P08	5	Magasin
+BPF-2773-150	2026-05-30	Coiffure L'instant	P06	3	Site web
+BPF-2773-151	2026-05-31	CABINET HADDAD conseil  	P01	20	Magasin
+BPF-2773-152	2026-06-01	Fleurs Et Compagnie	P09	4	Site web
+BPF-2773-153	2026-06-03	Cabinet Haddad Conseil	P10	5	Site web
+BPF-2773-154	2026-06-07	 TRAITEUR  SAVEURS D'ASIE	P05	2	Site web
+BPF-2773-155	2026-06-09	Hôtel Les Tilleuls	P08	3	Magasin
+BPF-2773-156	2026-06-11	Épicerie Nguyen Et Fils	P02	3	Site web
+BPF-2773-157	2026-06-11	 FERREIRA RÉNOVATION	P10	10	Magasin
+BPF-2773-158	2026-06-11	Taxi Plaine Express	P04	1	Magasin
+BPF-2773-159	2026-06-12	BUREAU D'ÉTUDES  LAMBERT	P03	10	Téléphone
+BPF-2773-160	2026-06-12	HÔTEL LES TILLEULS	P07	2	Téléphone
+BPF-2773-161	2026-06-13	Traiteur Saveurs D'asie	P10	10	Magasin
+BPF-2773-162	2026-06-14	Librairie Folies D'encre	P07	3	Site web
+BPF-2773-163	2026-06-15	Cabinet Haddad Conseil	P05	2	Magasin
+BPF-2773-164	2026-06-16	Bureau D'études Lambert	P03	3	Magasin
+BPF-2773-165	2026-06-16	Agence Mercier Immobilier	P06	3	Site web
+BPF-2773-166	2026-06-17	agence mercier immobilier	P10	5	Magasin
+BPF-2773-167	2026-06-18	Épicerie Nguyen Et Fils	P09	6	Magasin
+BPF-2773-168	2026-06-18	Agence Mercier Immobilier	P10	30	Site web
+BPF-2773-169	2026-06-18	Cabinet Haddad Conseil	P04	6	Téléphone
+BPF-2773-170	2026-06-20	ÉPICERIE nguyen et FILS	P05	1	Téléphone
+BPF-2773-171	2026-06-20	Ferreira Rénovation	P01	100	Magasin
+BPF-2773-172	2026-06-21	ÉPICERIE NGUYEN ET FILS  	P08	5	Magasin
+BPF-2773-173	2026-06-21	 TRAITEUR  SAVEURS D'ASIE	P02	10	Site web
+BPF-2773-174	2026-06-21	BUREAU D'ÉTUDES  lambert	P02	4	Site web
+BPF-2773-175	2026-06-21	Traiteur Saveurs D'asie	P05	4	Site web
+BPF-2773-176	2026-06-22	 FLEURS ET COMPAGNIE  	P01	40	Magasin
+BPF-2773-177	2026-06-22	 fleurs et COMPAGNIE	P01	10	Magasin
+BPF-2773-178	2026-06-22	Librairie Folies D'encre	P06	2	Magasin
+BPF-2773-179	2026-06-23	 TRANSPORTS  kaya	P07	5	Site web
+BPF-2773-180	2026-06-28	Coiffure L'instant	P05	3	Magasin
+BPF-2773-181	2026-06-29	fleurs ET  COMPAGNIE  	P04	1	Magasin
+BPF-2773-182	2026-06-30	TRAITEUR SAVEURS D'ASIE	P03	5	Téléphone
+BPF-2773-183	2026-06-30	Agence Mercier Immobilier	P10	5	Magasin

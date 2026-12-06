@@ -1,0 +1,213 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-7900-001	2026-01-02	 OPTIQUE ROUSSEAU	P11	50	Téléphone
+BPF-7900-002	2026-01-03	Crèche Les Petits Pas	P04	2	Téléphone
+BPF-7900-003	2026-01-06	Taxi Plaine Express	P09	4	Site web
+BPF-7900-004	2026-01-06	Taxi Plaine Express	P10	20	Site web
+BPF-7900-005	2026-01-07	Librairie Folies D'encre	P04	2	Magasin
+BPF-7900-006	2026-01-08	Pressing Moderne	P06	3	Site web
+BPF-7900-007	2026-01-09	Laboratoire Analyses Plus	P07	1	Magasin
+BPF-7900-008	2026-01-09	 PRESSING  moderne  	P01	100	Magasin
+BPF-7900-009	2026-01-10	OPTIQUE ROUSSEAU	P06	2	Site web
+BPF-7900-010	2026-01-10	librairie folies  d'encre	P03	5	Magasin
+BPF-7900-011	2026-01-11	Pressing Moderne	P03	6	Magasin
+BPF-7900-012	2026-01-13	laboratoire analyses  plus	P08	8	Magasin
+BPF-7900-013	2026-01-14	Crèche Les Petits Pas	P08	2	Magasin
+BPF-7900-014	2026-01-18	Optique Rousseau	P05	2	Site web
+BPF-7900-015	2026-01-19	auto-école  camara	P03	3	Magasin
+BPF-7900-016	2026-01-20	Pressing Moderne	P07	5	Site web
+BPF-7900-017	2026-01-21	hôtel les tilleuls	P01	10	Magasin
+BPF-7900-018	2026-01-23	 optique rousseau	P07	2	Site web
+BPF-7900-019	2026-01-24	Agence Mercier Immobilier	P10	2	Site web
+BPF-7900-020	2026-01-25	Auto-École Camara	P06	4	Magasin
+BPF-7900-021	2026-01-25	Pressing Moderne	P08	2	Téléphone
+BPF-7900-022	2026-01-25	optique rousseau	P11	20	Site web
+BPF-7900-023	2026-01-27	pressing moderne	P04	4	Site web
+BPF-7900-024	2026-01-27	AUTO-ÉCOLE CAMARA	P08	10	Site web
+BPF-7900-025	2026-01-28	restaurant le saint-do	P06	1	Magasin
+BPF-7900-026	2026-01-29	AUTO-ÉCOLE  CAMARA	P08	3	Magasin
+BPF-7900-027	2026-01-30	HÔTEL LES TILLEULS  	P02	2	Téléphone
+BPF-7900-028	2026-01-31	Agence Mercier Immobilier	P05	3	Site web
+BPF-7900-029	2026-02-01	laboratoire analyses plus	P06	1	Site web
+BPF-7900-030	2026-02-01	AGENCE MERCIER immobilier	P03	5	Téléphone
+BPF-7900-031	2026-02-02	Agence Mercier Immobilier	P05	1	Magasin
+BPF-7900-032	2026-02-02	taxi plaine express	P09	4	Magasin
+BPF-7900-033	2026-02-03	laboratoire analyses plus  	P04	1	Magasin
+BPF-7900-034	2026-02-04	Agence Mercier Immobilier	P10	10	Site web
+BPF-7900-035	2026-02-05	Auto-École Camara	P03	4	Magasin
+BPF-7900-036	2026-02-05	Clinique Vétérinaire Du Canal	P07	5	Magasin
+BPF-7900-037	2026-02-06	Restaurant Le Saint-Do	P03	5	Site web
+BPF-7900-038	2026-02-08	AGENCE  MERCIER IMMOBILIER  	P01	25	Site web
+BPF-7900-039	2026-02-08	PRESSING MODERNE  	P02	5	Site web
+BPF-7900-040	2026-02-08	Optique Rousseau	P06	4	Magasin
+BPF-7900-041	2026-02-08	CLINIQUE VÉTÉRINAIRE DU CANAL	P02	1	Site web
+BPF-7900-042	2026-02-09	Pressing Moderne	P07	2	Site web
+BPF-7900-043	2026-02-10	Laboratoire Analyses Plus	P11	50	Magasin
+BPF-7900-044	2026-02-10	TAXI PLAINE  EXPRESS	P07	1	Site web
+BPF-7900-045	2026-02-11	OPTIQUE  ROUSSEAU	P11	20	Magasin
+BPF-7900-046	2026-02-11	Agence Mercier Immobilier	P02	10	Site web
+BPF-7900-047	2026-02-11	Restaurant Le Saint-Do	P10	20	Téléphone
+BPF-7900-048	2026-02-14	Auto-École Camara	P05	2	Site web
+BPF-7900-049	2026-02-14	AGENCE MERCIER  IMMOBILIER  	P04	2	Site web
+BPF-7900-050	2026-02-16	Hôtel Les Tilleuls	P05	2	Téléphone
+BPF-7900-051	2026-02-17	 AUTO-ÉCOLE CAMARA	P09	2	Site web
+BPF-7900-052	2026-02-17	Librairie Folies D'encre	P09	8	Site web
+BPF-7900-053	2026-02-18	hôtel les tilleuls	P11	10	Site web
+BPF-7900-054	2026-02-18	optique rousseau	P03	6	Magasin
+BPF-7900-055	2026-02-19	hôtel les tilleuls	P01	100	Téléphone
+BPF-7900-056	2026-02-20	Auto-École Camara	P04	1	Téléphone
+BPF-7900-057	2026-02-20	Optique Rousseau	P05	4	Magasin
+BPF-7900-058	2026-02-21	 agence mercier immobilier	P01	10	Magasin
+BPF-7900-059	2026-02-21	AGENCE MERCIER IMMOBILIER  	P10	10	Magasin
+BPF-7900-060	2026-02-23	Agence Mercier Immobilier	P01	50	Magasin
+BPF-7900-061	2026-02-24	auto-école camara	P03	1	Magasin
+BPF-7900-062	2026-02-26	Librairie Folies D'encre	P09	1	Site web
+BPF-7900-063	2026-02-26	agence mercier  immobilier	P10	10	Site web
+BPF-7900-064	2026-02-27	agence mercier IMMOBILIER	P03	6	Magasin
+BPF-7900-065	2026-02-27	Garage Diallo Auto	P08	2	Site web
+BPF-7900-066	2026-03-01	 laboratoire analyses PLUS	P10	20	Téléphone
+BPF-7900-067	2026-03-02	Hôtel Les Tilleuls	P02	1	Téléphone
+BPF-7900-068	2026-03-06	LABORATOIRE  ANALYSES PLUS	P02	2	Téléphone
+BPF-7900-069	2026-03-06	Laboratoire Analyses Plus	P10	20	Magasin
+BPF-7900-070	2026-03-07	 laboratoire analyses PLUS	P08	2	Site web
+BPF-7900-071	2026-03-07	Optique Rousseau	P10	10	Site web
+BPF-7900-072	2026-03-08	AGENCE MERCIER immobilier	P02	1	Magasin
+BPF-7900-073	2026-03-08	clinique vétérinaire  du canal  	P04	6	Téléphone
+BPF-7900-074	2026-03-09	 AUTO-ÉCOLE camara  	P04	3	Téléphone
+BPF-7900-075	2026-03-11	Garage Diallo Auto	P01	40	Site web
+BPF-7900-076	2026-03-12	Laboratoire Analyses Plus	P01	10	Téléphone
+BPF-7900-077	2026-03-13	 PRESSING moderne  	P04	1	Magasin
+BPF-7900-078	2026-03-14	Garage Diallo Auto	P01	20	Magasin
+BPF-7900-079	2026-03-14	 OPTIQUE ROUSSEAU	P09	8	Site web
+BPF-7900-080	2026-03-14	pressing moderne	P07	2	Téléphone
+BPF-7900-081	2026-03-17	taxi plaine express  	P05	2	Site web
+BPF-7900-082	2026-03-18	Pressing Moderne	P07	1	Site web
+BPF-7900-083	2026-03-18	Pressing Moderne	P04	4	Site web
+BPF-7900-084	2026-03-19	Clinique Vétérinaire Du Canal	P05	1	Site web
+BPF-7900-085	2026-03-20	Clinique Vétérinaire Du Canal	P11	20	Magasin
+BPF-7900-086	2026-03-20	optique  rousseau	P04	3	Magasin
+BPF-7900-087	2026-03-20	garage DIALLO AUTO	P03	3	Site web
+BPF-7900-088	2026-03-21	 CLINIQUE VÉTÉRINAIRE DU CANAL	P04	1	Magasin
+BPF-7900-089	2026-03-22	Auto-École Camara	P06	3	Site web
+BPF-7900-090	2026-03-23	Auto-École Camara	P02	2	Magasin
+BPF-7900-091	2026-03-23	Optique Rousseau	P05	1	Site web
+BPF-7900-092	2026-03-24	Crèche Les Petits Pas	P04	2	Magasin
+BPF-7900-093	2026-03-24	CRÈCHE  LES PETITS PAS  	P03	1	Site web
+BPF-7900-094	2026-03-25	PRESSING MODERNE	P03	6	Téléphone
+BPF-7900-095	2026-03-25	Agence Mercier Immobilier	P10	20	Magasin
+BPF-7900-096	2026-03-25	librairie folies  d'encre	P06	3	Magasin
+BPF-7900-097	2026-03-25	Optique Rousseau	P01	50	Magasin
+BPF-7900-098	2026-03-26	Optique Rousseau	P08	2	Magasin
+BPF-7900-099	2026-03-26	Auto-École Camara	P06	2	Magasin
+BPF-7900-100	2026-03-27	AGENCE MERCIER IMMOBILIER  	P09	1	Site web
+BPF-7900-101	2026-03-28	restaurant le saint-do  	P03	5	Magasin
+BPF-7900-102	2026-03-28	Optique Rousseau	P04	3	Magasin
+BPF-7900-103	2026-03-29	Hôtel Les Tilleuls	P01	25	Magasin
+BPF-7900-104	2026-03-29	Laboratoire Analyses Plus	P03	5	Site web
+BPF-7900-105	2026-03-30	Agence Mercier Immobilier	P05	1	Magasin
+BPF-7900-106	2026-03-30	Clinique Vétérinaire Du Canal	P04	3	Téléphone
+BPF-7900-107	2026-03-31	 clinique vétérinaire du canal	P10	2	Magasin
+BPF-7900-108	2026-04-01	auto-école camara	P01	10	Site web
+BPF-7900-109	2026-04-01	Agence Mercier Immobilier	P07	2	Téléphone
+BPF-7900-110	2026-04-02	Laboratoire Analyses Plus	P09	8	Magasin
+BPF-7900-111	2026-04-02	Taxi Plaine Express	P10	2	Site web
+BPF-7900-112	2026-04-02	Agence Mercier Immobilier	P04	3	Magasin
+BPF-7900-113	2026-04-04	Taxi Plaine Express	P02	4	Téléphone
+BPF-7900-114	2026-04-05	Clinique Vétérinaire Du Canal	P06	3	Magasin
+BPF-7900-115	2026-04-05	Garage Diallo Auto	P09	6	Site web
+BPF-7900-116	2026-04-06	auto-école  camara	P02	2	Magasin
+BPF-7900-117	2026-04-07	Clinique Vétérinaire Du Canal	P01	5	Magasin
+BPF-7900-118	2026-04-07	optique  rousseau  	P08	3	Site web
+BPF-7900-119	2026-04-08	PRESSING MODERNE  	P08	2	Téléphone
+BPF-7900-120	2026-04-09	Hôtel Les Tilleuls	P10	5	Téléphone
+BPF-7900-121	2026-04-09	Librairie Folies D'encre	P04	3	Téléphone
+BPF-7900-122	2026-04-09	restaurant le saint-do	P04	4	Magasin
+BPF-7900-123	2026-04-10	Librairie Folies D'encre	P01	5	Magasin
+BPF-7900-124	2026-04-11	Crèche Les Petits Pas	P01	40	Téléphone
+BPF-7900-125	2026-04-13	restaurant le saint-do	P05	1	Site web
+BPF-7900-126	2026-04-15	Crèche Les Petits Pas	P09	1	Magasin
+BPF-7900-127	2026-04-17	Crèche Les Petits Pas	P08	1	Site web
+BPF-7900-128	2026-04-18	PRESSING MODERNE  	P10	30	Site web
+BPF-7900-129	2026-04-18	Garage Diallo Auto	P01	10	Site web
+BPF-7900-130	2026-04-20	agence mercier  immobilier  	P04	2	Site web
+BPF-7900-131	2026-04-20	Garage Diallo Auto	P08	1	Site web
+BPF-7900-132	2026-04-22	Crèche Les Petits Pas	P03	1	Magasin
+BPF-7900-133	2026-04-22	Garage Diallo Auto	P01	40	Site web
+BPF-7900-134	2026-04-22	LIBRAIRIE  FOLIES d'encre	P04	6	Site web
+BPF-7900-135	2026-04-23	 clinique vétérinaire du canal	P03	10	Magasin
+BPF-7900-136	2026-04-24	 TAXI PLAINE express  	P07	5	Magasin
+BPF-7900-137	2026-04-24	Hôtel Les Tilleuls	P11	10	Site web
+BPF-7900-138	2026-04-25	hôtel LES tilleuls  	P05	1	Site web
+BPF-7900-139	2026-04-25	Agence Mercier Immobilier	P08	3	Téléphone
+BPF-7900-140	2026-04-25	AGENCE MERCIER IMMOBILIER	P10	2	Magasin
+BPF-7900-141	2026-04-25	AUTO-ÉCOLE camara	P11	5	Magasin
+BPF-7900-142	2026-04-26	Agence Mercier Immobilier	P07	1	Magasin
+BPF-7900-143	2026-04-26	Laboratoire Analyses Plus	P06	1	Site web
+BPF-7900-144	2026-04-27	Librairie Folies D'encre	P09	4	Téléphone
+BPF-7900-145	2026-04-29	Pressing Moderne	P11	20	Site web
+BPF-7900-146	2026-04-30	auto-école camara	P02	3	Téléphone
+BPF-7900-147	2026-04-30	Crèche Les Petits Pas	P09	1	Magasin
+BPF-7900-148	2026-04-30	Librairie Folies D'encre	P04	1	Site web
+BPF-7900-149	2026-05-01	Clinique Vétérinaire Du Canal	P01	10	Magasin
+BPF-7900-150	2026-05-01	auto-école  camara	P08	10	Magasin
+BPF-7900-151	2026-05-02	Pressing Moderne	P03	3	Site web
+BPF-7900-152	2026-05-03	garage diallo auto  	P06	3	Téléphone
+BPF-7900-153	2026-05-04	Agence Mercier Immobilier	P10	10	Site web
+BPF-7900-154	2026-05-04	 crèche les petits  pas	P08	1	Téléphone
+BPF-7900-155	2026-05-05	LABORATOIRE ANALYSES  PLUS	P10	5	Site web
+BPF-7900-156	2026-05-05	Garage Diallo Auto	P05	3	Site web
+BPF-7900-157	2026-05-06	LABORATOIRE analyses PLUS	P04	4	Site web
+BPF-7900-158	2026-05-07	 pressing moderne  	P08	2	Magasin
+BPF-7900-159	2026-05-07	 OPTIQUE rousseau	P04	1	Site web
+BPF-7900-160	2026-05-08	Optique Rousseau	P03	4	Magasin
+BPF-7900-161	2026-05-10	CLINIQUE  VÉTÉRINAIRE DU CANAL  	P10	20	Téléphone
+BPF-7900-162	2026-05-15	 garage  diallo auto  	P10	10	Magasin
+BPF-7900-163	2026-05-15	Agence Mercier Immobilier	P08	5	Site web
+BPF-7900-164	2026-05-16	agence  mercier immobilier	P06	1	Magasin
+BPF-7900-165	2026-05-17	Garage Diallo Auto	P08	5	Site web
+BPF-7900-166	2026-05-18	Hôtel Les Tilleuls	P04	2	Magasin
+BPF-7900-167	2026-05-18	 optique rousseau	P11	5	Magasin
+BPF-7900-168	2026-05-20	AUTO-ÉCOLE CAMARA	P07	2	Téléphone
+BPF-7900-169	2026-05-20	LABORATOIRE analyses PLUS	P08	5	Magasin
+BPF-7900-170	2026-05-21	Taxi Plaine Express	P03	5	Site web
+BPF-7900-171	2026-05-22	TAXI  plaine EXPRESS	P07	5	Magasin
+BPF-7900-172	2026-05-22	optique rousseau	P03	5	Téléphone
+BPF-7900-173	2026-05-24	 CRÈCHE  les petits PAS  	P04	1	Magasin
+BPF-7900-174	2026-05-26	 TAXI PLAINE EXPRESS	P01	25	Site web
+BPF-7900-175	2026-05-27	Taxi Plaine Express	P11	50	Magasin
+BPF-7900-176	2026-05-28	Garage Diallo Auto	P04	6	Magasin
+BPF-7900-177	2026-05-28	AGENCE MERCIER  IMMOBILIER	P04	1	Site web
+BPF-7900-178	2026-05-28	Clinique Vétérinaire Du Canal	P04	1	Site web
+BPF-7900-179	2026-05-29	 optique  rousseau	P11	20	Téléphone
+BPF-7900-180	2026-05-29	Laboratoire Analyses Plus	P04	2	Magasin
+BPF-7900-181	2026-05-30	Laboratoire Analyses Plus	P05	1	Magasin
+BPF-7900-182	2026-05-31	garage  diallo auto	P04	1	Site web
+BPF-7900-183	2026-06-03	Pressing Moderne	P04	1	Magasin
+BPF-7900-184	2026-06-03	AGENCE MERCIER IMMOBILIER	P08	10	Magasin
+BPF-7900-185	2026-06-05	Restaurant Le Saint-Do	P04	1	Magasin
+BPF-7900-186	2026-06-06	Pressing Moderne	P01	40	Magasin
+BPF-7900-187	2026-06-07	HÔTEL LES TILLEULS  	P06	1	Site web
+BPF-7900-188	2026-06-08	Clinique Vétérinaire Du Canal	P01	10	Magasin
+BPF-7900-189	2026-06-08	RESTAURANT  LE SAINT-DO	P04	2	Téléphone
+BPF-7900-190	2026-06-09	laboratoire analyses  plus  	P10	5	Magasin
+BPF-7900-191	2026-06-09	pressing moderne  	P07	2	Magasin
+BPF-7900-192	2026-06-10	optique rousseau	P01	10	Magasin
+BPF-7900-193	2026-06-11	Hôtel Les Tilleuls	P09	6	Magasin
+BPF-7900-194	2026-06-11	Agence Mercier Immobilier	P10	20	Magasin
+BPF-7900-195	2026-06-11	 PRESSING moderne	P08	5	Magasin
+BPF-7900-196	2026-06-12	Auto-École Camara	P11	5	Magasin
+BPF-7900-197	2026-06-12	Hôtel Les Tilleuls	P07	3	Site web
+BPF-7900-198	2026-06-13	LABORATOIRE ANALYSES PLUS	P03	1	Téléphone
+BPF-7900-199	2026-06-13	OPTIQUE ROUSSEAU	P01	5	Site web
+BPF-7900-200	2026-06-15	Pressing Moderne	P10	10	Téléphone
+BPF-7900-201	2026-06-16	Optique Rousseau	P02	4	Magasin
+BPF-7900-202	2026-06-17	Pressing Moderne	P05	1	Magasin
+BPF-7900-203	2026-06-17	Restaurant Le Saint-Do	P10	5	Magasin
+BPF-7900-204	2026-06-18	Librairie Folies D'encre	P01	25	Magasin
+BPF-7900-205	2026-06-20	Pressing Moderne	P01	20	Magasin
+BPF-7900-206	2026-06-25	Clinique Vétérinaire Du Canal	P01	10	Site web
+BPF-7900-207	2026-06-25	GARAGE DIALLO  AUTO	P09	2	Site web
+BPF-7900-208	2026-06-26	laboratoire analyses plus  	P04	1	Magasin
+BPF-7900-209	2026-06-28	clinique vétérinaire  du canal	P10	20	Magasin
+BPF-7900-210	2026-06-28	Pressing Moderne	P10	10	Magasin
+BPF-7900-211	2026-06-28	Auto-École Camara	P11	50	Site web
+BPF-7900-212	2026-06-30	Auto-École Camara	P02	2	Téléphone

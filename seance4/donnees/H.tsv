@@ -1,0 +1,214 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4537-001	2026-01-02	pharmacie de la BASILIQUE  	P06	2	Téléphone
+BPF-4537-002	2026-01-02	LIBRAIRIE  FOLIES D'ENCRE	P08	2	Magasin
+BPF-4537-003	2026-01-03	Librairie Folies D'encre	P05	2	Magasin
+BPF-4537-004	2026-01-03	FERREIRA  RÉNOVATION	P01	40	Magasin
+BPF-4537-005	2026-01-04	Auto-École Camara	P06	4	Téléphone
+BPF-4537-006	2026-01-04	Optique Rousseau	P09	8	Téléphone
+BPF-4537-007	2026-01-04	 cabinet  haddad conseil	P03	6	Magasin
+BPF-4537-008	2026-01-05	Garage Diallo Auto	P09	2	Téléphone
+BPF-4537-009	2026-01-07	imprimerie du stade	P06	2	Site web
+BPF-4537-010	2026-01-07	CABINET HADDAD  CONSEIL	P05	3	Magasin
+BPF-4537-011	2026-01-07	librairie folies d'encre	P06	1	Magasin
+BPF-4537-012	2026-01-07	Agence Mercier Immobilier	P11	20	Téléphone
+BPF-4537-013	2026-01-08	 CABINET  HADDAD CONSEIL	P06	1	Magasin
+BPF-4537-014	2026-01-09	FERREIRA RÉNOVATION	P08	10	Site web
+BPF-4537-015	2026-01-10	PHARMACIE DE LA BASILIQUE	P03	5	Magasin
+BPF-4537-016	2026-01-11	Librairie Folies D'encre	P11	20	Téléphone
+BPF-4537-017	2026-01-13	pharmacie DE la basilique	P05	1	Site web
+BPF-4537-018	2026-01-14	Garage Diallo Auto	P08	1	Magasin
+BPF-4537-019	2026-01-15	Cabinet Haddad Conseil	P02	3	Site web
+BPF-4537-020	2026-01-15	Pharmacie De La Basilique	P08	5	Téléphone
+BPF-4537-021	2026-01-15	pharmacie de la  basilique  	P01	25	Site web
+BPF-4537-022	2026-01-17	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-4537-023	2026-01-18	coiffure l'instant  	P11	40	Magasin
+BPF-4537-024	2026-01-18	Imprimerie Du Stade	P02	5	Magasin
+BPF-4537-025	2026-01-19	 pressing  moderne  	P08	5	Magasin
+BPF-4537-026	2026-01-19	Cabinet Haddad Conseil	P06	4	Site web
+BPF-4537-027	2026-01-19	GARAGE DIALLO AUTO	P11	10	Site web
+BPF-4537-028	2026-01-21	 cabinet haddad  CONSEIL  	P11	20	Site web
+BPF-4537-029	2026-01-21	FERREIRA RÉNOVATION	P11	5	Site web
+BPF-4537-030	2026-01-23	pressing moderne	P06	2	Site web
+BPF-4537-031	2026-01-25	 imprimerie du stade	P09	4	Magasin
+BPF-4537-032	2026-01-26	pharmacie DE la basilique	P01	40	Téléphone
+BPF-4537-033	2026-01-27	Cabinet Haddad Conseil	P02	4	Site web
+BPF-4537-034	2026-01-27	LIBRAIRIE FOLIES D'ENCRE  	P09	2	Magasin
+BPF-4537-035	2026-01-27	 PHARMACIE de la basilique	P09	2	Site web
+BPF-4537-036	2026-01-29	Coiffure L'instant	P05	3	Site web
+BPF-4537-037	2026-01-29	IMPRIMERIE DU STADE  	P04	6	Magasin
+BPF-4537-038	2026-01-30	Librairie Folies D'encre	P04	1	Magasin
+BPF-4537-039	2026-01-31	cabinet haddad  conseil  	P06	3	Téléphone
+BPF-4537-040	2026-02-01	LIBRAIRIE FOLIES D'ENCRE	P06	4	Site web
+BPF-4537-041	2026-02-01	Fleurs Et Compagnie	P01	10	Magasin
+BPF-4537-042	2026-02-02	Auto-École Camara	P04	2	Téléphone
+BPF-4537-043	2026-02-02	auto-école CAMARA	P06	1	Téléphone
+BPF-4537-044	2026-02-02	Librairie Folies D'encre	P03	2	Téléphone
+BPF-4537-045	2026-02-06	Optique Rousseau	P01	40	Magasin
+BPF-4537-046	2026-02-07	 AUTO-ÉCOLE  CAMARA	P02	3	Magasin
+BPF-4537-047	2026-02-07	Librairie Folies D'encre	P07	3	Magasin
+BPF-4537-048	2026-02-07	cabinet HADDAD CONSEIL	P04	2	Magasin
+BPF-4537-049	2026-02-08	Auto-École Camara	P10	10	Téléphone
+BPF-4537-050	2026-02-08	Cabinet Haddad Conseil	P06	3	Téléphone
+BPF-4537-051	2026-02-08	 fleurs ET compagnie	P06	1	Téléphone
+BPF-4537-052	2026-02-09	IMPRIMERIE  DU STADE	P06	2	Site web
+BPF-4537-053	2026-02-11	coiffure l'instant	P02	2	Magasin
+BPF-4537-054	2026-02-11	imprimerie  DU STADE	P01	50	Site web
+BPF-4537-055	2026-02-13	IMPRIMERIE DU STADE	P04	2	Magasin
+BPF-4537-056	2026-02-13	FLEURS ET  COMPAGNIE	P05	1	Magasin
+BPF-4537-057	2026-02-15	Coiffure L'instant	P05	1	Site web
+BPF-4537-058	2026-02-16	AUTO-ÉCOLE CAMARA  	P11	50	Magasin
+BPF-4537-059	2026-02-17	Pressing Moderne	P11	20	Magasin
+BPF-4537-060	2026-02-18	pharmacie de  la basilique	P05	3	Site web
+BPF-4537-061	2026-02-19	Garage Diallo Auto	P11	40	Site web
+BPF-4537-062	2026-02-20	imprimerie DU  STADE	P05	1	Magasin
+BPF-4537-063	2026-02-21	COIFFURE L'INSTANT  	P11	40	Site web
+BPF-4537-064	2026-02-21	FERREIRA  rénovation	P05	1	Site web
+BPF-4537-065	2026-02-22	 pressing moderne	P09	2	Téléphone
+BPF-4537-066	2026-02-23	PHARMACIE DE la BASILIQUE	P11	20	Site web
+BPF-4537-067	2026-02-24	CABINET haddad CONSEIL	P11	10	Site web
+BPF-4537-068	2026-02-24	agence mercier immobilier  	P11	10	Magasin
+BPF-4537-069	2026-02-25	pharmacie de  la basilique	P03	6	Site web
+BPF-4537-070	2026-02-25	Librairie Folies D'encre	P04	2	Magasin
+BPF-4537-071	2026-02-25	PHARMACIE DE LA BASILIQUE  	P02	10	Magasin
+BPF-4537-072	2026-02-27	auto-école  camara  	P10	30	Téléphone
+BPF-4537-073	2026-02-27	CABINET haddad  CONSEIL  	P03	4	Site web
+BPF-4537-074	2026-02-27	 PHARMACIE DE LA BASILIQUE	P08	2	Magasin
+BPF-4537-075	2026-02-28	FERREIRA rénovation	P09	1	Magasin
+BPF-4537-076	2026-02-28	Cabinet Haddad Conseil	P11	40	Magasin
+BPF-4537-077	2026-02-28	 imprimerie du stade	P03	1	Magasin
+BPF-4537-078	2026-03-01	 pressing  moderne	P05	1	Magasin
+BPF-4537-079	2026-03-01	Coiffure L'instant	P03	5	Téléphone
+BPF-4537-080	2026-03-02	Librairie Folies D'encre	P04	1	Téléphone
+BPF-4537-081	2026-03-02	 auto-école  CAMARA	P09	2	Site web
+BPF-4537-082	2026-03-05	FLEURS  ET COMPAGNIE	P01	25	Magasin
+BPF-4537-083	2026-03-06	ferreira  rénovation  	P05	1	Site web
+BPF-4537-084	2026-03-07	PHARMACIE DE LA  BASILIQUE	P05	1	Magasin
+BPF-4537-085	2026-03-08	 pressing moderne	P01	10	Téléphone
+BPF-4537-086	2026-03-10	GARAGE DIALLO AUTO  	P05	1	Magasin
+BPF-4537-087	2026-03-11	Auto-École Camara	P06	1	Téléphone
+BPF-4537-088	2026-03-12	FLEURS ET  COMPAGNIE  	P01	20	Magasin
+BPF-4537-089	2026-03-12	FERREIRA  RÉNOVATION	P04	3	Téléphone
+BPF-4537-090	2026-03-12	pressing moderne  	P02	10	Site web
+BPF-4537-091	2026-03-13	pharmacie DE la BASILIQUE	P03	5	Téléphone
+BPF-4537-092	2026-03-13	coiffure  l'instant	P05	4	Téléphone
+BPF-4537-093	2026-03-14	pharmacie de la basilique	P03	6	Magasin
+BPF-4537-094	2026-03-15	 coiffure  l'instant  	P06	4	Magasin
+BPF-4537-095	2026-03-16	 auto-école  camara	P11	5	Téléphone
+BPF-4537-096	2026-03-16	 ferreira rénovation	P10	30	Magasin
+BPF-4537-097	2026-03-18	Pharmacie De La Basilique	P05	1	Téléphone
+BPF-4537-098	2026-03-18	IMPRIMERIE DU STADE	P01	40	Site web
+BPF-4537-099	2026-03-19	Coiffure L'instant	P07	2	Site web
+BPF-4537-100	2026-03-20	Imprimerie Du Stade	P09	2	Téléphone
+BPF-4537-101	2026-03-21	ferreira  rénovation	P02	1	Téléphone
+BPF-4537-102	2026-03-22	pressing moderne	P10	20	Site web
+BPF-4537-103	2026-03-23	Pharmacie De La Basilique	P03	1	Téléphone
+BPF-4537-104	2026-03-24	Pressing Moderne	P03	1	Magasin
+BPF-4537-105	2026-03-25	 fleurs et compagnie  	P03	4	Magasin
+BPF-4537-106	2026-03-25	 agence MERCIER IMMOBILIER  	P11	50	Site web
+BPF-4537-107	2026-03-25	 PRESSING MODERNE  	P04	2	Site web
+BPF-4537-108	2026-03-31	Coiffure L'instant	P07	5	Site web
+BPF-4537-109	2026-03-31	Pressing Moderne	P06	1	Magasin
+BPF-4537-110	2026-04-01	Auto-École Camara	P08	5	Téléphone
+BPF-4537-111	2026-04-02	 FERREIRA rénovation  	P11	50	Magasin
+BPF-4537-112	2026-04-02	AUTO-ÉCOLE  CAMARA  	P03	1	Magasin
+BPF-4537-113	2026-04-02	Imprimerie Du Stade	P06	1	Magasin
+BPF-4537-114	2026-04-03	auto-école CAMARA	P03	1	Magasin
+BPF-4537-115	2026-04-03	 librairie folies d'encre	P09	4	Site web
+BPF-4537-116	2026-04-06	garage diallo  auto	P04	1	Magasin
+BPF-4537-117	2026-04-07	 pressing  moderne	P06	1	Site web
+BPF-4537-118	2026-04-08	FLEURS ET COMPAGNIE	P02	3	Magasin
+BPF-4537-119	2026-04-08	ferreira rénovation	P01	5	Magasin
+BPF-4537-120	2026-04-08	FLEURS ET  COMPAGNIE  	P11	10	Téléphone
+BPF-4537-121	2026-04-09	Librairie Folies D'encre	P11	5	Téléphone
+BPF-4537-122	2026-04-09	Coiffure L'instant	P06	4	Téléphone
+BPF-4537-123	2026-04-10	 cabinet haddad conseil	P11	50	Site web
+BPF-4537-124	2026-04-11	cabinet HADDAD  conseil	P09	2	Téléphone
+BPF-4537-125	2026-04-11	FLEURS ET  COMPAGNIE	P09	6	Téléphone
+BPF-4537-126	2026-04-14	optique  rousseau  	P02	3	Magasin
+BPF-4537-127	2026-04-15	Coiffure L'instant	P06	2	Site web
+BPF-4537-128	2026-04-15	Agence Mercier Immobilier	P01	25	Magasin
+BPF-4537-129	2026-04-16	CABINET HADDAD CONSEIL	P09	4	Site web
+BPF-4537-130	2026-04-16	FERREIRA RÉNOVATION  	P07	5	Site web
+BPF-4537-131	2026-04-21	Pharmacie De La Basilique	P07	3	Site web
+BPF-4537-132	2026-04-21	Optique Rousseau	P09	2	Site web
+BPF-4537-133	2026-04-23	fleurs et compagnie  	P02	2	Téléphone
+BPF-4537-134	2026-04-23	Garage Diallo Auto	P10	30	Site web
+BPF-4537-135	2026-04-23	Coiffure L'instant	P09	8	Site web
+BPF-4537-136	2026-04-23	Cabinet Haddad Conseil	P01	20	Téléphone
+BPF-4537-137	2026-04-23	cabinet haddad  conseil  	P03	4	Magasin
+BPF-4537-138	2026-04-25	OPTIQUE  ROUSSEAU  	P11	10	Magasin
+BPF-4537-139	2026-04-26	Coiffure L'instant	P03	6	Téléphone
+BPF-4537-140	2026-04-27	Auto-École Camara	P02	10	Magasin
+BPF-4537-141	2026-04-27	 librairie FOLIES  d'encre  	P09	2	Magasin
+BPF-4537-142	2026-04-27	agence mercier immobilier  	P07	1	Site web
+BPF-4537-143	2026-04-28	PRESSING MODERNE	P03	10	Magasin
+BPF-4537-144	2026-04-28	COIFFURE L'INSTANT	P04	2	Magasin
+BPF-4537-145	2026-04-29	PRESSING MODERNE	P11	20	Site web
+BPF-4537-146	2026-04-29	Librairie Folies D'encre	P11	5	Magasin
+BPF-4537-147	2026-04-30	Auto-École Camara	P06	4	Site web
+BPF-4537-148	2026-04-30	PRESSING  MODERNE	P07	5	Magasin
+BPF-4537-149	2026-04-30	Pressing Moderne	P01	50	Site web
+BPF-4537-150	2026-05-01	 fleurs  et compagnie	P09	2	Téléphone
+BPF-4537-151	2026-05-02	Ferreira Rénovation	P09	1	Téléphone
+BPF-4537-152	2026-05-03	Optique Rousseau	P09	8	Magasin
+BPF-4537-153	2026-05-03	cabinet  haddad conseil	P06	4	Site web
+BPF-4537-154	2026-05-04	auto-école camara	P10	2	Magasin
+BPF-4537-155	2026-05-04	Cabinet Haddad Conseil	P07	1	Magasin
+BPF-4537-156	2026-05-05	auto-école  camara  	P06	2	Site web
+BPF-4537-157	2026-05-06	Coiffure L'instant	P07	1	Téléphone
+BPF-4537-158	2026-05-09	Imprimerie Du Stade	P02	5	Magasin
+BPF-4537-159	2026-05-09	Garage Diallo Auto	P02	2	Magasin
+BPF-4537-160	2026-05-10	Ferreira Rénovation	P05	1	Téléphone
+BPF-4537-161	2026-05-11	 pharmacie de la basilique  	P06	2	Magasin
+BPF-4537-162	2026-05-11	Pharmacie De La Basilique	P11	40	Magasin
+BPF-4537-163	2026-05-11	Auto-École Camara	P11	40	Magasin
+BPF-4537-164	2026-05-11	Pharmacie De La Basilique	P08	2	Site web
+BPF-4537-165	2026-05-12	coiffure  L'INSTANT	P06	2	Magasin
+BPF-4537-166	2026-05-15	Agence Mercier Immobilier	P02	3	Site web
+BPF-4537-167	2026-05-16	Pharmacie De La Basilique	P04	2	Téléphone
+BPF-4537-168	2026-05-16	GARAGE DIALLO AUTO	P01	20	Site web
+BPF-4537-169	2026-05-17	Ferreira Rénovation	P01	40	Magasin
+BPF-4537-170	2026-05-17	Auto-École Camara	P10	30	Magasin
+BPF-4537-171	2026-05-17	Optique Rousseau	P03	5	Téléphone
+BPF-4537-172	2026-05-17	COIFFURE L'INSTANT	P03	1	Magasin
+BPF-4537-173	2026-05-18	LIBRAIRIE  folies D'ENCRE  	P09	4	Site web
+BPF-4537-174	2026-05-19	pharmacie  de la basilique  	P01	20	Site web
+BPF-4537-175	2026-05-19	 LIBRAIRIE FOLIES D'ENCRE  	P07	1	Téléphone
+BPF-4537-176	2026-05-19	coiffure  l'instant	P06	1	Magasin
+BPF-4537-177	2026-05-20	PHARMACIE DE la BASILIQUE	P11	40	Site web
+BPF-4537-178	2026-05-20	 optique rousseau  	P07	2	Magasin
+BPF-4537-179	2026-05-22	 agence mercier immobilier  	P06	1	Magasin
+BPF-4537-180	2026-05-23	pressing  moderne	P03	3	Magasin
+BPF-4537-181	2026-05-23	PHARMACIE DE LA BASILIQUE  	P06	4	Magasin
+BPF-4537-182	2026-05-24	fleurs et compagnie	P02	2	Site web
+BPF-4537-183	2026-05-25	agence mercier IMMOBILIER  	P09	2	Téléphone
+BPF-4537-184	2026-05-26	PRESSING MODERNE	P07	2	Site web
+BPF-4537-185	2026-05-26	CABINET HADDAD  CONSEIL	P08	8	Magasin
+BPF-4537-186	2026-05-27	 fleurs et compagnie	P09	2	Magasin
+BPF-4537-187	2026-05-27	FERREIRA rénovation  	P03	3	Téléphone
+BPF-4537-188	2026-05-29	Coiffure L'instant	P11	50	Site web
+BPF-4537-189	2026-05-30	 PHARMACIE DE LA BASILIQUE	P07	3	Site web
+BPF-4537-190	2026-06-01	agence mercier immobilier  	P04	4	Magasin
+BPF-4537-191	2026-06-01	 FLEURS et  compagnie	P03	5	Magasin
+BPF-4537-192	2026-06-03	Pressing Moderne	P09	2	Site web
+BPF-4537-193	2026-06-03	auto-école  camara	P10	2	Magasin
+BPF-4537-194	2026-06-05	auto-école camara	P04	6	Magasin
+BPF-4537-195	2026-06-05	Pharmacie De La Basilique	P06	2	Site web
+BPF-4537-196	2026-06-06	Coiffure L'instant	P08	10	Téléphone
+BPF-4537-197	2026-06-07	Ferreira Rénovation	P01	10	Site web
+BPF-4537-198	2026-06-07	Agence Mercier Immobilier	P01	10	Téléphone
+BPF-4537-199	2026-06-09	imprimerie  DU STADE	P03	4	Magasin
+BPF-4537-200	2026-06-09	AGENCE MERCIER immobilier	P02	3	Téléphone
+BPF-4537-201	2026-06-09	Optique Rousseau	P05	1	Magasin
+BPF-4537-202	2026-06-10	Pressing Moderne	P04	3	Site web
+BPF-4537-203	2026-06-11	 COIFFURE  L'INSTANT	P01	25	Magasin
+BPF-4537-204	2026-06-11	Cabinet Haddad Conseil	P04	1	Téléphone
+BPF-4537-205	2026-06-13	Optique Rousseau	P09	6	Magasin
+BPF-4537-206	2026-06-13	 FLEURS  ET COMPAGNIE	P04	2	Magasin
+BPF-4537-207	2026-06-19	Fleurs Et Compagnie	P09	2	Magasin
+BPF-4537-208	2026-06-19	 FLEURS ET COMPAGNIE	P04	1	Site web
+BPF-4537-209	2026-06-20	Cabinet Haddad Conseil	P03	3	Téléphone
+BPF-4537-210	2026-06-21	Pharmacie De La Basilique	P06	2	Site web
+BPF-4537-211	2026-06-23	Fleurs Et Compagnie	P02	1	Site web
+BPF-4537-212	2026-06-25	PHARMACIE DE LA BASILIQUE	P11	20	Téléphone
+BPF-4537-213	2026-06-28	AUTO-ÉCOLE camara	P11	40	Téléphone

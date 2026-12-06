@@ -1,0 +1,184 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6621-001	2026-01-02	Épicerie Nguyen Et Fils	P07	1	Magasin
+BPF-6621-002	2026-01-02	coiffure  l'instant	P09	1	Téléphone
+BPF-6621-003	2026-01-04	Épicerie Nguyen Et Fils	P11	5	Site web
+BPF-6621-004	2026-01-05	Laboratoire Analyses Plus	P02	1	Site web
+BPF-6621-005	2026-01-05	Traiteur Saveurs D'asie	P01	40	Magasin
+BPF-6621-006	2026-01-06	Coiffure L'instant	P02	2	Téléphone
+BPF-6621-007	2026-01-06	PRESSING  MODERNE  	P05	1	Magasin
+BPF-6621-008	2026-01-10	coiffure  l'instant	P07	1	Magasin
+BPF-6621-009	2026-01-10	Optique Rousseau	P07	2	Magasin
+BPF-6621-010	2026-01-11	coiffure  L'INSTANT	P03	10	Magasin
+BPF-6621-011	2026-01-11	 pharmacie DE LA BASILIQUE	P11	50	Site web
+BPF-6621-012	2026-01-16	Pressing Moderne	P08	1	Magasin
+BPF-6621-013	2026-01-18	Pressing Moderne	P03	3	Magasin
+BPF-6621-014	2026-01-23	Coiffure L'instant	P01	25	Magasin
+BPF-6621-015	2026-01-23	FLEURS ET COMPAGNIE	P04	1	Magasin
+BPF-6621-016	2026-01-23	 fleurs et compagnie	P04	2	Téléphone
+BPF-6621-017	2026-01-24	 épicerie NGUYEN ET FILS	P08	8	Site web
+BPF-6621-018	2026-01-26	TRAITEUR saveurs D'ASIE	P08	10	Site web
+BPF-6621-019	2026-01-26	épicerie nguyen  et fils	P11	20	Site web
+BPF-6621-020	2026-01-27	imprimerie du stade	P04	6	Magasin
+BPF-6621-021	2026-01-27	Traiteur Saveurs D'asie	P11	20	Magasin
+BPF-6621-022	2026-01-30	COIFFURE L'INSTANT	P11	40	Magasin
+BPF-6621-023	2026-01-30	 clinique vétérinaire du canal	P09	2	Magasin
+BPF-6621-024	2026-01-31	clinique vétérinaire du canal	P05	1	Magasin
+BPF-6621-025	2026-02-02	Pharmacie De La Basilique	P06	2	Magasin
+BPF-6621-026	2026-02-02	 PHARMACIE DE  LA BASILIQUE	P09	6	Site web
+BPF-6621-027	2026-02-04	épicerie nguyen et fils	P07	2	Site web
+BPF-6621-028	2026-02-05	Pharmacie De La Basilique	P04	1	Téléphone
+BPF-6621-029	2026-02-07	PHARMACIE de LA basilique	P11	20	Site web
+BPF-6621-030	2026-02-07	Épicerie Nguyen Et Fils	P09	2	Téléphone
+BPF-6621-031	2026-02-07	pharmacie de LA  BASILIQUE	P06	2	Site web
+BPF-6621-032	2026-02-12	Pressing Moderne	P07	2	Magasin
+BPF-6621-033	2026-02-12	Fleurs Et Compagnie	P07	5	Magasin
+BPF-6621-034	2026-02-12	OPTIQUE  rousseau	P05	1	Magasin
+BPF-6621-035	2026-02-13	Pharmacie De La Basilique	P08	1	Magasin
+BPF-6621-036	2026-02-13	Fleurs Et Compagnie	P05	4	Magasin
+BPF-6621-037	2026-02-14	clinique VÉTÉRINAIRE du canal	P09	4	Magasin
+BPF-6621-038	2026-02-15	Bureau D'études Lambert	P03	3	Magasin
+BPF-6621-039	2026-02-16	 laboratoire ANALYSES  PLUS	P05	3	Magasin
+BPF-6621-040	2026-02-17	 épicerie nguyen et fils	P11	40	Magasin
+BPF-6621-041	2026-02-17	FLEURS ET  COMPAGNIE	P07	1	Magasin
+BPF-6621-042	2026-02-18	 coiffure l'instant	P02	2	Téléphone
+BPF-6621-043	2026-02-18	Clinique Vétérinaire Du Canal	P08	1	Magasin
+BPF-6621-044	2026-02-19	Fleurs Et Compagnie	P05	2	Téléphone
+BPF-6621-045	2026-02-20	FLEURS ET  COMPAGNIE  	P05	3	Téléphone
+BPF-6621-046	2026-02-21	Coiffure L'instant	P02	2	Site web
+BPF-6621-047	2026-02-21	CLINIQUE  VÉTÉRINAIRE DU CANAL	P03	6	Magasin
+BPF-6621-048	2026-02-22	 OPTIQUE  ROUSSEAU  	P03	2	Magasin
+BPF-6621-049	2026-02-22	PHARMACIE DE LA BASILIQUE	P08	2	Site web
+BPF-6621-050	2026-02-23	Restaurant Le Saint-Do	P07	1	Magasin
+BPF-6621-051	2026-02-24	Pharmacie De La Basilique	P11	20	Téléphone
+BPF-6621-052	2026-02-24	 PRESSING MODERNE  	P04	1	Site web
+BPF-6621-053	2026-02-25	BUREAU D'ÉTUDES  LAMBERT	P09	6	Magasin
+BPF-6621-054	2026-02-25	Restaurant Le Saint-Do	P10	2	Site web
+BPF-6621-055	2026-02-27	Traiteur Saveurs D'asie	P04	3	Magasin
+BPF-6621-056	2026-02-28	Laboratoire Analyses Plus	P07	5	Magasin
+BPF-6621-057	2026-03-02	Optique Rousseau	P05	1	Site web
+BPF-6621-058	2026-03-02	OPTIQUE ROUSSEAU	P11	20	Magasin
+BPF-6621-059	2026-03-02	Pharmacie De La Basilique	P10	30	Magasin
+BPF-6621-060	2026-03-03	épicerie NGUYEN et fils	P11	10	Site web
+BPF-6621-061	2026-03-04	TRAITEUR SAVEURS D'ASIE	P08	2	Magasin
+BPF-6621-062	2026-03-04	Pressing Moderne	P06	4	Téléphone
+BPF-6621-063	2026-03-05	 RESTAURANT LE  SAINT-DO  	P07	1	Téléphone
+BPF-6621-064	2026-03-06	FLEURS ET COMPAGNIE  	P08	2	Magasin
+BPF-6621-065	2026-03-07	Pharmacie De La Basilique	P07	2	Site web
+BPF-6621-066	2026-03-09	Pressing Moderne	P11	20	Site web
+BPF-6621-067	2026-03-10	COIFFURE  l'instant	P05	1	Magasin
+BPF-6621-068	2026-03-10	ÉPICERIE NGUYEN ET FILS  	P01	100	Site web
+BPF-6621-069	2026-03-10	CLINIQUE VÉTÉRINAIRE DU canal	P10	10	Magasin
+BPF-6621-070	2026-03-12	optique rousseau	P06	1	Magasin
+BPF-6621-071	2026-03-12	Laboratoire Analyses Plus	P07	5	Téléphone
+BPF-6621-072	2026-03-13	Bureau D'études Lambert	P01	40	Site web
+BPF-6621-073	2026-03-14	Pressing Moderne	P11	20	Site web
+BPF-6621-074	2026-03-15	Pressing Moderne	P11	50	Téléphone
+BPF-6621-075	2026-03-15	Laboratoire Analyses Plus	P09	1	Magasin
+BPF-6621-076	2026-03-16	pharmacie de  la basilique  	P11	10	Site web
+BPF-6621-077	2026-03-17	Restaurant Le Saint-Do	P06	1	Téléphone
+BPF-6621-078	2026-03-18	BUREAU D'ÉTUDES  LAMBERT  	P04	3	Magasin
+BPF-6621-079	2026-03-20	 bureau d'études lambert  	P11	40	Magasin
+BPF-6621-080	2026-03-20	Pharmacie De La Basilique	P08	8	Magasin
+BPF-6621-081	2026-03-22	Clinique Vétérinaire Du Canal	P08	2	Magasin
+BPF-6621-082	2026-03-23	 épicerie NGUYEN et FILS	P11	20	Magasin
+BPF-6621-083	2026-03-24	LABORATOIRE ANALYSES  PLUS	P08	5	Site web
+BPF-6621-084	2026-03-24	Restaurant Le Saint-Do	P06	2	Site web
+BPF-6621-085	2026-03-24	PHARMACIE DE LA BASILIQUE	P04	2	Site web
+BPF-6621-086	2026-03-24	coiffure l'instant	P11	20	Téléphone
+BPF-6621-087	2026-03-24	 OPTIQUE  ROUSSEAU	P10	10	Site web
+BPF-6621-088	2026-03-24	 LABORATOIRE ANALYSES PLUS	P05	3	Magasin
+BPF-6621-089	2026-03-25	laboratoire  ANALYSES plus	P04	4	Site web
+BPF-6621-090	2026-03-26	Laboratoire Analyses Plus	P11	20	Site web
+BPF-6621-091	2026-03-27	 clinique vétérinaire du  canal	P04	2	Magasin
+BPF-6621-092	2026-03-29	 COIFFURE L'INSTANT	P08	5	Téléphone
+BPF-6621-093	2026-03-31	clinique vétérinaire du canal  	P09	8	Magasin
+BPF-6621-094	2026-04-01	CLINIQUE  VÉTÉRINAIRE DU CANAL	P09	2	Téléphone
+BPF-6621-095	2026-04-01	Clinique Vétérinaire Du Canal	P09	2	Téléphone
+BPF-6621-096	2026-04-04	laboratoire analyses plus  	P03	2	Site web
+BPF-6621-097	2026-04-04	TRAITEUR SAVEURS D'ASIE	P07	1	Site web
+BPF-6621-098	2026-04-04	 BUREAU D'ÉTUDES  LAMBERT	P02	10	Site web
+BPF-6621-099	2026-04-07	Bureau D'études Lambert	P07	5	Magasin
+BPF-6621-100	2026-04-10	 clinique vétérinaire du canal	P05	1	Téléphone
+BPF-6621-101	2026-04-10	Pressing Moderne	P04	2	Téléphone
+BPF-6621-102	2026-04-12	coiffure l'instant	P04	2	Site web
+BPF-6621-103	2026-04-13	 BUREAU D'ÉTUDES LAMBERT	P09	2	Site web
+BPF-6621-104	2026-04-14	Laboratoire Analyses Plus	P07	3	Magasin
+BPF-6621-105	2026-04-14	restaurant  le saint-do	P08	8	Magasin
+BPF-6621-106	2026-04-16	Imprimerie Du Stade	P09	2	Téléphone
+BPF-6621-107	2026-04-17	imprimerie du stade	P07	1	Site web
+BPF-6621-108	2026-04-20	 PHARMACIE DE LA BASILIQUE  	P06	2	Site web
+BPF-6621-109	2026-04-22	OPTIQUE  ROUSSEAU	P04	3	Magasin
+BPF-6621-110	2026-04-22	Bureau D'études Lambert	P01	5	Magasin
+BPF-6621-111	2026-04-22	COIFFURE  L'INSTANT	P07	5	Magasin
+BPF-6621-112	2026-04-22	PRESSING MODERNE	P07	3	Téléphone
+BPF-6621-113	2026-04-23	Pressing Moderne	P04	4	Magasin
+BPF-6621-114	2026-04-23	 clinique vétérinaire DU  CANAL	P04	6	Site web
+BPF-6621-115	2026-04-24	Clinique Vétérinaire Du Canal	P08	5	Magasin
+BPF-6621-116	2026-04-26	 fleurs et compagnie	P09	1	Téléphone
+BPF-6621-117	2026-04-26	Coiffure L'instant	P07	1	Magasin
+BPF-6621-118	2026-04-26	pressing moderne	P03	3	Magasin
+BPF-6621-119	2026-04-28	 laboratoire  analyses PLUS  	P11	10	Site web
+BPF-6621-120	2026-04-28	Coiffure L'instant	P06	4	Magasin
+BPF-6621-121	2026-04-28	TRAITEUR SAVEURS d'asie	P01	25	Magasin
+BPF-6621-122	2026-04-30	Épicerie Nguyen Et Fils	P02	1	Site web
+BPF-6621-123	2026-05-02	TRAITEUR SAVEURS D'ASIE	P09	6	Téléphone
+BPF-6621-124	2026-05-03	TRAITEUR  SAVEURS D'ASIE	P11	40	Magasin
+BPF-6621-125	2026-05-05	 pharmacie de la  basilique	P09	2	Magasin
+BPF-6621-126	2026-05-07	Traiteur Saveurs D'asie	P01	5	Magasin
+BPF-6621-127	2026-05-07	Laboratoire Analyses Plus	P03	1	Magasin
+BPF-6621-128	2026-05-07	Restaurant Le Saint-Do	P09	6	Magasin
+BPF-6621-129	2026-05-08	restaurant  le saint-do  	P05	2	Site web
+BPF-6621-130	2026-05-09	Laboratoire Analyses Plus	P04	2	Magasin
+BPF-6621-131	2026-05-09	 TRAITEUR  SAVEURS d'asie  	P04	2	Magasin
+BPF-6621-132	2026-05-11	Bureau D'études Lambert	P04	1	Magasin
+BPF-6621-133	2026-05-12	PHARMACIE de la BASILIQUE	P03	2	Magasin
+BPF-6621-134	2026-05-13	 COIFFURE  L'INSTANT	P09	6	Site web
+BPF-6621-135	2026-05-13	Imprimerie Du Stade	P05	1	Téléphone
+BPF-6621-136	2026-05-14	Optique Rousseau	P09	8	Site web
+BPF-6621-137	2026-05-15	Clinique Vétérinaire Du Canal	P10	10	Magasin
+BPF-6621-138	2026-05-15	Clinique Vétérinaire Du Canal	P07	5	Site web
+BPF-6621-139	2026-05-21	BUREAU  D'ÉTUDES LAMBERT	P09	4	Site web
+BPF-6621-140	2026-05-22	COIFFURE L'INSTANT	P09	1	Téléphone
+BPF-6621-141	2026-05-22	imprimerie du stade	P11	20	Magasin
+BPF-6621-142	2026-05-22	ÉPICERIE NGUYEN  et FILS  	P04	2	Téléphone
+BPF-6621-143	2026-05-22	Coiffure L'instant	P08	5	Magasin
+BPF-6621-144	2026-05-22	ÉPICERIE NGUYEN  ET FILS	P01	40	Magasin
+BPF-6621-145	2026-05-23	Laboratoire Analyses Plus	P11	40	Magasin
+BPF-6621-146	2026-05-23	LABORATOIRE  analyses PLUS  	P09	6	Site web
+BPF-6621-147	2026-05-24	FLEURS et compagnie	P10	30	Site web
+BPF-6621-148	2026-05-25	Clinique Vétérinaire Du Canal	P11	10	Magasin
+BPF-6621-149	2026-05-27	 imprimerie du stade	P05	4	Magasin
+BPF-6621-150	2026-05-28	Restaurant Le Saint-Do	P07	1	Site web
+BPF-6621-151	2026-05-29	Clinique Vétérinaire Du Canal	P05	4	Magasin
+BPF-6621-152	2026-05-29	laboratoire  analyses PLUS	P06	2	Magasin
+BPF-6621-153	2026-05-30	COIFFURE L'INSTANT	P08	8	Magasin
+BPF-6621-154	2026-05-31	Traiteur Saveurs D'asie	P07	1	Téléphone
+BPF-6621-155	2026-05-31	FLEURS ET  COMPAGNIE  	P05	2	Magasin
+BPF-6621-156	2026-06-01	pharmacie de la basilique	P08	5	Magasin
+BPF-6621-157	2026-06-02	coiffure L'INSTANT	P07	3	Téléphone
+BPF-6621-158	2026-06-03	laboratoire analyses plus	P11	40	Magasin
+BPF-6621-159	2026-06-03	Coiffure L'instant	P08	5	Téléphone
+BPF-6621-160	2026-06-03	COIFFURE L'INSTANT	P01	20	Téléphone
+BPF-6621-161	2026-06-05	Laboratoire Analyses Plus	P08	10	Magasin
+BPF-6621-162	2026-06-06	 pharmacie de la basilique	P07	2	Site web
+BPF-6621-163	2026-06-06	OPTIQUE rousseau	P08	2	Téléphone
+BPF-6621-164	2026-06-07	Clinique Vétérinaire Du Canal	P01	25	Magasin
+BPF-6621-165	2026-06-10	Coiffure L'instant	P01	100	Magasin
+BPF-6621-166	2026-06-13	laboratoire analyses  plus	P01	50	Magasin
+BPF-6621-167	2026-06-13	Clinique Vétérinaire Du Canal	P06	3	Magasin
+BPF-6621-168	2026-06-14	 PRESSING MODERNE	P08	2	Téléphone
+BPF-6621-169	2026-06-14	 PHARMACIE DE LA BASILIQUE	P05	1	Magasin
+BPF-6621-170	2026-06-15	 épicerie nguyen et  fils	P04	6	Magasin
+BPF-6621-171	2026-06-15	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-6621-172	2026-06-19	pharmacie  de la basilique	P08	5	Téléphone
+BPF-6621-173	2026-06-20	COIFFURE L'INSTANT	P02	10	Magasin
+BPF-6621-174	2026-06-21	 épicerie nguyen et fils	P05	1	Site web
+BPF-6621-175	2026-06-22	Laboratoire Analyses Plus	P04	1	Magasin
+BPF-6621-176	2026-06-23	Pharmacie De La Basilique	P11	10	Magasin
+BPF-6621-177	2026-06-23	CLINIQUE VÉTÉRINAIRE DU  CANAL	P02	4	Magasin
+BPF-6621-178	2026-06-25	bureau d'études lambert  	P09	1	Site web
+BPF-6621-179	2026-06-26	PRESSING  MODERNE	P06	1	Téléphone
+BPF-6621-180	2026-06-28	Épicerie Nguyen Et Fils	P10	2	Téléphone
+BPF-6621-181	2026-06-29	Pharmacie De La Basilique	P03	1	Site web
+BPF-6621-182	2026-06-29	Imprimerie Du Stade	P06	2	Téléphone
+BPF-6621-183	2026-06-30	COIFFURE  L'INSTANT	P07	1	Magasin

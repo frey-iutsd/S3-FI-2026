@@ -1,0 +1,171 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6802-001	2026-01-02	Pharmacie De La Basilique	P02	3	Magasin
+BPF-6802-002	2026-01-04	TRAITEUR SAVEURS D'ASIE	P02	1	Site web
+BPF-6802-003	2026-01-07	Bureau D'études Lambert	P05	1	Magasin
+BPF-6802-004	2026-01-10	Bureau D'études Lambert	P01	20	Magasin
+BPF-6802-005	2026-01-11	 BOULANGERIE LE fournil	P04	3	Magasin
+BPF-6802-006	2026-01-13	BOULANGERIE le fournil  	P01	20	Site web
+BPF-6802-007	2026-01-13	 librairie  folies d'encre	P07	2	Site web
+BPF-6802-008	2026-01-15	LIBRAIRIE folies d'encre	P02	1	Téléphone
+BPF-6802-009	2026-01-15	bureau d'études  lambert	P04	1	Site web
+BPF-6802-010	2026-01-16	bureau  d'études lambert	P10	10	Magasin
+BPF-6802-011	2026-01-20	TRAITEUR SAVEURS  D'ASIE	P06	3	Site web
+BPF-6802-012	2026-01-20	fleurs et  COMPAGNIE	P09	8	Téléphone
+BPF-6802-013	2026-01-20	coiffure l'instant  	P10	5	Magasin
+BPF-6802-014	2026-01-20	Fleurs Et Compagnie	P08	2	Magasin
+BPF-6802-015	2026-01-21	FLEURS  ET compagnie  	P06	2	Téléphone
+BPF-6802-016	2026-01-21	 CLINIQUE  VÉTÉRINAIRE DU CANAL	P02	10	Site web
+BPF-6802-017	2026-01-21	BOULANGERIE LE fournil	P06	2	Téléphone
+BPF-6802-018	2026-01-22	Imprimerie Du Stade	P03	6	Magasin
+BPF-6802-019	2026-01-23	Boulangerie Le Fournil	P04	2	Magasin
+BPF-6802-020	2026-01-24	Imprimerie Du Stade	P01	5	Magasin
+BPF-6802-021	2026-01-24	traiteur  saveurs d'asie	P10	5	Magasin
+BPF-6802-022	2026-01-25	Bureau D'études Lambert	P06	2	Magasin
+BPF-6802-023	2026-01-25	Traiteur Saveurs D'asie	P05	2	Site web
+BPF-6802-024	2026-01-26	FLEURS  ET COMPAGNIE	P03	4	Téléphone
+BPF-6802-025	2026-01-28	traiteur saveurs  d'asie	P01	10	Site web
+BPF-6802-026	2026-01-29	Bureau D'études Lambert	P01	100	Magasin
+BPF-6802-027	2026-02-02	fleurs ET COMPAGNIE	P07	2	Site web
+BPF-6802-028	2026-02-03	 clinique  vétérinaire du canal	P04	1	Téléphone
+BPF-6802-029	2026-02-03	Traiteur Saveurs D'asie	P04	2	Téléphone
+BPF-6802-030	2026-02-04	Fleurs Et Compagnie	P04	4	Téléphone
+BPF-6802-031	2026-02-06	Clinique Vétérinaire Du Canal	P05	3	Téléphone
+BPF-6802-032	2026-02-07	Traiteur Saveurs D'asie	P10	10	Téléphone
+BPF-6802-033	2026-02-07	Imprimerie Du Stade	P05	1	Téléphone
+BPF-6802-034	2026-02-08	Traiteur Saveurs D'asie	P01	10	Magasin
+BPF-6802-035	2026-02-09	Fleurs Et Compagnie	P05	4	Magasin
+BPF-6802-036	2026-02-10	FLEURS ET COMPAGNIE  	P06	1	Site web
+BPF-6802-037	2026-02-11	imprimerie du stade	P09	8	Site web
+BPF-6802-038	2026-02-13	pharmacie de la  basilique	P02	1	Magasin
+BPF-6802-039	2026-02-13	Traiteur Saveurs D'asie	P08	1	Téléphone
+BPF-6802-040	2026-02-15	IMPRIMERIE DU  STADE	P09	6	Site web
+BPF-6802-041	2026-02-17	Cabinet Haddad Conseil	P05	1	Site web
+BPF-6802-042	2026-02-17	Librairie Folies D'encre	P05	1	Magasin
+BPF-6802-043	2026-02-17	 boulangerie le fournil	P02	3	Site web
+BPF-6802-044	2026-02-18	Clinique Vétérinaire Du Canal	P06	2	Site web
+BPF-6802-045	2026-02-19	 IMPRIMERIE  DU STADE	P05	1	Magasin
+BPF-6802-046	2026-02-21	Garage Diallo Auto	P09	4	Site web
+BPF-6802-047	2026-02-21	Pharmacie De La Basilique	P06	4	Magasin
+BPF-6802-048	2026-02-21	CABINET HADDAD CONSEIL  	P06	4	Magasin
+BPF-6802-049	2026-02-26	HÔTEL LES  TILLEULS	P02	2	Magasin
+BPF-6802-050	2026-02-27	 bureau D'ÉTUDES lambert  	P01	25	Magasin
+BPF-6802-051	2026-02-27	Cabinet Haddad Conseil	P11	50	Magasin
+BPF-6802-052	2026-02-27	Bureau D'études Lambert	P09	2	Site web
+BPF-6802-053	2026-02-28	Librairie Folies D'encre	P04	2	Site web
+BPF-6802-054	2026-03-01	Fleurs Et Compagnie	P02	2	Site web
+BPF-6802-055	2026-03-01	bureau d'études lambert	P02	2	Magasin
+BPF-6802-056	2026-03-02	boulangerie LE  FOURNIL	P01	20	Magasin
+BPF-6802-057	2026-03-02	CABINET haddad CONSEIL	P11	20	Téléphone
+BPF-6802-058	2026-03-03	Librairie Folies D'encre	P09	6	Site web
+BPF-6802-059	2026-03-04	Bureau D'études Lambert	P10	30	Magasin
+BPF-6802-060	2026-03-04	 COIFFURE L'INSTANT	P11	40	Site web
+BPF-6802-061	2026-03-07	Hôtel Les Tilleuls	P05	1	Téléphone
+BPF-6802-062	2026-03-08	 boulangerie le  fournil  	P09	6	Magasin
+BPF-6802-063	2026-03-09	LIBRAIRIE FOLIES D'ENCRE  	P10	10	Site web
+BPF-6802-064	2026-03-09	Boulangerie Le Fournil	P05	2	Site web
+BPF-6802-065	2026-03-09	Fleurs Et Compagnie	P11	10	Magasin
+BPF-6802-066	2026-03-14	 clinique vétérinaire du  canal	P08	2	Site web
+BPF-6802-067	2026-03-15	Librairie Folies D'encre	P01	50	Magasin
+BPF-6802-068	2026-03-17	 IMPRIMERIE  DU STADE  	P04	2	Site web
+BPF-6802-069	2026-03-18	bureau D'ÉTUDES lambert	P05	2	Magasin
+BPF-6802-070	2026-03-19	Fleurs Et Compagnie	P10	30	Téléphone
+BPF-6802-071	2026-03-20	Traiteur Saveurs D'asie	P04	4	Téléphone
+BPF-6802-072	2026-03-21	CLINIQUE VÉTÉRINAIRE DU  CANAL  	P09	6	Site web
+BPF-6802-073	2026-03-22	Librairie Folies D'encre	P05	4	Site web
+BPF-6802-074	2026-03-22	 hôtel les  tilleuls  	P07	5	Téléphone
+BPF-6802-075	2026-03-22	librairie FOLIES d'encre  	P01	50	Site web
+BPF-6802-076	2026-03-22	 LIBRAIRIE FOLIES D'ENCRE	P01	10	Magasin
+BPF-6802-077	2026-03-23	Fleurs Et Compagnie	P11	10	Site web
+BPF-6802-078	2026-03-24	librairie FOLIES d'encre  	P01	50	Magasin
+BPF-6802-079	2026-03-27	Clinique Vétérinaire Du Canal	P04	2	Téléphone
+BPF-6802-080	2026-03-27	Traiteur Saveurs D'asie	P06	1	Téléphone
+BPF-6802-081	2026-03-27	Garage Diallo Auto	P09	2	Site web
+BPF-6802-082	2026-03-27	Hôtel Les Tilleuls	P01	25	Magasin
+BPF-6802-083	2026-03-27	imprimerie  du stade	P11	20	Site web
+BPF-6802-084	2026-03-30	 BOULANGERIE LE FOURNIL	P02	2	Site web
+BPF-6802-085	2026-03-30	Boulangerie Le Fournil	P04	1	Magasin
+BPF-6802-086	2026-03-30	Bureau D'études Lambert	P11	20	Site web
+BPF-6802-087	2026-04-01	Fleurs Et Compagnie	P02	3	Téléphone
+BPF-6802-088	2026-04-02	boulangerie le fournil	P02	2	Site web
+BPF-6802-089	2026-04-03	 BUREAU  D'ÉTUDES LAMBERT	P07	3	Site web
+BPF-6802-090	2026-04-03	boulangerie le FOURNIL	P06	4	Magasin
+BPF-6802-091	2026-04-03	Bureau D'études Lambert	P02	1	Site web
+BPF-6802-092	2026-04-04	Cabinet Haddad Conseil	P09	2	Site web
+BPF-6802-093	2026-04-07	Traiteur Saveurs D'asie	P02	2	Magasin
+BPF-6802-094	2026-04-07	HÔTEL LES  tilleuls  	P04	2	Site web
+BPF-6802-095	2026-04-07	Pharmacie De La Basilique	P09	2	Site web
+BPF-6802-096	2026-04-09	BOULANGERIE LE FOURNIL	P04	6	Magasin
+BPF-6802-097	2026-04-10	cabinet haddad conseil  	P10	2	Magasin
+BPF-6802-098	2026-04-10	FLEURS ET COMPAGNIE	P04	2	Magasin
+BPF-6802-099	2026-04-12	CLINIQUE VÉTÉRINAIRE DU  CANAL  	P09	6	Site web
+BPF-6802-100	2026-04-13	Bureau D'études Lambert	P02	2	Site web
+BPF-6802-101	2026-04-17	boulangerie le fournil	P02	2	Site web
+BPF-6802-102	2026-04-18	Bureau D'études Lambert	P05	1	Site web
+BPF-6802-103	2026-04-18	bureau d'études lambert	P06	2	Magasin
+BPF-6802-104	2026-04-20	CABINET  HADDAD CONSEIL	P09	2	Magasin
+BPF-6802-105	2026-04-20	BUREAU D'ÉTUDES LAMBERT	P09	4	Site web
+BPF-6802-106	2026-04-21	Pharmacie De La Basilique	P01	100	Site web
+BPF-6802-107	2026-04-22	Fleurs Et Compagnie	P01	10	Site web
+BPF-6802-108	2026-04-24	pharmacie DE LA  BASILIQUE  	P07	2	Magasin
+BPF-6802-109	2026-04-25	Imprimerie Du Stade	P09	8	Site web
+BPF-6802-110	2026-04-25	Librairie Folies D'encre	P10	10	Téléphone
+BPF-6802-111	2026-04-25	boulangerie le fournil	P10	30	Magasin
+BPF-6802-112	2026-04-28	traiteur saveurs d'asie	P05	2	Magasin
+BPF-6802-113	2026-05-04	BOULANGERIE LE  fournil	P01	10	Site web
+BPF-6802-114	2026-05-04	 imprimerie du  stade  	P05	3	Magasin
+BPF-6802-115	2026-05-04	Bureau D'études Lambert	P02	10	Magasin
+BPF-6802-116	2026-05-06	 boulangerie le fournil	P01	50	Téléphone
+BPF-6802-117	2026-05-06	traiteur saveurs d'asie  	P08	2	Magasin
+BPF-6802-118	2026-05-06	Hôtel Les Tilleuls	P11	5	Magasin
+BPF-6802-119	2026-05-08	traiteur saveurs d'asie	P10	20	Magasin
+BPF-6802-120	2026-05-11	Pharmacie De La Basilique	P07	2	Site web
+BPF-6802-121	2026-05-11	Hôtel Les Tilleuls	P10	30	Site web
+BPF-6802-122	2026-05-12	Boulangerie Le Fournil	P06	2	Magasin
+BPF-6802-123	2026-05-12	hôtel les tilleuls	P02	2	Magasin
+BPF-6802-124	2026-05-12	Garage Diallo Auto	P03	2	Téléphone
+BPF-6802-125	2026-05-15	 CABINET HADDAD  CONSEIL  	P05	4	Magasin
+BPF-6802-126	2026-05-18	Fleurs Et Compagnie	P06	3	Téléphone
+BPF-6802-127	2026-05-19	TRAITEUR SAVEURS D'ASIE	P01	20	Magasin
+BPF-6802-128	2026-05-19	TRAITEUR SAVEURS  D'ASIE	P01	50	Site web
+BPF-6802-129	2026-05-19	HÔTEL LES TILLEULS  	P09	6	Magasin
+BPF-6802-130	2026-05-20	Hôtel Les Tilleuls	P11	50	Magasin
+BPF-6802-131	2026-05-20	 FLEURS ET COMPAGNIE  	P04	4	Magasin
+BPF-6802-132	2026-05-22	Clinique Vétérinaire Du Canal	P08	10	Magasin
+BPF-6802-133	2026-05-22	Pharmacie De La Basilique	P06	2	Site web
+BPF-6802-134	2026-05-26	librairie folies d'encre  	P04	2	Site web
+BPF-6802-135	2026-05-28	 FLEURS ET COMPAGNIE  	P06	1	Site web
+BPF-6802-136	2026-05-31	boulangerie le fournil	P02	10	Magasin
+BPF-6802-137	2026-06-01	bureau  d'études lambert	P10	20	Téléphone
+BPF-6802-138	2026-06-02	 BOULANGERIE LE  FOURNIL	P07	3	Magasin
+BPF-6802-139	2026-06-03	HÔTEL LES  TILLEULS	P07	5	Téléphone
+BPF-6802-140	2026-06-04	Fleurs Et Compagnie	P01	5	Téléphone
+BPF-6802-141	2026-06-04	clinique VÉTÉRINAIRE du canal	P10	30	Téléphone
+BPF-6802-142	2026-06-05	Garage Diallo Auto	P02	2	Téléphone
+BPF-6802-143	2026-06-07	 HÔTEL LES TILLEULS  	P09	2	Magasin
+BPF-6802-144	2026-06-07	Pharmacie De La Basilique	P01	50	Magasin
+BPF-6802-145	2026-06-08	 boulangerie le fournil	P07	5	Téléphone
+BPF-6802-146	2026-06-08	BOULANGERIE LE FOURNIL  	P04	4	Site web
+BPF-6802-147	2026-06-09	Pharmacie De La Basilique	P11	50	Site web
+BPF-6802-148	2026-06-10	Garage Diallo Auto	P05	2	Site web
+BPF-6802-149	2026-06-10	Traiteur Saveurs D'asie	P06	2	Téléphone
+BPF-6802-150	2026-06-13	Boulangerie Le Fournil	P04	1	Site web
+BPF-6802-151	2026-06-13	Hôtel Les Tilleuls	P02	4	Magasin
+BPF-6802-152	2026-06-17	 hôtel les tilleuls	P06	2	Magasin
+BPF-6802-153	2026-06-18	Fleurs Et Compagnie	P05	1	Magasin
+BPF-6802-154	2026-06-19	BOULANGERIE LE FOURNIL  	P08	5	Site web
+BPF-6802-155	2026-06-19	 LIBRAIRIE FOLIES  D'ENCRE  	P08	5	Magasin
+BPF-6802-156	2026-06-20	Boulangerie Le Fournil	P07	2	Magasin
+BPF-6802-157	2026-06-20	Fleurs Et Compagnie	P02	2	Téléphone
+BPF-6802-158	2026-06-21	 garage  diallo auto	P02	1	Magasin
+BPF-6802-159	2026-06-22	imprimerie du stade	P05	2	Site web
+BPF-6802-160	2026-06-22	bureau d'études lambert	P05	2	Magasin
+BPF-6802-161	2026-06-22	pharmacie de LA basilique  	P09	2	Magasin
+BPF-6802-162	2026-06-23	Librairie Folies D'encre	P05	4	Magasin
+BPF-6802-163	2026-06-24	Librairie Folies D'encre	P06	2	Téléphone
+BPF-6802-164	2026-06-24	librairie folies  d'encre  	P08	2	Site web
+BPF-6802-165	2026-06-26	FLEURS ET compagnie  	P10	10	Site web
+BPF-6802-166	2026-06-28	 HÔTEL les tilleuls	P09	4	Magasin
+BPF-6802-167	2026-06-28	FLEURS  ET compagnie	P07	1	Magasin
+BPF-6802-168	2026-06-29	 BOULANGERIE  LE FOURNIL	P09	2	Magasin
+BPF-6802-169	2026-06-29	 HÔTEL LES  TILLEULS	P02	2	Site web
+BPF-6802-170	2026-06-30	Hôtel Les Tilleuls	P11	20	Magasin

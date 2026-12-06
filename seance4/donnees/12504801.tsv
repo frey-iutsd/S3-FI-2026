@@ -1,0 +1,217 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4076-001	2026-01-02	menuiserie  bouzid	P04	3	Téléphone
+BPF-4076-002	2026-01-02	LABORATOIRE analyses  plus	P10	20	Site web
+BPF-4076-003	2026-01-02	Coiffure L'instant	P06	2	Magasin
+BPF-4076-004	2026-01-02	Transports Kaya	P01	50	Magasin
+BPF-4076-005	2026-01-03	 TRANSPORTS  KAYA	P01	10	Magasin
+BPF-4076-006	2026-01-03	Épicerie Nguyen Et Fils	P04	4	Magasin
+BPF-4076-007	2026-01-04	 HÔTEL LES TILLEULS	P05	1	Téléphone
+BPF-4076-008	2026-01-07	CRÈCHE LES  PETITS PAS	P01	10	Magasin
+BPF-4076-009	2026-01-08	transports kaya	P11	10	Magasin
+BPF-4076-010	2026-01-09	Bureau D'études Lambert	P07	1	Magasin
+BPF-4076-011	2026-01-09	IMPRIMERIE du STADE	P03	10	Site web
+BPF-4076-012	2026-01-09	PHARMACIE de la  basilique	P11	5	Site web
+BPF-4076-013	2026-01-10	 épicerie nguyen et fils	P07	2	Magasin
+BPF-4076-014	2026-01-10	Hôtel Les Tilleuls	P06	1	Site web
+BPF-4076-015	2026-01-10	Hôtel Les Tilleuls	P03	3	Téléphone
+BPF-4076-016	2026-01-11	Pharmacie De La Basilique	P03	1	Magasin
+BPF-4076-017	2026-01-11	Menuiserie Bouzid	P01	10	Téléphone
+BPF-4076-018	2026-01-11	coiffure l'instant	P06	1	Magasin
+BPF-4076-019	2026-01-12	Menuiserie Bouzid	P04	2	Magasin
+BPF-4076-020	2026-01-12	épicerie NGUYEN ET FILS	P10	10	Téléphone
+BPF-4076-021	2026-01-15	Pharmacie De La Basilique	P01	10	Magasin
+BPF-4076-022	2026-01-15	Menuiserie Bouzid	P09	6	Magasin
+BPF-4076-023	2026-01-16	ÉPICERIE NGUYEN ET  FILS	P09	1	Téléphone
+BPF-4076-024	2026-01-18	TRAITEUR  SAVEURS D'ASIE	P04	1	Magasin
+BPF-4076-025	2026-01-19	Transports Kaya	P10	30	Téléphone
+BPF-4076-026	2026-01-19	Menuiserie Bouzid	P08	1	Magasin
+BPF-4076-027	2026-01-20	Bureau D'études Lambert	P08	1	Magasin
+BPF-4076-028	2026-01-21	LABORATOIRE  ANALYSES PLUS  	P08	1	Magasin
+BPF-4076-029	2026-01-22	Menuiserie Bouzid	P07	1	Magasin
+BPF-4076-030	2026-01-23	Transports Kaya	P01	10	Site web
+BPF-4076-031	2026-01-23	Pharmacie De La Basilique	P01	20	Magasin
+BPF-4076-032	2026-01-24	ÉPICERIE NGUYEN et FILS  	P06	4	Site web
+BPF-4076-033	2026-01-25	laboratoire analyses  plus	P04	6	Site web
+BPF-4076-034	2026-01-25	traiteur saveurs d'asie	P08	2	Site web
+BPF-4076-035	2026-01-25	pressing moderne	P08	8	Site web
+BPF-4076-036	2026-01-26	 CRÈCHE les PETITS  pas	P09	8	Magasin
+BPF-4076-037	2026-01-26	Crèche Les Petits Pas	P07	3	Magasin
+BPF-4076-038	2026-01-26	ÉPICERIE  NGUYEN ET FILS	P07	2	Magasin
+BPF-4076-039	2026-01-29	ÉPICERIE nguyen ET fils  	P01	10	Site web
+BPF-4076-040	2026-02-02	Hôtel Les Tilleuls	P03	3	Site web
+BPF-4076-041	2026-02-02	TRAITEUR saveurs D'ASIE	P06	2	Magasin
+BPF-4076-042	2026-02-03	Menuiserie Bouzid	P10	5	Téléphone
+BPF-4076-043	2026-02-03	 épicerie nguyen et  fils	P03	3	Magasin
+BPF-4076-044	2026-02-04	 laboratoire analyses  plus  	P06	2	Magasin
+BPF-4076-045	2026-02-04	Traiteur Saveurs D'asie	P08	2	Site web
+BPF-4076-046	2026-02-04	Imprimerie Du Stade	P08	8	Magasin
+BPF-4076-047	2026-02-11	Pressing Moderne	P08	10	Site web
+BPF-4076-048	2026-02-12	Pressing Moderne	P09	4	Site web
+BPF-4076-049	2026-02-12	épicerie NGUYEN et fils  	P01	25	Site web
+BPF-4076-050	2026-02-12	épicerie NGUYEN ET FILS	P08	2	Site web
+BPF-4076-051	2026-02-13	TRANSPORTS kaya	P03	4	Site web
+BPF-4076-052	2026-02-13	 CRÈCHE LES PETITS PAS  	P03	4	Magasin
+BPF-4076-053	2026-02-15	Pressing Moderne	P10	20	Magasin
+BPF-4076-054	2026-02-15	Laboratoire Analyses Plus	P07	1	Magasin
+BPF-4076-055	2026-02-17	Traiteur Saveurs D'asie	P07	1	Site web
+BPF-4076-056	2026-02-17	Épicerie Nguyen Et Fils	P08	5	Magasin
+BPF-4076-057	2026-02-17	Hôtel Les Tilleuls	P04	4	Site web
+BPF-4076-058	2026-02-18	COIFFURE l'instant	P03	6	Site web
+BPF-4076-059	2026-02-18	 menuiserie bouzid  	P05	3	Site web
+BPF-4076-060	2026-02-18	Épicerie Nguyen Et Fils	P10	10	Site web
+BPF-4076-061	2026-02-18	crèche LES PETITS  pas	P03	10	Téléphone
+BPF-4076-062	2026-02-20	Bureau D'études Lambert	P09	2	Téléphone
+BPF-4076-063	2026-02-20	PHARMACIE  DE LA BASILIQUE  	P06	4	Téléphone
+BPF-4076-064	2026-02-21	transports KAYA  	P10	20	Magasin
+BPF-4076-065	2026-02-22	 TRANSPORTS kaya	P04	1	Magasin
+BPF-4076-066	2026-02-23	Coiffure L'instant	P09	2	Téléphone
+BPF-4076-067	2026-02-23	Hôtel Les Tilleuls	P05	1	Site web
+BPF-4076-068	2026-02-24	 traiteur SAVEURS d'asie	P08	10	Magasin
+BPF-4076-069	2026-02-24	Épicerie Nguyen Et Fils	P06	2	Téléphone
+BPF-4076-070	2026-02-24	 TRANSPORTS KAYA	P11	10	Site web
+BPF-4076-071	2026-02-25	 IMPRIMERIE DU STADE  	P10	10	Magasin
+BPF-4076-072	2026-02-27	Épicerie Nguyen Et Fils	P07	1	Magasin
+BPF-4076-073	2026-02-27	HÔTEL LES TILLEULS	P07	2	Magasin
+BPF-4076-074	2026-02-27	CRÈCHE LES PETITS PAS	P04	2	Site web
+BPF-4076-075	2026-02-28	Pharmacie De La Basilique	P08	2	Magasin
+BPF-4076-076	2026-03-05	 CRÈCHE LES petits PAS	P10	10	Magasin
+BPF-4076-077	2026-03-07	Menuiserie Bouzid	P09	1	Téléphone
+BPF-4076-078	2026-03-08	 coiffure  l'instant	P01	10	Magasin
+BPF-4076-079	2026-03-08	Pharmacie De La Basilique	P07	2	Site web
+BPF-4076-080	2026-03-09	Coiffure L'instant	P01	20	Magasin
+BPF-4076-081	2026-03-10	Laboratoire Analyses Plus	P06	1	Magasin
+BPF-4076-082	2026-03-10	laboratoire analyses plus	P07	1	Site web
+BPF-4076-083	2026-03-10	TRAITEUR SAVEURS D'ASIE  	P08	2	Téléphone
+BPF-4076-084	2026-03-12	 ÉPICERIE nguyen et fils  	P04	2	Magasin
+BPF-4076-085	2026-03-12	hôtel  les tilleuls	P03	1	Site web
+BPF-4076-086	2026-03-12	Menuiserie Bouzid	P09	6	Magasin
+BPF-4076-087	2026-03-13	Hôtel Les Tilleuls	P02	4	Magasin
+BPF-4076-088	2026-03-13	Crèche Les Petits Pas	P08	2	Site web
+BPF-4076-089	2026-03-13	crèche les petits pas	P05	1	Site web
+BPF-4076-090	2026-03-15	Laboratoire Analyses Plus	P09	4	Site web
+BPF-4076-091	2026-03-15	Coiffure L'instant	P04	1	Téléphone
+BPF-4076-092	2026-03-16	TRANSPORTS  KAYA  	P09	2	Magasin
+BPF-4076-093	2026-03-16	Transports Kaya	P04	2	Téléphone
+BPF-4076-094	2026-03-17	Transports Kaya	P08	3	Site web
+BPF-4076-095	2026-03-18	traiteur saveurs d'asie	P05	1	Site web
+BPF-4076-096	2026-03-19	 IMPRIMERIE DU STADE  	P09	6	Téléphone
+BPF-4076-097	2026-03-19	MENUISERIE bouzid  	P08	2	Magasin
+BPF-4076-098	2026-03-19	Menuiserie Bouzid	P07	1	Magasin
+BPF-4076-099	2026-03-20	HÔTEL LES TILLEULS	P04	2	Téléphone
+BPF-4076-100	2026-03-20	Laboratoire Analyses Plus	P05	2	Site web
+BPF-4076-101	2026-03-20	Menuiserie Bouzid	P11	20	Site web
+BPF-4076-102	2026-03-20	MENUISERIE  BOUZID	P04	2	Site web
+BPF-4076-103	2026-03-21	 hôtel LES tilleuls	P10	10	Site web
+BPF-4076-104	2026-03-21	Coiffure L'instant	P11	20	Téléphone
+BPF-4076-105	2026-03-22	Laboratoire Analyses Plus	P03	2	Site web
+BPF-4076-106	2026-03-22	 BUREAU D'ÉTUDES LAMBERT  	P09	2	Magasin
+BPF-4076-107	2026-03-22	Coiffure L'instant	P09	2	Site web
+BPF-4076-108	2026-03-23	Transports Kaya	P01	5	Site web
+BPF-4076-109	2026-03-26	TRAITEUR SAVEURS D'ASIE	P04	6	Magasin
+BPF-4076-110	2026-03-26	Épicerie Nguyen Et Fils	P08	10	Site web
+BPF-4076-111	2026-03-27	Pressing Moderne	P11	40	Magasin
+BPF-4076-112	2026-03-27	Imprimerie Du Stade	P09	1	Site web
+BPF-4076-113	2026-03-29	Épicerie Nguyen Et Fils	P08	3	Magasin
+BPF-4076-114	2026-03-29	Imprimerie Du Stade	P07	5	Magasin
+BPF-4076-115	2026-03-29	Épicerie Nguyen Et Fils	P02	2	Magasin
+BPF-4076-116	2026-03-30	transports  kaya	P06	2	Magasin
+BPF-4076-117	2026-03-30	 TRANSPORTS  kaya  	P10	5	Site web
+BPF-4076-118	2026-03-30	Hôtel Les Tilleuls	P06	1	Site web
+BPF-4076-119	2026-04-01	Hôtel Les Tilleuls	P08	2	Magasin
+BPF-4076-120	2026-04-04	pressing moderne	P08	1	Téléphone
+BPF-4076-121	2026-04-08	Hôtel Les Tilleuls	P09	8	Magasin
+BPF-4076-122	2026-04-10	PRESSING MODERNE	P10	30	Téléphone
+BPF-4076-123	2026-04-10	épicerie nguyen et fils	P10	20	Magasin
+BPF-4076-124	2026-04-11	épicerie nguyen et  fils	P02	4	Magasin
+BPF-4076-125	2026-04-11	TRAITEUR  SAVEURS D'ASIE	P08	5	Magasin
+BPF-4076-126	2026-04-11	Crèche Les Petits Pas	P03	5	Site web
+BPF-4076-127	2026-04-13	 traiteur saveurs d'asie  	P07	5	Magasin
+BPF-4076-128	2026-04-14	Crèche Les Petits Pas	P09	2	Magasin
+BPF-4076-129	2026-04-15	 traiteur SAVEURS  d'asie	P04	2	Magasin
+BPF-4076-130	2026-04-15	transports kaya	P09	2	Magasin
+BPF-4076-131	2026-04-16	Menuiserie Bouzid	P09	1	Téléphone
+BPF-4076-132	2026-04-19	Menuiserie Bouzid	P08	3	Magasin
+BPF-4076-133	2026-04-21	 MENUISERIE BOUZID	P02	3	Magasin
+BPF-4076-134	2026-04-23	Transports Kaya	P01	20	Téléphone
+BPF-4076-135	2026-04-24	PRESSING  moderne  	P11	10	Magasin
+BPF-4076-136	2026-04-24	Menuiserie Bouzid	P09	1	Site web
+BPF-4076-137	2026-04-25	 PRESSING MODERNE	P11	50	Magasin
+BPF-4076-138	2026-04-27	Transports Kaya	P08	8	Magasin
+BPF-4076-139	2026-04-28	 transports kaya  	P04	1	Magasin
+BPF-4076-140	2026-04-29	Transports Kaya	P07	2	Site web
+BPF-4076-141	2026-04-30	transports KAYA  	P08	3	Site web
+BPF-4076-142	2026-04-30	Transports Kaya	P05	4	Site web
+BPF-4076-143	2026-05-02	ÉPICERIE NGUYEN ET FILS  	P09	2	Site web
+BPF-4076-144	2026-05-03	épicerie  nguyen et fils	P06	2	Magasin
+BPF-4076-145	2026-05-03	Imprimerie Du Stade	P01	5	Magasin
+BPF-4076-146	2026-05-04	Épicerie Nguyen Et Fils	P09	2	Magasin
+BPF-4076-147	2026-05-06	 PHARMACIE DE LA BASILIQUE	P02	2	Téléphone
+BPF-4076-148	2026-05-06	laboratoire  analyses plus	P03	10	Site web
+BPF-4076-149	2026-05-07	Épicerie Nguyen Et Fils	P10	10	Site web
+BPF-4076-150	2026-05-08	Épicerie Nguyen Et Fils	P08	8	Magasin
+BPF-4076-151	2026-05-08	BUREAU D'ÉTUDES LAMBERT	P01	5	Site web
+BPF-4076-152	2026-05-11	 PHARMACIE  DE LA BASILIQUE	P08	1	Magasin
+BPF-4076-153	2026-05-16	transports kaya	P04	1	Site web
+BPF-4076-154	2026-05-17	hôtel les tilleuls  	P09	2	Magasin
+BPF-4076-155	2026-05-17	Laboratoire Analyses Plus	P04	3	Téléphone
+BPF-4076-156	2026-05-18	PRESSING  MODERNE  	P03	6	Téléphone
+BPF-4076-157	2026-05-20	 épicerie nguyen et  fils	P06	4	Magasin
+BPF-4076-158	2026-05-20	Pressing Moderne	P09	2	Magasin
+BPF-4076-159	2026-05-22	coiffure l'instant	P10	2	Magasin
+BPF-4076-160	2026-05-25	 menuiserie bouzid  	P07	1	Site web
+BPF-4076-161	2026-05-25	Menuiserie Bouzid	P07	1	Téléphone
+BPF-4076-162	2026-05-25	traiteur saveurs d'asie	P02	2	Magasin
+BPF-4076-163	2026-05-26	Imprimerie Du Stade	P03	2	Téléphone
+BPF-4076-164	2026-05-26	 hôtel LES tilleuls	P01	25	Magasin
+BPF-4076-165	2026-05-26	Épicerie Nguyen Et Fils	P09	8	Magasin
+BPF-4076-166	2026-05-30	pharmacie  DE la basilique  	P03	4	Site web
+BPF-4076-167	2026-06-01	Transports Kaya	P07	2	Magasin
+BPF-4076-168	2026-06-01	Traiteur Saveurs D'asie	P06	4	Téléphone
+BPF-4076-169	2026-06-02	Hôtel Les Tilleuls	P04	1	Magasin
+BPF-4076-170	2026-06-02	Hôtel Les Tilleuls	P09	1	Magasin
+BPF-4076-171	2026-06-03	Coiffure L'instant	P10	20	Site web
+BPF-4076-172	2026-06-03	Pharmacie De La Basilique	P04	4	Site web
+BPF-4076-173	2026-06-03	Laboratoire Analyses Plus	P02	5	Magasin
+BPF-4076-174	2026-06-03	Coiffure L'instant	P11	20	Site web
+BPF-4076-175	2026-06-04	Menuiserie Bouzid	P10	20	Site web
+BPF-4076-176	2026-06-05	Bureau D'études Lambert	P01	40	Site web
+BPF-4076-177	2026-06-05	 IMPRIMERIE DU STADE  	P08	3	Téléphone
+BPF-4076-178	2026-06-06	 menuiserie bouzid	P05	3	Magasin
+BPF-4076-179	2026-06-07	Traiteur Saveurs D'asie	P09	8	Téléphone
+BPF-4076-180	2026-06-08	IMPRIMERIE DU stade	P08	1	Site web
+BPF-4076-181	2026-06-08	ÉPICERIE NGUYEN ET  FILS  	P09	6	Magasin
+BPF-4076-182	2026-06-09	Menuiserie Bouzid	P03	1	Téléphone
+BPF-4076-183	2026-06-09	pharmacie de  la basilique	P02	2	Magasin
+BPF-4076-184	2026-06-10	HÔTEL LES TILLEULS  	P09	6	Site web
+BPF-4076-185	2026-06-11	PRESSING  moderne  	P03	6	Magasin
+BPF-4076-186	2026-06-11	 imprimerie du stade	P04	1	Téléphone
+BPF-4076-187	2026-06-12	 coiffure L'INSTANT  	P01	5	Site web
+BPF-4076-188	2026-06-12	IMPRIMERIE DU STADE	P03	6	Site web
+BPF-4076-189	2026-06-12	PHARMACIE DE LA  BASILIQUE	P07	5	Magasin
+BPF-4076-190	2026-06-12	Pharmacie De La Basilique	P01	25	Site web
+BPF-4076-191	2026-06-13	Coiffure L'instant	P02	10	Téléphone
+BPF-4076-192	2026-06-14	Épicerie Nguyen Et Fils	P09	2	Magasin
+BPF-4076-193	2026-06-14	Coiffure L'instant	P01	100	Magasin
+BPF-4076-194	2026-06-14	pharmacie  de la basilique  	P11	20	Magasin
+BPF-4076-195	2026-06-15	transports kaya	P09	4	Magasin
+BPF-4076-196	2026-06-15	Traiteur Saveurs D'asie	P01	50	Téléphone
+BPF-4076-197	2026-06-15	Laboratoire Analyses Plus	P08	2	Site web
+BPF-4076-198	2026-06-17	LABORATOIRE ANALYSES PLUS  	P05	3	Téléphone
+BPF-4076-199	2026-06-17	Imprimerie Du Stade	P08	3	Magasin
+BPF-4076-200	2026-06-18	menuiserie  bouzid	P07	2	Site web
+BPF-4076-201	2026-06-18	 épicerie nguyen et fils	P01	25	Site web
+BPF-4076-202	2026-06-18	pharmacie de  la basilique  	P04	3	Site web
+BPF-4076-203	2026-06-19	 ÉPICERIE NGUYEN et fils	P08	2	Magasin
+BPF-4076-204	2026-06-19	LABORATOIRE ANALYSES  PLUS  	P01	40	Magasin
+BPF-4076-205	2026-06-20	 menuiserie  bouzid  	P11	10	Magasin
+BPF-4076-206	2026-06-21	PRESSING MODERNE	P02	4	Magasin
+BPF-4076-207	2026-06-22	CRÈCHE les PETITS pas	P10	5	Magasin
+BPF-4076-208	2026-06-24	 menuiserie bouzid  	P05	1	Magasin
+BPF-4076-209	2026-06-27	COIFFURE  L'INSTANT	P02	5	Magasin
+BPF-4076-210	2026-06-27	 HÔTEL LES tilleuls	P04	1	Téléphone
+BPF-4076-211	2026-06-28	Menuiserie Bouzid	P03	1	Site web
+BPF-4076-212	2026-06-29	Pressing Moderne	P08	2	Téléphone
+BPF-4076-213	2026-06-29	 PRESSING  MODERNE	P09	4	Site web
+BPF-4076-214	2026-06-29	MENUISERIE  BOUZID	P02	2	Téléphone
+BPF-4076-215	2026-06-30	menuiserie bouzid	P07	5	Site web
+BPF-4076-216	2026-06-30	ÉPICERIE  NGUYEN ET FILS	P11	20	Magasin

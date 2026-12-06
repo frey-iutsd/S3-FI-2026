@@ -1,0 +1,185 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4911-001	2026-01-03	 cabinet  HADDAD conseil	P03	3	Magasin
+BPF-4911-002	2026-01-04	Taxi Plaine Express	P06	2	Site web
+BPF-4911-003	2026-01-04	Taxi Plaine Express	P07	5	Magasin
+BPF-4911-004	2026-01-06	Garage Diallo Auto	P06	1	Magasin
+BPF-4911-005	2026-01-07	CLINIQUE vétérinaire  DU CANAL	P10	30	Magasin
+BPF-4911-006	2026-01-07	Agence Mercier Immobilier	P01	5	Magasin
+BPF-4911-007	2026-01-10	Transports Kaya	P11	50	Téléphone
+BPF-4911-008	2026-01-10	TAXI PLAINE EXPRESS	P01	25	Site web
+BPF-4911-009	2026-01-10	TAXI PLAINE EXPRESS	P02	1	Site web
+BPF-4911-010	2026-01-11	CLINIQUE VÉTÉRINAIRE DU CANAL  	P02	3	Téléphone
+BPF-4911-011	2026-01-12	agence MERCIER IMMOBILIER	P04	3	Magasin
+BPF-4911-012	2026-01-14	 transports kaya	P03	6	Site web
+BPF-4911-013	2026-01-14	ÉPICERIE NGUYEN et fils	P11	40	Magasin
+BPF-4911-014	2026-01-15	Cabinet Haddad Conseil	P03	3	Magasin
+BPF-4911-015	2026-01-18	Menuiserie Bouzid	P01	100	Magasin
+BPF-4911-016	2026-01-18	 GARAGE  DIALLO AUTO	P02	3	Magasin
+BPF-4911-017	2026-01-18	cabinet haddad  conseil	P04	2	Site web
+BPF-4911-018	2026-01-20	menuiserie bouzid  	P10	20	Site web
+BPF-4911-019	2026-01-20	 agence mercier immobilier  	P06	4	Téléphone
+BPF-4911-020	2026-01-25	Garage Diallo Auto	P04	4	Site web
+BPF-4911-021	2026-01-26	TAXI PLAINE  EXPRESS  	P07	1	Site web
+BPF-4911-022	2026-01-27	TAXI  plaine EXPRESS	P07	3	Magasin
+BPF-4911-023	2026-01-29	Épicerie Nguyen Et Fils	P06	3	Téléphone
+BPF-4911-024	2026-01-31	 ferreira  rénovation	P04	2	Téléphone
+BPF-4911-025	2026-02-02	Garage Diallo Auto	P06	1	Magasin
+BPF-4911-026	2026-02-03	garage diallo  auto	P10	5	Site web
+BPF-4911-027	2026-02-03	 boulangerie le fournil  	P05	2	Site web
+BPF-4911-028	2026-02-03	garage diallo  auto	P11	5	Téléphone
+BPF-4911-029	2026-02-03	Garage Diallo Auto	P06	2	Téléphone
+BPF-4911-030	2026-02-04	 boulangerie  le fournil  	P11	40	Magasin
+BPF-4911-031	2026-02-07	 ferreira rénovation	P10	30	Téléphone
+BPF-4911-032	2026-02-08	Clinique Vétérinaire Du Canal	P09	4	Site web
+BPF-4911-033	2026-02-08	clinique vétérinaire du  canal	P09	2	Magasin
+BPF-4911-034	2026-02-08	 bureau d'études lambert	P07	1	Site web
+BPF-4911-035	2026-02-10	boulangerie le fournil	P01	40	Magasin
+BPF-4911-036	2026-02-10	 taxi plaine express	P01	25	Magasin
+BPF-4911-037	2026-02-13	Transports Kaya	P10	10	Magasin
+BPF-4911-038	2026-02-14	CLINIQUE VÉTÉRINAIRE DU CANAL	P09	4	Site web
+BPF-4911-039	2026-02-15	Épicerie Nguyen Et Fils	P02	2	Site web
+BPF-4911-040	2026-02-18	Imprimerie Du Stade	P03	5	Magasin
+BPF-4911-041	2026-02-19	garage diallo  auto  	P09	1	Magasin
+BPF-4911-042	2026-02-19	Garage Diallo Auto	P07	2	Magasin
+BPF-4911-043	2026-02-20	Agence Mercier Immobilier	P10	5	Magasin
+BPF-4911-044	2026-02-22	Clinique Vétérinaire Du Canal	P02	3	Site web
+BPF-4911-045	2026-02-22	 MENUISERIE BOUZID	P04	2	Magasin
+BPF-4911-046	2026-02-26	TAXI PLAINE EXPRESS	P05	2	Magasin
+BPF-4911-047	2026-02-27	TRANSPORTS KAYA	P01	25	Magasin
+BPF-4911-048	2026-03-01	cabinet haddad conseil	P08	2	Téléphone
+BPF-4911-049	2026-03-02	Imprimerie Du Stade	P05	1	Site web
+BPF-4911-050	2026-03-06	Imprimerie Du Stade	P02	1	Magasin
+BPF-4911-051	2026-03-08	bureau d'études  lambert	P04	1	Téléphone
+BPF-4911-052	2026-03-09	 imprimerie du stade	P11	10	Téléphone
+BPF-4911-053	2026-03-11	Boulangerie Le Fournil	P06	4	Magasin
+BPF-4911-054	2026-03-12	 taxi PLAINE express	P03	4	Magasin
+BPF-4911-055	2026-03-12	 BOULANGERIE  le fournil	P06	2	Site web
+BPF-4911-056	2026-03-13	 ÉPICERIE nguyen et fils	P03	2	Site web
+BPF-4911-057	2026-03-14	 garage diallo auto	P07	1	Magasin
+BPF-4911-058	2026-03-16	CABINET HADDAD CONSEIL  	P06	1	Magasin
+BPF-4911-059	2026-03-16	TRANSPORTS KAYA  	P06	1	Site web
+BPF-4911-060	2026-03-17	boulangerie le fournil	P08	1	Magasin
+BPF-4911-061	2026-03-17	Boulangerie Le Fournil	P09	1	Site web
+BPF-4911-062	2026-03-19	Ferreira Rénovation	P11	5	Site web
+BPF-4911-063	2026-03-21	menuiserie  bouzid	P07	2	Magasin
+BPF-4911-064	2026-03-21	 boulangerie  le fournil	P09	2	Magasin
+BPF-4911-065	2026-03-22	clinique vétérinaire du  canal	P01	10	Magasin
+BPF-4911-066	2026-03-23	clinique vétérinaire du canal	P11	10	Site web
+BPF-4911-067	2026-03-24	Clinique Vétérinaire Du Canal	P08	8	Magasin
+BPF-4911-068	2026-03-25	Taxi Plaine Express	P04	4	Magasin
+BPF-4911-069	2026-03-25	Imprimerie Du Stade	P02	3	Site web
+BPF-4911-070	2026-03-27	Agence Mercier Immobilier	P05	2	Site web
+BPF-4911-071	2026-03-27	 AGENCE  MERCIER IMMOBILIER  	P09	2	Magasin
+BPF-4911-072	2026-03-28	Clinique Vétérinaire Du Canal	P10	2	Magasin
+BPF-4911-073	2026-03-31	 TRANSPORTS KAYA	P09	2	Magasin
+BPF-4911-074	2026-03-31	GARAGE DIALLO AUTO  	P01	10	Site web
+BPF-4911-075	2026-04-02	 bureau  d'études lambert  	P04	2	Magasin
+BPF-4911-076	2026-04-06	Ferreira Rénovation	P06	3	Téléphone
+BPF-4911-077	2026-04-07	Garage Diallo Auto	P02	2	Site web
+BPF-4911-078	2026-04-08	clinique vétérinaire DU CANAL	P04	1	Téléphone
+BPF-4911-079	2026-04-08	Boulangerie Le Fournil	P11	10	Magasin
+BPF-4911-080	2026-04-09	CLINIQUE VÉTÉRINAIRE DU CANAL  	P11	5	Site web
+BPF-4911-081	2026-04-09	Transports Kaya	P09	6	Magasin
+BPF-4911-082	2026-04-10	Taxi Plaine Express	P02	2	Site web
+BPF-4911-083	2026-04-10	boulangerie le FOURNIL	P10	5	Site web
+BPF-4911-084	2026-04-11	Imprimerie Du Stade	P03	1	Magasin
+BPF-4911-085	2026-04-11	Garage Diallo Auto	P06	3	Magasin
+BPF-4911-086	2026-04-12	Épicerie Nguyen Et Fils	P08	2	Téléphone
+BPF-4911-087	2026-04-13	AGENCE MERCIER IMMOBILIER	P09	8	Site web
+BPF-4911-088	2026-04-13	AGENCE  MERCIER IMMOBILIER  	P01	20	Site web
+BPF-4911-089	2026-04-13	GARAGE DIALLO AUTO	P07	1	Magasin
+BPF-4911-090	2026-04-13	 IMPRIMERIE DU STADE	P06	3	Site web
+BPF-4911-091	2026-04-14	Garage Diallo Auto	P07	1	Téléphone
+BPF-4911-092	2026-04-14	Transports Kaya	P03	10	Site web
+BPF-4911-093	2026-04-14	clinique vétérinaire DU CANAL  	P09	4	Magasin
+BPF-4911-094	2026-04-18	Menuiserie Bouzid	P04	1	Magasin
+BPF-4911-095	2026-04-18	Clinique Vétérinaire Du Canal	P06	1	Site web
+BPF-4911-096	2026-04-23	Clinique Vétérinaire Du Canal	P01	100	Site web
+BPF-4911-097	2026-04-23	Bureau D'études Lambert	P03	4	Magasin
+BPF-4911-098	2026-04-23	garage diallo auto	P09	4	Site web
+BPF-4911-099	2026-04-24	Agence Mercier Immobilier	P11	20	Site web
+BPF-4911-100	2026-04-25	Clinique Vétérinaire Du Canal	P09	2	Site web
+BPF-4911-101	2026-04-25	 IMPRIMERIE  du stade	P09	2	Site web
+BPF-4911-102	2026-04-26	clinique vétérinaire du CANAL  	P02	4	Magasin
+BPF-4911-103	2026-04-27	Menuiserie Bouzid	P06	1	Site web
+BPF-4911-104	2026-04-29	Agence Mercier Immobilier	P10	10	Téléphone
+BPF-4911-105	2026-04-29	MENUISERIE BOUZID  	P10	10	Site web
+BPF-4911-106	2026-04-30	 TRANSPORTS  kaya  	P01	10	Site web
+BPF-4911-107	2026-05-01	Ferreira Rénovation	P01	20	Magasin
+BPF-4911-108	2026-05-01	 garage DIALLO auto	P02	3	Site web
+BPF-4911-109	2026-05-02	Taxi Plaine Express	P06	4	Magasin
+BPF-4911-110	2026-05-02	transports  kaya  	P06	2	Téléphone
+BPF-4911-111	2026-05-05	Taxi Plaine Express	P07	1	Site web
+BPF-4911-112	2026-05-05	Transports Kaya	P09	4	Site web
+BPF-4911-113	2026-05-05	ferreira  rénovation	P04	2	Magasin
+BPF-4911-114	2026-05-07	bureau d'études  lambert	P06	2	Site web
+BPF-4911-115	2026-05-08	 transports kaya  	P09	8	Site web
+BPF-4911-116	2026-05-11	clinique vétérinaire du  canal	P02	10	Téléphone
+BPF-4911-117	2026-05-12	boulangerie  LE FOURNIL	P03	6	Téléphone
+BPF-4911-118	2026-05-13	Imprimerie Du Stade	P07	5	Magasin
+BPF-4911-119	2026-05-13	Cabinet Haddad Conseil	P05	2	Site web
+BPF-4911-120	2026-05-13	imprimerie du STADE	P06	1	Magasin
+BPF-4911-121	2026-05-13	Imprimerie Du Stade	P04	4	Site web
+BPF-4911-122	2026-05-17	GARAGE DIALLO AUTO	P09	1	Site web
+BPF-4911-123	2026-05-17	GARAGE DIALLO auto	P08	2	Magasin
+BPF-4911-124	2026-05-18	Transports Kaya	P02	5	Téléphone
+BPF-4911-125	2026-05-18	Menuiserie Bouzid	P11	5	Magasin
+BPF-4911-126	2026-05-19	taxi plaine express	P02	2	Magasin
+BPF-4911-127	2026-05-20	Imprimerie Du Stade	P09	6	Site web
+BPF-4911-128	2026-05-20	Clinique Vétérinaire Du Canal	P03	6	Téléphone
+BPF-4911-129	2026-05-22	 GARAGE DIALLO AUTO	P09	4	Magasin
+BPF-4911-130	2026-05-23	taxi plaine EXPRESS	P02	2	Téléphone
+BPF-4911-131	2026-05-23	Clinique Vétérinaire Du Canal	P06	3	Site web
+BPF-4911-132	2026-05-23	Menuiserie Bouzid	P02	5	Magasin
+BPF-4911-133	2026-05-24	Clinique Vétérinaire Du Canal	P02	2	Téléphone
+BPF-4911-134	2026-05-30	MENUISERIE  BOUZID	P02	10	Magasin
+BPF-4911-135	2026-06-01	Imprimerie Du Stade	P09	2	Magasin
+BPF-4911-136	2026-06-03	TAXI  PLAINE express	P02	2	Téléphone
+BPF-4911-137	2026-06-04	Boulangerie Le Fournil	P02	5	Magasin
+BPF-4911-138	2026-06-05	Imprimerie Du Stade	P08	2	Site web
+BPF-4911-139	2026-06-05	Taxi Plaine Express	P04	2	Magasin
+BPF-4911-140	2026-06-05	 CLINIQUE VÉTÉRINAIRE DU  CANAL	P07	2	Téléphone
+BPF-4911-141	2026-06-06	Garage Diallo Auto	P05	2	Site web
+BPF-4911-142	2026-06-06	 bureau d'études lambert	P08	8	Site web
+BPF-4911-143	2026-06-08	Transports Kaya	P02	4	Magasin
+BPF-4911-144	2026-06-08	BOULANGERIE LE FOURNIL  	P06	1	Magasin
+BPF-4911-145	2026-06-10	BOULANGERIE le  FOURNIL	P08	1	Magasin
+BPF-4911-146	2026-06-10	TAXI PLAINE EXPRESS	P08	3	Magasin
+BPF-4911-147	2026-06-10	Cabinet Haddad Conseil	P03	1	Site web
+BPF-4911-148	2026-06-10	 cabinet haddad  conseil	P10	5	Magasin
+BPF-4911-149	2026-06-11	Imprimerie Du Stade	P01	100	Téléphone
+BPF-4911-150	2026-06-12	Ferreira Rénovation	P02	2	Magasin
+BPF-4911-151	2026-06-13	Garage Diallo Auto	P06	1	Magasin
+BPF-4911-152	2026-06-13	 boulangerie le fournil	P01	100	Magasin
+BPF-4911-153	2026-06-14	Taxi Plaine Express	P10	30	Téléphone
+BPF-4911-154	2026-06-14	Clinique Vétérinaire Du Canal	P05	1	Site web
+BPF-4911-155	2026-06-15	Taxi Plaine Express	P01	10	Magasin
+BPF-4911-156	2026-06-16	clinique vétérinaire du canal  	P07	2	Magasin
+BPF-4911-157	2026-06-16	Garage Diallo Auto	P06	1	Téléphone
+BPF-4911-158	2026-06-17	AGENCE  MERCIER immobilier	P06	1	Site web
+BPF-4911-159	2026-06-17	 IMPRIMERIE DU  stade	P07	1	Magasin
+BPF-4911-160	2026-06-18	garage diallo auto	P08	5	Magasin
+BPF-4911-161	2026-06-19	épicerie nguyen et fils	P01	25	Site web
+BPF-4911-162	2026-06-19	Taxi Plaine Express	P07	2	Site web
+BPF-4911-163	2026-06-19	Épicerie Nguyen Et Fils	P08	5	Magasin
+BPF-4911-164	2026-06-20	AGENCE MERCIER IMMOBILIER	P01	5	Site web
+BPF-4911-165	2026-06-20	 imprimerie du stade	P04	2	Site web
+BPF-4911-166	2026-06-20	MENUISERIE  BOUZID	P02	3	Magasin
+BPF-4911-167	2026-06-20	boulangerie le fournil	P03	5	Magasin
+BPF-4911-168	2026-06-21	 GARAGE DIALLO AUTO	P06	4	Site web
+BPF-4911-169	2026-06-22	GARAGE DIALLO AUTO	P11	20	Magasin
+BPF-4911-170	2026-06-22	garage diallo auto  	P07	3	Téléphone
+BPF-4911-171	2026-06-22	Taxi Plaine Express	P08	2	Magasin
+BPF-4911-172	2026-06-24	Imprimerie Du Stade	P10	2	Téléphone
+BPF-4911-173	2026-06-24	Menuiserie Bouzid	P09	1	Magasin
+BPF-4911-174	2026-06-24	Agence Mercier Immobilier	P06	3	Site web
+BPF-4911-175	2026-06-25	 ÉPICERIE nguyen  ET fils  	P09	1	Site web
+BPF-4911-176	2026-06-25	ferreira  rénovation	P07	2	Téléphone
+BPF-4911-177	2026-06-25	 IMPRIMERIE du stade	P04	2	Site web
+BPF-4911-178	2026-06-26	 CLINIQUE  VÉTÉRINAIRE DU CANAL	P10	10	Magasin
+BPF-4911-179	2026-06-26	Agence Mercier Immobilier	P07	1	Magasin
+BPF-4911-180	2026-06-27	cabinet HADDAD CONSEIL	P06	3	Téléphone
+BPF-4911-181	2026-06-27	CABINET  HADDAD CONSEIL  	P03	6	Site web
+BPF-4911-182	2026-06-28	garage DIALLO auto	P11	5	Magasin
+BPF-4911-183	2026-06-29	BOULANGERIE  LE FOURNIL  	P07	3	Magasin
+BPF-4911-184	2026-06-29	garage diallo auto  	P02	10	Magasin

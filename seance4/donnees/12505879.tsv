@@ -1,0 +1,220 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8485-001	2026-01-02	HÔTEL les tilleuls  	P10	10	Téléphone
+BPF-8485-002	2026-01-02	transports kaya	P02	2	Site web
+BPF-8485-003	2026-01-02	BOULANGERIE LE fournil	P10	5	Site web
+BPF-8485-004	2026-01-04	coiffure l'instant  	P08	5	Téléphone
+BPF-8485-005	2026-01-06	Hôtel Les Tilleuls	P08	3	Magasin
+BPF-8485-006	2026-01-09	coiffure l'instant  	P09	2	Site web
+BPF-8485-007	2026-01-10	Boulangerie Le Fournil	P07	3	Magasin
+BPF-8485-008	2026-01-10	transports KAYA	P04	4	Site web
+BPF-8485-009	2026-01-10	coiffure L'INSTANT	P09	4	Site web
+BPF-8485-010	2026-01-15	Transports Kaya	P03	3	Site web
+BPF-8485-011	2026-01-17	transports kaya	P05	2	Site web
+BPF-8485-012	2026-01-17	Coiffure L'instant	P08	3	Magasin
+BPF-8485-013	2026-01-18	Transports Kaya	P05	2	Magasin
+BPF-8485-014	2026-01-19	BOULANGERIE le FOURNIL	P09	2	Site web
+BPF-8485-015	2026-01-19	Hôtel Les Tilleuls	P01	10	Magasin
+BPF-8485-016	2026-01-20	Optique Rousseau	P10	10	Magasin
+BPF-8485-017	2026-01-21	Optique Rousseau	P08	2	Site web
+BPF-8485-018	2026-01-22	 transports  kaya	P10	10	Magasin
+BPF-8485-019	2026-01-22	Épicerie Nguyen Et Fils	P02	3	Téléphone
+BPF-8485-020	2026-01-23	Coiffure L'instant	P05	4	Téléphone
+BPF-8485-021	2026-01-23	transports kaya	P02	5	Magasin
+BPF-8485-022	2026-01-24	Crèche Les Petits Pas	P06	4	Téléphone
+BPF-8485-023	2026-01-24	hôtel LES TILLEULS  	P01	10	Site web
+BPF-8485-024	2026-01-27	coiffure L'INSTANT	P10	10	Site web
+BPF-8485-025	2026-01-27	Imprimerie Du Stade	P10	10	Site web
+BPF-8485-026	2026-01-27	transports kaya  	P09	4	Site web
+BPF-8485-027	2026-01-27	 CABINET HADDAD CONSEIL	P03	5	Site web
+BPF-8485-028	2026-01-28	 hôtel LES TILLEULS	P07	3	Magasin
+BPF-8485-029	2026-01-29	Imprimerie Du Stade	P07	2	Site web
+BPF-8485-030	2026-01-29	 boulangerie le fournil	P11	40	Téléphone
+BPF-8485-031	2026-01-29	 imprimerie du STADE	P07	2	Site web
+BPF-8485-032	2026-01-30	Boulangerie Le Fournil	P01	25	Magasin
+BPF-8485-033	2026-01-30	transports  kaya	P05	1	Téléphone
+BPF-8485-034	2026-01-31	CRÈCHE LES petits PAS	P06	3	Magasin
+BPF-8485-035	2026-02-01	hôtel les tilleuls	P09	2	Site web
+BPF-8485-036	2026-02-01	Hôtel Les Tilleuls	P06	1	Site web
+BPF-8485-037	2026-02-02	ferreira  rénovation  	P03	1	Site web
+BPF-8485-038	2026-02-02	TAXI PLAINE  EXPRESS  	P03	10	Téléphone
+BPF-8485-039	2026-02-04	imprimerie du stade	P03	2	Magasin
+BPF-8485-040	2026-02-05	 BOULANGERIE LE FOURNIL	P01	10	Magasin
+BPF-8485-041	2026-02-07	 hôtel  les TILLEULS  	P03	1	Site web
+BPF-8485-042	2026-02-08	PHARMACIE DE la basilique	P02	4	Site web
+BPF-8485-043	2026-02-08	optique  rousseau	P09	1	Site web
+BPF-8485-044	2026-02-08	Transports Kaya	P06	3	Magasin
+BPF-8485-045	2026-02-08	Hôtel Les Tilleuls	P09	6	Magasin
+BPF-8485-046	2026-02-08	BOULANGERIE LE FOURNIL	P03	4	Site web
+BPF-8485-047	2026-02-09	 ÉPICERIE NGUYEN ET FILS  	P01	40	Magasin
+BPF-8485-048	2026-02-11	hôtel les  tilleuls	P10	10	Site web
+BPF-8485-049	2026-02-12	Hôtel Les Tilleuls	P03	4	Magasin
+BPF-8485-050	2026-02-12	optique  rousseau  	P01	50	Magasin
+BPF-8485-051	2026-02-13	Hôtel Les Tilleuls	P06	3	Magasin
+BPF-8485-052	2026-02-14	hôtel les tilleuls	P09	1	Magasin
+BPF-8485-053	2026-02-15	Épicerie Nguyen Et Fils	P06	1	Téléphone
+BPF-8485-054	2026-02-19	 coiffure l'instant	P09	4	Magasin
+BPF-8485-055	2026-02-20	TRANSPORTS KAYA	P06	2	Site web
+BPF-8485-056	2026-02-21	Optique Rousseau	P05	3	Téléphone
+BPF-8485-057	2026-02-22	Imprimerie Du Stade	P01	5	Magasin
+BPF-8485-058	2026-02-22	Transports Kaya	P01	10	Magasin
+BPF-8485-059	2026-02-22	OPTIQUE  rousseau	P06	1	Site web
+BPF-8485-060	2026-02-23	CRÈCHE LES  PETITS PAS  	P03	6	Site web
+BPF-8485-061	2026-02-24	Épicerie Nguyen Et Fils	P08	8	Magasin
+BPF-8485-062	2026-02-25	Transports Kaya	P03	1	Site web
+BPF-8485-063	2026-02-25	Hôtel Les Tilleuls	P07	1	Magasin
+BPF-8485-064	2026-02-25	TAXI  PLAINE express	P05	1	Magasin
+BPF-8485-065	2026-02-26	Épicerie Nguyen Et Fils	P08	3	Magasin
+BPF-8485-066	2026-02-26	Coiffure L'instant	P09	2	Magasin
+BPF-8485-067	2026-02-28	Cabinet Haddad Conseil	P06	2	Magasin
+BPF-8485-068	2026-02-28	coiffure  l'instant	P05	2	Magasin
+BPF-8485-069	2026-02-28	TRANSPORTS  KAYA	P04	1	Magasin
+BPF-8485-070	2026-03-01	taxi plaine express  	P07	3	Magasin
+BPF-8485-071	2026-03-01	Boulangerie Le Fournil	P01	50	Magasin
+BPF-8485-072	2026-03-01	TRANSPORTS  KAYA	P07	1	Magasin
+BPF-8485-073	2026-03-02	 CRÈCHE LES PETITS PAS	P09	1	Magasin
+BPF-8485-074	2026-03-02	Taxi Plaine Express	P08	2	Magasin
+BPF-8485-075	2026-03-02	pharmacie de LA BASILIQUE	P06	3	Site web
+BPF-8485-076	2026-03-02	cabinet haddad CONSEIL	P07	2	Magasin
+BPF-8485-077	2026-03-03	Boulangerie Le Fournil	P01	20	Site web
+BPF-8485-078	2026-03-03	boulangerie LE FOURNIL	P10	10	Site web
+BPF-8485-079	2026-03-03	Crèche Les Petits Pas	P06	1	Magasin
+BPF-8485-080	2026-03-04	Hôtel Les Tilleuls	P02	2	Site web
+BPF-8485-081	2026-03-04	Coiffure L'instant	P01	5	Site web
+BPF-8485-082	2026-03-05	épicerie nguyen et FILS	P05	2	Magasin
+BPF-8485-083	2026-03-06	 cabinet haddad conseil  	P09	2	Site web
+BPF-8485-084	2026-03-07	Épicerie Nguyen Et Fils	P08	3	Site web
+BPF-8485-085	2026-03-07	imprimerie  du STADE  	P01	25	Magasin
+BPF-8485-086	2026-03-08	Transports Kaya	P07	5	Magasin
+BPF-8485-087	2026-03-08	Transports Kaya	P11	50	Magasin
+BPF-8485-088	2026-03-10	 COIFFURE  L'INSTANT	P03	3	Site web
+BPF-8485-089	2026-03-10	CABINET HADDAD CONSEIL  	P05	2	Site web
+BPF-8485-090	2026-03-11	ÉPICERIE NGUYEN ET FILS	P03	3	Site web
+BPF-8485-091	2026-03-12	Imprimerie Du Stade	P01	20	Site web
+BPF-8485-092	2026-03-13	Transports Kaya	P10	5	Magasin
+BPF-8485-093	2026-03-13	TRANSPORTS KAYA	P01	50	Téléphone
+BPF-8485-094	2026-03-14	Pharmacie De La Basilique	P09	2	Magasin
+BPF-8485-095	2026-03-15	Crèche Les Petits Pas	P05	3	Magasin
+BPF-8485-096	2026-03-16	 coiffure  l'instant	P07	1	Magasin
+BPF-8485-097	2026-03-16	boulangerie le fournil	P01	25	Site web
+BPF-8485-098	2026-03-16	boulangerie le fournil	P04	6	Magasin
+BPF-8485-099	2026-03-17	Crèche Les Petits Pas	P06	4	Site web
+BPF-8485-100	2026-03-18	Boulangerie Le Fournil	P05	3	Site web
+BPF-8485-101	2026-03-19	Taxi Plaine Express	P06	1	Site web
+BPF-8485-102	2026-03-20	Ferreira Rénovation	P10	30	Site web
+BPF-8485-103	2026-03-21	Transports Kaya	P02	1	Magasin
+BPF-8485-104	2026-03-22	crèche  LES petits pas	P05	4	Site web
+BPF-8485-105	2026-03-22	crèche les petits pas	P07	3	Site web
+BPF-8485-106	2026-03-24	Boulangerie Le Fournil	P01	25	Site web
+BPF-8485-107	2026-03-25	 pharmacie DE LA BASILIQUE	P07	3	Magasin
+BPF-8485-108	2026-03-26	coiffure l'instant	P07	1	Site web
+BPF-8485-109	2026-03-27	OPTIQUE  ROUSSEAU  	P07	2	Site web
+BPF-8485-110	2026-03-28	Hôtel Les Tilleuls	P06	1	Téléphone
+BPF-8485-111	2026-03-29	HÔTEL  LES TILLEULS  	P08	3	Magasin
+BPF-8485-112	2026-03-31	 cabinet haddad conseil  	P03	5	Téléphone
+BPF-8485-113	2026-03-31	Hôtel Les Tilleuls	P10	10	Magasin
+BPF-8485-114	2026-04-01	boulangerie LE  fournil	P02	10	Magasin
+BPF-8485-115	2026-04-05	Coiffure L'instant	P01	5	Site web
+BPF-8485-116	2026-04-05	 boulangerie le fournil	P09	6	Site web
+BPF-8485-117	2026-04-06	boulangerie le fournil	P03	1	Site web
+BPF-8485-118	2026-04-06	boulangerie le fournil	P03	1	Magasin
+BPF-8485-119	2026-04-06	HÔTEL LES  TILLEULS	P06	1	Site web
+BPF-8485-120	2026-04-06	Coiffure L'instant	P03	1	Site web
+BPF-8485-121	2026-04-09	Optique Rousseau	P09	2	Magasin
+BPF-8485-122	2026-04-10	Boulangerie Le Fournil	P04	1	Magasin
+BPF-8485-123	2026-04-10	hôtel les  tilleuls	P10	30	Site web
+BPF-8485-124	2026-04-11	 hôtel les  tilleuls  	P10	10	Magasin
+BPF-8485-125	2026-04-11	hôtel LES tilleuls  	P05	2	Site web
+BPF-8485-126	2026-04-11	Crèche Les Petits Pas	P02	5	Magasin
+BPF-8485-127	2026-04-12	 TAXI PLAINE EXPRESS  	P07	2	Magasin
+BPF-8485-128	2026-04-13	 transports  kaya	P11	50	Magasin
+BPF-8485-129	2026-04-14	transports kaya  	P01	25	Téléphone
+BPF-8485-130	2026-04-16	HÔTEL LES  TILLEULS  	P03	4	Magasin
+BPF-8485-131	2026-04-16	Optique Rousseau	P09	4	Magasin
+BPF-8485-132	2026-04-19	Transports Kaya	P04	6	Magasin
+BPF-8485-133	2026-04-22	hôtel les tilleuls  	P01	40	Téléphone
+BPF-8485-134	2026-04-22	CABINET HADDAD CONSEIL  	P02	1	Téléphone
+BPF-8485-135	2026-04-23	transports kaya	P08	2	Magasin
+BPF-8485-136	2026-04-23	Transports Kaya	P10	10	Téléphone
+BPF-8485-137	2026-04-23	Optique Rousseau	P09	2	Site web
+BPF-8485-138	2026-04-25	Transports Kaya	P07	3	Téléphone
+BPF-8485-139	2026-04-27	Coiffure L'instant	P03	2	Magasin
+BPF-8485-140	2026-04-27	crèche les petits pas  	P07	1	Magasin
+BPF-8485-141	2026-04-28	Coiffure L'instant	P06	2	Site web
+BPF-8485-142	2026-04-28	boulangerie  le fournil	P02	4	Site web
+BPF-8485-143	2026-04-29	optique  rousseau	P03	2	Magasin
+BPF-8485-144	2026-04-29	Cabinet Haddad Conseil	P07	5	Téléphone
+BPF-8485-145	2026-04-30	 HÔTEL LES TILLEULS	P10	10	Magasin
+BPF-8485-146	2026-05-01	 COIFFURE  L'INSTANT  	P08	1	Magasin
+BPF-8485-147	2026-05-03	CABINET HADDAD CONSEIL	P10	20	Téléphone
+BPF-8485-148	2026-05-04	transports kaya	P03	10	Magasin
+BPF-8485-149	2026-05-04	Transports Kaya	P04	2	Magasin
+BPF-8485-150	2026-05-06	 CRÈCHE LES  PETITS PAS	P11	50	Magasin
+BPF-8485-151	2026-05-07	 hôtel les  tilleuls  	P04	3	Site web
+BPF-8485-152	2026-05-07	Transports Kaya	P08	2	Site web
+BPF-8485-153	2026-05-07	Coiffure L'instant	P05	4	Téléphone
+BPF-8485-154	2026-05-08	coiffure  l'instant  	P07	1	Téléphone
+BPF-8485-155	2026-05-08	Optique Rousseau	P10	20	Téléphone
+BPF-8485-156	2026-05-09	BOULANGERIE LE FOURNIL	P09	1	Téléphone
+BPF-8485-157	2026-05-09	 pharmacie de la basilique	P06	1	Site web
+BPF-8485-158	2026-05-10	optique rousseau  	P08	8	Site web
+BPF-8485-159	2026-05-11	Optique Rousseau	P03	5	Téléphone
+BPF-8485-160	2026-05-11	coiffure l'instant	P02	2	Magasin
+BPF-8485-161	2026-05-12	cabinet haddad CONSEIL	P05	1	Magasin
+BPF-8485-162	2026-05-13	Hôtel Les Tilleuls	P08	8	Téléphone
+BPF-8485-163	2026-05-14	hôtel les tilleuls  	P10	30	Magasin
+BPF-8485-164	2026-05-15	 hôtel LES TILLEULS	P03	4	Site web
+BPF-8485-165	2026-05-16	Optique Rousseau	P04	1	Téléphone
+BPF-8485-166	2026-05-16	hôtel les  tilleuls	P10	20	Téléphone
+BPF-8485-167	2026-05-18	BOULANGERIE  LE FOURNIL	P09	4	Magasin
+BPF-8485-168	2026-05-19	COIFFURE L'INSTANT	P06	1	Magasin
+BPF-8485-169	2026-05-20	COIFFURE L'INSTANT  	P01	20	Site web
+BPF-8485-170	2026-05-21	Ferreira Rénovation	P09	1	Magasin
+BPF-8485-171	2026-05-21	 boulangerie le  fournil  	P03	1	Téléphone
+BPF-8485-172	2026-05-23	boulangerie  LE fournil	P06	1	Magasin
+BPF-8485-173	2026-05-23	Pharmacie De La Basilique	P02	1	Téléphone
+BPF-8485-174	2026-05-24	Épicerie Nguyen Et Fils	P07	1	Site web
+BPF-8485-175	2026-05-25	Boulangerie Le Fournil	P09	4	Site web
+BPF-8485-176	2026-05-25	Hôtel Les Tilleuls	P05	4	Magasin
+BPF-8485-177	2026-05-26	 hôtel les tilleuls	P03	2	Magasin
+BPF-8485-178	2026-05-27	 boulangerie  le fournil	P09	1	Téléphone
+BPF-8485-179	2026-05-27	TRANSPORTS KAYA	P10	5	Site web
+BPF-8485-180	2026-05-28	 COIFFURE l'instant	P07	2	Magasin
+BPF-8485-181	2026-05-29	 ÉPICERIE NGUYEN  ET FILS  	P05	1	Site web
+BPF-8485-182	2026-05-30	 cabinet haddad conseil  	P06	1	Site web
+BPF-8485-183	2026-05-31	Optique Rousseau	P02	2	Site web
+BPF-8485-184	2026-05-31	Transports Kaya	P05	2	Magasin
+BPF-8485-185	2026-06-01	Optique Rousseau	P05	1	Magasin
+BPF-8485-186	2026-06-01	 crèche LES PETITS  PAS	P01	10	Magasin
+BPF-8485-187	2026-06-02	 taxi plaine express	P07	1	Site web
+BPF-8485-188	2026-06-02	épicerie  nguyen et fils	P04	1	Site web
+BPF-8485-189	2026-06-02	hôtel les  tilleuls  	P08	10	Téléphone
+BPF-8485-190	2026-06-04	Hôtel Les Tilleuls	P08	8	Site web
+BPF-8485-191	2026-06-04	 IMPRIMERIE  DU STADE	P08	8	Magasin
+BPF-8485-192	2026-06-05	TRANSPORTS  KAYA	P02	5	Site web
+BPF-8485-193	2026-06-06	ÉPICERIE NGUYEN ET FILS	P05	1	Magasin
+BPF-8485-194	2026-06-06	OPTIQUE ROUSSEAU	P10	5	Magasin
+BPF-8485-195	2026-06-06	coiffure  l'instant  	P09	2	Site web
+BPF-8485-196	2026-06-07	 TRANSPORTS KAYA	P10	5	Magasin
+BPF-8485-197	2026-06-07	Taxi Plaine Express	P11	40	Magasin
+BPF-8485-198	2026-06-09	Boulangerie Le Fournil	P11	20	Magasin
+BPF-8485-199	2026-06-09	transports kaya  	P07	3	Site web
+BPF-8485-200	2026-06-12	Épicerie Nguyen Et Fils	P10	10	Magasin
+BPF-8485-201	2026-06-13	 HÔTEL les TILLEULS	P05	1	Site web
+BPF-8485-202	2026-06-14	HÔTEL  LES TILLEULS	P06	2	Site web
+BPF-8485-203	2026-06-14	Coiffure L'instant	P03	6	Magasin
+BPF-8485-204	2026-06-15	épicerie nguyen et fils	P03	4	Site web
+BPF-8485-205	2026-06-16	transports kaya	P01	40	Téléphone
+BPF-8485-206	2026-06-17	Cabinet Haddad Conseil	P03	5	Site web
+BPF-8485-207	2026-06-19	Boulangerie Le Fournil	P08	5	Magasin
+BPF-8485-208	2026-06-20	Optique Rousseau	P05	1	Téléphone
+BPF-8485-209	2026-06-22	ferreira  rénovation	P07	1	Téléphone
+BPF-8485-210	2026-06-23	Optique Rousseau	P05	3	Magasin
+BPF-8485-211	2026-06-24	 HÔTEL LES TILLEULS  	P07	3	Magasin
+BPF-8485-212	2026-06-25	optique rousseau	P03	3	Site web
+BPF-8485-213	2026-06-27	Optique Rousseau	P04	3	Magasin
+BPF-8485-214	2026-06-27	Boulangerie Le Fournil	P08	10	Site web
+BPF-8485-215	2026-06-27	FERREIRA  rénovation	P10	20	Téléphone
+BPF-8485-216	2026-06-27	 HÔTEL LES TILLEULS	P01	40	Téléphone
+BPF-8485-217	2026-06-29	HÔTEL LES  tilleuls	P06	2	Téléphone
+BPF-8485-218	2026-06-29	épicerie nguyen et fils	P11	20	Magasin
+BPF-8485-219	2026-06-30	COIFFURE L'INSTANT  	P04	2	Téléphone

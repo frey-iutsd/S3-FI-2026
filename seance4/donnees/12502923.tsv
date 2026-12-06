@@ -1,0 +1,212 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4009-001	2026-01-05	AGENCE  MERCIER IMMOBILIER	P03	6	Site web
+BPF-4009-002	2026-01-06	Imprimerie Du Stade	P04	3	Magasin
+BPF-4009-003	2026-01-09	Pressing Moderne	P04	3	Téléphone
+BPF-4009-004	2026-01-09	Optique Rousseau	P04	3	Magasin
+BPF-4009-005	2026-01-10	 optique  rousseau	P03	10	Site web
+BPF-4009-006	2026-01-10	Optique Rousseau	P03	1	Site web
+BPF-4009-007	2026-01-11	taxi  plaine express	P08	10	Téléphone
+BPF-4009-008	2026-01-13	Laboratoire Analyses Plus	P02	1	Magasin
+BPF-4009-009	2026-01-13	TRAITEUR SAVEURS D'ASIE	P05	1	Magasin
+BPF-4009-010	2026-01-13	Cabinet Haddad Conseil	P03	2	Téléphone
+BPF-4009-011	2026-01-14	TRANSPORTS  KAYA	P05	1	Site web
+BPF-4009-012	2026-01-15	traiteur  saveurs d'asie	P03	4	Magasin
+BPF-4009-013	2026-01-18	CABINET HADDAD CONSEIL	P03	6	Magasin
+BPF-4009-014	2026-01-18	Librairie Folies D'encre	P11	40	Magasin
+BPF-4009-015	2026-01-25	 LABORATOIRE ANALYSES PLUS	P11	10	Site web
+BPF-4009-016	2026-01-25	 traiteur SAVEURS D'ASIE  	P04	2	Site web
+BPF-4009-017	2026-01-26	restaurant le saint-do	P03	1	Magasin
+BPF-4009-018	2026-01-26	 coiffure  l'instant	P08	3	Magasin
+BPF-4009-019	2026-01-26	traiteur saveurs d'asie	P08	10	Magasin
+BPF-4009-020	2026-01-26	Pressing Moderne	P03	5	Site web
+BPF-4009-021	2026-01-27	Laboratoire Analyses Plus	P10	30	Magasin
+BPF-4009-022	2026-01-27	laboratoire analyses  plus	P01	10	Magasin
+BPF-4009-023	2026-01-28	restaurant  le saint-do  	P10	10	Magasin
+BPF-4009-024	2026-01-28	CABINET HADDAD CONSEIL	P06	2	Magasin
+BPF-4009-025	2026-01-28	agence  mercier immobilier	P04	1	Site web
+BPF-4009-026	2026-01-28	imprimerie  DU STADE	P02	5	Magasin
+BPF-4009-027	2026-01-29	Transports Kaya	P01	100	Site web
+BPF-4009-028	2026-01-31	LIBRAIRIE  FOLIES D'ENCRE	P03	2	Magasin
+BPF-4009-029	2026-01-31	restaurant  le saint-do	P01	5	Site web
+BPF-4009-030	2026-01-31	LABORATOIRE analyses PLUS  	P02	5	Magasin
+BPF-4009-031	2026-01-31	Imprimerie Du Stade	P11	50	Site web
+BPF-4009-032	2026-01-31	Pressing Moderne	P08	3	Téléphone
+BPF-4009-033	2026-01-31	 LIBRAIRIE FOLIES D'ENCRE	P02	4	Magasin
+BPF-4009-034	2026-02-01	Cabinet Haddad Conseil	P03	10	Site web
+BPF-4009-035	2026-02-02	librairie folies d'encre  	P02	4	Magasin
+BPF-4009-036	2026-02-03	taxi plaine express	P03	2	Téléphone
+BPF-4009-037	2026-02-03	Traiteur Saveurs D'asie	P07	2	Site web
+BPF-4009-038	2026-02-04	Restaurant Le Saint-Do	P03	6	Magasin
+BPF-4009-039	2026-02-04	TRANSPORTS KAYA	P03	10	Site web
+BPF-4009-040	2026-02-05	imprimerie du stade  	P05	1	Téléphone
+BPF-4009-041	2026-02-05	Transports Kaya	P03	3	Magasin
+BPF-4009-042	2026-02-05	Taxi Plaine Express	P03	3	Site web
+BPF-4009-043	2026-02-07	 laboratoire  analyses plus  	P04	2	Magasin
+BPF-4009-044	2026-02-07	LIBRAIRIE FOLIES D'ENCRE  	P05	4	Téléphone
+BPF-4009-045	2026-02-09	restaurant  le saint-do	P04	4	Magasin
+BPF-4009-046	2026-02-10	TRAITEUR saveurs D'ASIE	P09	2	Magasin
+BPF-4009-047	2026-02-10	Transports Kaya	P08	3	Magasin
+BPF-4009-048	2026-02-13	CABINET HADDAD  CONSEIL	P08	3	Magasin
+BPF-4009-049	2026-02-18	TRANSPORTS KAYA	P10	5	Site web
+BPF-4009-050	2026-02-20	Cabinet Haddad Conseil	P06	2	Magasin
+BPF-4009-051	2026-02-20	Cabinet Haddad Conseil	P11	10	Site web
+BPF-4009-052	2026-02-20	traiteur  saveurs d'asie	P02	5	Magasin
+BPF-4009-053	2026-02-20	Imprimerie Du Stade	P03	3	Magasin
+BPF-4009-054	2026-02-23	 TRAITEUR SAVEURS D'ASIE  	P10	20	Site web
+BPF-4009-055	2026-02-23	Pressing Moderne	P01	10	Téléphone
+BPF-4009-056	2026-02-23	 TAXI PLAINE  EXPRESS	P04	1	Magasin
+BPF-4009-057	2026-02-23	Traiteur Saveurs D'asie	P02	5	Magasin
+BPF-4009-058	2026-02-23	restaurant le  saint-do  	P04	1	Téléphone
+BPF-4009-059	2026-02-24	Laboratoire Analyses Plus	P10	20	Site web
+BPF-4009-060	2026-02-24	taxi plaine  express	P08	10	Magasin
+BPF-4009-061	2026-02-24	Traiteur Saveurs D'asie	P01	40	Téléphone
+BPF-4009-062	2026-02-24	 COIFFURE L'INSTANT	P04	1	Magasin
+BPF-4009-063	2026-02-28	Taxi Plaine Express	P11	5	Magasin
+BPF-4009-064	2026-03-01	TAXI PLAINE  EXPRESS  	P11	20	Téléphone
+BPF-4009-065	2026-03-01	taxi plaine express	P05	1	Magasin
+BPF-4009-066	2026-03-02	pressing moderne  	P01	10	Magasin
+BPF-4009-067	2026-03-03	Librairie Folies D'encre	P03	3	Magasin
+BPF-4009-068	2026-03-03	 LABORATOIRE ANALYSES PLUS	P02	2	Site web
+BPF-4009-069	2026-03-05	 LABORATOIRE ANALYSES  plus	P08	8	Magasin
+BPF-4009-070	2026-03-05	TAXI PLAINE EXPRESS  	P08	10	Magasin
+BPF-4009-071	2026-03-06	Cabinet Haddad Conseil	P05	4	Magasin
+BPF-4009-072	2026-03-08	LIBRAIRIE  folies d'encre	P03	4	Site web
+BPF-4009-073	2026-03-08	 optique ROUSSEAU	P11	10	Site web
+BPF-4009-074	2026-03-09	Cabinet Haddad Conseil	P06	1	Magasin
+BPF-4009-075	2026-03-09	RESTAURANT  LE saint-do	P11	40	Magasin
+BPF-4009-076	2026-03-10	Cabinet Haddad Conseil	P04	2	Magasin
+BPF-4009-077	2026-03-11	 AGENCE mercier IMMOBILIER  	P02	5	Téléphone
+BPF-4009-078	2026-03-11	imprimerie du stade	P03	2	Site web
+BPF-4009-079	2026-03-12	OPTIQUE  ROUSSEAU	P11	40	Magasin
+BPF-4009-080	2026-03-13	 PRESSING  MODERNE	P02	1	Magasin
+BPF-4009-081	2026-03-14	restaurant le saint-do  	P08	2	Magasin
+BPF-4009-082	2026-03-15	Taxi Plaine Express	P06	3	Magasin
+BPF-4009-083	2026-03-16	 taxi  plaine express	P06	1	Magasin
+BPF-4009-084	2026-03-20	Traiteur Saveurs D'asie	P11	40	Téléphone
+BPF-4009-085	2026-03-20	 cabinet haddad  conseil	P07	1	Site web
+BPF-4009-086	2026-03-22	Imprimerie Du Stade	P02	1	Site web
+BPF-4009-087	2026-03-23	Traiteur Saveurs D'asie	P07	2	Magasin
+BPF-4009-088	2026-03-23	 librairie  folies d'encre  	P09	2	Téléphone
+BPF-4009-089	2026-03-24	cabinet haddad conseil	P01	40	Site web
+BPF-4009-090	2026-03-26	TAXI PLAINE  EXPRESS	P09	8	Site web
+BPF-4009-091	2026-03-26	 coiffure l'instant	P09	6	Magasin
+BPF-4009-092	2026-03-26	 LABORATOIRE ANALYSES PLUS  	P05	3	Magasin
+BPF-4009-093	2026-03-27	CABINET HADDAD CONSEIL  	P03	1	Magasin
+BPF-4009-094	2026-03-27	taxi PLAINE EXPRESS	P08	1	Magasin
+BPF-4009-095	2026-03-27	TRAITEUR SAVEURS D'ASIE	P02	2	Magasin
+BPF-4009-096	2026-03-29	Cabinet Haddad Conseil	P05	4	Site web
+BPF-4009-097	2026-03-30	Restaurant Le Saint-Do	P06	2	Magasin
+BPF-4009-098	2026-03-31	RESTAURANT le SAINT-DO	P04	2	Magasin
+BPF-4009-099	2026-03-31	Librairie Folies D'encre	P10	5	Site web
+BPF-4009-100	2026-04-01	Optique Rousseau	P11	50	Magasin
+BPF-4009-101	2026-04-03	Restaurant Le Saint-Do	P03	10	Téléphone
+BPF-4009-102	2026-04-03	Restaurant Le Saint-Do	P11	5	Téléphone
+BPF-4009-103	2026-04-04	Restaurant Le Saint-Do	P04	4	Site web
+BPF-4009-104	2026-04-04	Librairie Folies D'encre	P04	2	Téléphone
+BPF-4009-105	2026-04-05	restaurant le  saint-do	P11	20	Magasin
+BPF-4009-106	2026-04-05	Restaurant Le Saint-Do	P03	4	Site web
+BPF-4009-107	2026-04-07	 transports  KAYA  	P03	2	Magasin
+BPF-4009-108	2026-04-07	Taxi Plaine Express	P02	3	Site web
+BPF-4009-109	2026-04-09	Agence Mercier Immobilier	P03	2	Magasin
+BPF-4009-110	2026-04-09	Librairie Folies D'encre	P05	3	Magasin
+BPF-4009-111	2026-04-10	Transports Kaya	P06	4	Magasin
+BPF-4009-112	2026-04-10	imprimerie du stade	P03	5	Magasin
+BPF-4009-113	2026-04-10	librairie folies d'encre  	P02	4	Site web
+BPF-4009-114	2026-04-11	laboratoire analyses plus	P03	2	Site web
+BPF-4009-115	2026-04-11	Traiteur Saveurs D'asie	P09	4	Site web
+BPF-4009-116	2026-04-14	 agence mercier IMMOBILIER	P04	2	Magasin
+BPF-4009-117	2026-04-14	Cabinet Haddad Conseil	P02	2	Site web
+BPF-4009-118	2026-04-14	cabinet  haddad conseil	P04	6	Magasin
+BPF-4009-119	2026-04-15	Pressing Moderne	P08	10	Magasin
+BPF-4009-120	2026-04-16	Transports Kaya	P02	4	Téléphone
+BPF-4009-121	2026-04-17	 LABORATOIRE ANALYSES PLUS	P10	10	Site web
+BPF-4009-122	2026-04-17	 TAXI PLAINE express	P09	6	Site web
+BPF-4009-123	2026-04-17	 LABORATOIRE analyses  PLUS	P02	2	Téléphone
+BPF-4009-124	2026-04-18	librairie folies d'encre  	P11	5	Téléphone
+BPF-4009-125	2026-04-18	IMPRIMERIE DU STADE  	P03	6	Magasin
+BPF-4009-126	2026-04-18	taxi plaine express	P08	1	Site web
+BPF-4009-127	2026-04-19	Cabinet Haddad Conseil	P06	1	Magasin
+BPF-4009-128	2026-04-19	 COIFFURE L'INSTANT	P04	2	Site web
+BPF-4009-129	2026-04-21	Restaurant Le Saint-Do	P01	20	Téléphone
+BPF-4009-130	2026-04-21	imprimerie du  stade	P08	2	Magasin
+BPF-4009-131	2026-04-23	IMPRIMERIE DU STADE  	P08	2	Site web
+BPF-4009-132	2026-04-25	 laboratoire analyses plus	P08	10	Magasin
+BPF-4009-133	2026-04-25	TRAITEUR SAVEURS D'ASIE	P02	1	Magasin
+BPF-4009-134	2026-04-29	CABINET HADDAD CONSEIL  	P07	2	Magasin
+BPF-4009-135	2026-04-30	Taxi Plaine Express	P09	2	Magasin
+BPF-4009-136	2026-04-30	librairie folies D'ENCRE  	P11	20	Téléphone
+BPF-4009-137	2026-04-30	taxi  plaine EXPRESS  	P05	1	Magasin
+BPF-4009-138	2026-05-01	coiffure l'instant	P11	10	Magasin
+BPF-4009-139	2026-05-02	 laboratoire analyses  plus  	P05	2	Magasin
+BPF-4009-140	2026-05-02	COIFFURE L'INSTANT	P09	1	Magasin
+BPF-4009-141	2026-05-04	Restaurant Le Saint-Do	P02	2	Magasin
+BPF-4009-142	2026-05-05	optique rousseau	P04	6	Site web
+BPF-4009-143	2026-05-06	 restaurant le saint-do	P02	5	Magasin
+BPF-4009-144	2026-05-06	PRESSING MODERNE  	P10	20	Magasin
+BPF-4009-145	2026-05-08	 transports  kaya  	P08	1	Magasin
+BPF-4009-146	2026-05-08	Cabinet Haddad Conseil	P06	2	Magasin
+BPF-4009-147	2026-05-09	Imprimerie Du Stade	P05	1	Site web
+BPF-4009-148	2026-05-10	Cabinet Haddad Conseil	P01	20	Magasin
+BPF-4009-149	2026-05-11	TRAITEUR SAVEURS  D'ASIE	P04	3	Site web
+BPF-4009-150	2026-05-12	Traiteur Saveurs D'asie	P08	3	Site web
+BPF-4009-151	2026-05-13	taxi PLAINE  express	P10	10	Téléphone
+BPF-4009-152	2026-05-13	LABORATOIRE ANALYSES  PLUS	P05	2	Magasin
+BPF-4009-153	2026-05-14	Agence Mercier Immobilier	P08	2	Magasin
+BPF-4009-154	2026-05-15	Librairie Folies D'encre	P05	4	Magasin
+BPF-4009-155	2026-05-16	Laboratoire Analyses Plus	P04	1	Téléphone
+BPF-4009-156	2026-05-17	Pressing Moderne	P01	25	Site web
+BPF-4009-157	2026-05-17	Agence Mercier Immobilier	P10	5	Téléphone
+BPF-4009-158	2026-05-17	Imprimerie Du Stade	P11	20	Site web
+BPF-4009-159	2026-05-17	traiteur SAVEURS d'asie	P06	1	Site web
+BPF-4009-160	2026-05-18	Laboratoire Analyses Plus	P06	1	Magasin
+BPF-4009-161	2026-05-19	Traiteur Saveurs D'asie	P11	5	Site web
+BPF-4009-162	2026-05-20	Taxi Plaine Express	P04	4	Site web
+BPF-4009-163	2026-05-20	agence mercier immobilier	P05	1	Téléphone
+BPF-4009-164	2026-05-21	restaurant le saint-do	P08	10	Site web
+BPF-4009-165	2026-05-22	TRANSPORTS  KAYA  	P08	10	Magasin
+BPF-4009-166	2026-05-23	LIBRAIRIE FOLIES D'ENCRE	P10	20	Téléphone
+BPF-4009-167	2026-05-24	imprimerie du  stade	P04	2	Site web
+BPF-4009-168	2026-05-25	 cabinet haddad conseil	P01	100	Site web
+BPF-4009-169	2026-05-25	Agence Mercier Immobilier	P08	1	Magasin
+BPF-4009-170	2026-05-26	Librairie Folies D'encre	P02	10	Magasin
+BPF-4009-171	2026-05-27	LIBRAIRIE  FOLIES D'ENCRE	P09	2	Téléphone
+BPF-4009-172	2026-05-27	laboratoire ANALYSES PLUS	P05	1	Site web
+BPF-4009-173	2026-05-28	PRESSING  MODERNE	P04	1	Magasin
+BPF-4009-174	2026-05-28	Agence Mercier Immobilier	P01	25	Magasin
+BPF-4009-175	2026-05-28	LIBRAIRIE FOLIES D'ENCRE	P05	2	Site web
+BPF-4009-176	2026-05-29	Agence Mercier Immobilier	P03	5	Site web
+BPF-4009-177	2026-05-31	restaurant le saint-do	P04	2	Site web
+BPF-4009-178	2026-06-03	LABORATOIRE ANALYSES PLUS  	P11	40	Magasin
+BPF-4009-179	2026-06-03	restaurant  le saint-do	P07	1	Magasin
+BPF-4009-180	2026-06-04	PRESSING  MODERNE	P03	6	Magasin
+BPF-4009-181	2026-06-05	Transports Kaya	P11	40	Magasin
+BPF-4009-182	2026-06-05	imprimerie  du stade  	P02	1	Magasin
+BPF-4009-183	2026-06-06	Taxi Plaine Express	P10	10	Téléphone
+BPF-4009-184	2026-06-08	laboratoire ANALYSES PLUS	P10	30	Téléphone
+BPF-4009-185	2026-06-09	Restaurant Le Saint-Do	P09	6	Téléphone
+BPF-4009-186	2026-06-09	Restaurant Le Saint-Do	P10	10	Site web
+BPF-4009-187	2026-06-09	Imprimerie Du Stade	P06	4	Magasin
+BPF-4009-188	2026-06-10	 LABORATOIRE ANALYSES PLUS	P07	1	Magasin
+BPF-4009-189	2026-06-10	AGENCE  MERCIER IMMOBILIER	P11	10	Magasin
+BPF-4009-190	2026-06-10	 TAXI PLAINE EXPRESS	P06	3	Site web
+BPF-4009-191	2026-06-11	Restaurant Le Saint-Do	P01	100	Magasin
+BPF-4009-192	2026-06-11	 TAXI PLAINE  EXPRESS  	P09	1	Magasin
+BPF-4009-193	2026-06-11	 restaurant le  SAINT-DO	P11	40	Site web
+BPF-4009-194	2026-06-12	Cabinet Haddad Conseil	P06	3	Magasin
+BPF-4009-195	2026-06-15	Restaurant Le Saint-Do	P08	3	Site web
+BPF-4009-196	2026-06-15	traiteur saveurs d'asie	P01	10	Magasin
+BPF-4009-197	2026-06-17	laboratoire analyses  plus  	P02	4	Magasin
+BPF-4009-198	2026-06-17	CABINET HADDAD CONSEIL	P04	6	Site web
+BPF-4009-199	2026-06-18	Cabinet Haddad Conseil	P04	1	Site web
+BPF-4009-200	2026-06-19	Imprimerie Du Stade	P01	5	Site web
+BPF-4009-201	2026-06-21	 librairie folies d'encre  	P06	1	Téléphone
+BPF-4009-202	2026-06-21	RESTAURANT LE  SAINT-DO	P06	1	Site web
+BPF-4009-203	2026-06-22	Imprimerie Du Stade	P04	1	Magasin
+BPF-4009-204	2026-06-23	Imprimerie Du Stade	P11	20	Téléphone
+BPF-4009-205	2026-06-24	 traiteur SAVEURS D'ASIE	P10	10	Magasin
+BPF-4009-206	2026-06-24	 TAXI  PLAINE EXPRESS	P04	1	Magasin
+BPF-4009-207	2026-06-24	Optique Rousseau	P01	10	Magasin
+BPF-4009-208	2026-06-24	Optique Rousseau	P11	10	Téléphone
+BPF-4009-209	2026-06-25	traiteur saveurs d'asie  	P06	1	Site web
+BPF-4009-210	2026-06-27	Transports Kaya	P02	1	Site web
+BPF-4009-211	2026-06-28	traiteur saveurs d'asie	P11	10	Téléphone

@@ -1,0 +1,179 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-1642-001	2026-01-02	Hôtel Les Tilleuls	P08	1	Magasin
+BPF-1642-002	2026-01-04	Boulangerie Le Fournil	P08	2	Site web
+BPF-1642-003	2026-01-04	épicerie nguyen et fils	P05	2	Téléphone
+BPF-1642-004	2026-01-04	Crèche Les Petits Pas	P11	40	Magasin
+BPF-1642-005	2026-01-04	 épicerie nguyen et fils	P05	1	Magasin
+BPF-1642-006	2026-01-10	 librairie folies  d'encre  	P11	20	Téléphone
+BPF-1642-007	2026-01-12	 LIBRAIRIE  folies D'ENCRE	P11	10	Téléphone
+BPF-1642-008	2026-01-13	 OPTIQUE  ROUSSEAU	P05	4	Magasin
+BPF-1642-009	2026-01-15	Librairie Folies D'encre	P04	6	Site web
+BPF-1642-010	2026-01-15	Garage Diallo Auto	P10	30	Téléphone
+BPF-1642-011	2026-01-19	garage DIALLO  auto	P03	2	Magasin
+BPF-1642-012	2026-01-20	Librairie Folies D'encre	P06	2	Site web
+BPF-1642-013	2026-01-26	LIBRAIRIE FOLIES D'ENCRE	P03	2	Magasin
+BPF-1642-014	2026-01-26	Boulangerie Le Fournil	P04	2	Magasin
+BPF-1642-015	2026-01-27	Boulangerie Le Fournil	P09	1	Magasin
+BPF-1642-016	2026-01-27	OPTIQUE  ROUSSEAU  	P07	3	Site web
+BPF-1642-017	2026-01-28	Épicerie Nguyen Et Fils	P02	4	Magasin
+BPF-1642-018	2026-01-28	Optique Rousseau	P10	30	Magasin
+BPF-1642-019	2026-01-28	Boulangerie Le Fournil	P10	30	Magasin
+BPF-1642-020	2026-01-29	Hôtel Les Tilleuls	P03	2	Magasin
+BPF-1642-021	2026-01-31	crèche les  PETITS PAS	P10	10	Site web
+BPF-1642-022	2026-02-02	OPTIQUE  ROUSSEAU	P10	30	Magasin
+BPF-1642-023	2026-02-02	 OPTIQUE ROUSSEAU	P08	3	Site web
+BPF-1642-024	2026-02-04	Menuiserie Bouzid	P11	20	Téléphone
+BPF-1642-025	2026-02-05	OPTIQUE ROUSSEAU  	P08	2	Téléphone
+BPF-1642-026	2026-02-05	pharmacie  de LA BASILIQUE  	P05	1	Magasin
+BPF-1642-027	2026-02-05	AGENCE MERCIER  immobilier	P11	20	Magasin
+BPF-1642-028	2026-02-08	LIBRAIRIE  FOLIES D'ENCRE	P02	2	Site web
+BPF-1642-029	2026-02-09	Librairie Folies D'encre	P03	6	Site web
+BPF-1642-030	2026-02-10	Épicerie Nguyen Et Fils	P05	3	Site web
+BPF-1642-031	2026-02-10	HÔTEL LES TILLEULS	P11	20	Site web
+BPF-1642-032	2026-02-11	 librairie folies d'encre	P03	1	Site web
+BPF-1642-033	2026-02-11	crèche les petits pas  	P09	8	Site web
+BPF-1642-034	2026-02-11	Librairie Folies D'encre	P02	2	Site web
+BPF-1642-035	2026-02-13	crèche les PETITS  PAS	P10	20	Magasin
+BPF-1642-036	2026-02-13	Crèche Les Petits Pas	P11	10	Site web
+BPF-1642-037	2026-02-13	fleurs et COMPAGNIE	P07	1	Site web
+BPF-1642-038	2026-02-14	boulangerie le fournil	P10	10	Magasin
+BPF-1642-039	2026-02-14	 optique rousseau  	P11	10	Site web
+BPF-1642-040	2026-02-15	Librairie Folies D'encre	P03	1	Magasin
+BPF-1642-041	2026-02-17	Épicerie Nguyen Et Fils	P02	5	Site web
+BPF-1642-042	2026-02-17	Librairie Folies D'encre	P10	5	Magasin
+BPF-1642-043	2026-02-18	 pressing moderne	P05	1	Magasin
+BPF-1642-044	2026-02-19	HÔTEL LES  TILLEULS	P08	1	Magasin
+BPF-1642-045	2026-02-19	Épicerie Nguyen Et Fils	P07	1	Site web
+BPF-1642-046	2026-02-19	Épicerie Nguyen Et Fils	P11	20	Site web
+BPF-1642-047	2026-02-21	Optique Rousseau	P08	8	Magasin
+BPF-1642-048	2026-02-23	Boulangerie Le Fournil	P07	3	Magasin
+BPF-1642-049	2026-02-25	librairie  folies d'encre  	P02	10	Site web
+BPF-1642-050	2026-02-26	 HÔTEL LES TILLEULS	P03	2	Téléphone
+BPF-1642-051	2026-02-27	Garage Diallo Auto	P01	20	Téléphone
+BPF-1642-052	2026-02-27	Menuiserie Bouzid	P07	1	Magasin
+BPF-1642-053	2026-03-03	Boulangerie Le Fournil	P10	2	Site web
+BPF-1642-054	2026-03-03	Hôtel Les Tilleuls	P08	5	Téléphone
+BPF-1642-055	2026-03-03	 MENUISERIE  BOUZID  	P05	1	Magasin
+BPF-1642-056	2026-03-04	Menuiserie Bouzid	P01	10	Magasin
+BPF-1642-057	2026-03-04	Épicerie Nguyen Et Fils	P04	2	Magasin
+BPF-1642-058	2026-03-06	Librairie Folies D'encre	P08	8	Magasin
+BPF-1642-059	2026-03-07	Épicerie Nguyen Et Fils	P08	10	Site web
+BPF-1642-060	2026-03-08	épicerie nguyen ET fils	P02	4	Site web
+BPF-1642-061	2026-03-09	MENUISERIE BOUZID	P07	3	Téléphone
+BPF-1642-062	2026-03-13	Optique Rousseau	P03	3	Site web
+BPF-1642-063	2026-03-14	Épicerie Nguyen Et Fils	P09	6	Site web
+BPF-1642-064	2026-03-14	Librairie Folies D'encre	P11	20	Site web
+BPF-1642-065	2026-03-15	Garage Diallo Auto	P01	25	Site web
+BPF-1642-066	2026-03-15	garage diallo  auto	P10	20	Téléphone
+BPF-1642-067	2026-03-15	LIBRAIRIE  FOLIES D'ENCRE	P11	40	Site web
+BPF-1642-068	2026-03-17	Pharmacie De La Basilique	P09	6	Site web
+BPF-1642-069	2026-03-19	GARAGE DIALLO  AUTO	P09	4	Magasin
+BPF-1642-070	2026-03-21	Pharmacie De La Basilique	P04	6	Magasin
+BPF-1642-071	2026-03-21	PRESSING  MODERNE	P03	4	Téléphone
+BPF-1642-072	2026-03-24	Épicerie Nguyen Et Fils	P06	2	Téléphone
+BPF-1642-073	2026-03-26	Hôtel Les Tilleuls	P02	1	Site web
+BPF-1642-074	2026-03-27	hôtel les tilleuls	P04	2	Magasin
+BPF-1642-075	2026-03-28	Épicerie Nguyen Et Fils	P01	100	Magasin
+BPF-1642-076	2026-03-29	épicerie nguyen  et fils	P09	4	Site web
+BPF-1642-077	2026-03-30	Boulangerie Le Fournil	P03	2	Site web
+BPF-1642-078	2026-03-31	Optique Rousseau	P01	10	Magasin
+BPF-1642-079	2026-03-31	CRÈCHE LES PETITS PAS	P02	1	Site web
+BPF-1642-080	2026-04-01	Librairie Folies D'encre	P09	4	Magasin
+BPF-1642-081	2026-04-01	 boulangerie le  fournil	P02	2	Site web
+BPF-1642-082	2026-04-01	 OPTIQUE ROUSSEAU	P09	2	Magasin
+BPF-1642-083	2026-04-02	Épicerie Nguyen Et Fils	P08	8	Téléphone
+BPF-1642-084	2026-04-03	pressing moderne  	P08	2	Téléphone
+BPF-1642-085	2026-04-04	 menuiserie bouzid  	P03	4	Téléphone
+BPF-1642-086	2026-04-05	OPTIQUE ROUSSEAU  	P09	2	Magasin
+BPF-1642-087	2026-04-06	Boulangerie Le Fournil	P11	40	Site web
+BPF-1642-088	2026-04-06	garage diallo  auto	P05	1	Site web
+BPF-1642-089	2026-04-07	Optique Rousseau	P08	3	Site web
+BPF-1642-090	2026-04-10	HÔTEL les  TILLEULS  	P03	1	Magasin
+BPF-1642-091	2026-04-10	librairie  FOLIES D'ENCRE	P03	10	Magasin
+BPF-1642-092	2026-04-13	Fleurs Et Compagnie	P03	1	Magasin
+BPF-1642-093	2026-04-13	 ÉPICERIE NGUYEN ET  FILS	P03	4	Téléphone
+BPF-1642-094	2026-04-14	 LIBRAIRIE FOLIES D'ENCRE	P08	2	Magasin
+BPF-1642-095	2026-04-17	Hôtel Les Tilleuls	P01	20	Téléphone
+BPF-1642-096	2026-04-17	librairie folies  d'encre	P11	20	Téléphone
+BPF-1642-097	2026-04-18	 ÉPICERIE  nguyen et fils	P09	2	Site web
+BPF-1642-098	2026-04-19	Optique Rousseau	P10	2	Magasin
+BPF-1642-099	2026-04-21	Optique Rousseau	P03	6	Site web
+BPF-1642-100	2026-04-21	Optique Rousseau	P01	50	Site web
+BPF-1642-101	2026-04-21	boulangerie le fournil	P10	30	Site web
+BPF-1642-102	2026-04-22	Agence Mercier Immobilier	P01	10	Téléphone
+BPF-1642-103	2026-04-22	 pharmacie de la basilique	P03	2	Magasin
+BPF-1642-104	2026-04-23	Boulangerie Le Fournil	P06	4	Magasin
+BPF-1642-105	2026-04-23	garage  diallo auto  	P01	10	Téléphone
+BPF-1642-106	2026-04-25	Optique Rousseau	P03	6	Site web
+BPF-1642-107	2026-04-26	optique  rousseau	P01	25	Site web
+BPF-1642-108	2026-04-27	HÔTEL LES tilleuls	P02	10	Magasin
+BPF-1642-109	2026-04-27	FLEURS et  COMPAGNIE	P03	6	Téléphone
+BPF-1642-110	2026-04-28	crèche les  petits pas	P11	20	Magasin
+BPF-1642-111	2026-04-30	 HÔTEL LES TILLEULS  	P03	3	Site web
+BPF-1642-112	2026-04-30	Menuiserie Bouzid	P08	1	Magasin
+BPF-1642-113	2026-05-03	Garage Diallo Auto	P03	1	Site web
+BPF-1642-114	2026-05-05	LIBRAIRIE  FOLIES D'ENCRE  	P04	6	Magasin
+BPF-1642-115	2026-05-08	GARAGE diallo auto  	P01	10	Site web
+BPF-1642-116	2026-05-08	 LIBRAIRIE folies  d'encre	P03	2	Site web
+BPF-1642-117	2026-05-08	Crèche Les Petits Pas	P06	3	Magasin
+BPF-1642-118	2026-05-10	HÔTEL LES TILLEULS  	P09	4	Magasin
+BPF-1642-119	2026-05-10	HÔTEL les tilleuls	P11	10	Magasin
+BPF-1642-120	2026-05-10	HÔTEL LES TILLEULS  	P08	10	Magasin
+BPF-1642-121	2026-05-12	GARAGE  DIALLO AUTO	P08	3	Site web
+BPF-1642-122	2026-05-13	Hôtel Les Tilleuls	P07	1	Magasin
+BPF-1642-123	2026-05-14	GARAGE DIALLO  AUTO	P10	10	Téléphone
+BPF-1642-124	2026-05-15	Pressing Moderne	P08	8	Site web
+BPF-1642-125	2026-05-16	garage  diallo auto	P04	1	Téléphone
+BPF-1642-126	2026-05-17	Épicerie Nguyen Et Fils	P09	8	Magasin
+BPF-1642-127	2026-05-17	Menuiserie Bouzid	P02	2	Site web
+BPF-1642-128	2026-05-18	Épicerie Nguyen Et Fils	P09	6	Site web
+BPF-1642-129	2026-05-19	ÉPICERIE NGUYEN ET fils	P02	3	Magasin
+BPF-1642-130	2026-05-19	Crèche Les Petits Pas	P10	20	Magasin
+BPF-1642-131	2026-05-19	Librairie Folies D'encre	P07	2	Magasin
+BPF-1642-132	2026-05-19	Librairie Folies D'encre	P04	4	Magasin
+BPF-1642-133	2026-05-20	PRESSING MODERNE  	P05	3	Site web
+BPF-1642-134	2026-05-20	optique rousseau  	P07	1	Magasin
+BPF-1642-135	2026-05-22	GARAGE DIALLO AUTO  	P01	40	Site web
+BPF-1642-136	2026-05-23	Menuiserie Bouzid	P10	2	Magasin
+BPF-1642-137	2026-05-25	 librairie FOLIES D'ENCRE	P05	1	Magasin
+BPF-1642-138	2026-05-25	 LIBRAIRIE  FOLIES D'ENCRE	P02	3	Magasin
+BPF-1642-139	2026-05-26	OPTIQUE ROUSSEAU	P02	3	Site web
+BPF-1642-140	2026-05-27	boulangerie  LE fournil  	P08	5	Magasin
+BPF-1642-141	2026-05-29	 agence mercier  immobilier  	P08	1	Magasin
+BPF-1642-142	2026-05-29	ÉPICERIE NGUYEN ET  FILS	P05	1	Magasin
+BPF-1642-143	2026-05-30	OPTIQUE  ROUSSEAU	P08	2	Téléphone
+BPF-1642-144	2026-05-30	FLEURS ET  compagnie	P03	10	Magasin
+BPF-1642-145	2026-05-31	 CRÈCHE LES  PETITS PAS	P11	10	Magasin
+BPF-1642-146	2026-05-31	OPTIQUE  ROUSSEAU  	P02	10	Magasin
+BPF-1642-147	2026-06-01	boulangerie le fournil  	P07	2	Site web
+BPF-1642-148	2026-06-02	optique  rousseau	P07	3	Magasin
+BPF-1642-149	2026-06-04	 LIBRAIRIE  FOLIES D'ENCRE  	P07	1	Téléphone
+BPF-1642-150	2026-06-05	ÉPICERIE NGUYEN  et fils	P08	2	Magasin
+BPF-1642-151	2026-06-06	Pharmacie De La Basilique	P11	50	Site web
+BPF-1642-152	2026-06-07	épicerie  NGUYEN et fils  	P07	1	Magasin
+BPF-1642-153	2026-06-07	 boulangerie le fournil  	P11	20	Magasin
+BPF-1642-154	2026-06-11	optique  ROUSSEAU	P06	2	Site web
+BPF-1642-155	2026-06-12	Menuiserie Bouzid	P08	1	Site web
+BPF-1642-156	2026-06-12	Garage Diallo Auto	P07	2	Site web
+BPF-1642-157	2026-06-14	Fleurs Et Compagnie	P04	1	Site web
+BPF-1642-158	2026-06-15	CRÈCHE les petits  pas	P11	20	Site web
+BPF-1642-159	2026-06-15	Épicerie Nguyen Et Fils	P01	40	Magasin
+BPF-1642-160	2026-06-15	HÔTEL LES TILLEULS	P04	2	Site web
+BPF-1642-161	2026-06-16	 garage diallo auto	P04	1	Site web
+BPF-1642-162	2026-06-18	HÔTEL LES TILLEULS	P02	5	Site web
+BPF-1642-163	2026-06-19	FLEURS ET COMPAGNIE	P10	2	Téléphone
+BPF-1642-164	2026-06-20	fleurs  et compagnie	P03	5	Magasin
+BPF-1642-165	2026-06-20	HÔTEL LES TILLEULS	P10	2	Site web
+BPF-1642-166	2026-06-21	Librairie Folies D'encre	P04	3	Magasin
+BPF-1642-167	2026-06-22	crèche les petits pas	P08	3	Magasin
+BPF-1642-168	2026-06-24	 pressing  moderne	P11	40	Site web
+BPF-1642-169	2026-06-25	 LIBRAIRIE  FOLIES D'ENCRE	P08	10	Magasin
+BPF-1642-170	2026-06-25	Pressing Moderne	P10	2	Magasin
+BPF-1642-171	2026-06-26	Crèche Les Petits Pas	P11	50	Site web
+BPF-1642-172	2026-06-26	Optique Rousseau	P10	5	Site web
+BPF-1642-173	2026-06-27	Hôtel Les Tilleuls	P11	50	Site web
+BPF-1642-174	2026-06-28	Agence Mercier Immobilier	P11	10	Site web
+BPF-1642-175	2026-06-28	Pharmacie De La Basilique	P07	1	Site web
+BPF-1642-176	2026-06-28	LIBRAIRIE FOLIES D'ENCRE	P06	2	Téléphone
+BPF-1642-177	2026-06-29	Fleurs Et Compagnie	P04	2	Magasin
+BPF-1642-178	2026-06-30	OPTIQUE  rousseau  	P10	2	Magasin

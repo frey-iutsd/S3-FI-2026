@@ -1,0 +1,206 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-3730-001	2026-01-02	HÔTEL LES TILLEULS	P04	2	Magasin
+BPF-3730-002	2026-01-04	Cabinet Haddad Conseil	P02	4	Téléphone
+BPF-3730-003	2026-01-05	Clinique Vétérinaire Du Canal	P10	2	Magasin
+BPF-3730-004	2026-01-06	HÔTEL LES  TILLEULS	P06	1	Magasin
+BPF-3730-005	2026-01-06	 MENUISERIE  BOUZID	P08	10	Site web
+BPF-3730-006	2026-01-08	Auto-École Camara	P02	4	Magasin
+BPF-3730-007	2026-01-09	hôtel les tilleuls  	P02	3	Magasin
+BPF-3730-008	2026-01-09	Transports Kaya	P06	3	Magasin
+BPF-3730-009	2026-01-10	Pressing Moderne	P09	8	Téléphone
+BPF-3730-010	2026-01-10	CRÈCHE LES PETITS  pas	P09	8	Magasin
+BPF-3730-011	2026-01-11	Menuiserie Bouzid	P07	2	Magasin
+BPF-3730-012	2026-01-11	Pressing Moderne	P02	4	Magasin
+BPF-3730-013	2026-01-11	traiteur saveurs d'asie	P01	25	Magasin
+BPF-3730-014	2026-01-11	transports kaya	P02	3	Site web
+BPF-3730-015	2026-01-12	Transports Kaya	P09	2	Site web
+BPF-3730-016	2026-01-13	TRAITEUR SAVEURS d'asie	P08	10	Magasin
+BPF-3730-017	2026-01-13	Pressing Moderne	P10	30	Magasin
+BPF-3730-018	2026-01-13	Clinique Vétérinaire Du Canal	P04	3	Magasin
+BPF-3730-019	2026-01-14	HÔTEL LES TILLEULS  	P07	1	Site web
+BPF-3730-020	2026-01-15	CABINET HADDAD CONSEIL	P07	1	Magasin
+BPF-3730-021	2026-01-15	Crèche Les Petits Pas	P09	8	Téléphone
+BPF-3730-022	2026-01-15	 pressing  moderne	P08	2	Magasin
+BPF-3730-023	2026-01-16	 PRESSING MODERNE	P07	1	Site web
+BPF-3730-024	2026-01-16	 PRESSING  MODERNE	P01	20	Site web
+BPF-3730-025	2026-01-19	Transports Kaya	P09	4	Magasin
+BPF-3730-026	2026-01-20	CRÈCHE  LES PETITS PAS  	P11	40	Magasin
+BPF-3730-027	2026-01-21	AUTO-ÉCOLE CAMARA	P11	20	Magasin
+BPF-3730-028	2026-01-21	menuiserie  bouzid  	P10	2	Magasin
+BPF-3730-029	2026-01-24	TRAITEUR  SAVEURS D'ASIE	P05	2	Site web
+BPF-3730-030	2026-01-25	Crèche Les Petits Pas	P02	10	Téléphone
+BPF-3730-031	2026-01-26	Clinique Vétérinaire Du Canal	P01	100	Site web
+BPF-3730-032	2026-01-27	Traiteur Saveurs D'asie	P05	1	Magasin
+BPF-3730-033	2026-01-28	FERREIRA rénovation	P02	4	Site web
+BPF-3730-034	2026-01-29	Pressing Moderne	P03	1	Magasin
+BPF-3730-035	2026-01-30	hôtel les tilleuls	P01	25	Site web
+BPF-3730-036	2026-02-01	 HÔTEL les  TILLEULS	P03	1	Site web
+BPF-3730-037	2026-02-03	Transports Kaya	P05	1	Magasin
+BPF-3730-038	2026-02-04	pressing moderne	P02	3	Magasin
+BPF-3730-039	2026-02-04	Cabinet Haddad Conseil	P01	5	Site web
+BPF-3730-040	2026-02-06	TRAITEUR SAVEURS D'ASIE  	P02	4	Magasin
+BPF-3730-041	2026-02-06	 FLEURS et  compagnie	P10	10	Magasin
+BPF-3730-042	2026-02-07	Cabinet Haddad Conseil	P03	5	Site web
+BPF-3730-043	2026-02-09	OPTIQUE  rousseau  	P03	3	Téléphone
+BPF-3730-044	2026-02-12	pressing moderne  	P08	5	Site web
+BPF-3730-045	2026-02-13	Optique Rousseau	P07	2	Magasin
+BPF-3730-046	2026-02-13	Menuiserie Bouzid	P05	1	Site web
+BPF-3730-047	2026-02-16	 FLEURS ET  COMPAGNIE	P01	10	Magasin
+BPF-3730-048	2026-02-20	OPTIQUE  ROUSSEAU	P07	1	Téléphone
+BPF-3730-049	2026-02-20	 pressing moderne  	P10	5	Magasin
+BPF-3730-050	2026-02-20	 FERREIRA RÉNOVATION	P07	1	Magasin
+BPF-3730-051	2026-02-22	 HÔTEL  les tilleuls	P06	2	Téléphone
+BPF-3730-052	2026-02-24	 HÔTEL les tilleuls  	P09	6	Téléphone
+BPF-3730-053	2026-02-26	 pressing  moderne	P07	2	Site web
+BPF-3730-054	2026-02-27	Menuiserie Bouzid	P08	3	Magasin
+BPF-3730-055	2026-02-28	Fleurs Et Compagnie	P10	20	Magasin
+BPF-3730-056	2026-03-01	auto-école camara  	P03	5	Magasin
+BPF-3730-057	2026-03-01	transports  kaya  	P11	20	Téléphone
+BPF-3730-058	2026-03-02	hôtel  les TILLEULS	P08	2	Téléphone
+BPF-3730-059	2026-03-02	Transports Kaya	P08	2	Téléphone
+BPF-3730-060	2026-03-03	ferreira rénovation  	P06	1	Magasin
+BPF-3730-061	2026-03-06	Cabinet Haddad Conseil	P07	2	Téléphone
+BPF-3730-062	2026-03-07	Crèche Les Petits Pas	P05	4	Magasin
+BPF-3730-063	2026-03-07	CABINET HADDAD CONSEIL	P07	3	Magasin
+BPF-3730-064	2026-03-07	Menuiserie Bouzid	P04	4	Magasin
+BPF-3730-065	2026-03-07	traiteur saveurs d'asie	P07	2	Site web
+BPF-3730-066	2026-03-07	traiteur saveurs d'asie  	P06	1	Magasin
+BPF-3730-067	2026-03-08	cabinet haddad conseil	P10	10	Magasin
+BPF-3730-068	2026-03-08	CRÈCHE LES PETITS PAS	P04	1	Magasin
+BPF-3730-069	2026-03-09	MENUISERIE BOUZID	P09	2	Magasin
+BPF-3730-070	2026-03-09	CABINET HADDAD  CONSEIL	P01	20	Magasin
+BPF-3730-071	2026-03-10	Ferreira Rénovation	P05	2	Site web
+BPF-3730-072	2026-03-11	Optique Rousseau	P01	20	Magasin
+BPF-3730-073	2026-03-11	Traiteur Saveurs D'asie	P03	2	Téléphone
+BPF-3730-074	2026-03-12	Optique Rousseau	P10	10	Téléphone
+BPF-3730-075	2026-03-12	CABINET HADDAD CONSEIL  	P08	2	Site web
+BPF-3730-076	2026-03-14	optique  rousseau  	P04	1	Site web
+BPF-3730-077	2026-03-16	CRÈCHE LES PETITS PAS	P05	3	Site web
+BPF-3730-078	2026-03-16	Cabinet Haddad Conseil	P03	1	Site web
+BPF-3730-079	2026-03-16	HÔTEL LES TILLEULS	P03	3	Magasin
+BPF-3730-080	2026-03-17	Pressing Moderne	P07	1	Site web
+BPF-3730-081	2026-03-20	 cabinet HADDAD conseil	P08	8	Magasin
+BPF-3730-082	2026-03-23	Optique Rousseau	P06	1	Magasin
+BPF-3730-083	2026-03-25	 TRAITEUR  saveurs d'asie  	P07	3	Site web
+BPF-3730-084	2026-03-25	 crèche les petits pas	P07	1	Magasin
+BPF-3730-085	2026-03-26	 menuiserie bouzid  	P10	10	Magasin
+BPF-3730-086	2026-03-26	CABINET  HADDAD CONSEIL	P08	10	Magasin
+BPF-3730-087	2026-03-27	pressing moderne	P02	4	Magasin
+BPF-3730-088	2026-03-28	 TRAITEUR SAVEURS D'ASIE  	P01	5	Magasin
+BPF-3730-089	2026-03-29	Pressing Moderne	P10	30	Magasin
+BPF-3730-090	2026-03-29	MENUISERIE  BOUZID	P06	3	Magasin
+BPF-3730-091	2026-03-29	Hôtel Les Tilleuls	P03	6	Magasin
+BPF-3730-092	2026-03-29	MENUISERIE BOUZID	P06	3	Téléphone
+BPF-3730-093	2026-03-30	Traiteur Saveurs D'asie	P03	5	Téléphone
+BPF-3730-094	2026-03-31	CRÈCHE LES petits pas  	P08	2	Magasin
+BPF-3730-095	2026-04-01	Transports Kaya	P02	5	Magasin
+BPF-3730-096	2026-04-01	TRAITEUR SAVEURS D'ASIE	P10	10	Magasin
+BPF-3730-097	2026-04-03	Crèche Les Petits Pas	P08	2	Magasin
+BPF-3730-098	2026-04-03	 CRÈCHE LES petits pas  	P07	2	Magasin
+BPF-3730-099	2026-04-05	Fleurs Et Compagnie	P05	1	Magasin
+BPF-3730-100	2026-04-06	Pressing Moderne	P02	10	Magasin
+BPF-3730-101	2026-04-10	CLINIQUE VÉTÉRINAIRE DU CANAL  	P03	3	Site web
+BPF-3730-102	2026-04-11	Ferreira Rénovation	P02	3	Site web
+BPF-3730-103	2026-04-12	Hôtel Les Tilleuls	P03	6	Magasin
+BPF-3730-104	2026-04-12	pressing moderne  	P01	20	Site web
+BPF-3730-105	2026-04-13	Hôtel Les Tilleuls	P10	10	Magasin
+BPF-3730-106	2026-04-15	clinique  vétérinaire du canal	P07	1	Téléphone
+BPF-3730-107	2026-04-16	PRESSING  MODERNE	P02	2	Magasin
+BPF-3730-108	2026-04-16	PRESSING MODERNE  	P04	2	Téléphone
+BPF-3730-109	2026-04-17	pressing MODERNE	P02	1	Site web
+BPF-3730-110	2026-04-18	clinique  vétérinaire du canal  	P02	2	Magasin
+BPF-3730-111	2026-04-19	Pressing Moderne	P02	1	Téléphone
+BPF-3730-112	2026-04-19	 cabinet HADDAD  conseil  	P07	3	Magasin
+BPF-3730-113	2026-04-19	cabinet haddad  conseil	P05	2	Site web
+BPF-3730-114	2026-04-20	Cabinet Haddad Conseil	P03	1	Magasin
+BPF-3730-115	2026-04-20	HÔTEL LES  tilleuls	P04	3	Magasin
+BPF-3730-116	2026-04-22	Hôtel Les Tilleuls	P02	4	Magasin
+BPF-3730-117	2026-04-22	Cabinet Haddad Conseil	P03	1	Téléphone
+BPF-3730-118	2026-04-23	Traiteur Saveurs D'asie	P01	10	Magasin
+BPF-3730-119	2026-04-24	menuiserie bouzid	P03	10	Téléphone
+BPF-3730-120	2026-04-25	Optique Rousseau	P10	10	Site web
+BPF-3730-121	2026-04-26	Traiteur Saveurs D'asie	P06	3	Magasin
+BPF-3730-122	2026-04-26	Fleurs Et Compagnie	P06	2	Magasin
+BPF-3730-123	2026-04-27	Menuiserie Bouzid	P11	10	Magasin
+BPF-3730-124	2026-04-27	 TRANSPORTS  KAYA	P10	2	Site web
+BPF-3730-125	2026-04-28	traiteur saveurs d'asie	P06	2	Magasin
+BPF-3730-126	2026-04-28	 HÔTEL  LES TILLEULS	P04	3	Téléphone
+BPF-3730-127	2026-04-29	Cabinet Haddad Conseil	P02	10	Magasin
+BPF-3730-128	2026-05-05	CABINET HADDAD conseil  	P01	100	Magasin
+BPF-3730-129	2026-05-05	 CABINET HADDAD conseil	P07	2	Magasin
+BPF-3730-130	2026-05-05	Traiteur Saveurs D'asie	P04	4	Site web
+BPF-3730-131	2026-05-07	Transports Kaya	P10	2	Magasin
+BPF-3730-132	2026-05-07	Cabinet Haddad Conseil	P06	2	Magasin
+BPF-3730-133	2026-05-07	Cabinet Haddad Conseil	P03	2	Magasin
+BPF-3730-134	2026-05-07	Crèche Les Petits Pas	P03	5	Magasin
+BPF-3730-135	2026-05-09	pressing  MODERNE	P05	3	Magasin
+BPF-3730-136	2026-05-09	Auto-École Camara	P04	3	Téléphone
+BPF-3730-137	2026-05-10	Fleurs Et Compagnie	P11	10	Téléphone
+BPF-3730-138	2026-05-12	Traiteur Saveurs D'asie	P02	5	Site web
+BPF-3730-139	2026-05-13	Crèche Les Petits Pas	P05	1	Site web
+BPF-3730-140	2026-05-13	Menuiserie Bouzid	P11	5	Magasin
+BPF-3730-141	2026-05-15	crèche LES petits PAS  	P11	20	Téléphone
+BPF-3730-142	2026-05-16	AUTO-ÉCOLE  camara	P02	4	Magasin
+BPF-3730-143	2026-05-16	Pressing Moderne	P07	1	Magasin
+BPF-3730-144	2026-05-17	pressing moderne	P09	1	Magasin
+BPF-3730-145	2026-05-17	menuiserie  BOUZID	P01	100	Téléphone
+BPF-3730-146	2026-05-18	Transports Kaya	P03	4	Magasin
+BPF-3730-147	2026-05-18	Menuiserie Bouzid	P10	2	Site web
+BPF-3730-148	2026-05-19	Transports Kaya	P03	6	Magasin
+BPF-3730-149	2026-05-19	pressing  moderne	P03	10	Téléphone
+BPF-3730-150	2026-05-20	Transports Kaya	P02	2	Site web
+BPF-3730-151	2026-05-20	cabinet HADDAD CONSEIL  	P10	10	Site web
+BPF-3730-152	2026-05-20	Traiteur Saveurs D'asie	P08	10	Magasin
+BPF-3730-153	2026-05-22	Hôtel Les Tilleuls	P01	25	Magasin
+BPF-3730-154	2026-05-22	 TRANSPORTS KAYA  	P02	3	Magasin
+BPF-3730-155	2026-05-23	CLINIQUE VÉTÉRINAIRE DU  CANAL	P03	1	Magasin
+BPF-3730-156	2026-05-23	fleurs et compagnie	P06	1	Magasin
+BPF-3730-157	2026-05-23	 PRESSING  MODERNE  	P09	2	Magasin
+BPF-3730-158	2026-05-24	Pressing Moderne	P06	1	Téléphone
+BPF-3730-159	2026-05-25	hôtel les tilleuls  	P02	2	Site web
+BPF-3730-160	2026-05-26	 HÔTEL  LES TILLEULS	P01	10	Magasin
+BPF-3730-161	2026-05-26	CABINET HADDAD CONSEIL	P06	1	Magasin
+BPF-3730-162	2026-05-26	Clinique Vétérinaire Du Canal	P04	3	Magasin
+BPF-3730-163	2026-05-27	Hôtel Les Tilleuls	P07	3	Téléphone
+BPF-3730-164	2026-05-27	menuiserie  BOUZID	P06	1	Magasin
+BPF-3730-165	2026-05-29	menuiserie  bouzid	P03	10	Site web
+BPF-3730-166	2026-05-31	Traiteur Saveurs D'asie	P09	2	Magasin
+BPF-3730-167	2026-06-01	Hôtel Les Tilleuls	P10	10	Site web
+BPF-3730-168	2026-06-01	Traiteur Saveurs D'asie	P01	50	Site web
+BPF-3730-169	2026-06-04	 FERREIRA RÉNOVATION  	P07	2	Magasin
+BPF-3730-170	2026-06-05	 AUTO-ÉCOLE  CAMARA	P05	2	Site web
+BPF-3730-171	2026-06-06	 clinique vétérinaire du canal  	P02	2	Magasin
+BPF-3730-172	2026-06-06	 crèche  les petits PAS	P07	2	Magasin
+BPF-3730-173	2026-06-06	 HÔTEL LES  TILLEULS	P11	5	Téléphone
+BPF-3730-174	2026-06-07	Traiteur Saveurs D'asie	P10	10	Téléphone
+BPF-3730-175	2026-06-07	pressing moderne	P01	10	Magasin
+BPF-3730-176	2026-06-07	 TRANSPORTS  KAYA	P08	3	Site web
+BPF-3730-177	2026-06-08	Cabinet Haddad Conseil	P06	1	Magasin
+BPF-3730-178	2026-06-09	menuiserie  BOUZID	P03	4	Magasin
+BPF-3730-179	2026-06-09	Fleurs Et Compagnie	P08	10	Magasin
+BPF-3730-180	2026-06-10	CABINET haddad CONSEIL  	P05	2	Magasin
+BPF-3730-181	2026-06-11	PRESSING MODERNE	P09	1	Magasin
+BPF-3730-182	2026-06-12	Ferreira Rénovation	P07	5	Magasin
+BPF-3730-183	2026-06-12	pressing  moderne  	P08	1	Site web
+BPF-3730-184	2026-06-12	Traiteur Saveurs D'asie	P05	4	Magasin
+BPF-3730-185	2026-06-12	Cabinet Haddad Conseil	P06	1	Magasin
+BPF-3730-186	2026-06-14	Menuiserie Bouzid	P07	2	Magasin
+BPF-3730-187	2026-06-14	hôtel les tilleuls  	P06	3	Magasin
+BPF-3730-188	2026-06-14	Hôtel Les Tilleuls	P10	20	Site web
+BPF-3730-189	2026-06-14	TRANSPORTS kaya	P02	3	Magasin
+BPF-3730-190	2026-06-15	CABINET HADDAD CONSEIL  	P01	10	Site web
+BPF-3730-191	2026-06-15	Crèche Les Petits Pas	P03	10	Magasin
+BPF-3730-192	2026-06-15	Fleurs Et Compagnie	P09	1	Magasin
+BPF-3730-193	2026-06-15	ferreira rénovation  	P05	1	Site web
+BPF-3730-194	2026-06-16	 HÔTEL les tilleuls	P04	1	Site web
+BPF-3730-195	2026-06-19	 hôtel les  tilleuls	P04	3	Site web
+BPF-3730-196	2026-06-19	traiteur  saveurs d'asie	P10	5	Magasin
+BPF-3730-197	2026-06-19	HÔTEL LES TILLEULS	P03	3	Site web
+BPF-3730-198	2026-06-20	PRESSING MODERNE  	P05	4	Magasin
+BPF-3730-199	2026-06-23	HÔTEL LES tilleuls  	P08	2	Magasin
+BPF-3730-200	2026-06-24	 TRAITEUR saveurs D'ASIE  	P02	3	Site web
+BPF-3730-201	2026-06-26	Hôtel Les Tilleuls	P10	2	Site web
+BPF-3730-202	2026-06-26	crèche les petits pas	P04	3	Téléphone
+BPF-3730-203	2026-06-29	 crèche LES PETITS pas	P07	1	Téléphone
+BPF-3730-204	2026-06-30	Traiteur Saveurs D'asie	P03	2	Magasin
+BPF-3730-205	2026-06-30	 pressing  moderne	P11	20	Téléphone

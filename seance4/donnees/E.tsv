@@ -1,0 +1,216 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-8906-001	2026-01-02	Cabinet Haddad Conseil	P01	10	Magasin
+BPF-8906-002	2026-01-02	agence mercier immobilier  	P11	10	Magasin
+BPF-8906-003	2026-01-02	Boulangerie Le Fournil	P02	10	Site web
+BPF-8906-004	2026-01-04	Traiteur Saveurs D'asie	P03	10	Téléphone
+BPF-8906-005	2026-01-05	épicerie NGUYEN et fils  	P04	1	Téléphone
+BPF-8906-006	2026-01-06	Menuiserie Bouzid	P08	2	Téléphone
+BPF-8906-007	2026-01-07	Cabinet Haddad Conseil	P03	2	Site web
+BPF-8906-008	2026-01-07	Cabinet Haddad Conseil	P11	5	Magasin
+BPF-8906-009	2026-01-07	boulangerie le fournil	P02	4	Site web
+BPF-8906-010	2026-01-09	Crèche Les Petits Pas	P02	3	Téléphone
+BPF-8906-011	2026-01-10	Boulangerie Le Fournil	P07	2	Magasin
+BPF-8906-012	2026-01-10	Pressing Moderne	P06	1	Téléphone
+BPF-8906-013	2026-01-11	Cabinet Haddad Conseil	P09	2	Téléphone
+BPF-8906-014	2026-01-11	Librairie Folies D'encre	P09	1	Magasin
+BPF-8906-015	2026-01-12	MENUISERIE  BOUZID	P04	2	Magasin
+BPF-8906-016	2026-01-13	 épicerie nguyen  et fils	P06	1	Magasin
+BPF-8906-017	2026-01-15	Agence Mercier Immobilier	P05	2	Site web
+BPF-8906-018	2026-01-15	 MENUISERIE BOUZID	P02	10	Site web
+BPF-8906-019	2026-01-16	Traiteur Saveurs D'asie	P09	8	Magasin
+BPF-8906-020	2026-01-18	Menuiserie Bouzid	P08	2	Magasin
+BPF-8906-021	2026-01-19	AGENCE MERCIER IMMOBILIER	P04	2	Magasin
+BPF-8906-022	2026-01-19	Traiteur Saveurs D'asie	P09	1	Site web
+BPF-8906-023	2026-01-19	LIBRAIRIE FOLIES D'ENCRE	P10	10	Téléphone
+BPF-8906-024	2026-01-20	BOULANGERIE LE FOURNIL	P09	6	Magasin
+BPF-8906-025	2026-01-21	 MENUISERIE  BOUZID	P03	6	Site web
+BPF-8906-026	2026-01-22	CABINET HADDAD  CONSEIL	P07	1	Magasin
+BPF-8906-027	2026-01-22	Menuiserie Bouzid	P11	50	Magasin
+BPF-8906-028	2026-01-22	Boulangerie Le Fournil	P11	40	Téléphone
+BPF-8906-029	2026-01-24	Menuiserie Bouzid	P02	10	Magasin
+BPF-8906-030	2026-01-24	Restaurant Le Saint-Do	P10	20	Téléphone
+BPF-8906-031	2026-01-24	COIFFURE l'instant	P01	5	Magasin
+BPF-8906-032	2026-01-25	traiteur saveurs d'asie	P01	50	Téléphone
+BPF-8906-033	2026-01-27	Agence Mercier Immobilier	P09	1	Site web
+BPF-8906-034	2026-01-27	Menuiserie Bouzid	P04	1	Magasin
+BPF-8906-035	2026-01-31	Agence Mercier Immobilier	P02	1	Site web
+BPF-8906-036	2026-01-31	Restaurant Le Saint-Do	P07	2	Téléphone
+BPF-8906-037	2026-02-02	 cabinet haddad conseil	P01	10	Magasin
+BPF-8906-038	2026-02-03	Coiffure L'instant	P08	2	Magasin
+BPF-8906-039	2026-02-03	restaurant  le saint-do  	P07	1	Téléphone
+BPF-8906-040	2026-02-04	pressing  moderne  	P08	2	Téléphone
+BPF-8906-041	2026-02-04	ÉPICERIE NGUYEN ET FILS	P03	1	Magasin
+BPF-8906-042	2026-02-04	cabinet  haddad conseil  	P06	2	Site web
+BPF-8906-043	2026-02-05	Agence Mercier Immobilier	P01	50	Téléphone
+BPF-8906-044	2026-02-05	TRAITEUR SAVEURS D'ASIE	P04	4	Magasin
+BPF-8906-045	2026-02-05	Coiffure L'instant	P03	5	Magasin
+BPF-8906-046	2026-02-06	MENUISERIE BOUZID	P02	2	Magasin
+BPF-8906-047	2026-02-08	 CABINET HADDAD  CONSEIL	P02	2	Téléphone
+BPF-8906-048	2026-02-09	taxi  plaine express	P04	2	Magasin
+BPF-8906-049	2026-02-09	 ÉPICERIE nguyen et fils	P10	10	Site web
+BPF-8906-050	2026-02-10	COIFFURE l'instant	P08	10	Site web
+BPF-8906-051	2026-02-11	AGENCE MERCIER IMMOBILIER	P07	3	Magasin
+BPF-8906-052	2026-02-12	agence mercier  immobilier  	P11	20	Magasin
+BPF-8906-053	2026-02-13	 AGENCE MERCIER  IMMOBILIER	P05	1	Site web
+BPF-8906-054	2026-02-14	menuiserie bouzid	P07	1	Téléphone
+BPF-8906-055	2026-02-15	Agence Mercier Immobilier	P11	50	Magasin
+BPF-8906-056	2026-02-15	 MENUISERIE  BOUZID	P02	2	Téléphone
+BPF-8906-057	2026-02-15	 BOULANGERIE LE FOURNIL  	P03	2	Site web
+BPF-8906-058	2026-02-15	Crèche Les Petits Pas	P07	1	Téléphone
+BPF-8906-059	2026-02-16	 cabinet haddad  conseil	P07	3	Téléphone
+BPF-8906-060	2026-02-19	RESTAURANT LE  SAINT-DO	P01	5	Magasin
+BPF-8906-061	2026-02-19	menuiserie  bouzid	P02	2	Site web
+BPF-8906-062	2026-02-22	Pressing Moderne	P11	10	Téléphone
+BPF-8906-063	2026-02-22	MENUISERIE  BOUZID	P04	1	Magasin
+BPF-8906-064	2026-02-24	menuiserie BOUZID	P02	5	Magasin
+BPF-8906-065	2026-02-24	Agence Mercier Immobilier	P08	1	Téléphone
+BPF-8906-066	2026-02-26	Librairie Folies D'encre	P05	2	Téléphone
+BPF-8906-067	2026-03-03	Traiteur Saveurs D'asie	P06	2	Site web
+BPF-8906-068	2026-03-05	Taxi Plaine Express	P05	1	Site web
+BPF-8906-069	2026-03-06	 restaurant  le saint-do	P01	10	Téléphone
+BPF-8906-070	2026-03-06	librairie folies  d'encre  	P01	10	Téléphone
+BPF-8906-071	2026-03-07	Taxi Plaine Express	P07	1	Magasin
+BPF-8906-072	2026-03-09	BOULANGERIE LE FOURNIL	P02	2	Magasin
+BPF-8906-073	2026-03-09	 BOULANGERIE LE FOURNIL	P09	8	Téléphone
+BPF-8906-074	2026-03-10	Librairie Folies D'encre	P05	4	Site web
+BPF-8906-075	2026-03-10	Agence Mercier Immobilier	P10	10	Site web
+BPF-8906-076	2026-03-11	agence mercier  immobilier	P02	3	Magasin
+BPF-8906-077	2026-03-12	boulangerie le fournil	P01	25	Magasin
+BPF-8906-078	2026-03-13	Crèche Les Petits Pas	P04	1	Magasin
+BPF-8906-079	2026-03-14	crèche LES PETITS PAS  	P07	1	Téléphone
+BPF-8906-080	2026-03-15	COIFFURE L'INSTANT	P07	1	Magasin
+BPF-8906-081	2026-03-16	Taxi Plaine Express	P07	5	Téléphone
+BPF-8906-082	2026-03-16	 épicerie nguyen et fils	P05	1	Site web
+BPF-8906-083	2026-03-17	Restaurant Le Saint-Do	P05	1	Magasin
+BPF-8906-084	2026-03-17	CABINET HADDAD CONSEIL  	P02	10	Site web
+BPF-8906-085	2026-03-17	Agence Mercier Immobilier	P09	6	Site web
+BPF-8906-086	2026-03-18	menuiserie  bouzid  	P08	3	Site web
+BPF-8906-087	2026-03-19	Boulangerie Le Fournil	P05	1	Magasin
+BPF-8906-088	2026-03-20	Cabinet Haddad Conseil	P11	5	Téléphone
+BPF-8906-089	2026-03-20	Boulangerie Le Fournil	P02	2	Site web
+BPF-8906-090	2026-03-20	 agence mercier immobilier	P07	1	Magasin
+BPF-8906-091	2026-03-20	CRÈCHE  LES PETITS pas	P10	10	Magasin
+BPF-8906-092	2026-03-25	Restaurant Le Saint-Do	P07	2	Site web
+BPF-8906-093	2026-03-25	ÉPICERIE NGUYEN ET FILS	P09	2	Téléphone
+BPF-8906-094	2026-03-27	 librairie  folies D'ENCRE	P09	1	Magasin
+BPF-8906-095	2026-03-27	CRÈCHE LES petits  PAS	P02	2	Magasin
+BPF-8906-096	2026-03-28	taxi PLAINE express	P03	1	Site web
+BPF-8906-097	2026-03-28	librairie folies d'encre  	P02	10	Téléphone
+BPF-8906-098	2026-03-29	Restaurant Le Saint-Do	P02	4	Magasin
+BPF-8906-099	2026-03-29	Agence Mercier Immobilier	P11	20	Magasin
+BPF-8906-100	2026-03-29	Crèche Les Petits Pas	P11	40	Magasin
+BPF-8906-101	2026-03-29	LIBRAIRIE FOLIES  D'ENCRE	P06	2	Magasin
+BPF-8906-102	2026-03-29	Librairie Folies D'encre	P02	1	Téléphone
+BPF-8906-103	2026-03-31	 TRAITEUR SAVEURS D'ASIE  	P04	1	Téléphone
+BPF-8906-104	2026-04-02	Restaurant Le Saint-Do	P02	1	Magasin
+BPF-8906-105	2026-04-02	Crèche Les Petits Pas	P02	3	Téléphone
+BPF-8906-106	2026-04-03	Librairie Folies D'encre	P07	2	Magasin
+BPF-8906-107	2026-04-04	 TRAITEUR SAVEURS D'ASIE	P07	5	Site web
+BPF-8906-108	2026-04-04	Agence Mercier Immobilier	P02	1	Magasin
+BPF-8906-109	2026-04-05	ÉPICERIE NGUYEN ET FILS	P02	5	Magasin
+BPF-8906-110	2026-04-08	CABINET HADDAD CONSEIL	P02	4	Téléphone
+BPF-8906-111	2026-04-08	Librairie Folies D'encre	P08	8	Magasin
+BPF-8906-112	2026-04-09	agence  mercier immobilier  	P07	3	Site web
+BPF-8906-113	2026-04-11	Boulangerie Le Fournil	P08	2	Magasin
+BPF-8906-114	2026-04-11	Agence Mercier Immobilier	P03	6	Téléphone
+BPF-8906-115	2026-04-11	épicerie NGUYEN et fils  	P08	3	Site web
+BPF-8906-116	2026-04-12	coiffure l'instant	P07	1	Magasin
+BPF-8906-117	2026-04-12	Librairie Folies D'encre	P03	3	Magasin
+BPF-8906-118	2026-04-13	BOULANGERIE  LE FOURNIL	P09	1	Site web
+BPF-8906-119	2026-04-14	Crèche Les Petits Pas	P08	5	Site web
+BPF-8906-120	2026-04-14	CABINET  HADDAD CONSEIL	P01	20	Site web
+BPF-8906-121	2026-04-15	Agence Mercier Immobilier	P08	5	Téléphone
+BPF-8906-122	2026-04-15	Pressing Moderne	P07	2	Magasin
+BPF-8906-123	2026-04-16	Menuiserie Bouzid	P02	1	Site web
+BPF-8906-124	2026-04-16	 COIFFURE l'instant	P07	2	Téléphone
+BPF-8906-125	2026-04-17	agence mercier IMMOBILIER	P05	4	Téléphone
+BPF-8906-126	2026-04-17	Restaurant Le Saint-Do	P02	2	Téléphone
+BPF-8906-127	2026-04-17	CABINET HADDAD CONSEIL	P11	20	Magasin
+BPF-8906-128	2026-04-17	Crèche Les Petits Pas	P04	3	Magasin
+BPF-8906-129	2026-04-22	LIBRAIRIE FOLIES  D'ENCRE	P08	1	Téléphone
+BPF-8906-130	2026-04-23	Boulangerie Le Fournil	P05	2	Téléphone
+BPF-8906-131	2026-04-23	CRÈCHE  les petits PAS	P05	3	Site web
+BPF-8906-132	2026-04-23	boulangerie le fournil	P07	1	Magasin
+BPF-8906-133	2026-04-24	Cabinet Haddad Conseil	P09	2	Téléphone
+BPF-8906-134	2026-04-24	LIBRAIRIE FOLIES D'ENCRE  	P07	5	Site web
+BPF-8906-135	2026-04-24	Boulangerie Le Fournil	P02	10	Téléphone
+BPF-8906-136	2026-04-25	restaurant le saint-do  	P07	1	Magasin
+BPF-8906-137	2026-04-25	Librairie Folies D'encre	P02	5	Site web
+BPF-8906-138	2026-04-25	librairie folies d'encre	P02	1	Téléphone
+BPF-8906-139	2026-04-26	 cabinet haddad  conseil	P06	2	Site web
+BPF-8906-140	2026-04-26	MENUISERIE BOUZID	P02	1	Site web
+BPF-8906-141	2026-04-27	Pressing Moderne	P09	2	Site web
+BPF-8906-142	2026-04-27	restaurant le  saint-do	P05	3	Magasin
+BPF-8906-143	2026-04-28	 RESTAURANT LE SAINT-DO	P05	1	Site web
+BPF-8906-144	2026-05-01	pressing  moderne	P02	3	Téléphone
+BPF-8906-145	2026-05-01	menuiserie  bouzid	P07	2	Téléphone
+BPF-8906-146	2026-05-04	Cabinet Haddad Conseil	P02	3	Magasin
+BPF-8906-147	2026-05-04	Agence Mercier Immobilier	P03	1	Site web
+BPF-8906-148	2026-05-05	 crèche  les petits pas	P05	1	Site web
+BPF-8906-149	2026-05-05	taxi plaine express  	P07	5	Magasin
+BPF-8906-150	2026-05-07	Crèche Les Petits Pas	P05	1	Téléphone
+BPF-8906-151	2026-05-07	Taxi Plaine Express	P01	20	Magasin
+BPF-8906-152	2026-05-07	Librairie Folies D'encre	P11	20	Téléphone
+BPF-8906-153	2026-05-07	 restaurant LE SAINT-DO  	P07	5	Magasin
+BPF-8906-154	2026-05-08	Menuiserie Bouzid	P09	6	Téléphone
+BPF-8906-155	2026-05-09	 AGENCE MERCIER  IMMOBILIER  	P04	2	Téléphone
+BPF-8906-156	2026-05-10	PRESSING MODERNE  	P01	10	Site web
+BPF-8906-157	2026-05-13	Librairie Folies D'encre	P02	2	Site web
+BPF-8906-158	2026-05-13	ÉPICERIE NGUYEN et fils	P11	5	Site web
+BPF-8906-159	2026-05-15	TAXI PLAINE EXPRESS	P05	2	Site web
+BPF-8906-160	2026-05-16	Boulangerie Le Fournil	P07	3	Site web
+BPF-8906-161	2026-05-16	Épicerie Nguyen Et Fils	P07	2	Site web
+BPF-8906-162	2026-05-17	Crèche Les Petits Pas	P01	10	Magasin
+BPF-8906-163	2026-05-19	cabinet haddad conseil	P07	2	Téléphone
+BPF-8906-164	2026-05-20	 crèche les petits pas  	P02	4	Site web
+BPF-8906-165	2026-05-20	TRAITEUR SAVEURS  D'ASIE	P08	5	Téléphone
+BPF-8906-166	2026-05-22	Cabinet Haddad Conseil	P11	10	Magasin
+BPF-8906-167	2026-05-25	CABINET HADDAD CONSEIL	P09	8	Site web
+BPF-8906-168	2026-05-25	RESTAURANT  le SAINT-DO  	P08	2	Magasin
+BPF-8906-169	2026-05-25	 pressing  moderne	P11	5	Magasin
+BPF-8906-170	2026-05-25	Librairie Folies D'encre	P02	5	Téléphone
+BPF-8906-171	2026-05-26	Coiffure L'instant	P04	1	Magasin
+BPF-8906-172	2026-05-26	Menuiserie Bouzid	P08	2	Site web
+BPF-8906-173	2026-05-27	restaurant le  saint-do	P03	1	Téléphone
+BPF-8906-174	2026-05-27	 MENUISERIE  BOUZID	P09	4	Site web
+BPF-8906-175	2026-05-28	 menuiserie bouzid	P07	1	Magasin
+BPF-8906-176	2026-05-28	épicerie nguyen  et fils	P11	10	Téléphone
+BPF-8906-177	2026-05-29	cabinet haddad conseil  	P08	10	Site web
+BPF-8906-178	2026-05-29	Menuiserie Bouzid	P04	4	Téléphone
+BPF-8906-179	2026-05-30	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-8906-180	2026-05-30	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-8906-181	2026-05-31	restaurant le  saint-do	P10	10	Magasin
+BPF-8906-182	2026-06-01	CABINET HADDAD CONSEIL	P08	2	Magasin
+BPF-8906-183	2026-06-02	librairie folies D'ENCRE	P05	4	Téléphone
+BPF-8906-184	2026-06-02	 cabinet haddad conseil  	P02	5	Magasin
+BPF-8906-185	2026-06-04	Cabinet Haddad Conseil	P09	1	Téléphone
+BPF-8906-186	2026-06-05	Menuiserie Bouzid	P01	40	Téléphone
+BPF-8906-187	2026-06-05	LIBRAIRIE folies d'encre	P07	5	Magasin
+BPF-8906-188	2026-06-05	Librairie Folies D'encre	P08	2	Site web
+BPF-8906-189	2026-06-05	TAXI PLAINE  EXPRESS	P07	3	Magasin
+BPF-8906-190	2026-06-06	 menuiserie bouzid	P07	1	Magasin
+BPF-8906-191	2026-06-09	épicerie nguyen et fils	P02	10	Site web
+BPF-8906-192	2026-06-10	 pressing  moderne	P02	3	Magasin
+BPF-8906-193	2026-06-10	Librairie Folies D'encre	P08	10	Téléphone
+BPF-8906-194	2026-06-12	menuiserie bouzid	P11	10	Téléphone
+BPF-8906-195	2026-06-16	 agence mercier immobilier	P10	20	Magasin
+BPF-8906-196	2026-06-16	Coiffure L'instant	P03	4	Téléphone
+BPF-8906-197	2026-06-17	LIBRAIRIE  FOLIES D'ENCRE  	P05	2	Magasin
+BPF-8906-198	2026-06-17	Menuiserie Bouzid	P05	2	Magasin
+BPF-8906-199	2026-06-17	RESTAURANT  LE SAINT-DO	P10	30	Magasin
+BPF-8906-200	2026-06-19	COIFFURE  L'INSTANT	P07	1	Téléphone
+BPF-8906-201	2026-06-19	COIFFURE  L'INSTANT	P08	2	Magasin
+BPF-8906-202	2026-06-19	Menuiserie Bouzid	P06	4	Magasin
+BPF-8906-203	2026-06-20	crèche LES PETITS  PAS	P05	2	Téléphone
+BPF-8906-204	2026-06-20	RESTAURANT le saint-do	P02	5	Magasin
+BPF-8906-205	2026-06-21	CABINET HADDAD  CONSEIL  	P07	2	Magasin
+BPF-8906-206	2026-06-21	ÉPICERIE NGUYEN ET FILS	P11	5	Magasin
+BPF-8906-207	2026-06-22	Librairie Folies D'encre	P02	4	Téléphone
+BPF-8906-208	2026-06-23	Librairie Folies D'encre	P05	3	Site web
+BPF-8906-209	2026-06-26	Cabinet Haddad Conseil	P02	2	Magasin
+BPF-8906-210	2026-06-27	traiteur saveurs d'asie  	P06	1	Magasin
+BPF-8906-211	2026-06-28	Cabinet Haddad Conseil	P05	2	Magasin
+BPF-8906-212	2026-06-29	 CABINET  HADDAD CONSEIL	P07	2	Magasin
+BPF-8906-213	2026-06-29	AGENCE  MERCIER IMMOBILIER  	P01	50	Site web
+BPF-8906-214	2026-06-29	Épicerie Nguyen Et Fils	P08	2	Magasin
+BPF-8906-215	2026-06-30	menuiserie bouzid	P04	2	Téléphone

@@ -1,0 +1,189 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-2866-001	2026-01-02	Pharmacie De La Basilique	P08	10	Magasin
+BPF-2866-002	2026-01-02	agence mercier immobilier	P04	2	Magasin
+BPF-2866-003	2026-01-03	menuiserie  bouzid  	P01	25	Magasin
+BPF-2866-004	2026-01-04	ÉPICERIE  nguyen ET FILS	P05	3	Téléphone
+BPF-2866-005	2026-01-06	Auto-École Camara	P07	5	Site web
+BPF-2866-006	2026-01-07	restaurant le saint-do	P11	10	Site web
+BPF-2866-007	2026-01-07	 pharmacie de la basilique	P06	1	Magasin
+BPF-2866-008	2026-01-08	IMPRIMERIE du  stade	P05	4	Magasin
+BPF-2866-009	2026-01-08	Pharmacie De La Basilique	P05	3	Site web
+BPF-2866-010	2026-01-09	 transports  kaya  	P08	2	Téléphone
+BPF-2866-011	2026-01-09	 épicerie nguyen et  fils	P04	3	Téléphone
+BPF-2866-012	2026-01-10	restaurant le saint-do	P02	2	Site web
+BPF-2866-013	2026-01-11	Auto-École Camara	P05	1	Magasin
+BPF-2866-014	2026-01-12	TRANSPORTS  KAYA  	P01	10	Site web
+BPF-2866-015	2026-01-15	Garage Diallo Auto	P08	3	Magasin
+BPF-2866-016	2026-01-15	Laboratoire Analyses Plus	P10	10	Site web
+BPF-2866-017	2026-01-19	pharmacie de la basilique	P01	10	Site web
+BPF-2866-018	2026-01-19	Optique Rousseau	P02	2	Site web
+BPF-2866-019	2026-01-19	laboratoire analyses plus	P06	2	Site web
+BPF-2866-020	2026-01-19	 optique  rousseau  	P01	10	Téléphone
+BPF-2866-021	2026-01-21	 ÉPICERIE nguyen ET FILS	P08	2	Site web
+BPF-2866-022	2026-01-22	TRANSPORTS KAYA  	P04	1	Site web
+BPF-2866-023	2026-01-22	ÉPICERIE  NGUYEN ET FILS	P09	2	Site web
+BPF-2866-024	2026-01-23	Menuiserie Bouzid	P11	10	Téléphone
+BPF-2866-025	2026-01-24	Bureau D'études Lambert	P01	20	Magasin
+BPF-2866-026	2026-01-24	Laboratoire Analyses Plus	P03	5	Magasin
+BPF-2866-027	2026-01-25	restaurant LE saint-do	P09	6	Site web
+BPF-2866-028	2026-01-27	 IMPRIMERIE  DU stade	P08	2	Magasin
+BPF-2866-029	2026-01-27	PHARMACIE DE  LA BASILIQUE	P02	2	Magasin
+BPF-2866-030	2026-01-28	Pharmacie De La Basilique	P01	100	Site web
+BPF-2866-031	2026-01-28	Optique Rousseau	P02	2	Magasin
+BPF-2866-032	2026-01-29	 ÉPICERIE NGUYEN ET FILS	P02	10	Magasin
+BPF-2866-033	2026-01-30	Transports Kaya	P01	50	Magasin
+BPF-2866-034	2026-01-31	Imprimerie Du Stade	P08	8	Magasin
+BPF-2866-035	2026-01-31	AGENCE MERCIER  IMMOBILIER  	P06	2	Magasin
+BPF-2866-036	2026-01-31	Épicerie Nguyen Et Fils	P03	5	Magasin
+BPF-2866-037	2026-02-01	Transports Kaya	P03	5	Site web
+BPF-2866-038	2026-02-02	bureau  d'études LAMBERT  	P09	8	Magasin
+BPF-2866-039	2026-02-03	TRANSPORTS KAYA	P06	1	Magasin
+BPF-2866-040	2026-02-03	Optique Rousseau	P08	2	Téléphone
+BPF-2866-041	2026-02-03	menuiserie bouzid	P05	3	Téléphone
+BPF-2866-042	2026-02-04	Transports Kaya	P10	10	Téléphone
+BPF-2866-043	2026-02-09	laboratoire analyses plus  	P11	5	Site web
+BPF-2866-044	2026-02-11	Menuiserie Bouzid	P01	10	Téléphone
+BPF-2866-045	2026-02-12	 MENUISERIE bouzid	P04	2	Magasin
+BPF-2866-046	2026-02-12	Menuiserie Bouzid	P05	2	Site web
+BPF-2866-047	2026-02-12	transports  kaya	P03	6	Magasin
+BPF-2866-048	2026-02-12	 menuiserie bouzid	P06	4	Site web
+BPF-2866-049	2026-02-16	RESTAURANT LE SAINT-DO	P08	5	Magasin
+BPF-2866-050	2026-02-17	OPTIQUE  ROUSSEAU	P05	1	Site web
+BPF-2866-051	2026-02-18	restaurant LE SAINT-DO	P02	5	Site web
+BPF-2866-052	2026-02-20	garage diallo auto	P08	2	Site web
+BPF-2866-053	2026-02-26	Pharmacie De La Basilique	P10	30	Site web
+BPF-2866-054	2026-03-02	AUTO-ÉCOLE CAMARA  	P02	5	Téléphone
+BPF-2866-055	2026-03-04	Garage Diallo Auto	P08	10	Magasin
+BPF-2866-056	2026-03-05	Pharmacie De La Basilique	P04	6	Téléphone
+BPF-2866-057	2026-03-05	Optique Rousseau	P01	5	Magasin
+BPF-2866-058	2026-03-06	Bureau D'études Lambert	P05	4	Magasin
+BPF-2866-059	2026-03-11	Épicerie Nguyen Et Fils	P09	6	Magasin
+BPF-2866-060	2026-03-11	Pharmacie De La Basilique	P01	10	Magasin
+BPF-2866-061	2026-03-12	BUREAU  D'ÉTUDES LAMBERT  	P02	2	Téléphone
+BPF-2866-062	2026-03-13	Épicerie Nguyen Et Fils	P02	4	Magasin
+BPF-2866-063	2026-03-14	bureau D'ÉTUDES lambert	P11	40	Magasin
+BPF-2866-064	2026-03-14	Pharmacie De La Basilique	P01	10	Site web
+BPF-2866-065	2026-03-16	 menuiserie  bouzid	P02	4	Magasin
+BPF-2866-066	2026-03-17	Imprimerie Du Stade	P06	1	Téléphone
+BPF-2866-067	2026-03-17	épicerie nguyen et fils	P03	6	Téléphone
+BPF-2866-068	2026-03-17	TRANSPORTS  KAYA	P11	20	Magasin
+BPF-2866-069	2026-03-18	Laboratoire Analyses Plus	P06	2	Site web
+BPF-2866-070	2026-03-19	TRANSPORTS KAYA  	P01	10	Téléphone
+BPF-2866-071	2026-03-21	Imprimerie Du Stade	P11	20	Site web
+BPF-2866-072	2026-03-21	 transports kaya	P06	2	Magasin
+BPF-2866-073	2026-03-21	épicerie nguyen et fils  	P02	5	Site web
+BPF-2866-074	2026-03-22	Transports Kaya	P08	1	Téléphone
+BPF-2866-075	2026-03-22	Restaurant Le Saint-Do	P10	2	Téléphone
+BPF-2866-076	2026-03-24	AUTO-ÉCOLE CAMARA	P03	5	Téléphone
+BPF-2866-077	2026-03-24	Bureau D'études Lambert	P05	1	Site web
+BPF-2866-078	2026-03-25	Restaurant Le Saint-Do	P11	20	Site web
+BPF-2866-079	2026-03-28	Transports Kaya	P11	5	Site web
+BPF-2866-080	2026-03-28	Laboratoire Analyses Plus	P08	3	Site web
+BPF-2866-081	2026-03-28	Transports Kaya	P01	25	Magasin
+BPF-2866-082	2026-03-30	MENUISERIE  BOUZID	P06	1	Magasin
+BPF-2866-083	2026-03-30	Laboratoire Analyses Plus	P07	1	Magasin
+BPF-2866-084	2026-04-02	Garage Diallo Auto	P06	3	Site web
+BPF-2866-085	2026-04-03	Restaurant Le Saint-Do	P06	4	Magasin
+BPF-2866-086	2026-04-04	Pharmacie De La Basilique	P06	3	Magasin
+BPF-2866-087	2026-04-05	agence  mercier immobilier  	P06	2	Téléphone
+BPF-2866-088	2026-04-06	Imprimerie Du Stade	P04	4	Site web
+BPF-2866-089	2026-04-07	Épicerie Nguyen Et Fils	P11	10	Site web
+BPF-2866-090	2026-04-07	Menuiserie Bouzid	P02	3	Magasin
+BPF-2866-091	2026-04-07	IMPRIMERIE  du STADE	P01	40	Magasin
+BPF-2866-092	2026-04-07	auto-école camara	P11	20	Site web
+BPF-2866-093	2026-04-08	restaurant le saint-do	P10	30	Magasin
+BPF-2866-094	2026-04-08	AUTO-ÉCOLE  CAMARA  	P11	10	Magasin
+BPF-2866-095	2026-04-09	 PHARMACIE DE LA BASILIQUE	P06	2	Site web
+BPF-2866-096	2026-04-10	Pharmacie De La Basilique	P04	1	Site web
+BPF-2866-097	2026-04-10	 PHARMACIE DE LA BASILIQUE	P05	1	Téléphone
+BPF-2866-098	2026-04-10	transports kaya	P02	2	Magasin
+BPF-2866-099	2026-04-12	Transports Kaya	P01	40	Magasin
+BPF-2866-100	2026-04-13	MENUISERIE BOUZID	P09	8	Site web
+BPF-2866-101	2026-04-13	AUTO-ÉCOLE  CAMARA	P04	4	Magasin
+BPF-2866-102	2026-04-14	Transports Kaya	P06	2	Site web
+BPF-2866-103	2026-04-16	Restaurant Le Saint-Do	P04	1	Magasin
+BPF-2866-104	2026-04-17	TRANSPORTS KAYA	P05	1	Magasin
+BPF-2866-105	2026-04-17	Épicerie Nguyen Et Fils	P04	6	Magasin
+BPF-2866-106	2026-04-18	Menuiserie Bouzid	P01	10	Site web
+BPF-2866-107	2026-04-19	BUREAU  D'ÉTUDES lambert	P04	4	Site web
+BPF-2866-108	2026-04-19	optique rousseau	P02	4	Site web
+BPF-2866-109	2026-04-20	TRANSPORTS KAYA  	P08	1	Site web
+BPF-2866-110	2026-04-20	optique rousseau	P11	20	Magasin
+BPF-2866-111	2026-04-21	Menuiserie Bouzid	P09	6	Magasin
+BPF-2866-112	2026-04-21	laboratoire ANALYSES PLUS  	P11	5	Site web
+BPF-2866-113	2026-04-21	Imprimerie Du Stade	P04	2	Site web
+BPF-2866-114	2026-04-21	Restaurant Le Saint-Do	P08	10	Site web
+BPF-2866-115	2026-04-22	Optique Rousseau	P09	4	Site web
+BPF-2866-116	2026-04-22	Optique Rousseau	P05	1	Site web
+BPF-2866-117	2026-04-23	 transports  kaya	P11	5	Site web
+BPF-2866-118	2026-04-24	Imprimerie Du Stade	P01	25	Téléphone
+BPF-2866-119	2026-04-24	épicerie nguyen et fils	P06	2	Site web
+BPF-2866-120	2026-04-25	 agence MERCIER immobilier	P04	2	Magasin
+BPF-2866-121	2026-04-25	épicerie nguyen  et fils	P10	2	Site web
+BPF-2866-122	2026-04-26	Optique Rousseau	P04	6	Site web
+BPF-2866-123	2026-04-26	Restaurant Le Saint-Do	P09	2	Téléphone
+BPF-2866-124	2026-04-28	 transports kaya	P08	10	Magasin
+BPF-2866-125	2026-04-28	Pharmacie De La Basilique	P11	20	Site web
+BPF-2866-126	2026-05-01	Pharmacie De La Basilique	P08	5	Site web
+BPF-2866-127	2026-05-03	optique rousseau	P04	4	Magasin
+BPF-2866-128	2026-05-04	 IMPRIMERIE DU STADE	P05	2	Site web
+BPF-2866-129	2026-05-05	Transports Kaya	P10	20	Magasin
+BPF-2866-130	2026-05-07	 imprimerie du  stade  	P05	4	Magasin
+BPF-2866-131	2026-05-07	restaurant LE SAINT-DO	P05	3	Téléphone
+BPF-2866-132	2026-05-08	 RESTAURANT LE SAINT-DO	P04	3	Site web
+BPF-2866-133	2026-05-09	Épicerie Nguyen Et Fils	P08	8	Site web
+BPF-2866-134	2026-05-10	Optique Rousseau	P11	20	Magasin
+BPF-2866-135	2026-05-10	transports kaya	P03	3	Magasin
+BPF-2866-136	2026-05-10	bureau d'études  lambert	P04	1	Magasin
+BPF-2866-137	2026-05-11	PHARMACIE DE  LA basilique  	P06	1	Magasin
+BPF-2866-138	2026-05-13	RESTAURANT LE  SAINT-DO	P11	10	Magasin
+BPF-2866-139	2026-05-13	Menuiserie Bouzid	P06	1	Site web
+BPF-2866-140	2026-05-14	Transports Kaya	P03	3	Magasin
+BPF-2866-141	2026-05-15	 bureau d'études LAMBERT	P01	10	Téléphone
+BPF-2866-142	2026-05-15	 pharmacie  de la basilique  	P08	3	Téléphone
+BPF-2866-143	2026-05-15	 ÉPICERIE NGUYEN ET FILS  	P03	3	Site web
+BPF-2866-144	2026-05-17	 transports  KAYA	P06	2	Téléphone
+BPF-2866-145	2026-05-17	Restaurant Le Saint-Do	P06	4	Site web
+BPF-2866-146	2026-05-18	 TRANSPORTS  KAYA  	P09	2	Téléphone
+BPF-2866-147	2026-05-18	 bureau D'ÉTUDES LAMBERT  	P08	8	Site web
+BPF-2866-148	2026-05-18	Pharmacie De La Basilique	P01	20	Téléphone
+BPF-2866-149	2026-05-18	transports kaya	P11	10	Site web
+BPF-2866-150	2026-05-20	bureau d'études  LAMBERT	P08	1	Magasin
+BPF-2866-151	2026-05-20	Pharmacie De La Basilique	P03	3	Téléphone
+BPF-2866-152	2026-05-20	bureau d'études lambert	P04	1	Magasin
+BPF-2866-153	2026-05-23	MENUISERIE BOUZID	P08	3	Magasin
+BPF-2866-154	2026-05-23	 MENUISERIE  bouzid  	P09	8	Téléphone
+BPF-2866-155	2026-05-23	pharmacie de la basilique	P08	2	Site web
+BPF-2866-156	2026-05-27	Laboratoire Analyses Plus	P03	1	Téléphone
+BPF-2866-157	2026-05-29	 MENUISERIE BOUZID  	P08	2	Site web
+BPF-2866-158	2026-05-29	 optique rousseau	P10	5	Magasin
+BPF-2866-159	2026-05-29	 AUTO-ÉCOLE CAMARA  	P01	5	Magasin
+BPF-2866-160	2026-05-30	Agence Mercier Immobilier	P07	5	Téléphone
+BPF-2866-161	2026-05-30	imprimerie du stade	P11	40	Site web
+BPF-2866-162	2026-05-31	Menuiserie Bouzid	P05	4	Magasin
+BPF-2866-163	2026-05-31	Optique Rousseau	P04	1	Magasin
+BPF-2866-164	2026-06-01	imprimerie du  stade	P11	20	Site web
+BPF-2866-165	2026-06-02	PHARMACIE DE LA BASILIQUE  	P09	2	Téléphone
+BPF-2866-166	2026-06-03	BUREAU D'ÉTUDES  LAMBERT	P11	10	Magasin
+BPF-2866-167	2026-06-03	Restaurant Le Saint-Do	P08	1	Magasin
+BPF-2866-168	2026-06-05	Menuiserie Bouzid	P01	25	Site web
+BPF-2866-169	2026-06-05	TRANSPORTS  KAYA	P06	1	Magasin
+BPF-2866-170	2026-06-06	Transports Kaya	P07	2	Magasin
+BPF-2866-171	2026-06-06	OPTIQUE rousseau  	P04	3	Magasin
+BPF-2866-172	2026-06-09	 menuiserie  bouzid	P05	1	Site web
+BPF-2866-173	2026-06-09	transports KAYA  	P06	1	Site web
+BPF-2866-174	2026-06-10	TRANSPORTS KAYA	P02	3	Téléphone
+BPF-2866-175	2026-06-11	Laboratoire Analyses Plus	P03	2	Site web
+BPF-2866-176	2026-06-12	Pharmacie De La Basilique	P08	2	Magasin
+BPF-2866-177	2026-06-12	Restaurant Le Saint-Do	P05	1	Magasin
+BPF-2866-178	2026-06-14	Menuiserie Bouzid	P10	2	Site web
+BPF-2866-179	2026-06-15	PHARMACIE DE LA BASILIQUE	P11	5	Site web
+BPF-2866-180	2026-06-21	LABORATOIRE ANALYSES PLUS	P11	20	Site web
+BPF-2866-181	2026-06-21	Imprimerie Du Stade	P06	4	Magasin
+BPF-2866-182	2026-06-24	Épicerie Nguyen Et Fils	P08	1	Téléphone
+BPF-2866-183	2026-06-24	bureau d'études lambert	P10	10	Magasin
+BPF-2866-184	2026-06-25	 MENUISERIE BOUZID	P08	10	Téléphone
+BPF-2866-185	2026-06-26	Laboratoire Analyses Plus	P07	1	Site web
+BPF-2866-186	2026-06-26	TRANSPORTS KAYA  	P04	2	Magasin
+BPF-2866-187	2026-06-27	Imprimerie Du Stade	P07	2	Magasin
+BPF-2866-188	2026-06-30	 pharmacie de la BASILIQUE  	P02	3	Magasin

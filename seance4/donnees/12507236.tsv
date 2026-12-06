@@ -1,0 +1,185 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4357-001	2026-01-03	 RESTAURANT LE  SAINT-DO	P11	50	Site web
+BPF-4357-002	2026-01-04	 menuiserie bouzid	P07	2	Magasin
+BPF-4357-003	2026-01-05	Hôtel Les Tilleuls	P04	2	Téléphone
+BPF-4357-004	2026-01-05	Pharmacie De La Basilique	P01	5	Magasin
+BPF-4357-005	2026-01-06	Pharmacie De La Basilique	P10	10	Téléphone
+BPF-4357-006	2026-01-07	Épicerie Nguyen Et Fils	P07	3	Site web
+BPF-4357-007	2026-01-09	 transports kaya	P02	2	Magasin
+BPF-4357-008	2026-01-11	menuiserie bouzid  	P08	2	Magasin
+BPF-4357-009	2026-01-12	 ÉPICERIE NGUYEN  ET FILS	P05	2	Site web
+BPF-4357-010	2026-01-13	Auto-École Camara	P04	4	Site web
+BPF-4357-011	2026-01-13	coiffure L'INSTANT	P06	2	Site web
+BPF-4357-012	2026-01-13	Coiffure L'instant	P03	1	Site web
+BPF-4357-013	2026-01-14	Restaurant Le Saint-Do	P10	5	Magasin
+BPF-4357-014	2026-01-14	Pharmacie De La Basilique	P02	5	Site web
+BPF-4357-015	2026-01-15	Coiffure L'instant	P04	1	Magasin
+BPF-4357-016	2026-01-15	Menuiserie Bouzid	P09	6	Magasin
+BPF-4357-017	2026-01-17	 coiffure  l'instant	P06	1	Magasin
+BPF-4357-018	2026-01-17	Cabinet Haddad Conseil	P07	1	Magasin
+BPF-4357-019	2026-01-17	Crèche Les Petits Pas	P09	6	Site web
+BPF-4357-020	2026-01-18	hôtel les  TILLEULS  	P08	8	Téléphone
+BPF-4357-021	2026-01-19	RESTAURANT LE SAINT-DO	P11	10	Site web
+BPF-4357-022	2026-01-19	menuiserie bouzid	P03	4	Magasin
+BPF-4357-023	2026-01-19	 CABINET HADDAD CONSEIL  	P10	10	Téléphone
+BPF-4357-024	2026-01-21	 MENUISERIE BOUZID	P02	2	Magasin
+BPF-4357-025	2026-01-22	menuiserie  bouzid	P11	20	Site web
+BPF-4357-026	2026-01-22	Hôtel Les Tilleuls	P03	3	Téléphone
+BPF-4357-027	2026-01-25	 restaurant le saint-do	P07	5	Magasin
+BPF-4357-028	2026-01-26	Menuiserie Bouzid	P07	2	Magasin
+BPF-4357-029	2026-01-26	Cabinet Haddad Conseil	P01	10	Téléphone
+BPF-4357-030	2026-01-28	RESTAURANT LE  SAINT-DO	P04	6	Magasin
+BPF-4357-031	2026-01-29	menuiserie  BOUZID  	P02	2	Téléphone
+BPF-4357-032	2026-01-29	 auto-école  camara	P11	40	Site web
+BPF-4357-033	2026-01-30	Auto-École Camara	P07	1	Site web
+BPF-4357-034	2026-01-30	MENUISERIE BOUZID  	P03	6	Magasin
+BPF-4357-035	2026-01-31	 HÔTEL LES TILLEULS  	P09	1	Magasin
+BPF-4357-036	2026-02-01	 PHARMACIE DE LA BASILIQUE	P03	4	Site web
+BPF-4357-037	2026-02-01	Restaurant Le Saint-Do	P02	4	Site web
+BPF-4357-038	2026-02-02	Garage Diallo Auto	P01	5	Magasin
+BPF-4357-039	2026-02-02	coiffure  L'INSTANT  	P04	1	Magasin
+BPF-4357-040	2026-02-02	AUTO-ÉCOLE CAMARA	P03	5	Magasin
+BPF-4357-041	2026-02-03	 ÉPICERIE nguyen et  FILS  	P11	20	Site web
+BPF-4357-042	2026-02-04	 pharmacie de la basilique  	P06	2	Magasin
+BPF-4357-043	2026-02-05	ÉPICERIE NGUYEN ET FILS	P07	2	Site web
+BPF-4357-044	2026-02-06	Restaurant Le Saint-Do	P05	1	Téléphone
+BPF-4357-045	2026-02-06	Cabinet Haddad Conseil	P06	3	Site web
+BPF-4357-046	2026-02-08	Clinique Vétérinaire Du Canal	P04	4	Magasin
+BPF-4357-047	2026-02-08	Cabinet Haddad Conseil	P05	1	Site web
+BPF-4357-048	2026-02-09	MENUISERIE  BOUZID  	P02	2	Téléphone
+BPF-4357-049	2026-02-09	Pharmacie De La Basilique	P03	10	Téléphone
+BPF-4357-050	2026-02-09	Épicerie Nguyen Et Fils	P06	1	Téléphone
+BPF-4357-051	2026-02-12	coiffure  l'instant  	P10	10	Magasin
+BPF-4357-052	2026-02-14	restaurant le saint-do	P04	2	Site web
+BPF-4357-053	2026-02-16	Coiffure L'instant	P11	20	Site web
+BPF-4357-054	2026-02-16	Coiffure L'instant	P04	4	Site web
+BPF-4357-055	2026-02-19	épicerie NGUYEN et fils  	P11	10	Site web
+BPF-4357-056	2026-02-20	 ÉPICERIE NGUYEN ET FILS	P03	2	Site web
+BPF-4357-057	2026-02-21	Menuiserie Bouzid	P04	2	Magasin
+BPF-4357-058	2026-02-23	auto-école  camara	P06	1	Magasin
+BPF-4357-059	2026-02-23	Restaurant Le Saint-Do	P05	2	Téléphone
+BPF-4357-060	2026-02-24	Épicerie Nguyen Et Fils	P11	20	Magasin
+BPF-4357-061	2026-02-25	menuiserie  bouzid	P11	5	Téléphone
+BPF-4357-062	2026-02-26	auto-école  camara	P11	10	Site web
+BPF-4357-063	2026-02-27	AUTO-ÉCOLE CAMARA	P03	4	Site web
+BPF-4357-064	2026-02-27	Transports Kaya	P05	4	Magasin
+BPF-4357-065	2026-03-02	ÉPICERIE NGUYEN ET FILS  	P06	1	Site web
+BPF-4357-066	2026-03-03	Hôtel Les Tilleuls	P03	3	Magasin
+BPF-4357-067	2026-03-03	ÉPICERIE  NGUYEN ET FILS	P03	6	Magasin
+BPF-4357-068	2026-03-04	Menuiserie Bouzid	P05	1	Téléphone
+BPF-4357-069	2026-03-07	ÉPICERIE NGUYEN et fils	P11	20	Magasin
+BPF-4357-070	2026-03-08	ÉPICERIE NGUYEN ET  FILS	P05	1	Magasin
+BPF-4357-071	2026-03-10	coiffure  L'INSTANT  	P01	50	Magasin
+BPF-4357-072	2026-03-12	HÔTEL LES TILLEULS	P11	20	Magasin
+BPF-4357-073	2026-03-12	 cabinet haddad conseil	P04	4	Site web
+BPF-4357-074	2026-03-13	 AUTO-ÉCOLE CAMARA  	P01	40	Site web
+BPF-4357-075	2026-03-14	Pharmacie De La Basilique	P03	10	Site web
+BPF-4357-076	2026-03-16	RESTAURANT LE SAINT-DO	P08	10	Magasin
+BPF-4357-077	2026-03-16	 RESTAURANT  LE SAINT-DO  	P10	20	Site web
+BPF-4357-078	2026-03-16	Coiffure L'instant	P01	5	Site web
+BPF-4357-079	2026-03-17	hôtel les tilleuls  	P06	4	Téléphone
+BPF-4357-080	2026-03-17	hôtel  LES TILLEULS	P03	4	Site web
+BPF-4357-081	2026-03-17	auto-école  camara  	P10	5	Magasin
+BPF-4357-082	2026-03-19	coiffure l'instant  	P08	2	Site web
+BPF-4357-083	2026-03-20	RESTAURANT LE saint-do  	P10	20	Site web
+BPF-4357-084	2026-03-20	Menuiserie Bouzid	P08	10	Magasin
+BPF-4357-085	2026-03-21	Menuiserie Bouzid	P05	4	Magasin
+BPF-4357-086	2026-03-22	Pharmacie De La Basilique	P11	5	Magasin
+BPF-4357-087	2026-03-22	Cabinet Haddad Conseil	P01	50	Site web
+BPF-4357-088	2026-03-22	Épicerie Nguyen Et Fils	P03	3	Téléphone
+BPF-4357-089	2026-03-24	restaurant LE  SAINT-DO	P03	1	Site web
+BPF-4357-090	2026-03-24	Pharmacie De La Basilique	P11	20	Magasin
+BPF-4357-091	2026-03-26	CRÈCHE les  PETITS pas	P10	10	Téléphone
+BPF-4357-092	2026-03-27	Clinique Vétérinaire Du Canal	P03	2	Magasin
+BPF-4357-093	2026-03-29	Épicerie Nguyen Et Fils	P01	20	Téléphone
+BPF-4357-094	2026-03-29	 épicerie nguyen ET  FILS	P04	2	Téléphone
+BPF-4357-095	2026-03-30	AUTO-ÉCOLE CAMARA  	P08	1	Téléphone
+BPF-4357-096	2026-03-30	Épicerie Nguyen Et Fils	P08	1	Téléphone
+BPF-4357-097	2026-03-31	menuiserie bouzid  	P06	4	Magasin
+BPF-4357-098	2026-04-01	Restaurant Le Saint-Do	P01	100	Site web
+BPF-4357-099	2026-04-03	Cabinet Haddad Conseil	P03	3	Téléphone
+BPF-4357-100	2026-04-04	 AUTO-ÉCOLE  CAMARA  	P04	2	Magasin
+BPF-4357-101	2026-04-04	auto-école camara	P04	2	Magasin
+BPF-4357-102	2026-04-06	clinique vétérinaire DU canal  	P10	10	Magasin
+BPF-4357-103	2026-04-07	 cabinet haddad  conseil	P02	4	Site web
+BPF-4357-104	2026-04-09	Restaurant Le Saint-Do	P10	10	Magasin
+BPF-4357-105	2026-04-09	 ÉPICERIE NGUYEN ET FILS	P03	1	Magasin
+BPF-4357-106	2026-04-10	restaurant le saint-do	P03	5	Site web
+BPF-4357-107	2026-04-10	Garage Diallo Auto	P08	3	Téléphone
+BPF-4357-108	2026-04-11	hôtel  les tilleuls	P10	5	Site web
+BPF-4357-109	2026-04-11	 MENUISERIE BOUZID	P09	1	Magasin
+BPF-4357-110	2026-04-13	Coiffure L'instant	P07	5	Site web
+BPF-4357-111	2026-04-13	 ÉPICERIE NGUYEN ET  FILS	P11	40	Téléphone
+BPF-4357-112	2026-04-14	Restaurant Le Saint-Do	P11	40	Magasin
+BPF-4357-113	2026-04-15	Auto-École Camara	P05	1	Magasin
+BPF-4357-114	2026-04-15	Auto-École Camara	P03	6	Site web
+BPF-4357-115	2026-04-15	TRANSPORTS  KAYA  	P05	1	Magasin
+BPF-4357-116	2026-04-16	Cabinet Haddad Conseil	P07	3	Site web
+BPF-4357-117	2026-04-23	HÔTEL LES TILLEULS	P05	3	Site web
+BPF-4357-118	2026-04-23	Auto-École Camara	P10	10	Magasin
+BPF-4357-119	2026-04-24	pharmacie de LA BASILIQUE	P05	1	Magasin
+BPF-4357-120	2026-04-28	Hôtel Les Tilleuls	P03	3	Site web
+BPF-4357-121	2026-04-30	menuiserie  BOUZID	P11	50	Magasin
+BPF-4357-122	2026-05-01	Menuiserie Bouzid	P10	30	Téléphone
+BPF-4357-123	2026-05-02	épicerie NGUYEN et FILS	P11	20	Magasin
+BPF-4357-124	2026-05-02	 hôtel  les tilleuls	P07	1	Magasin
+BPF-4357-125	2026-05-03	Épicerie Nguyen Et Fils	P04	1	Magasin
+BPF-4357-126	2026-05-04	 MENUISERIE BOUZID	P05	1	Téléphone
+BPF-4357-127	2026-05-04	Coiffure L'instant	P06	4	Site web
+BPF-4357-128	2026-05-04	Épicerie Nguyen Et Fils	P05	1	Site web
+BPF-4357-129	2026-05-04	Auto-École Camara	P03	1	Site web
+BPF-4357-130	2026-05-04	Auto-École Camara	P03	1	Magasin
+BPF-4357-131	2026-05-05	restaurant LE SAINT-DO  	P09	1	Magasin
+BPF-4357-132	2026-05-06	MENUISERIE  BOUZID  	P09	4	Site web
+BPF-4357-133	2026-05-07	coiffure  l'instant	P01	10	Site web
+BPF-4357-134	2026-05-09	menuiserie  bouzid	P08	5	Site web
+BPF-4357-135	2026-05-10	Cabinet Haddad Conseil	P05	1	Téléphone
+BPF-4357-136	2026-05-11	Épicerie Nguyen Et Fils	P11	20	Magasin
+BPF-4357-137	2026-05-11	cabinet HADDAD CONSEIL	P06	1	Site web
+BPF-4357-138	2026-05-11	ÉPICERIE NGUYEN ET FILS	P02	2	Téléphone
+BPF-4357-139	2026-05-13	Menuiserie Bouzid	P10	20	Téléphone
+BPF-4357-140	2026-05-13	Coiffure L'instant	P10	5	Magasin
+BPF-4357-141	2026-05-13	HÔTEL LES TILLEULS  	P03	5	Magasin
+BPF-4357-142	2026-05-14	auto-école  camara	P03	10	Magasin
+BPF-4357-143	2026-05-14	CABINET HADDAD  CONSEIL  	P02	10	Magasin
+BPF-4357-144	2026-05-14	 épicerie nguyen et fils	P01	100	Site web
+BPF-4357-145	2026-05-15	menuiserie bouzid	P03	3	Site web
+BPF-4357-146	2026-05-17	Cabinet Haddad Conseil	P02	1	Magasin
+BPF-4357-147	2026-05-17	MENUISERIE BOUZID	P10	20	Site web
+BPF-4357-148	2026-05-20	COIFFURE  L'INSTANT	P01	40	Téléphone
+BPF-4357-149	2026-05-21	MENUISERIE bouzid	P04	1	Site web
+BPF-4357-150	2026-05-26	Restaurant Le Saint-Do	P02	10	Site web
+BPF-4357-151	2026-05-31	Pharmacie De La Basilique	P10	2	Téléphone
+BPF-4357-152	2026-06-01	épicerie nguyen ET fils	P04	1	Site web
+BPF-4357-153	2026-06-01	Épicerie Nguyen Et Fils	P07	2	Site web
+BPF-4357-154	2026-06-01	coiffure l'instant	P03	1	Site web
+BPF-4357-155	2026-06-04	AUTO-ÉCOLE CAMARA	P03	4	Magasin
+BPF-4357-156	2026-06-04	restaurant LE saint-do	P10	2	Téléphone
+BPF-4357-157	2026-06-04	AUTO-ÉCOLE  CAMARA  	P11	5	Magasin
+BPF-4357-158	2026-06-05	Hôtel Les Tilleuls	P10	2	Magasin
+BPF-4357-159	2026-06-06	COIFFURE L'INSTANT	P02	10	Site web
+BPF-4357-160	2026-06-08	Restaurant Le Saint-Do	P03	4	Magasin
+BPF-4357-161	2026-06-08	 CRÈCHE  LES PETITS PAS	P04	1	Site web
+BPF-4357-162	2026-06-10	auto-école  camara	P01	25	Magasin
+BPF-4357-163	2026-06-11	auto-école CAMARA  	P04	1	Magasin
+BPF-4357-164	2026-06-13	Restaurant Le Saint-Do	P06	3	Magasin
+BPF-4357-165	2026-06-13	Auto-École Camara	P03	1	Magasin
+BPF-4357-166	2026-06-14	Garage Diallo Auto	P04	1	Site web
+BPF-4357-167	2026-06-15	menuiserie  BOUZID  	P06	3	Magasin
+BPF-4357-168	2026-06-17	 épicerie nguyen et  fils	P03	4	Site web
+BPF-4357-169	2026-06-18	CABINET HADDAD CONSEIL	P07	3	Site web
+BPF-4357-170	2026-06-18	AUTO-ÉCOLE  CAMARA	P03	6	Magasin
+BPF-4357-171	2026-06-19	épicerie  nguyen ET fils	P11	20	Site web
+BPF-4357-172	2026-06-19	MENUISERIE  bouzid  	P10	2	Magasin
+BPF-4357-173	2026-06-20	Clinique Vétérinaire Du Canal	P08	2	Site web
+BPF-4357-174	2026-06-20	hôtel LES tilleuls	P02	2	Site web
+BPF-4357-175	2026-06-20	Restaurant Le Saint-Do	P01	50	Site web
+BPF-4357-176	2026-06-21	PHARMACIE DE LA BASILIQUE	P07	1	Magasin
+BPF-4357-177	2026-06-22	Hôtel Les Tilleuls	P10	5	Site web
+BPF-4357-178	2026-06-23	Épicerie Nguyen Et Fils	P07	1	Site web
+BPF-4357-179	2026-06-26	épicerie  nguyen et fils  	P02	3	Magasin
+BPF-4357-180	2026-06-27	menuiserie bouzid	P02	5	Magasin
+BPF-4357-181	2026-06-27	COIFFURE  L'INSTANT  	P04	2	Magasin
+BPF-4357-182	2026-06-28	Crèche Les Petits Pas	P06	2	Téléphone
+BPF-4357-183	2026-06-28	coiffure  l'instant  	P05	1	Magasin
+BPF-4357-184	2026-06-29	Restaurant Le Saint-Do	P10	5	Site web

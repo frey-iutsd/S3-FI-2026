@@ -1,0 +1,193 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-6955-001	2026-01-02	Laboratoire Analyses Plus	P03	3	Site web
+BPF-6955-002	2026-01-02	agence mercier immobilier  	P05	4	Magasin
+BPF-6955-003	2026-01-02	 coiffure  l'instant	P05	1	Téléphone
+BPF-6955-004	2026-01-02	Agence Mercier Immobilier	P07	5	Site web
+BPF-6955-005	2026-01-03	Pressing Moderne	P01	40	Téléphone
+BPF-6955-006	2026-01-04	Clinique Vétérinaire Du Canal	P11	20	Téléphone
+BPF-6955-007	2026-01-04	Clinique Vétérinaire Du Canal	P02	3	Téléphone
+BPF-6955-008	2026-01-05	Ferreira Rénovation	P02	2	Magasin
+BPF-6955-009	2026-01-06	agence mercier immobilier  	P10	20	Site web
+BPF-6955-010	2026-01-07	Coiffure L'instant	P08	8	Site web
+BPF-6955-011	2026-01-07	PRESSING MODERNE	P01	20	Magasin
+BPF-6955-012	2026-01-09	AGENCE MERCIER immobilier  	P11	40	Site web
+BPF-6955-013	2026-01-10	coiffure l'instant	P10	20	Magasin
+BPF-6955-014	2026-01-11	crèche  les petits pas  	P01	10	Site web
+BPF-6955-015	2026-01-13	Taxi Plaine Express	P05	1	Magasin
+BPF-6955-016	2026-01-14	bureau d'études LAMBERT	P02	4	Magasin
+BPF-6955-017	2026-01-14	crèche  les petits pas  	P05	2	Site web
+BPF-6955-018	2026-01-16	 TRANSPORTS kaya	P04	3	Magasin
+BPF-6955-019	2026-01-16	Clinique Vétérinaire Du Canal	P07	2	Site web
+BPF-6955-020	2026-01-16	agence  mercier immobilier	P03	6	Magasin
+BPF-6955-021	2026-01-23	Pressing Moderne	P03	2	Magasin
+BPF-6955-022	2026-01-24	Laboratoire Analyses Plus	P07	1	Magasin
+BPF-6955-023	2026-01-25	 AGENCE mercier IMMOBILIER	P11	20	Site web
+BPF-6955-024	2026-01-25	Cabinet Haddad Conseil	P05	1	Magasin
+BPF-6955-025	2026-01-26	 transports  kaya	P11	40	Magasin
+BPF-6955-026	2026-01-27	TAXI PLAINE  EXPRESS  	P07	1	Magasin
+BPF-6955-027	2026-02-01	Cabinet Haddad Conseil	P07	2	Magasin
+BPF-6955-028	2026-02-01	Crèche Les Petits Pas	P07	2	Site web
+BPF-6955-029	2026-02-02	Transports Kaya	P11	50	Magasin
+BPF-6955-030	2026-02-03	Cabinet Haddad Conseil	P10	10	Téléphone
+BPF-6955-031	2026-02-04	 coiffure l'instant	P01	10	Site web
+BPF-6955-032	2026-02-05	 BUREAU  D'ÉTUDES LAMBERT	P05	2	Téléphone
+BPF-6955-033	2026-02-05	bureau d'études lambert	P04	2	Magasin
+BPF-6955-034	2026-02-05	Taxi Plaine Express	P05	2	Site web
+BPF-6955-035	2026-02-06	PRESSING  MODERNE  	P01	40	Téléphone
+BPF-6955-036	2026-02-07	Clinique Vétérinaire Du Canal	P06	1	Site web
+BPF-6955-037	2026-02-07	pressing  MODERNE	P07	2	Site web
+BPF-6955-038	2026-02-07	Coiffure L'instant	P05	1	Site web
+BPF-6955-039	2026-02-08	BUREAU d'études lambert	P08	2	Site web
+BPF-6955-040	2026-02-09	Laboratoire Analyses Plus	P01	20	Magasin
+BPF-6955-041	2026-02-11	LABORATOIRE ANALYSES  PLUS	P09	1	Site web
+BPF-6955-042	2026-02-12	Cabinet Haddad Conseil	P08	10	Téléphone
+BPF-6955-043	2026-02-12	Cabinet Haddad Conseil	P02	5	Magasin
+BPF-6955-044	2026-02-14	BUREAU  D'ÉTUDES LAMBERT	P02	4	Téléphone
+BPF-6955-045	2026-02-14	clinique  VÉTÉRINAIRE du canal  	P08	5	Magasin
+BPF-6955-046	2026-02-14	ferreira  rénovation	P11	5	Téléphone
+BPF-6955-047	2026-02-14	Taxi Plaine Express	P01	20	Téléphone
+BPF-6955-048	2026-02-15	PRESSING moderne	P01	100	Magasin
+BPF-6955-049	2026-02-16	bureau d'études lambert	P02	2	Site web
+BPF-6955-050	2026-02-17	 coiffure l'instant	P03	6	Magasin
+BPF-6955-051	2026-02-17	bureau d'études  lambert	P04	2	Magasin
+BPF-6955-052	2026-02-18	 crèche les petits pas	P08	5	Site web
+BPF-6955-053	2026-02-21	Clinique Vétérinaire Du Canal	P05	2	Magasin
+BPF-6955-054	2026-02-24	coiffure  l'instant	P07	2	Magasin
+BPF-6955-055	2026-02-24	 cabinet haddad CONSEIL  	P03	4	Magasin
+BPF-6955-056	2026-02-25	 coiffure  l'instant	P07	3	Téléphone
+BPF-6955-057	2026-02-25	Taxi Plaine Express	P05	1	Téléphone
+BPF-6955-058	2026-02-25	Laboratoire Analyses Plus	P03	5	Téléphone
+BPF-6955-059	2026-02-26	Ferreira Rénovation	P01	40	Site web
+BPF-6955-060	2026-02-26	taxi plaine EXPRESS	P05	3	Téléphone
+BPF-6955-061	2026-02-27	Ferreira Rénovation	P09	2	Site web
+BPF-6955-062	2026-02-28	 BUREAU D'ÉTUDES LAMBERT	P04	3	Magasin
+BPF-6955-063	2026-02-28	Pressing Moderne	P05	1	Magasin
+BPF-6955-064	2026-02-28	Laboratoire Analyses Plus	P09	1	Magasin
+BPF-6955-065	2026-02-28	Agence Mercier Immobilier	P06	3	Téléphone
+BPF-6955-066	2026-03-01	 COIFFURE L'INSTANT  	P01	100	Téléphone
+BPF-6955-067	2026-03-02	Clinique Vétérinaire Du Canal	P11	10	Site web
+BPF-6955-068	2026-03-03	laboratoire ANALYSES plus	P01	25	Magasin
+BPF-6955-069	2026-03-03	CLINIQUE vétérinaire DU  canal  	P03	3	Site web
+BPF-6955-070	2026-03-05	LABORATOIRE ANALYSES PLUS  	P10	5	Site web
+BPF-6955-071	2026-03-06	Laboratoire Analyses Plus	P02	5	Magasin
+BPF-6955-072	2026-03-06	Pressing Moderne	P01	25	Magasin
+BPF-6955-073	2026-03-07	 COIFFURE L'INSTANT	P04	1	Site web
+BPF-6955-074	2026-03-07	Clinique Vétérinaire Du Canal	P09	6	Magasin
+BPF-6955-075	2026-03-07	coiffure l'instant	P07	2	Site web
+BPF-6955-076	2026-03-08	taxi  PLAINE express	P01	25	Site web
+BPF-6955-077	2026-03-09	CRÈCHE LES PETITS  PAS	P05	1	Magasin
+BPF-6955-078	2026-03-11	Agence Mercier Immobilier	P07	3	Téléphone
+BPF-6955-079	2026-03-11	Clinique Vétérinaire Du Canal	P07	2	Magasin
+BPF-6955-080	2026-03-11	TAXI PLAINE  EXPRESS	P10	30	Magasin
+BPF-6955-081	2026-03-12	clinique vétérinaire du canal	P07	1	Magasin
+BPF-6955-082	2026-03-13	transports  kaya	P02	3	Site web
+BPF-6955-083	2026-03-15	Clinique Vétérinaire Du Canal	P01	25	Téléphone
+BPF-6955-084	2026-03-16	coiffure l'instant	P07	2	Site web
+BPF-6955-085	2026-03-18	Menuiserie Bouzid	P05	1	Magasin
+BPF-6955-086	2026-03-20	Laboratoire Analyses Plus	P07	2	Téléphone
+BPF-6955-087	2026-03-22	Coiffure L'instant	P01	10	Magasin
+BPF-6955-088	2026-03-22	Agence Mercier Immobilier	P04	2	Magasin
+BPF-6955-089	2026-03-23	 ferreira rénovation  	P08	8	Magasin
+BPF-6955-090	2026-03-23	laboratoire analyses  plus	P10	2	Site web
+BPF-6955-091	2026-03-24	 CABINET HADDAD CONSEIL	P10	10	Site web
+BPF-6955-092	2026-03-27	 AGENCE MERCIER IMMOBILIER	P11	20	Magasin
+BPF-6955-093	2026-03-27	Pressing Moderne	P05	3	Site web
+BPF-6955-094	2026-03-27	 pressing moderne	P05	3	Site web
+BPF-6955-095	2026-03-28	 laboratoire analyses plus	P10	10	Site web
+BPF-6955-096	2026-03-28	CRÈCHE LES PETITS PAS	P02	1	Téléphone
+BPF-6955-097	2026-04-01	Cabinet Haddad Conseil	P01	20	Téléphone
+BPF-6955-098	2026-04-02	Agence Mercier Immobilier	P11	40	Site web
+BPF-6955-099	2026-04-02	COIFFURE L'INSTANT  	P05	3	Magasin
+BPF-6955-100	2026-04-03	clinique vétérinaire du  canal	P04	2	Magasin
+BPF-6955-101	2026-04-03	laboratoire analyses plus	P01	100	Magasin
+BPF-6955-102	2026-04-03	menuiserie  BOUZID  	P05	3	Magasin
+BPF-6955-103	2026-04-04	clinique VÉTÉRINAIRE du CANAL  	P06	1	Téléphone
+BPF-6955-104	2026-04-05	Bureau D'études Lambert	P01	10	Site web
+BPF-6955-105	2026-04-07	Cabinet Haddad Conseil	P01	20	Téléphone
+BPF-6955-106	2026-04-08	 bureau d'études lambert	P02	5	Magasin
+BPF-6955-107	2026-04-09	agence mercier  immobilier	P11	10	Site web
+BPF-6955-108	2026-04-09	Clinique Vétérinaire Du Canal	P10	10	Téléphone
+BPF-6955-109	2026-04-09	Laboratoire Analyses Plus	P03	4	Magasin
+BPF-6955-110	2026-04-09	 AGENCE MERCIER IMMOBILIER  	P01	40	Téléphone
+BPF-6955-111	2026-04-10	Pressing Moderne	P01	10	Magasin
+BPF-6955-112	2026-04-11	TAXI  PLAINE EXPRESS	P03	1	Magasin
+BPF-6955-113	2026-04-11	Pressing Moderne	P05	4	Magasin
+BPF-6955-114	2026-04-11	laboratoire analyses plus	P01	5	Site web
+BPF-6955-115	2026-04-12	Cabinet Haddad Conseil	P02	3	Magasin
+BPF-6955-116	2026-04-13	Cabinet Haddad Conseil	P03	2	Magasin
+BPF-6955-117	2026-04-15	MENUISERIE BOUZID	P08	2	Magasin
+BPF-6955-118	2026-04-15	pressing  moderne	P11	10	Site web
+BPF-6955-119	2026-04-17	agence mercier immobilier  	P11	20	Site web
+BPF-6955-120	2026-04-18	LABORATOIRE ANALYSES PLUS  	P07	1	Magasin
+BPF-6955-121	2026-04-19	TAXI  plaine EXPRESS  	P01	10	Site web
+BPF-6955-122	2026-04-23	cabinet haddad conseil	P05	4	Magasin
+BPF-6955-123	2026-04-23	Coiffure L'instant	P07	2	Magasin
+BPF-6955-124	2026-04-23	Cabinet Haddad Conseil	P01	5	Téléphone
+BPF-6955-125	2026-04-24	 agence  mercier immobilier	P08	3	Site web
+BPF-6955-126	2026-04-26	Agence Mercier Immobilier	P01	100	Magasin
+BPF-6955-127	2026-04-27	Taxi Plaine Express	P10	2	Magasin
+BPF-6955-128	2026-04-29	CLINIQUE vétérinaire DU CANAL	P01	50	Téléphone
+BPF-6955-129	2026-04-29	FERREIRA RÉNOVATION	P03	3	Téléphone
+BPF-6955-130	2026-05-01	Ferreira Rénovation	P09	8	Site web
+BPF-6955-131	2026-05-02	Cabinet Haddad Conseil	P01	100	Magasin
+BPF-6955-132	2026-05-03	Cabinet Haddad Conseil	P05	4	Magasin
+BPF-6955-133	2026-05-04	 cabinet haddad conseil	P06	3	Magasin
+BPF-6955-134	2026-05-04	pressing moderne  	P06	1	Magasin
+BPF-6955-135	2026-05-06	clinique vétérinaire  du canal  	P08	10	Magasin
+BPF-6955-136	2026-05-06	coiffure l'instant	P10	20	Site web
+BPF-6955-137	2026-05-07	Pressing Moderne	P11	20	Site web
+BPF-6955-138	2026-05-08	Taxi Plaine Express	P03	4	Site web
+BPF-6955-139	2026-05-08	 cabinet haddad conseil	P08	2	Magasin
+BPF-6955-140	2026-05-09	 BUREAU D'ÉTUDES LAMBERT	P10	2	Téléphone
+BPF-6955-141	2026-05-10	PRESSING MODERNE	P09	2	Site web
+BPF-6955-142	2026-05-12	Agence Mercier Immobilier	P05	4	Téléphone
+BPF-6955-143	2026-05-13	coiffure  l'instant	P11	5	Site web
+BPF-6955-144	2026-05-14	Laboratoire Analyses Plus	P06	1	Site web
+BPF-6955-145	2026-05-14	laboratoire  analyses plus	P08	10	Magasin
+BPF-6955-146	2026-05-15	 agence mercier immobilier  	P03	1	Magasin
+BPF-6955-147	2026-05-15	 CRÈCHE LES petits pas	P02	2	Site web
+BPF-6955-148	2026-05-16	Menuiserie Bouzid	P02	5	Téléphone
+BPF-6955-149	2026-05-16	 FERREIRA RÉNOVATION	P05	2	Téléphone
+BPF-6955-150	2026-05-18	Transports Kaya	P09	2	Magasin
+BPF-6955-151	2026-05-19	laboratoire analyses plus	P11	50	Magasin
+BPF-6955-152	2026-05-20	Coiffure L'instant	P06	2	Site web
+BPF-6955-153	2026-05-21	 agence mercier  immobilier	P11	40	Téléphone
+BPF-6955-154	2026-05-21	TRANSPORTS KAYA	P05	1	Site web
+BPF-6955-155	2026-05-23	Clinique Vétérinaire Du Canal	P01	100	Magasin
+BPF-6955-156	2026-05-23	Laboratoire Analyses Plus	P01	40	Site web
+BPF-6955-157	2026-05-23	 agence mercier immobilier	P05	1	Magasin
+BPF-6955-158	2026-05-24	Taxi Plaine Express	P06	2	Site web
+BPF-6955-159	2026-05-26	Cabinet Haddad Conseil	P09	2	Téléphone
+BPF-6955-160	2026-05-28	coiffure  l'instant	P06	1	Magasin
+BPF-6955-161	2026-05-30	Agence Mercier Immobilier	P11	40	Téléphone
+BPF-6955-162	2026-05-30	menuiserie  BOUZID	P05	1	Magasin
+BPF-6955-163	2026-05-30	Laboratoire Analyses Plus	P04	1	Site web
+BPF-6955-164	2026-05-31	pressing moderne	P02	4	Magasin
+BPF-6955-165	2026-06-01	Laboratoire Analyses Plus	P01	100	Téléphone
+BPF-6955-166	2026-06-02	laboratoire ANALYSES PLUS	P02	4	Téléphone
+BPF-6955-167	2026-06-04	CLINIQUE VÉTÉRINAIRE DU  CANAL	P07	5	Site web
+BPF-6955-168	2026-06-04	Pressing Moderne	P11	20	Site web
+BPF-6955-169	2026-06-04	taxi PLAINE express	P05	1	Magasin
+BPF-6955-170	2026-06-05	BUREAU D'ÉTUDES LAMBERT  	P06	2	Site web
+BPF-6955-171	2026-06-05	Ferreira Rénovation	P08	3	Site web
+BPF-6955-172	2026-06-05	Clinique Vétérinaire Du Canal	P11	40	Magasin
+BPF-6955-173	2026-06-09	pressing  moderne  	P11	5	Site web
+BPF-6955-174	2026-06-10	pressing  moderne	P06	2	Site web
+BPF-6955-175	2026-06-11	Laboratoire Analyses Plus	P08	1	Magasin
+BPF-6955-176	2026-06-12	taxi plaine express	P05	2	Téléphone
+BPF-6955-177	2026-06-12	Cabinet Haddad Conseil	P04	2	Magasin
+BPF-6955-178	2026-06-13	Cabinet Haddad Conseil	P05	2	Site web
+BPF-6955-179	2026-06-13	Crèche Les Petits Pas	P08	2	Téléphone
+BPF-6955-180	2026-06-16	clinique  vétérinaire du canal	P11	50	Site web
+BPF-6955-181	2026-06-16	crèche les petits pas	P07	2	Magasin
+BPF-6955-182	2026-06-17	CABINET HADDAD  CONSEIL  	P07	5	Site web
+BPF-6955-183	2026-06-17	 CABINET HADDAD CONSEIL  	P01	10	Téléphone
+BPF-6955-184	2026-06-18	MENUISERIE BOUZID	P08	8	Téléphone
+BPF-6955-185	2026-06-24	BUREAU D'ÉTUDES lambert	P02	10	Téléphone
+BPF-6955-186	2026-06-24	laboratoire  analyses plus	P05	1	Magasin
+BPF-6955-187	2026-06-25	 LABORATOIRE  ANALYSES plus	P08	5	Site web
+BPF-6955-188	2026-06-27	Cabinet Haddad Conseil	P08	5	Magasin
+BPF-6955-189	2026-06-27	LABORATOIRE ANALYSES PLUS  	P05	3	Site web
+BPF-6955-190	2026-06-28	Cabinet Haddad Conseil	P06	3	Magasin
+BPF-6955-191	2026-06-29	laboratoire ANALYSES PLUS	P04	2	Site web
+BPF-6955-192	2026-06-29	LABORATOIRE analyses  PLUS  	P01	10	Téléphone

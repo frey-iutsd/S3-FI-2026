@@ -1,0 +1,208 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-7916-001	2026-01-03	Menuiserie Bouzid	P02	2	Site web
+BPF-7916-002	2026-01-03	Ferreira Rénovation	P09	1	Magasin
+BPF-7916-003	2026-01-04	traiteur  saveurs d'asie  	P05	3	Téléphone
+BPF-7916-004	2026-01-04	Pressing Moderne	P09	6	Téléphone
+BPF-7916-005	2026-01-04	bureau d'études lambert	P06	1	Magasin
+BPF-7916-006	2026-01-07	BUREAU d'études lambert	P06	2	Site web
+BPF-7916-007	2026-01-08	Hôtel Les Tilleuls	P10	2	Site web
+BPF-7916-008	2026-01-08	Optique Rousseau	P01	50	Téléphone
+BPF-7916-009	2026-01-08	ferreira rénovation	P10	10	Magasin
+BPF-7916-010	2026-01-10	Hôtel Les Tilleuls	P04	4	Site web
+BPF-7916-011	2026-01-11	 bureau D'ÉTUDES LAMBERT	P07	5	Magasin
+BPF-7916-012	2026-01-12	coiffure l'instant  	P04	2	Téléphone
+BPF-7916-013	2026-01-13	Hôtel Les Tilleuls	P07	3	Téléphone
+BPF-7916-014	2026-01-14	BOULANGERIE LE FOURNIL	P06	1	Magasin
+BPF-7916-015	2026-01-15	Pressing Moderne	P10	10	Magasin
+BPF-7916-016	2026-01-16	AGENCE MERCIER  IMMOBILIER  	P10	10	Site web
+BPF-7916-017	2026-01-16	garage diallo auto	P04	6	Magasin
+BPF-7916-018	2026-01-17	Bureau D'études Lambert	P06	4	Site web
+BPF-7916-019	2026-01-20	pressing moderne	P06	3	Téléphone
+BPF-7916-020	2026-01-20	 librairie  FOLIES D'ENCRE  	P02	1	Site web
+BPF-7916-021	2026-01-21	Menuiserie Bouzid	P04	3	Magasin
+BPF-7916-022	2026-01-23	garage diallo  auto	P10	20	Magasin
+BPF-7916-023	2026-01-23	Traiteur Saveurs D'asie	P05	2	Magasin
+BPF-7916-024	2026-01-23	Hôtel Les Tilleuls	P11	5	Magasin
+BPF-7916-025	2026-01-24	 boulangerie le fournil	P11	50	Site web
+BPF-7916-026	2026-01-24	BOULANGERIE LE FOURNIL	P10	10	Magasin
+BPF-7916-027	2026-01-25	optique  rousseau	P07	1	Magasin
+BPF-7916-028	2026-01-25	Librairie Folies D'encre	P07	2	Magasin
+BPF-7916-029	2026-01-26	Ferreira Rénovation	P06	2	Téléphone
+BPF-7916-030	2026-01-27	LIBRAIRIE FOLIES D'ENCRE  	P01	25	Site web
+BPF-7916-031	2026-01-28	bureau d'études  lambert	P05	4	Site web
+BPF-7916-032	2026-01-29	Boulangerie Le Fournil	P04	3	Téléphone
+BPF-7916-033	2026-01-30	bureau d'études lambert	P07	2	Magasin
+BPF-7916-034	2026-01-31	 pressing  moderne	P03	2	Magasin
+BPF-7916-035	2026-01-31	pressing  MODERNE  	P06	2	Magasin
+BPF-7916-036	2026-01-31	Agence Mercier Immobilier	P05	4	Téléphone
+BPF-7916-037	2026-02-02	Agence Mercier Immobilier	P04	3	Téléphone
+BPF-7916-038	2026-02-03	boulangerie LE fournil  	P07	1	Téléphone
+BPF-7916-039	2026-02-03	coiffure  l'instant	P06	4	Magasin
+BPF-7916-040	2026-02-03	Ferreira Rénovation	P04	6	Téléphone
+BPF-7916-041	2026-02-04	Menuiserie Bouzid	P08	1	Téléphone
+BPF-7916-042	2026-02-05	agence  mercier immobilier	P04	1	Téléphone
+BPF-7916-043	2026-02-05	traiteur saveurs d'asie	P06	2	Site web
+BPF-7916-044	2026-02-06	BUREAU D'ÉTUDES  LAMBERT	P02	5	Téléphone
+BPF-7916-045	2026-02-06	hôtel  les tilleuls  	P10	10	Téléphone
+BPF-7916-046	2026-02-06	 bureau d'études lambert	P11	10	Magasin
+BPF-7916-047	2026-02-07	FERREIRA  RÉNOVATION  	P06	2	Site web
+BPF-7916-048	2026-02-07	 TRAITEUR SAVEURS D'ASIE	P05	2	Magasin
+BPF-7916-049	2026-02-08	BUREAU  D'ÉTUDES LAMBERT	P10	2	Téléphone
+BPF-7916-050	2026-02-08	agence  mercier immobilier	P05	4	Magasin
+BPF-7916-051	2026-02-09	TRAITEUR SAVEURS D'ASIE  	P07	2	Magasin
+BPF-7916-052	2026-02-09	Coiffure L'instant	P03	1	Magasin
+BPF-7916-053	2026-02-09	Garage Diallo Auto	P07	3	Magasin
+BPF-7916-054	2026-02-11	Bureau D'études Lambert	P02	3	Magasin
+BPF-7916-055	2026-02-13	Ferreira Rénovation	P10	2	Magasin
+BPF-7916-056	2026-02-13	Coiffure L'instant	P07	2	Site web
+BPF-7916-057	2026-02-14	Optique Rousseau	P05	2	Magasin
+BPF-7916-058	2026-02-15	 optique  rousseau	P10	10	Site web
+BPF-7916-059	2026-02-16	Ferreira Rénovation	P01	10	Site web
+BPF-7916-060	2026-02-19	 coiffure l'instant	P08	5	Site web
+BPF-7916-061	2026-02-19	 bureau d'études lambert	P02	2	Magasin
+BPF-7916-062	2026-02-21	 LIBRAIRIE FOLIES D'ENCRE  	P01	10	Téléphone
+BPF-7916-063	2026-02-22	Bureau D'études Lambert	P09	2	Téléphone
+BPF-7916-064	2026-02-24	 BOULANGERIE LE FOURNIL	P06	1	Magasin
+BPF-7916-065	2026-02-25	 traiteur saveurs d'asie	P10	10	Site web
+BPF-7916-066	2026-02-25	Ferreira Rénovation	P07	5	Téléphone
+BPF-7916-067	2026-02-26	Bureau D'études Lambert	P07	1	Magasin
+BPF-7916-068	2026-02-26	Garage Diallo Auto	P07	1	Magasin
+BPF-7916-069	2026-02-26	bureau  D'ÉTUDES LAMBERT	P03	2	Site web
+BPF-7916-070	2026-02-27	Menuiserie Bouzid	P02	4	Téléphone
+BPF-7916-071	2026-02-28	LIBRAIRIE FOLIES  D'ENCRE	P05	1	Magasin
+BPF-7916-072	2026-02-28	Librairie Folies D'encre	P06	4	Site web
+BPF-7916-073	2026-02-28	OPTIQUE ROUSSEAU  	P02	5	Magasin
+BPF-7916-074	2026-03-01	Traiteur Saveurs D'asie	P06	4	Magasin
+BPF-7916-075	2026-03-02	Agence Mercier Immobilier	P10	30	Magasin
+BPF-7916-076	2026-03-05	LIBRAIRIE folies  D'ENCRE	P01	10	Site web
+BPF-7916-077	2026-03-05	Ferreira Rénovation	P08	1	Téléphone
+BPF-7916-078	2026-03-06	 librairie folies  D'ENCRE	P11	50	Magasin
+BPF-7916-079	2026-03-06	Librairie Folies D'encre	P01	20	Magasin
+BPF-7916-080	2026-03-07	Pressing Moderne	P05	3	Magasin
+BPF-7916-081	2026-03-08	Traiteur Saveurs D'asie	P04	2	Magasin
+BPF-7916-082	2026-03-10	Librairie Folies D'encre	P06	3	Téléphone
+BPF-7916-083	2026-03-10	Coiffure L'instant	P10	20	Magasin
+BPF-7916-084	2026-03-10	Menuiserie Bouzid	P06	3	Magasin
+BPF-7916-085	2026-03-11	agence mercier immobilier	P02	2	Magasin
+BPF-7916-086	2026-03-12	Garage Diallo Auto	P03	2	Site web
+BPF-7916-087	2026-03-13	 traiteur saveurs D'ASIE  	P05	3	Magasin
+BPF-7916-088	2026-03-13	Bureau D'études Lambert	P03	5	Magasin
+BPF-7916-089	2026-03-14	Librairie Folies D'encre	P11	40	Téléphone
+BPF-7916-090	2026-03-14	FERREIRA RÉNOVATION  	P05	1	Magasin
+BPF-7916-091	2026-03-15	 OPTIQUE  ROUSSEAU	P02	5	Téléphone
+BPF-7916-092	2026-03-16	Boulangerie Le Fournil	P09	8	Magasin
+BPF-7916-093	2026-03-16	Garage Diallo Auto	P04	2	Téléphone
+BPF-7916-094	2026-03-18	BOULANGERIE LE FOURNIL	P02	4	Magasin
+BPF-7916-095	2026-03-19	Coiffure L'instant	P04	3	Site web
+BPF-7916-096	2026-03-21	Ferreira Rénovation	P11	50	Site web
+BPF-7916-097	2026-03-21	Menuiserie Bouzid	P11	40	Site web
+BPF-7916-098	2026-03-22	Agence Mercier Immobilier	P03	2	Magasin
+BPF-7916-099	2026-03-23	Librairie Folies D'encre	P06	2	Magasin
+BPF-7916-100	2026-03-23	Optique Rousseau	P09	6	Site web
+BPF-7916-101	2026-03-23	Traiteur Saveurs D'asie	P06	3	Téléphone
+BPF-7916-102	2026-03-24	AGENCE MERCIER IMMOBILIER	P04	1	Téléphone
+BPF-7916-103	2026-03-24	 librairie  folies d'encre	P04	1	Magasin
+BPF-7916-104	2026-03-25	Traiteur Saveurs D'asie	P11	40	Magasin
+BPF-7916-105	2026-03-26	Librairie Folies D'encre	P10	10	Site web
+BPF-7916-106	2026-03-29	 pressing moderne	P04	2	Site web
+BPF-7916-107	2026-03-29	Boulangerie Le Fournil	P05	1	Magasin
+BPF-7916-108	2026-03-30	 MENUISERIE BOUZID	P07	1	Magasin
+BPF-7916-109	2026-03-31	Traiteur Saveurs D'asie	P08	2	Site web
+BPF-7916-110	2026-03-31	Bureau D'études Lambert	P11	5	Magasin
+BPF-7916-111	2026-03-31	BUREAU d'études LAMBERT	P11	50	Site web
+BPF-7916-112	2026-04-02	TRAITEUR SAVEURS D'ASIE	P02	3	Téléphone
+BPF-7916-113	2026-04-04	FERREIRA  rénovation	P05	3	Site web
+BPF-7916-114	2026-04-05	Traiteur Saveurs D'asie	P01	10	Site web
+BPF-7916-115	2026-04-05	agence  mercier immobilier  	P09	2	Téléphone
+BPF-7916-116	2026-04-05	menuiserie  bouzid	P01	5	Site web
+BPF-7916-117	2026-04-06	 boulangerie le  fournil	P04	4	Magasin
+BPF-7916-118	2026-04-07	Agence Mercier Immobilier	P07	1	Site web
+BPF-7916-119	2026-04-08	LIBRAIRIE  FOLIES D'ENCRE	P02	2	Téléphone
+BPF-7916-120	2026-04-08	 bureau  d'études lambert	P07	2	Téléphone
+BPF-7916-121	2026-04-10	Librairie Folies D'encre	P10	2	Téléphone
+BPF-7916-122	2026-04-11	Optique Rousseau	P03	4	Magasin
+BPF-7916-123	2026-04-12	 LIBRAIRIE folies d'encre	P10	30	Téléphone
+BPF-7916-124	2026-04-14	GARAGE DIALLO  AUTO	P06	1	Téléphone
+BPF-7916-125	2026-04-14	Bureau D'études Lambert	P03	1	Magasin
+BPF-7916-126	2026-04-16	 bureau  d'études lambert	P04	4	Téléphone
+BPF-7916-127	2026-04-16	hôtel les tilleuls	P10	2	Magasin
+BPF-7916-128	2026-04-17	Menuiserie Bouzid	P04	2	Magasin
+BPF-7916-129	2026-04-17	garage diallo auto	P11	50	Magasin
+BPF-7916-130	2026-04-18	Librairie Folies D'encre	P07	2	Magasin
+BPF-7916-131	2026-04-20	agence mercier immobilier	P06	3	Site web
+BPF-7916-132	2026-04-20	LIBRAIRIE FOLIES d'encre	P07	1	Magasin
+BPF-7916-133	2026-04-22	Optique Rousseau	P08	2	Magasin
+BPF-7916-134	2026-04-26	Menuiserie Bouzid	P11	20	Site web
+BPF-7916-135	2026-04-26	Traiteur Saveurs D'asie	P02	10	Magasin
+BPF-7916-136	2026-04-27	Agence Mercier Immobilier	P11	50	Téléphone
+BPF-7916-137	2026-04-27	Traiteur Saveurs D'asie	P03	4	Magasin
+BPF-7916-138	2026-04-28	AGENCE MERCIER IMMOBILIER  	P05	1	Téléphone
+BPF-7916-139	2026-05-01	Bureau D'études Lambert	P10	2	Magasin
+BPF-7916-140	2026-05-01	 bureau d'études LAMBERT	P02	10	Téléphone
+BPF-7916-141	2026-05-01	Agence Mercier Immobilier	P05	2	Magasin
+BPF-7916-142	2026-05-02	 AGENCE MERCIER IMMOBILIER  	P05	2	Téléphone
+BPF-7916-143	2026-05-05	TRAITEUR SAVEURS D'ASIE  	P10	10	Site web
+BPF-7916-144	2026-05-07	Garage Diallo Auto	P04	2	Site web
+BPF-7916-145	2026-05-07	 coiffure l'instant	P05	1	Magasin
+BPF-7916-146	2026-05-09	garage diallo AUTO	P11	20	Magasin
+BPF-7916-147	2026-05-09	Agence Mercier Immobilier	P01	5	Téléphone
+BPF-7916-148	2026-05-09	Agence Mercier Immobilier	P07	1	Téléphone
+BPF-7916-149	2026-05-11	Pressing Moderne	P02	5	Magasin
+BPF-7916-150	2026-05-13	GARAGE DIALLO  auto	P05	1	Magasin
+BPF-7916-151	2026-05-13	 PRESSING  MODERNE	P11	50	Téléphone
+BPF-7916-152	2026-05-14	Coiffure L'instant	P11	20	Magasin
+BPF-7916-153	2026-05-14	Pressing Moderne	P11	5	Téléphone
+BPF-7916-154	2026-05-14	Traiteur Saveurs D'asie	P02	2	Site web
+BPF-7916-155	2026-05-15	FERREIRA  rénovation  	P03	5	Téléphone
+BPF-7916-156	2026-05-16	MENUISERIE BOUZID	P11	5	Téléphone
+BPF-7916-157	2026-05-17	Ferreira Rénovation	P03	3	Magasin
+BPF-7916-158	2026-05-17	bureau d'études  lambert	P08	5	Magasin
+BPF-7916-159	2026-05-18	Pressing Moderne	P08	2	Site web
+BPF-7916-160	2026-05-21	traiteur  saveurs d'asie	P04	4	Site web
+BPF-7916-161	2026-05-22	PRESSING  MODERNE	P04	2	Magasin
+BPF-7916-162	2026-05-22	Garage Diallo Auto	P02	4	Téléphone
+BPF-7916-163	2026-05-24	Garage Diallo Auto	P05	2	Téléphone
+BPF-7916-164	2026-05-24	OPTIQUE rousseau	P01	5	Site web
+BPF-7916-165	2026-05-24	 pressing moderne	P04	1	Site web
+BPF-7916-166	2026-05-24	HÔTEL LES TILLEULS	P10	10	Site web
+BPF-7916-167	2026-05-25	TRAITEUR SAVEURS D'ASIE	P04	2	Site web
+BPF-7916-168	2026-05-25	Librairie Folies D'encre	P07	1	Magasin
+BPF-7916-169	2026-05-25	Boulangerie Le Fournil	P06	2	Magasin
+BPF-7916-170	2026-05-27	Garage Diallo Auto	P03	4	Site web
+BPF-7916-171	2026-05-28	Bureau D'études Lambert	P06	2	Téléphone
+BPF-7916-172	2026-05-30	TRAITEUR SAVEURS D'ASIE	P04	4	Magasin
+BPF-7916-173	2026-05-30	 menuiserie bouzid	P06	2	Magasin
+BPF-7916-174	2026-05-31	BOULANGERIE  LE FOURNIL  	P01	5	Magasin
+BPF-7916-175	2026-05-31	Traiteur Saveurs D'asie	P11	10	Site web
+BPF-7916-176	2026-05-31	Traiteur Saveurs D'asie	P03	2	Site web
+BPF-7916-177	2026-06-02	Traiteur Saveurs D'asie	P01	10	Magasin
+BPF-7916-178	2026-06-03	 BUREAU d'études lambert  	P02	1	Site web
+BPF-7916-179	2026-06-04	Garage Diallo Auto	P01	50	Magasin
+BPF-7916-180	2026-06-04	 PRESSING MODERNE	P05	2	Téléphone
+BPF-7916-181	2026-06-04	MENUISERIE  BOUZID	P04	1	Magasin
+BPF-7916-182	2026-06-05	Garage Diallo Auto	P03	4	Site web
+BPF-7916-183	2026-06-06	menuiserie bouzid  	P07	5	Site web
+BPF-7916-184	2026-06-06	Librairie Folies D'encre	P11	20	Magasin
+BPF-7916-185	2026-06-07	Boulangerie Le Fournil	P07	3	Site web
+BPF-7916-186	2026-06-09	MENUISERIE  BOUZID	P07	1	Site web
+BPF-7916-187	2026-06-10	 LIBRAIRIE  FOLIES D'ENCRE	P11	10	Magasin
+BPF-7916-188	2026-06-11	BUREAU  D'ÉTUDES LAMBERT  	P05	3	Magasin
+BPF-7916-189	2026-06-11	BOULANGERIE le  FOURNIL  	P06	4	Site web
+BPF-7916-190	2026-06-12	Hôtel Les Tilleuls	P09	1	Magasin
+BPF-7916-191	2026-06-13	AGENCE MERCIER  IMMOBILIER  	P03	1	Téléphone
+BPF-7916-192	2026-06-13	Boulangerie Le Fournil	P10	10	Téléphone
+BPF-7916-193	2026-06-17	Librairie Folies D'encre	P02	4	Site web
+BPF-7916-194	2026-06-17	BUREAU D'ÉTUDES LAMBERT	P04	1	Magasin
+BPF-7916-195	2026-06-17	agence mercier immobilier	P06	1	Site web
+BPF-7916-196	2026-06-18	Coiffure L'instant	P06	2	Téléphone
+BPF-7916-197	2026-06-20	Bureau D'études Lambert	P08	5	Téléphone
+BPF-7916-198	2026-06-20	bureau d'études lambert	P10	10	Site web
+BPF-7916-199	2026-06-20	Optique Rousseau	P03	1	Téléphone
+BPF-7916-200	2026-06-24	agence mercier  immobilier	P04	6	Site web
+BPF-7916-201	2026-06-24	BUREAU  D'ÉTUDES LAMBERT  	P02	2	Magasin
+BPF-7916-202	2026-06-24	HÔTEL LES  TILLEULS	P04	1	Magasin
+BPF-7916-203	2026-06-25	Agence Mercier Immobilier	P06	1	Téléphone
+BPF-7916-204	2026-06-25	Garage Diallo Auto	P06	2	Site web
+BPF-7916-205	2026-06-27	Librairie Folies D'encre	P08	3	Téléphone
+BPF-7916-206	2026-06-29	hôtel les tilleuls	P04	1	Téléphone
+BPF-7916-207	2026-06-30	Librairie Folies D'encre	P05	3	Téléphone

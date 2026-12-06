@@ -1,0 +1,172 @@
+N° commande	Date	Client	Code produit	Quantité	Canal
+BPF-4329-001	2026-01-03	coiffure  l'instant	P11	5	Téléphone
+BPF-4329-002	2026-01-04	 laboratoire analyses plus	P06	1	Site web
+BPF-4329-003	2026-01-07	Librairie Folies D'encre	P04	1	Site web
+BPF-4329-004	2026-01-07	 librairie folies d'encre  	P03	6	Magasin
+BPF-4329-005	2026-01-08	TRAITEUR SAVEURS d'asie  	P10	10	Site web
+BPF-4329-006	2026-01-09	auto-école CAMARA  	P09	1	Site web
+BPF-4329-007	2026-01-11	hôtel LES TILLEULS	P03	1	Site web
+BPF-4329-008	2026-01-13	TAXI  PLAINE EXPRESS	P07	5	Magasin
+BPF-4329-009	2026-01-14	laboratoire analyses  plus	P09	6	Site web
+BPF-4329-010	2026-01-14	agence mercier immobilier  	P09	4	Magasin
+BPF-4329-011	2026-01-15	 LIBRAIRIE FOLIES D'ENCRE  	P05	3	Magasin
+BPF-4329-012	2026-01-17	LIBRAIRIE folies d'encre	P05	4	Téléphone
+BPF-4329-013	2026-01-17	Coiffure L'instant	P10	30	Magasin
+BPF-4329-014	2026-01-18	Taxi Plaine Express	P11	40	Magasin
+BPF-4329-015	2026-01-19	Auto-École Camara	P07	2	Téléphone
+BPF-4329-016	2026-01-21	Librairie Folies D'encre	P08	10	Magasin
+BPF-4329-017	2026-01-23	Traiteur Saveurs D'asie	P10	10	Magasin
+BPF-4329-018	2026-01-24	taxi PLAINE express	P08	2	Téléphone
+BPF-4329-019	2026-01-24	AUTO-ÉCOLE CAMARA  	P04	3	Site web
+BPF-4329-020	2026-01-24	Hôtel Les Tilleuls	P06	1	Magasin
+BPF-4329-021	2026-01-25	Taxi Plaine Express	P02	5	Téléphone
+BPF-4329-022	2026-01-25	LIBRAIRIE FOLIES D'ENCRE	P09	8	Magasin
+BPF-4329-023	2026-01-25	Restaurant Le Saint-Do	P02	2	Site web
+BPF-4329-024	2026-01-26	COIFFURE l'instant	P10	30	Magasin
+BPF-4329-025	2026-01-26	Traiteur Saveurs D'asie	P08	1	Site web
+BPF-4329-026	2026-01-26	 taxi plaine express	P10	30	Magasin
+BPF-4329-027	2026-01-28	taxi plaine express  	P10	20	Magasin
+BPF-4329-028	2026-01-28	auto-école  camara  	P08	3	Site web
+BPF-4329-029	2026-01-29	Épicerie Nguyen Et Fils	P02	3	Magasin
+BPF-4329-030	2026-01-30	Librairie Folies D'encre	P04	4	Magasin
+BPF-4329-031	2026-01-31	RESTAURANT  LE SAINT-DO	P07	5	Téléphone
+BPF-4329-032	2026-02-03	Clinique Vétérinaire Du Canal	P08	1	Site web
+BPF-4329-033	2026-02-03	 épicerie nguyen et fils	P07	1	Site web
+BPF-4329-034	2026-02-05	 AUTO-ÉCOLE CAMARA	P02	1	Magasin
+BPF-4329-035	2026-02-08	ÉPICERIE nguyen  ET fils	P01	25	Magasin
+BPF-4329-036	2026-02-08	 RESTAURANT LE SAINT-DO	P05	3	Magasin
+BPF-4329-037	2026-02-09	Librairie Folies D'encre	P11	20	Magasin
+BPF-4329-038	2026-02-10	Taxi Plaine Express	P01	20	Téléphone
+BPF-4329-039	2026-02-13	Cabinet Haddad Conseil	P06	4	Magasin
+BPF-4329-040	2026-02-13	Traiteur Saveurs D'asie	P08	2	Site web
+BPF-4329-041	2026-02-17	CLINIQUE VÉTÉRINAIRE  DU CANAL	P06	2	Téléphone
+BPF-4329-042	2026-02-17	traiteur SAVEURS D'ASIE	P09	4	Téléphone
+BPF-4329-043	2026-02-19	Auto-École Camara	P03	4	Téléphone
+BPF-4329-044	2026-02-19	Hôtel Les Tilleuls	P06	3	Magasin
+BPF-4329-045	2026-02-20	auto-école  camara	P01	25	Magasin
+BPF-4329-046	2026-02-23	 taxi plaine express	P06	1	Magasin
+BPF-4329-047	2026-02-24	hôtel  les tilleuls  	P06	2	Site web
+BPF-4329-048	2026-02-25	traiteur SAVEURS D'ASIE	P09	1	Site web
+BPF-4329-049	2026-02-25	Taxi Plaine Express	P11	20	Magasin
+BPF-4329-050	2026-02-27	AUTO-ÉCOLE  CAMARA	P11	20	Site web
+BPF-4329-051	2026-02-28	AUTO-ÉCOLE  CAMARA	P10	10	Magasin
+BPF-4329-052	2026-02-28	coiffure  l'instant	P10	20	Site web
+BPF-4329-053	2026-02-28	LABORATOIRE  ANALYSES PLUS	P04	1	Magasin
+BPF-4329-054	2026-03-01	coiffure  l'instant	P06	1	Site web
+BPF-4329-055	2026-03-01	HÔTEL LES TILLEULS  	P06	1	Site web
+BPF-4329-056	2026-03-05	Clinique Vétérinaire Du Canal	P07	1	Magasin
+BPF-4329-057	2026-03-05	ÉPICERIE NGUYEN et fils	P06	2	Téléphone
+BPF-4329-058	2026-03-09	 laboratoire analyses  plus	P10	10	Site web
+BPF-4329-059	2026-03-10	 laboratoire analyses plus  	P10	5	Site web
+BPF-4329-060	2026-03-10	taxi plaine express	P04	3	Magasin
+BPF-4329-061	2026-03-11	agence mercier immobilier	P07	5	Magasin
+BPF-4329-062	2026-03-12	Hôtel Les Tilleuls	P11	20	Site web
+BPF-4329-063	2026-03-14	hôtel LES tilleuls  	P11	20	Magasin
+BPF-4329-064	2026-03-14	Librairie Folies D'encre	P09	2	Magasin
+BPF-4329-065	2026-03-15	clinique  vétérinaire du canal	P10	10	Site web
+BPF-4329-066	2026-03-16	 auto-école  camara	P08	8	Téléphone
+BPF-4329-067	2026-03-18	clinique vétérinaire du canal	P09	2	Site web
+BPF-4329-068	2026-03-18	Traiteur Saveurs D'asie	P02	5	Téléphone
+BPF-4329-069	2026-03-18	 laboratoire analyses plus	P02	4	Magasin
+BPF-4329-070	2026-03-21	Hôtel Les Tilleuls	P04	2	Magasin
+BPF-4329-071	2026-03-22	AUTO-ÉCOLE  CAMARA	P03	10	Magasin
+BPF-4329-072	2026-03-23	 TAXI  PLAINE EXPRESS	P04	3	Site web
+BPF-4329-073	2026-03-25	Laboratoire Analyses Plus	P08	2	Site web
+BPF-4329-074	2026-03-25	restaurant le SAINT-DO	P07	1	Magasin
+BPF-4329-075	2026-03-26	CABINET HADDAD CONSEIL  	P11	50	Site web
+BPF-4329-076	2026-03-26	Librairie Folies D'encre	P09	8	Magasin
+BPF-4329-077	2026-03-28	Taxi Plaine Express	P08	2	Site web
+BPF-4329-078	2026-03-28	Clinique Vétérinaire Du Canal	P02	2	Site web
+BPF-4329-079	2026-03-31	Agence Mercier Immobilier	P07	2	Site web
+BPF-4329-080	2026-03-31	hôtel les  tilleuls	P06	2	Téléphone
+BPF-4329-081	2026-03-31	laboratoire analyses plus	P10	10	Magasin
+BPF-4329-082	2026-03-31	auto-école camara  	P11	20	Magasin
+BPF-4329-083	2026-04-01	hôtel les tilleuls	P10	30	Magasin
+BPF-4329-084	2026-04-02	Coiffure L'instant	P09	6	Magasin
+BPF-4329-085	2026-04-02	Clinique Vétérinaire Du Canal	P07	2	Magasin
+BPF-4329-086	2026-04-04	taxi plaine express	P04	6	Site web
+BPF-4329-087	2026-04-05	Traiteur Saveurs D'asie	P04	2	Magasin
+BPF-4329-088	2026-04-05	Hôtel Les Tilleuls	P02	4	Site web
+BPF-4329-089	2026-04-05	Auto-École Camara	P02	5	Téléphone
+BPF-4329-090	2026-04-06	Restaurant Le Saint-Do	P10	10	Téléphone
+BPF-4329-091	2026-04-06	Épicerie Nguyen Et Fils	P07	5	Magasin
+BPF-4329-092	2026-04-09	CLINIQUE VÉTÉRINAIRE DU CANAL  	P11	20	Site web
+BPF-4329-093	2026-04-11	 HÔTEL LES TILLEULS  	P01	10	Magasin
+BPF-4329-094	2026-04-11	Coiffure L'instant	P01	20	Téléphone
+BPF-4329-095	2026-04-13	CLINIQUE vétérinaire du canal	P11	5	Téléphone
+BPF-4329-096	2026-04-13	clinique  vétérinaire DU canal	P04	6	Magasin
+BPF-4329-097	2026-04-13	librairie folies d'encre	P06	2	Magasin
+BPF-4329-098	2026-04-13	clinique vétérinaire du CANAL  	P02	5	Site web
+BPF-4329-099	2026-04-15	TAXI PLAINE express	P08	8	Magasin
+BPF-4329-100	2026-04-15	Taxi Plaine Express	P07	2	Magasin
+BPF-4329-101	2026-04-16	Cabinet Haddad Conseil	P08	1	Site web
+BPF-4329-102	2026-04-17	Laboratoire Analyses Plus	P11	5	Site web
+BPF-4329-103	2026-04-17	Hôtel Les Tilleuls	P02	4	Téléphone
+BPF-4329-104	2026-04-19	taxi  plaine express	P10	20	Téléphone
+BPF-4329-105	2026-04-20	LIBRAIRIE FOLIES D'ENCRE  	P11	20	Magasin
+BPF-4329-106	2026-04-21	Hôtel Les Tilleuls	P04	3	Magasin
+BPF-4329-107	2026-04-21	Coiffure L'instant	P04	2	Téléphone
+BPF-4329-108	2026-04-21	taxi plaine express	P07	2	Magasin
+BPF-4329-109	2026-04-22	Restaurant Le Saint-Do	P07	3	Téléphone
+BPF-4329-110	2026-04-25	épicerie nguyen et fils	P06	4	Site web
+BPF-4329-111	2026-04-28	Coiffure L'instant	P02	5	Magasin
+BPF-4329-112	2026-04-30	TRAITEUR saveurs D'ASIE  	P11	50	Magasin
+BPF-4329-113	2026-05-01	Auto-École Camara	P04	3	Magasin
+BPF-4329-114	2026-05-02	TAXI PLAINE  express	P06	2	Magasin
+BPF-4329-115	2026-05-03	 AUTO-ÉCOLE CAMARA  	P02	5	Site web
+BPF-4329-116	2026-05-04	Clinique Vétérinaire Du Canal	P06	4	Magasin
+BPF-4329-117	2026-05-04	Clinique Vétérinaire Du Canal	P11	10	Site web
+BPF-4329-118	2026-05-05	AUTO-ÉCOLE CAMARA	P06	4	Magasin
+BPF-4329-119	2026-05-06	AUTO-ÉCOLE  CAMARA  	P11	40	Site web
+BPF-4329-120	2026-05-07	TAXI PLAINE EXPRESS	P07	2	Magasin
+BPF-4329-121	2026-05-09	clinique vétérinaire du canal	P03	6	Magasin
+BPF-4329-122	2026-05-09	Laboratoire Analyses Plus	P09	8	Site web
+BPF-4329-123	2026-05-09	 laboratoire ANALYSES PLUS  	P08	8	Magasin
+BPF-4329-124	2026-05-10	Restaurant Le Saint-Do	P05	1	Site web
+BPF-4329-125	2026-05-10	Laboratoire Analyses Plus	P07	2	Magasin
+BPF-4329-126	2026-05-11	taxi plaine  express	P01	25	Magasin
+BPF-4329-127	2026-05-13	Librairie Folies D'encre	P02	3	Magasin
+BPF-4329-128	2026-05-14	laboratoire analyses  plus	P01	25	Magasin
+BPF-4329-129	2026-05-14	 librairie folies  d'encre  	P07	2	Site web
+BPF-4329-130	2026-05-16	clinique VÉTÉRINAIRE du canal	P11	5	Site web
+BPF-4329-131	2026-05-16	CLINIQUE VÉTÉRINAIRE DU CANAL	P11	40	Site web
+BPF-4329-132	2026-05-19	Restaurant Le Saint-Do	P02	5	Site web
+BPF-4329-133	2026-05-19	Restaurant Le Saint-Do	P09	6	Magasin
+BPF-4329-134	2026-05-20	laboratoire  analyses plus	P09	8	Site web
+BPF-4329-135	2026-05-21	Hôtel Les Tilleuls	P02	3	Magasin
+BPF-4329-136	2026-05-23	 auto-école CAMARA	P06	2	Site web
+BPF-4329-137	2026-05-25	Hôtel Les Tilleuls	P10	10	Site web
+BPF-4329-138	2026-05-25	HÔTEL LES tilleuls	P02	2	Téléphone
+BPF-4329-139	2026-05-27	librairie folies  d'encre	P07	5	Site web
+BPF-4329-140	2026-05-28	Librairie Folies D'encre	P04	3	Site web
+BPF-4329-141	2026-05-29	Taxi Plaine Express	P06	4	Magasin
+BPF-4329-142	2026-05-30	CLINIQUE VÉTÉRINAIRE DU CANAL  	P05	3	Site web
+BPF-4329-143	2026-06-01	TRAITEUR SAVEURS  D'ASIE	P07	2	Téléphone
+BPF-4329-144	2026-06-02	Librairie Folies D'encre	P08	10	Téléphone
+BPF-4329-145	2026-06-02	Restaurant Le Saint-Do	P05	4	Magasin
+BPF-4329-146	2026-06-03	Auto-École Camara	P10	20	Magasin
+BPF-4329-147	2026-06-04	ÉPICERIE NGUYEN ET FILS  	P01	40	Magasin
+BPF-4329-148	2026-06-05	Clinique Vétérinaire Du Canal	P01	25	Magasin
+BPF-4329-149	2026-06-06	Laboratoire Analyses Plus	P03	6	Téléphone
+BPF-4329-150	2026-06-06	 épicerie nguyen et fils  	P11	50	Téléphone
+BPF-4329-151	2026-06-07	 TAXI PLAINE EXPRESS	P05	1	Site web
+BPF-4329-152	2026-06-07	Clinique Vétérinaire Du Canal	P11	10	Téléphone
+BPF-4329-153	2026-06-08	AUTO-ÉCOLE  CAMARA	P02	2	Site web
+BPF-4329-154	2026-06-09	Clinique Vétérinaire Du Canal	P07	1	Magasin
+BPF-4329-155	2026-06-13	Hôtel Les Tilleuls	P09	2	Site web
+BPF-4329-156	2026-06-14	 épicerie  nguyen et fils  	P07	2	Magasin
+BPF-4329-157	2026-06-14	coiffure l'instant  	P11	40	Téléphone
+BPF-4329-158	2026-06-15	Taxi Plaine Express	P09	6	Site web
+BPF-4329-159	2026-06-15	Hôtel Les Tilleuls	P06	4	Site web
+BPF-4329-160	2026-06-15	Clinique Vétérinaire Du Canal	P05	2	Magasin
+BPF-4329-161	2026-06-16	Cabinet Haddad Conseil	P04	2	Téléphone
+BPF-4329-162	2026-06-17	Auto-École Camara	P02	5	Magasin
+BPF-4329-163	2026-06-17	LIBRAIRIE FOLIES D'ENCRE	P02	5	Téléphone
+BPF-4329-164	2026-06-23	HÔTEL  LES tilleuls	P11	10	Site web
+BPF-4329-165	2026-06-23	Clinique Vétérinaire Du Canal	P02	4	Site web
+BPF-4329-166	2026-06-26	Coiffure L'instant	P07	1	Site web
+BPF-4329-167	2026-06-27	Hôtel Les Tilleuls	P07	2	Site web
+BPF-4329-168	2026-06-28	 épicerie NGUYEN et fils	P07	1	Téléphone
+BPF-4329-169	2026-06-28	 épicerie nguyen et  fils	P10	2	Magasin
+BPF-4329-170	2026-06-29	LIBRAIRIE FOLIES D'ENCRE	P02	5	Magasin
+BPF-4329-171	2026-06-30	LIBRAIRIE  FOLIES D'ENCRE  	P02	4	Site web
