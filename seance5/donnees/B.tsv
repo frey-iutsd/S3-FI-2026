@@ -1,0 +1,185 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3287-001	2026-07-01	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	40	4
+BPF-3287-002	2026-07-02	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-3287-003	2026-07-03	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-3287-004	2026-07-03	Ferreira Rénovation	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-3287-005	2026-07-06	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	3	12
+BPF-3287-006	2026-07-06	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-3287-007	2026-07-06	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Léa	Magasin	30	7
+BPF-3287-008	2026-07-07	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-3287-009	2026-07-07	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	1	18
+BPF-3287-010	2026-07-08	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-3287-011	2026-07-08	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-3287-012	2026-07-13	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Clara	Site web	1	35
+BPF-3287-013	2026-07-14	Pharmacie De La Basilique	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-3287-014	2026-07-19	Hôtel Les Tilleuls	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-3287-015	2026-07-19	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-3287-016	2026-07-25	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	40	4
+BPF-3287-017	2026-07-25	Agence Mercier Immobilier	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-3287-018	2026-07-25	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-3287-019	2026-07-26	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-3287-020	2026-07-26	Garage Diallo Auto	Clavier sans fil	Informatique	Léa	Téléphone	5	40
+BPF-3287-021	2026-07-27	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Site web	3	159
+BPF-3287-022	2026-07-27	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-3287-023	2026-07-27	Garage Diallo Auto	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-3287-024	2026-07-28	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-3287-025	2026-07-29	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Magasin	20	5
+BPF-3287-026	2026-07-30	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-3287-027	2026-08-01	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-3287-028	2026-08-01	Taxi Plaine Express	Clavier sans fil	Informatique	Yanis	Magasin	3	40
+BPF-3287-029	2026-08-02	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Yanis	Magasin	1	119
+BPF-3287-030	2026-08-03	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-3287-031	2026-08-05	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Nadia	Magasin	3	119
+BPF-3287-032	2026-08-07	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-3287-033	2026-08-08	Transports Kaya	Classeurs (lot de 10)	Papeterie	Léa	Site web	5	18
+BPF-3287-034	2026-08-09	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	4	18
+BPF-3287-035	2026-08-09	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Léa	Site web	5	12
+BPF-3287-036	2026-08-10	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-3287-037	2026-08-10	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Clara	Téléphone	4	159
+BPF-3287-038	2026-08-11	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-3287-039	2026-08-11	Agence Mercier Immobilier	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-3287-040	2026-08-12	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-3287-041	2026-08-13	Agence Mercier Immobilier	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-3287-042	2026-08-13	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Clara	Magasin	6	18
+BPF-3287-043	2026-08-15	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-3287-044	2026-08-16	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-3287-045	2026-08-17	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-3287-046	2026-08-18	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Yanis	Site web	20	7
+BPF-3287-047	2026-08-19	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-3287-048	2026-08-20	Transports Kaya	Classeurs (lot de 10)	Papeterie	Nadia	Site web	6	18
+BPF-3287-049	2026-08-22	Transports Kaya	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-3287-050	2026-08-25	Pressing Moderne	Lingettes nettoyantes	Entretien	Yanis	Téléphone	30	7
+BPF-3287-051	2026-08-26	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Yanis	Téléphone	8	40
+BPF-3287-052	2026-08-26	Pressing Moderne	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-3287-053	2026-08-27	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-3287-054	2026-08-27	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Clara	Site web	10	18
+BPF-3287-055	2026-08-28	Agence Mercier Immobilier	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-3287-056	2026-08-29	Garage Diallo Auto	Ramette papier A4	Papeterie	Léa	Site web	40	5
+BPF-3287-057	2026-08-30	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-3287-058	2026-08-31	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-3287-059	2026-09-01	Transports Kaya	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-3287-060	2026-09-01	Transports Kaya	Classeurs (lot de 10)	Papeterie	Léa	Site web	2	18
+BPF-3287-061	2026-09-01	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-3287-062	2026-09-02	Boulangerie Le Fournil	Clavier sans fil	Informatique	Yanis	Téléphone	1	40
+BPF-3287-063	2026-09-02	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-3287-064	2026-09-02	Crèche Les Petits Pas	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-3287-065	2026-09-04	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	2	18
+BPF-3287-066	2026-09-05	Hôtel Les Tilleuls	Bureau droit	Mobilier	Léa	Téléphone	3	289
+BPF-3287-067	2026-09-05	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	1	40
+BPF-3287-068	2026-09-05	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-3287-069	2026-09-06	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-3287-070	2026-09-07	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-3287-071	2026-09-07	Taxi Plaine Express	Cartouche d'encre	Informatique	Clara	Magasin	4	35
+BPF-3287-072	2026-09-07	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Clara	Téléphone	1	35
+BPF-3287-073	2026-09-08	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Magasin	20	5
+BPF-3287-074	2026-09-09	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-3287-075	2026-09-09	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-3287-076	2026-09-10	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-3287-077	2026-09-10	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Léa	Magasin	5	12
+BPF-3287-078	2026-09-11	Pharmacie De La Basilique	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-3287-079	2026-09-11	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	5	18
+BPF-3287-080	2026-09-12	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Téléphone	3	40
+BPF-3287-081	2026-09-12	Laboratoire Analyses Plus	Bureau droit	Mobilier	Léa	Site web	3	289
+BPF-3287-082	2026-09-13	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-3287-083	2026-09-14	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-3287-084	2026-09-14	Hôtel Les Tilleuls	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-3287-085	2026-09-15	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Léa	Magasin	1	18
+BPF-3287-086	2026-09-15	Ferreira Rénovation	Ramette papier A4	Papeterie	Yanis	Magasin	40	5
+BPF-3287-087	2026-09-15	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	6	18
+BPF-3287-088	2026-09-16	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Léa	Site web	3	119
+BPF-3287-089	2026-09-16	Garage Diallo Auto	Chaise de bureau	Mobilier	Nadia	Magasin	1	159
+BPF-3287-090	2026-09-17	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	2	12
+BPF-3287-091	2026-09-17	Pressing Moderne	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-3287-092	2026-09-23	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-3287-093	2026-09-25	Taxi Plaine Express	Cartouche d'encre	Informatique	Yanis	Site web	4	35
+BPF-3287-094	2026-09-27	Transports Kaya	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-3287-095	2026-09-28	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-3287-096	2026-09-28	Ferreira Rénovation	Écran 24 pouces	Informatique	Nadia	Magasin	5	169
+BPF-3287-097	2026-10-03	Pressing Moderne	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-3287-098	2026-10-08	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Léa	Site web	6	35
+BPF-3287-099	2026-10-10	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Léa	Magasin	6	159
+BPF-3287-100	2026-10-10	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Léa	Magasin	4	35
+BPF-3287-101	2026-10-12	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Yanis	Magasin	6	159
+BPF-3287-102	2026-10-12	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-3287-103	2026-10-12	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-3287-104	2026-10-13	Boulangerie Le Fournil	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-3287-105	2026-10-14	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Yanis	Magasin	6	159
+BPF-3287-106	2026-10-14	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Nadia	Magasin	6	35
+BPF-3287-107	2026-10-15	Taxi Plaine Express	Bureau droit	Mobilier	Yanis	Magasin	3	289
+BPF-3287-108	2026-10-16	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3287-109	2026-10-16	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-3287-110	2026-10-17	Pharmacie De La Basilique	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-3287-111	2026-10-17	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-3287-112	2026-10-18	Pressing Moderne	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-3287-113	2026-10-19	Transports Kaya	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-3287-114	2026-10-22	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-3287-115	2026-10-22	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-3287-116	2026-10-25	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	20	4
+BPF-3287-117	2026-10-26	Transports Kaya	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-3287-118	2026-10-26	Hôtel Les Tilleuls	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-3287-119	2026-10-27	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-3287-120	2026-10-28	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-3287-121	2026-10-29	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-3287-122	2026-10-30	Taxi Plaine Express	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-3287-123	2026-10-30	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-3287-124	2026-10-31	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Site web	6	35
+BPF-3287-125	2026-11-01	Ferreira Rénovation	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-3287-126	2026-11-05	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Yanis	Site web	4	18
+BPF-3287-127	2026-11-06	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Léa	Magasin	10	18
+BPF-3287-128	2026-11-09	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-3287-129	2026-11-10	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3287-130	2026-11-10	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-3287-131	2026-11-13	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-3287-132	2026-11-14	Transports Kaya	Clavier sans fil	Informatique	Yanis	Téléphone	1	40
+BPF-3287-133	2026-11-15	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-3287-134	2026-11-16	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-3287-135	2026-11-17	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-3287-136	2026-11-18	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Téléphone	3	119
+BPF-3287-137	2026-11-21	Pharmacie De La Basilique	Clavier sans fil	Informatique	Yanis	Magasin	8	40
+BPF-3287-138	2026-11-21	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Site web	1	40
+BPF-3287-139	2026-11-21	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	10	4
+BPF-3287-140	2026-11-22	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-3287-141	2026-11-22	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Yanis	Site web	10	12
+BPF-3287-142	2026-11-23	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Yanis	Téléphone	4	119
+BPF-3287-143	2026-11-26	Ferreira Rénovation	Clavier sans fil	Informatique	Clara	Magasin	5	40
+BPF-3287-144	2026-11-27	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Clara	Magasin	1	12
+BPF-3287-145	2026-11-27	Taxi Plaine Express	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-3287-146	2026-11-28	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-3287-147	2026-11-28	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-3287-148	2026-11-29	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-3287-149	2026-11-30	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Yanis	Site web	8	35
+BPF-3287-150	2026-12-01	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Yanis	Site web	1	12
+BPF-3287-151	2026-12-03	Hôtel Les Tilleuls	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-3287-152	2026-12-03	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-3287-153	2026-12-06	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Nadia	Site web	3	159
+BPF-3287-154	2026-12-06	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	10	12
+BPF-3287-155	2026-12-06	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	3	12
+BPF-3287-156	2026-12-07	Transports Kaya	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-3287-157	2026-12-10	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-3287-158	2026-12-10	Crèche Les Petits Pas	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-3287-159	2026-12-11	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-3287-160	2026-12-11	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	4	12
+BPF-3287-161	2026-12-12	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-3287-162	2026-12-12	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Nadia	Téléphone	5	7
+BPF-3287-163	2026-12-13	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Nadia	Site web	2	18
+BPF-3287-164	2026-12-13	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-3287-165	2026-12-14	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-3287-166	2026-12-15	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-3287-167	2026-12-17	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-3287-168	2026-12-20	Transports Kaya	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-3287-169	2026-12-20	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-3287-170	2026-12-22	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-3287-171	2026-12-22	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	10	12
+BPF-3287-172	2026-12-24	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-3287-173	2026-12-24	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Clara	Magasin	4	18
+BPF-3287-174	2026-12-24	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-3287-175	2026-12-25	Taxi Plaine Express	Clavier sans fil	Informatique	Nadia	Téléphone	10	40
+BPF-3287-176	2026-12-26	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-3287-177	2026-12-26	Taxi Plaine Express	Cartouche d'encre	Informatique	Clara	Site web	1	35
+BPF-3287-178	2026-12-27	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-3287-179	2026-12-27	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-3287-180	2026-12-28	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-3287-181	2026-12-28	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	40	4
+BPF-3287-182	2026-12-29	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-3287-183	2026-12-30	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Site web	10	12
+BPF-3287-184	2026-12-31	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	40	4

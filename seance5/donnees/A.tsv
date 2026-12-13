@@ -1,0 +1,156 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8259-001	2026-07-01	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-8259-002	2026-07-01	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	10	12
+BPF-8259-003	2026-07-03	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Magasin	2	35
+BPF-8259-004	2026-07-05	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-8259-005	2026-07-08	Imprimerie Du Stade	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-8259-006	2026-07-08	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-8259-007	2026-07-08	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Clara	Site web	1	35
+BPF-8259-008	2026-07-09	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Hugo	Magasin	4	119
+BPF-8259-009	2026-07-11	Taxi Plaine Express	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-8259-010	2026-07-13	Crèche Les Petits Pas	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-8259-011	2026-07-14	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-8259-012	2026-07-14	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-8259-013	2026-07-17	Boulangerie Le Fournil	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8259-014	2026-07-18	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-8259-015	2026-07-20	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-8259-016	2026-07-22	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-8259-017	2026-07-23	Menuiserie Bouzid	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-8259-018	2026-07-23	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	10	18
+BPF-8259-019	2026-07-27	Coiffure L'instant	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-8259-020	2026-07-27	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Clara	Magasin	5	18
+BPF-8259-021	2026-07-28	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	10	4
+BPF-8259-022	2026-08-01	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-8259-023	2026-08-02	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-8259-024	2026-08-02	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-8259-025	2026-08-04	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-8259-026	2026-08-06	Taxi Plaine Express	Clavier sans fil	Informatique	Clara	Magasin	8	40
+BPF-8259-027	2026-08-08	Taxi Plaine Express	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-8259-028	2026-08-08	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Fatou	Téléphone	20	5
+BPF-8259-029	2026-08-09	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-8259-030	2026-08-10	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-8259-031	2026-08-12	Auto-École Camara	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-8259-032	2026-08-13	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-8259-033	2026-08-16	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-8259-034	2026-08-16	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-8259-035	2026-08-18	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-8259-036	2026-08-18	Taxi Plaine Express	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-8259-037	2026-08-20	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-8259-038	2026-08-21	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-8259-039	2026-08-21	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Mehdi	Magasin	10	5
+BPF-8259-040	2026-08-22	Imprimerie Du Stade	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-8259-041	2026-08-22	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Site web	1	18
+BPF-8259-042	2026-08-24	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-8259-043	2026-08-27	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-8259-044	2026-08-28	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-8259-045	2026-08-28	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-8259-046	2026-08-29	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Site web	4	119
+BPF-8259-047	2026-08-29	Garage Diallo Auto	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-8259-048	2026-08-30	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-8259-049	2026-08-31	Menuiserie Bouzid	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-8259-050	2026-08-31	Transports Kaya	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-8259-051	2026-09-01	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-8259-052	2026-09-01	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-8259-053	2026-09-05	Taxi Plaine Express	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-8259-054	2026-09-06	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Mehdi	Magasin	5	5
+BPF-8259-055	2026-09-08	Taxi Plaine Express	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-8259-056	2026-09-08	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-8259-057	2026-09-09	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-8259-058	2026-09-10	Garage Diallo Auto	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-8259-059	2026-09-10	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Magasin	3	40
+BPF-8259-060	2026-09-12	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-8259-061	2026-09-14	Taxi Plaine Express	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-8259-062	2026-09-14	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-8259-063	2026-09-15	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-8259-064	2026-09-15	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Téléphone	20	5
+BPF-8259-065	2026-09-18	Agence Mercier Immobilier	Clavier sans fil	Informatique	Mehdi	Téléphone	1	40
+BPF-8259-066	2026-09-18	Menuiserie Bouzid	Clavier sans fil	Informatique	Hugo	Téléphone	1	40
+BPF-8259-067	2026-09-18	Agence Mercier Immobilier	Clavier sans fil	Informatique	Fatou	Magasin	1	40
+BPF-8259-068	2026-09-21	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-8259-069	2026-09-23	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-8259-070	2026-09-24	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-8259-071	2026-09-24	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Magasin	2	7
+BPF-8259-072	2026-09-25	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Mehdi	Magasin	5	7
+BPF-8259-073	2026-09-27	Taxi Plaine Express	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-8259-074	2026-09-29	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-8259-075	2026-09-30	Ferreira Rénovation	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-8259-076	2026-10-01	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	10	18
+BPF-8259-077	2026-10-03	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-8259-078	2026-10-05	Taxi Plaine Express	Cartouche d'encre	Informatique	Hugo	Magasin	1	35
+BPF-8259-079	2026-10-07	Taxi Plaine Express	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-8259-080	2026-10-09	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-8259-081	2026-10-10	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-8259-082	2026-10-10	Taxi Plaine Express	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-8259-083	2026-10-11	Imprimerie Du Stade	Clavier sans fil	Informatique	Hugo	Téléphone	1	40
+BPF-8259-084	2026-10-12	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-8259-085	2026-10-16	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Magasin	5	12
+BPF-8259-086	2026-10-17	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-8259-087	2026-10-18	Transports Kaya	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-8259-088	2026-10-18	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Mehdi	Magasin	2	7
+BPF-8259-089	2026-10-19	Taxi Plaine Express	Ramette papier A4	Papeterie	Mehdi	Magasin	5	5
+BPF-8259-090	2026-10-22	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-8259-091	2026-10-22	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-8259-092	2026-10-26	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-8259-093	2026-10-27	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-8259-094	2026-10-28	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-8259-095	2026-10-29	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-8259-096	2026-11-01	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-8259-097	2026-11-01	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-8259-098	2026-11-02	Boulangerie Le Fournil	Bureau droit	Mobilier	Mehdi	Téléphone	3	289
+BPF-8259-099	2026-11-02	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-8259-100	2026-11-04	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	50	4
+BPF-8259-101	2026-11-05	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Magasin	3	119
+BPF-8259-102	2026-11-06	Menuiserie Bouzid	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-8259-103	2026-11-06	Transports Kaya	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-8259-104	2026-11-08	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-8259-105	2026-11-10	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-8259-106	2026-11-12	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-8259-107	2026-11-14	Ferreira Rénovation	Ramette papier A4	Papeterie	Mehdi	Magasin	40	5
+BPF-8259-108	2026-11-18	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-8259-109	2026-11-19	Ferreira Rénovation	Bureau droit	Mobilier	Clara	Magasin	3	289
+BPF-8259-110	2026-11-19	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Magasin	25	5
+BPF-8259-111	2026-11-21	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-8259-112	2026-11-24	Coiffure L'instant	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-8259-113	2026-11-24	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Magasin	20	5
+BPF-8259-114	2026-11-25	Boulangerie Le Fournil	Clavier sans fil	Informatique	Clara	Magasin	1	40
+BPF-8259-115	2026-11-26	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-8259-116	2026-11-30	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	3	12
+BPF-8259-117	2026-12-01	Auto-École Camara	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-8259-118	2026-12-02	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-8259-119	2026-12-03	Coiffure L'instant	Cartouche d'encre	Informatique	Hugo	Site web	1	35
+BPF-8259-120	2026-12-06	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Hugo	Magasin	25	5
+BPF-8259-121	2026-12-07	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Site web	2	18
+BPF-8259-122	2026-12-09	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	10	18
+BPF-8259-123	2026-12-09	Transports Kaya	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-8259-124	2026-12-09	Taxi Plaine Express	Chaise de bureau	Mobilier	Mehdi	Téléphone	4	159
+BPF-8259-125	2026-12-09	Taxi Plaine Express	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-8259-126	2026-12-10	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-8259-127	2026-12-10	Coiffure L'instant	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-8259-128	2026-12-11	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Mehdi	Magasin	2	35
+BPF-8259-129	2026-12-12	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-8259-130	2026-12-12	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	1	18
+BPF-8259-131	2026-12-14	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-8259-132	2026-12-14	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-8259-133	2026-12-14	Transports Kaya	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-8259-134	2026-12-15	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-8259-135	2026-12-15	Taxi Plaine Express	Clavier sans fil	Informatique	Fatou	Téléphone	10	40
+BPF-8259-136	2026-12-16	Taxi Plaine Express	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-8259-137	2026-12-17	Taxi Plaine Express	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-8259-138	2026-12-17	Transports Kaya	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-8259-139	2026-12-18	Agence Mercier Immobilier	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-8259-140	2026-12-18	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-8259-141	2026-12-19	Menuiserie Bouzid	Écran 24 pouces	Informatique	Mehdi	Site web	5	169
+BPF-8259-142	2026-12-20	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	2	12
+BPF-8259-143	2026-12-20	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-8259-144	2026-12-21	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-8259-145	2026-12-22	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-8259-146	2026-12-23	Transports Kaya	Classeurs (lot de 10)	Papeterie	Clara	Magasin	3	18
+BPF-8259-147	2026-12-25	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-8259-148	2026-12-25	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-8259-149	2026-12-27	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	10	18
+BPF-8259-150	2026-12-28	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Site web	25	5
+BPF-8259-151	2026-12-29	Coiffure L'instant	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-8259-152	2026-12-29	Ferreira Rénovation	Chaise de bureau	Mobilier	Mehdi	Magasin	3	159
+BPF-8259-153	2026-12-30	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-8259-154	2026-12-31	Taxi Plaine Express	Ramette papier A4	Papeterie	Hugo	Magasin	20	5
+BPF-8259-155	2026-12-31	Taxi Plaine Express	Bureau droit	Mobilier	Hugo	Magasin	2	289

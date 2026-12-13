@@ -1,0 +1,181 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-7610-001	2026-07-04	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-7610-002	2026-07-04	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-7610-003	2026-07-04	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Nadia	Magasin	3	119
+BPF-7610-004	2026-07-04	Transports Kaya	Classeurs (lot de 10)	Papeterie	Léa	Magasin	1	18
+BPF-7610-005	2026-07-07	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	50	4
+BPF-7610-006	2026-07-07	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	1	12
+BPF-7610-007	2026-07-08	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-7610-008	2026-07-08	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Théo	Site web	25	5
+BPF-7610-009	2026-07-08	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Hugo	Site web	20	5
+BPF-7610-010	2026-07-11	Imprimerie Du Stade	Ramette papier A4	Papeterie	Hugo	Site web	10	5
+BPF-7610-011	2026-07-12	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-7610-012	2026-07-14	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-7610-013	2026-07-18	Taxi Plaine Express	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-7610-014	2026-07-18	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Léa	Site web	4	18
+BPF-7610-015	2026-07-19	Fleurs Et Compagnie	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-7610-016	2026-07-20	Fleurs Et Compagnie	Clavier sans fil	Informatique	Léa	Magasin	1	40
+BPF-7610-017	2026-07-21	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-7610-018	2026-07-22	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	3	18
+BPF-7610-019	2026-07-25	Librairie Folies D'encre	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-7610-020	2026-07-25	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Nadia	Magasin	8	35
+BPF-7610-021	2026-07-29	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-7610-022	2026-07-31	Agence Mercier Immobilier	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-7610-023	2026-08-02	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-7610-024	2026-08-02	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-7610-025	2026-08-03	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Nadia	Magasin	4	159
+BPF-7610-026	2026-08-04	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Théo	Site web	30	7
+BPF-7610-027	2026-08-05	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-7610-028	2026-08-05	Optique Rousseau	Ramette papier A4	Papeterie	Nadia	Téléphone	25	5
+BPF-7610-029	2026-08-05	Transports Kaya	Cartouche d'encre	Informatique	Théo	Site web	4	35
+BPF-7610-030	2026-08-06	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-7610-031	2026-08-07	Transports Kaya	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-7610-032	2026-08-08	Boulangerie Le Fournil	Clavier sans fil	Informatique	Nadia	Magasin	1	40
+BPF-7610-033	2026-08-08	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Nadia	Téléphone	1	169
+BPF-7610-034	2026-08-08	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Léa	Site web	25	5
+BPF-7610-035	2026-08-08	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-7610-036	2026-08-09	Optique Rousseau	Lingettes nettoyantes	Entretien	Léa	Site web	30	7
+BPF-7610-037	2026-08-10	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-7610-038	2026-08-12	Boulangerie Le Fournil	Bureau droit	Mobilier	Nadia	Téléphone	3	289
+BPF-7610-039	2026-08-13	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Magasin	5	40
+BPF-7610-040	2026-08-14	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Théo	Site web	4	119
+BPF-7610-041	2026-08-16	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-7610-042	2026-08-17	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Magasin	5	40
+BPF-7610-043	2026-08-20	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-7610-044	2026-08-23	Optique Rousseau	Caisson à tiroirs	Mobilier	Théo	Site web	4	119
+BPF-7610-045	2026-08-24	Agence Mercier Immobilier	Clavier sans fil	Informatique	Nadia	Téléphone	10	40
+BPF-7610-046	2026-08-24	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-7610-047	2026-08-24	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-7610-048	2026-08-29	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-7610-049	2026-08-31	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Magasin	30	7
+BPF-7610-050	2026-09-01	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Site web	5	12
+BPF-7610-051	2026-09-02	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Site web	1	159
+BPF-7610-052	2026-09-02	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-7610-053	2026-09-02	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-7610-054	2026-09-04	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	4	12
+BPF-7610-055	2026-09-06	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-7610-056	2026-09-06	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	3	12
+BPF-7610-057	2026-09-07	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-7610-058	2026-09-10	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-7610-059	2026-09-10	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Théo	Site web	5	40
+BPF-7610-060	2026-09-11	Menuiserie Bouzid	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-7610-061	2026-09-11	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Léa	Magasin	30	7
+BPF-7610-062	2026-09-12	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Léa	Magasin	10	12
+BPF-7610-063	2026-09-12	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-7610-064	2026-09-13	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-7610-065	2026-09-14	Menuiserie Bouzid	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-7610-066	2026-09-15	Taxi Plaine Express	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-7610-067	2026-09-15	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-7610-068	2026-09-16	Transports Kaya	Clavier sans fil	Informatique	Hugo	Site web	5	40
+BPF-7610-069	2026-09-16	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Léa	Site web	4	18
+BPF-7610-070	2026-09-16	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	1	18
+BPF-7610-071	2026-09-16	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-7610-072	2026-09-17	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Nadia	Site web	5	5
+BPF-7610-073	2026-09-18	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Hugo	Site web	2	7
+BPF-7610-074	2026-09-18	Menuiserie Bouzid	Bureau droit	Mobilier	Théo	Magasin	3	289
+BPF-7610-075	2026-09-19	Optique Rousseau	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-7610-076	2026-09-19	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-7610-077	2026-09-19	Taxi Plaine Express	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-7610-078	2026-09-20	Optique Rousseau	Ramette papier A4	Papeterie	Nadia	Magasin	50	5
+BPF-7610-079	2026-09-20	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Site web	5	12
+BPF-7610-080	2026-09-20	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	6	18
+BPF-7610-081	2026-09-21	Optique Rousseau	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-7610-082	2026-09-21	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-7610-083	2026-09-22	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-7610-084	2026-09-23	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-7610-085	2026-09-25	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Hugo	Site web	1	159
+BPF-7610-086	2026-09-25	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	1	12
+BPF-7610-087	2026-09-27	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Hugo	Magasin	3	159
+BPF-7610-088	2026-09-27	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Nadia	Site web	10	18
+BPF-7610-089	2026-09-28	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-7610-090	2026-09-29	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-7610-091	2026-09-30	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Nadia	Magasin	5	5
+BPF-7610-092	2026-09-30	Menuiserie Bouzid	Chaise de bureau	Mobilier	Nadia	Magasin	3	159
+BPF-7610-093	2026-10-01	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Léa	Site web	1	18
+BPF-7610-094	2026-10-01	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-7610-095	2026-10-01	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-7610-096	2026-10-02	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	4	12
+BPF-7610-097	2026-10-02	Optique Rousseau	Clavier sans fil	Informatique	Léa	Magasin	8	40
+BPF-7610-098	2026-10-03	Taxi Plaine Express	Ramette papier A4	Papeterie	Hugo	Site web	25	5
+BPF-7610-099	2026-10-04	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Hugo	Site web	10	18
+BPF-7610-100	2026-10-04	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-7610-101	2026-10-05	Transports Kaya	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-7610-102	2026-10-07	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-7610-103	2026-10-09	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-7610-104	2026-10-10	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-7610-105	2026-10-11	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Site web	30	7
+BPF-7610-106	2026-10-12	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Théo	Magasin	3	12
+BPF-7610-107	2026-10-14	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-7610-108	2026-10-15	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Magasin	2	159
+BPF-7610-109	2026-10-16	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Nadia	Site web	5	40
+BPF-7610-110	2026-10-17	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-7610-111	2026-10-18	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-7610-112	2026-10-18	Transports Kaya	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-7610-113	2026-10-18	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-7610-114	2026-10-20	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Théo	Téléphone	40	5
+BPF-7610-115	2026-10-22	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Théo	Site web	3	119
+BPF-7610-116	2026-10-23	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-7610-117	2026-10-23	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Théo	Téléphone	20	5
+BPF-7610-118	2026-10-24	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-7610-119	2026-10-24	Menuiserie Bouzid	Ramette papier A4	Papeterie	Hugo	Site web	25	5
+BPF-7610-120	2026-10-24	Taxi Plaine Express	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-7610-121	2026-10-25	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	3	12
+BPF-7610-122	2026-10-25	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Nadia	Téléphone	5	5
+BPF-7610-123	2026-10-29	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-7610-124	2026-10-30	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-7610-125	2026-10-30	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-7610-126	2026-10-30	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-7610-127	2026-10-30	Optique Rousseau	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-7610-128	2026-10-30	Taxi Plaine Express	Cartouche d'encre	Informatique	Léa	Magasin	1	35
+BPF-7610-129	2026-10-31	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-7610-130	2026-11-01	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-7610-131	2026-11-04	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Hugo	Magasin	6	159
+BPF-7610-132	2026-11-05	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-7610-133	2026-11-05	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-7610-134	2026-11-05	Transports Kaya	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-7610-135	2026-11-06	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	10	4
+BPF-7610-136	2026-11-08	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-7610-137	2026-11-10	Menuiserie Bouzid	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-7610-138	2026-11-10	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-7610-139	2026-11-13	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-7610-140	2026-11-14	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Nadia	Site web	20	7
+BPF-7610-141	2026-11-14	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Hugo	Site web	4	18
+BPF-7610-142	2026-11-16	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	5	12
+BPF-7610-143	2026-11-16	Optique Rousseau	Lingettes nettoyantes	Entretien	Hugo	Site web	30	7
+BPF-7610-144	2026-11-20	Pharmacie De La Basilique	Clavier sans fil	Informatique	Léa	Téléphone	10	40
+BPF-7610-145	2026-11-20	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	10	4
+BPF-7610-146	2026-11-22	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-7610-147	2026-11-22	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-7610-148	2026-11-22	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-7610-149	2026-11-22	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-7610-150	2026-11-24	Optique Rousseau	Cartouche d'encre	Informatique	Léa	Magasin	1	35
+BPF-7610-151	2026-11-24	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Théo	Site web	4	119
+BPF-7610-152	2026-11-26	Optique Rousseau	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-7610-153	2026-11-26	Librairie Folies D'encre	Ramette papier A4	Papeterie	Hugo	Site web	40	5
+BPF-7610-154	2026-11-27	Taxi Plaine Express	Cartouche d'encre	Informatique	Hugo	Site web	1	35
+BPF-7610-155	2026-11-27	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-7610-156	2026-12-01	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	1	18
+BPF-7610-157	2026-12-02	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-7610-158	2026-12-02	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	5	4
+BPF-7610-159	2026-12-05	Transports Kaya	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-7610-160	2026-12-06	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-7610-161	2026-12-08	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-7610-162	2026-12-12	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	40	4
+BPF-7610-163	2026-12-13	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-7610-164	2026-12-13	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Théo	Téléphone	2	119
+BPF-7610-165	2026-12-14	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-7610-166	2026-12-16	Imprimerie Du Stade	Clavier sans fil	Informatique	Nadia	Magasin	2	40
+BPF-7610-167	2026-12-17	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-7610-168	2026-12-19	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Site web	10	40
+BPF-7610-169	2026-12-19	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Site web	5	169
+BPF-7610-170	2026-12-19	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-7610-171	2026-12-20	Optique Rousseau	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-7610-172	2026-12-22	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Nadia	Téléphone	4	159
+BPF-7610-173	2026-12-22	Librairie Folies D'encre	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-7610-174	2026-12-23	Menuiserie Bouzid	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-7610-175	2026-12-23	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-7610-176	2026-12-27	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Théo	Site web	3	40
+BPF-7610-177	2026-12-28	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-7610-178	2026-12-28	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	10	12
+BPF-7610-179	2026-12-29	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-7610-180	2026-12-30	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4

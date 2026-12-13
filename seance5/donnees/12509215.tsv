@@ -1,0 +1,182 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2208-001	2026-07-02	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-2208-002	2026-07-03	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-2208-003	2026-07-06	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-2208-004	2026-07-08	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-2208-005	2026-07-09	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Mehdi	Site web	20	7
+BPF-2208-006	2026-07-09	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2208-007	2026-07-10	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Fatou	Téléphone	5	7
+BPF-2208-008	2026-07-13	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-2208-009	2026-07-13	Coiffure L'instant	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-2208-010	2026-07-14	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-2208-011	2026-07-16	Optique Rousseau	Lingettes nettoyantes	Entretien	Hugo	Téléphone	5	7
+BPF-2208-012	2026-07-17	Optique Rousseau	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-2208-013	2026-07-17	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	4	18
+BPF-2208-014	2026-07-20	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Mehdi	Site web	20	7
+BPF-2208-015	2026-07-21	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-2208-016	2026-07-23	Optique Rousseau	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-2208-017	2026-07-23	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-2208-018	2026-07-24	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-2208-019	2026-07-25	Optique Rousseau	Lingettes nettoyantes	Entretien	Hugo	Téléphone	20	7
+BPF-2208-020	2026-07-27	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-2208-021	2026-07-29	Ferreira Rénovation	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-2208-022	2026-07-29	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	3	12
+BPF-2208-023	2026-07-31	Garage Diallo Auto	Chaise de bureau	Mobilier	Mehdi	Site web	3	159
+BPF-2208-024	2026-08-01	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-2208-025	2026-08-01	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-2208-026	2026-08-01	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-2208-027	2026-08-02	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-2208-028	2026-08-03	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-2208-029	2026-08-05	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	5	4
+BPF-2208-030	2026-08-05	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-2208-031	2026-08-07	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Mehdi	Magasin	30	7
+BPF-2208-032	2026-08-07	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-2208-033	2026-08-08	Crèche Les Petits Pas	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-2208-034	2026-08-10	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-2208-035	2026-08-10	Taxi Plaine Express	Clavier sans fil	Informatique	Mehdi	Téléphone	1	40
+BPF-2208-036	2026-08-11	Coiffure L'instant	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-2208-037	2026-08-12	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Site web	2	7
+BPF-2208-038	2026-08-13	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	2	12
+BPF-2208-039	2026-08-13	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	3	12
+BPF-2208-040	2026-08-14	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Site web	25	5
+BPF-2208-041	2026-08-14	Pressing Moderne	Écran 24 pouces	Informatique	Mehdi	Téléphone	5	169
+BPF-2208-042	2026-08-15	Ferreira Rénovation	Clavier sans fil	Informatique	Hugo	Site web	10	40
+BPF-2208-043	2026-08-16	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Clara	Téléphone	20	5
+BPF-2208-044	2026-08-20	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	5	12
+BPF-2208-045	2026-08-21	Crèche Les Petits Pas	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-2208-046	2026-08-24	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-2208-047	2026-08-25	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	10	18
+BPF-2208-048	2026-08-25	Pressing Moderne	Ramette papier A4	Papeterie	Mehdi	Site web	5	5
+BPF-2208-049	2026-08-25	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-2208-050	2026-08-25	Ferreira Rénovation	Ramette papier A4	Papeterie	Clara	Téléphone	20	5
+BPF-2208-051	2026-08-26	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Clara	Site web	1	12
+BPF-2208-052	2026-08-26	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-2208-053	2026-08-27	Optique Rousseau	Bureau droit	Mobilier	Mehdi	Téléphone	3	289
+BPF-2208-054	2026-08-31	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	1	12
+BPF-2208-055	2026-09-02	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-2208-056	2026-09-03	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-2208-057	2026-09-04	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Hugo	Site web	5	169
+BPF-2208-058	2026-09-04	Optique Rousseau	Clavier sans fil	Informatique	Hugo	Site web	3	40
+BPF-2208-059	2026-09-04	Laboratoire Analyses Plus	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-2208-060	2026-09-04	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-2208-061	2026-09-05	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-2208-062	2026-09-05	Pressing Moderne	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-2208-063	2026-09-06	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	10	18
+BPF-2208-064	2026-09-07	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-2208-065	2026-09-07	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-2208-066	2026-09-08	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Mehdi	Magasin	2	7
+BPF-2208-067	2026-09-12	Ferreira Rénovation	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-2208-068	2026-09-14	Pressing Moderne	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-2208-069	2026-09-14	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-2208-070	2026-09-19	Garage Diallo Auto	Chaise de bureau	Mobilier	Clara	Magasin	1	159
+BPF-2208-071	2026-09-21	Garage Diallo Auto	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-2208-072	2026-09-23	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-2208-073	2026-09-23	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Site web	3	289
+BPF-2208-074	2026-09-24	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-2208-075	2026-09-24	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-2208-076	2026-09-25	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Téléphone	3	159
+BPF-2208-077	2026-09-25	Coiffure L'instant	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-2208-078	2026-09-25	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-2208-079	2026-09-26	Pressing Moderne	Chaise de bureau	Mobilier	Mehdi	Téléphone	4	159
+BPF-2208-080	2026-09-27	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Hugo	Site web	1	12
+BPF-2208-081	2026-10-01	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-2208-082	2026-10-01	Optique Rousseau	Cartouche d'encre	Informatique	Clara	Site web	4	35
+BPF-2208-083	2026-10-02	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	5	7
+BPF-2208-084	2026-10-05	Ferreira Rénovation	Clavier sans fil	Informatique	Mehdi	Téléphone	5	40
+BPF-2208-085	2026-10-06	Optique Rousseau	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-2208-086	2026-10-08	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-2208-087	2026-10-08	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-2208-088	2026-10-10	Pressing Moderne	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	20	7
+BPF-2208-089	2026-10-10	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Fatou	Site web	3	18
+BPF-2208-090	2026-10-11	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	4	18
+BPF-2208-091	2026-10-11	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-2208-092	2026-10-12	Pressing Moderne	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-2208-093	2026-10-14	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	5	18
+BPF-2208-094	2026-10-14	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	5	4
+BPF-2208-095	2026-10-14	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-2208-096	2026-10-16	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Mehdi	Site web	30	7
+BPF-2208-097	2026-10-18	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-2208-098	2026-10-20	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-2208-099	2026-10-21	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-2208-100	2026-10-21	Pressing Moderne	Clavier sans fil	Informatique	Mehdi	Magasin	8	40
+BPF-2208-101	2026-10-22	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-2208-102	2026-10-23	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-2208-103	2026-10-24	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-2208-104	2026-10-25	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-2208-105	2026-10-29	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-2208-106	2026-10-31	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Hugo	Magasin	2	7
+BPF-2208-107	2026-11-01	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	5	4
+BPF-2208-108	2026-11-04	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Téléphone	5	40
+BPF-2208-109	2026-11-07	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-2208-110	2026-11-08	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-2208-111	2026-11-08	Taxi Plaine Express	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-2208-112	2026-11-08	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-2208-113	2026-11-09	Laboratoire Analyses Plus	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-2208-114	2026-11-10	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-2208-115	2026-11-10	Coiffure L'instant	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-2208-116	2026-11-11	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-2208-117	2026-11-11	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Site web	8	40
+BPF-2208-118	2026-11-12	Garage Diallo Auto	Clavier sans fil	Informatique	Hugo	Magasin	3	40
+BPF-2208-119	2026-11-14	Coiffure L'instant	Clavier sans fil	Informatique	Fatou	Magasin	3	40
+BPF-2208-120	2026-11-14	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-2208-121	2026-11-15	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	3	18
+BPF-2208-122	2026-11-17	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-2208-123	2026-11-18	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-2208-124	2026-11-20	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-2208-125	2026-11-20	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Hugo	Magasin	30	7
+BPF-2208-126	2026-11-20	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Mehdi	Site web	4	159
+BPF-2208-127	2026-11-23	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Site web	20	7
+BPF-2208-128	2026-11-24	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-2208-129	2026-11-25	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-2208-130	2026-11-25	Pressing Moderne	Cartouche d'encre	Informatique	Hugo	Site web	1	35
+BPF-2208-131	2026-11-25	Coiffure L'instant	Clavier sans fil	Informatique	Hugo	Site web	8	40
+BPF-2208-132	2026-11-25	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-2208-133	2026-11-26	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-2208-134	2026-11-27	Taxi Plaine Express	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-2208-135	2026-11-28	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Téléphone	4	35
+BPF-2208-136	2026-11-29	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Clara	Téléphone	5	7
+BPF-2208-137	2026-11-30	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-2208-138	2026-11-30	Pressing Moderne	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-2208-139	2026-12-02	Garage Diallo Auto	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-2208-140	2026-12-03	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-2208-141	2026-12-05	Pressing Moderne	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-2208-142	2026-12-06	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-2208-143	2026-12-09	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-2208-144	2026-12-09	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Fatou	Téléphone	8	35
+BPF-2208-145	2026-12-10	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	10	12
+BPF-2208-146	2026-12-11	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-2208-147	2026-12-12	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Hugo	Site web	40	5
+BPF-2208-148	2026-12-13	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-2208-149	2026-12-14	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	40	4
+BPF-2208-150	2026-12-15	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-2208-151	2026-12-15	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-2208-152	2026-12-15	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Clara	Téléphone	2	7
+BPF-2208-153	2026-12-16	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-2208-154	2026-12-16	Pressing Moderne	Écran 24 pouces	Informatique	Hugo	Site web	2	169
+BPF-2208-155	2026-12-16	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-2208-156	2026-12-17	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Magasin	1	35
+BPF-2208-157	2026-12-19	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	2	12
+BPF-2208-158	2026-12-19	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-2208-159	2026-12-20	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-2208-160	2026-12-20	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Clara	Site web	30	7
+BPF-2208-161	2026-12-20	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-2208-162	2026-12-20	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Hugo	Site web	2	7
+BPF-2208-163	2026-12-20	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-2208-164	2026-12-20	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-2208-165	2026-12-21	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-2208-166	2026-12-21	Optique Rousseau	Clavier sans fil	Informatique	Clara	Téléphone	8	40
+BPF-2208-167	2026-12-22	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2208-168	2026-12-22	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-2208-169	2026-12-22	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Téléphone	30	7
+BPF-2208-170	2026-12-23	Taxi Plaine Express	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-2208-171	2026-12-23	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-2208-172	2026-12-25	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-2208-173	2026-12-26	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-2208-174	2026-12-26	Optique Rousseau	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-2208-175	2026-12-26	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-2208-176	2026-12-27	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-2208-177	2026-12-27	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Téléphone	8	35
+BPF-2208-178	2026-12-28	Pressing Moderne	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-2208-179	2026-12-28	Optique Rousseau	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-2208-180	2026-12-30	Coiffure L'instant	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-2208-181	2026-12-30	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4

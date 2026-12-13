@@ -1,0 +1,178 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1742-001	2026-07-05	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1742-002	2026-07-07	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Téléphone	4	159
+BPF-1742-003	2026-07-08	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Site web	3	169
+BPF-1742-004	2026-07-10	Pressing Moderne	Ramette papier A4	Papeterie	Clara	Magasin	25	5
+BPF-1742-005	2026-07-15	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Théo	Magasin	6	18
+BPF-1742-006	2026-07-16	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-1742-007	2026-07-17	Optique Rousseau	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-1742-008	2026-07-18	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-1742-009	2026-07-20	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-1742-010	2026-07-22	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-1742-011	2026-07-23	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-1742-012	2026-07-24	Auto-École Camara	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-1742-013	2026-07-26	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-1742-014	2026-07-27	Bureau D'études Lambert	Cartouche d'encre	Informatique	Nadia	Magasin	8	35
+BPF-1742-015	2026-07-28	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	50	4
+BPF-1742-016	2026-07-28	Auto-École Camara	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-1742-017	2026-07-29	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	50	4
+BPF-1742-018	2026-07-29	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	3	18
+BPF-1742-019	2026-07-29	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Téléphone	20	5
+BPF-1742-020	2026-07-29	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-1742-021	2026-08-02	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-1742-022	2026-08-03	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-1742-023	2026-08-03	Pressing Moderne	Caisson à tiroirs	Mobilier	Théo	Téléphone	4	119
+BPF-1742-024	2026-08-05	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-1742-025	2026-08-06	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-1742-026	2026-08-07	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-1742-027	2026-08-08	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Théo	Magasin	4	159
+BPF-1742-028	2026-08-08	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Magasin	3	169
+BPF-1742-029	2026-08-10	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	6	18
+BPF-1742-030	2026-08-11	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1742-031	2026-08-11	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-1742-032	2026-08-12	Taxi Plaine Express	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-1742-033	2026-08-12	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	40	4
+BPF-1742-034	2026-08-14	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	10	4
+BPF-1742-035	2026-08-15	Bureau D'études Lambert	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-1742-036	2026-08-16	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-1742-037	2026-08-17	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Théo	Magasin	3	169
+BPF-1742-038	2026-08-17	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-1742-039	2026-08-17	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-1742-040	2026-08-22	Optique Rousseau	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-1742-041	2026-08-22	Librairie Folies D'encre	Écran 24 pouces	Informatique	Nadia	Téléphone	1	169
+BPF-1742-042	2026-08-22	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Clara	Téléphone	5	5
+BPF-1742-043	2026-08-23	Bureau D'études Lambert	Cartouche d'encre	Informatique	Clara	Magasin	1	35
+BPF-1742-044	2026-08-24	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-1742-045	2026-08-24	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-1742-046	2026-08-24	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-1742-047	2026-08-26	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-1742-048	2026-08-27	Optique Rousseau	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-1742-049	2026-08-27	Auto-École Camara	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-1742-050	2026-08-30	Pressing Moderne	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-1742-051	2026-08-31	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-1742-052	2026-09-03	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-1742-053	2026-09-05	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Clara	Téléphone	8	35
+BPF-1742-054	2026-09-05	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-1742-055	2026-09-05	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	50	4
+BPF-1742-056	2026-09-06	Pressing Moderne	Lingettes nettoyantes	Entretien	Nadia	Téléphone	20	7
+BPF-1742-057	2026-09-07	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Clara	Téléphone	3	119
+BPF-1742-058	2026-09-08	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Clara	Téléphone	8	35
+BPF-1742-059	2026-09-08	Auto-École Camara	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-1742-060	2026-09-09	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	40	4
+BPF-1742-061	2026-09-12	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Théo	Magasin	3	119
+BPF-1742-062	2026-09-12	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-1742-063	2026-09-13	Optique Rousseau	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-1742-064	2026-09-15	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-1742-065	2026-09-16	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-1742-066	2026-09-17	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	5	4
+BPF-1742-067	2026-09-18	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-1742-068	2026-09-19	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-1742-069	2026-09-21	Bureau D'études Lambert	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-1742-070	2026-09-21	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-1742-071	2026-09-22	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-1742-072	2026-09-22	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Théo	Téléphone	5	169
+BPF-1742-073	2026-09-23	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-1742-074	2026-09-25	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	6	18
+BPF-1742-075	2026-09-26	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Téléphone	4	119
+BPF-1742-076	2026-09-28	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-1742-077	2026-09-28	Librairie Folies D'encre	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-1742-078	2026-09-30	Pressing Moderne	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-1742-079	2026-10-01	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-1742-080	2026-10-01	Librairie Folies D'encre	Clavier sans fil	Informatique	Nadia	Site web	5	40
+BPF-1742-081	2026-10-04	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Clara	Magasin	4	159
+BPF-1742-082	2026-10-04	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Site web	20	7
+BPF-1742-083	2026-10-04	Auto-École Camara	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-1742-084	2026-10-04	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-1742-085	2026-10-05	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-1742-086	2026-10-05	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	10	4
+BPF-1742-087	2026-10-06	Laboratoire Analyses Plus	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-1742-088	2026-10-07	Auto-École Camara	Cartouche d'encre	Informatique	Clara	Téléphone	8	35
+BPF-1742-089	2026-10-07	Imprimerie Du Stade	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-1742-090	2026-10-08	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-1742-091	2026-10-08	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Clara	Magasin	5	12
+BPF-1742-092	2026-10-08	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-1742-093	2026-10-09	Auto-École Camara	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-1742-094	2026-10-09	Bureau D'études Lambert	Chaise de bureau	Mobilier	Nadia	Magasin	3	159
+BPF-1742-095	2026-10-10	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-1742-096	2026-10-10	Bureau D'études Lambert	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-1742-097	2026-10-11	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	40	4
+BPF-1742-098	2026-10-13	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-1742-099	2026-10-13	Librairie Folies D'encre	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-1742-100	2026-10-14	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-1742-101	2026-10-14	Auto-École Camara	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-1742-102	2026-10-17	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	2	18
+BPF-1742-103	2026-10-18	Auto-École Camara	Écran 24 pouces	Informatique	Théo	Magasin	2	169
+BPF-1742-104	2026-10-19	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	10	4
+BPF-1742-105	2026-10-20	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-1742-106	2026-10-21	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-1742-107	2026-10-21	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-1742-108	2026-10-22	Librairie Folies D'encre	Écran 24 pouces	Informatique	Théo	Magasin	3	169
+BPF-1742-109	2026-10-23	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	40	4
+BPF-1742-110	2026-10-23	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-1742-111	2026-10-25	Auto-École Camara	Clavier sans fil	Informatique	Clara	Téléphone	10	40
+BPF-1742-112	2026-10-25	Imprimerie Du Stade	Chaise de bureau	Mobilier	Nadia	Site web	3	159
+BPF-1742-113	2026-10-27	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-1742-114	2026-10-28	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Clara	Magasin	3	18
+BPF-1742-115	2026-10-30	Auto-École Camara	Ramette papier A4	Papeterie	Clara	Téléphone	5	5
+BPF-1742-116	2026-11-02	Optique Rousseau	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-1742-117	2026-11-02	Bureau D'études Lambert	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-1742-118	2026-11-02	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-1742-119	2026-11-05	Auto-École Camara	Caisson à tiroirs	Mobilier	Nadia	Magasin	3	119
+BPF-1742-120	2026-11-05	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	5	4
+BPF-1742-121	2026-11-05	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-1742-122	2026-11-06	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Théo	Magasin	3	159
+BPF-1742-123	2026-11-07	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-1742-124	2026-11-08	Optique Rousseau	Cartouche d'encre	Informatique	Nadia	Site web	4	35
+BPF-1742-125	2026-11-09	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-1742-126	2026-11-09	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-1742-127	2026-11-09	Bureau D'études Lambert	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-1742-128	2026-11-10	Bureau D'études Lambert	Ramette papier A4	Papeterie	Clara	Téléphone	100	5
+BPF-1742-129	2026-11-10	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-1742-130	2026-11-11	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	2	12
+BPF-1742-131	2026-11-15	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-1742-132	2026-11-16	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-1742-133	2026-11-18	Auto-École Camara	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-1742-134	2026-11-19	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-1742-135	2026-11-19	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-1742-136	2026-11-20	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-1742-137	2026-11-23	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-1742-138	2026-11-23	Auto-École Camara	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-1742-139	2026-11-27	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-1742-140	2026-11-27	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-1742-141	2026-11-27	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-1742-142	2026-11-27	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-1742-143	2026-11-28	Laboratoire Analyses Plus	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-1742-144	2026-11-28	Laboratoire Analyses Plus	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-1742-145	2026-11-29	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-1742-146	2026-11-29	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Théo	Magasin	5	18
+BPF-1742-147	2026-11-29	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-1742-148	2026-11-30	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-1742-149	2026-11-30	Librairie Folies D'encre	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-1742-150	2026-12-02	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-1742-151	2026-12-03	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-1742-152	2026-12-05	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-1742-153	2026-12-06	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	10	12
+BPF-1742-154	2026-12-06	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Site web	1	35
+BPF-1742-155	2026-12-07	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-1742-156	2026-12-07	Pressing Moderne	Écran 24 pouces	Informatique	Théo	Magasin	3	169
+BPF-1742-157	2026-12-08	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1742-158	2026-12-09	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Nadia	Site web	1	12
+BPF-1742-159	2026-12-10	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-1742-160	2026-12-11	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-1742-161	2026-12-11	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-1742-162	2026-12-11	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-1742-163	2026-12-13	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Magasin	5	5
+BPF-1742-164	2026-12-13	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-1742-165	2026-12-13	Pressing Moderne	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-1742-166	2026-12-17	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-1742-167	2026-12-18	Librairie Folies D'encre	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-1742-168	2026-12-19	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	5	4
+BPF-1742-169	2026-12-20	Taxi Plaine Express	Cartouche d'encre	Informatique	Clara	Site web	6	35
+BPF-1742-170	2026-12-22	Optique Rousseau	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-1742-171	2026-12-25	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-1742-172	2026-12-25	Auto-École Camara	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-1742-173	2026-12-26	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-1742-174	2026-12-27	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-1742-175	2026-12-27	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-1742-176	2026-12-28	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-1742-177	2026-12-28	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119

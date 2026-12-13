@@ -1,0 +1,154 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3591-001	2026-07-01	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-3591-002	2026-07-01	Coiffure L'instant	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-3591-003	2026-07-02	Ferreira Rénovation	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-3591-004	2026-07-03	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-3591-005	2026-07-03	Coiffure L'instant	Clavier sans fil	Informatique	Nadia	Site web	5	40
+BPF-3591-006	2026-07-05	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-3591-007	2026-07-06	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-3591-008	2026-07-06	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Clara	Site web	4	35
+BPF-3591-009	2026-07-08	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Léa	Site web	10	18
+BPF-3591-010	2026-07-09	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Magasin	5	5
+BPF-3591-011	2026-07-10	Optique Rousseau	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-3591-012	2026-07-10	Coiffure L'instant	Cartouche d'encre	Informatique	Nadia	Magasin	6	35
+BPF-3591-013	2026-07-11	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-3591-014	2026-07-11	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-3591-015	2026-07-12	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-3591-016	2026-07-14	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-3591-017	2026-07-14	Coiffure L'instant	Chaise de bureau	Mobilier	Nadia	Magasin	4	159
+BPF-3591-018	2026-07-15	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Yanis	Site web	6	35
+BPF-3591-019	2026-07-15	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	50	4
+BPF-3591-020	2026-07-16	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-3591-021	2026-07-17	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-3591-022	2026-07-17	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3591-023	2026-07-19	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Clara	Site web	4	18
+BPF-3591-024	2026-07-19	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-3591-025	2026-07-20	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-3591-026	2026-07-20	Optique Rousseau	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-3591-027	2026-07-21	Optique Rousseau	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-3591-028	2026-07-21	Coiffure L'instant	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-3591-029	2026-07-22	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Site web	2	7
+BPF-3591-030	2026-07-24	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Nadia	Téléphone	20	5
+BPF-3591-031	2026-07-24	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Léa	Site web	5	40
+BPF-3591-032	2026-07-25	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Magasin	3	289
+BPF-3591-033	2026-07-28	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Nadia	Site web	1	40
+BPF-3591-034	2026-07-28	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-3591-035	2026-07-29	Menuiserie Bouzid	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-3591-036	2026-07-31	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Site web	10	40
+BPF-3591-037	2026-07-31	Ferreira Rénovation	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-3591-038	2026-08-02	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-3591-039	2026-08-03	Agence Mercier Immobilier	Clavier sans fil	Informatique	Yanis	Magasin	2	40
+BPF-3591-040	2026-08-03	Menuiserie Bouzid	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-3591-041	2026-08-04	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-3591-042	2026-08-04	Coiffure L'instant	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-3591-043	2026-08-04	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Magasin	10	5
+BPF-3591-044	2026-08-07	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	5	12
+BPF-3591-045	2026-08-07	Optique Rousseau	Chaise de bureau	Mobilier	Nadia	Site web	1	159
+BPF-3591-046	2026-08-09	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Léa	Téléphone	5	40
+BPF-3591-047	2026-08-10	Coiffure L'instant	Chaise de bureau	Mobilier	Léa	Magasin	6	159
+BPF-3591-048	2026-08-11	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-3591-049	2026-08-13	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	40	4
+BPF-3591-050	2026-08-14	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4
+BPF-3591-051	2026-08-15	Coiffure L'instant	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-3591-052	2026-08-16	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-3591-053	2026-08-16	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Yanis	Site web	6	35
+BPF-3591-054	2026-08-17	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-3591-055	2026-08-22	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-3591-056	2026-08-25	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Léa	Site web	5	40
+BPF-3591-057	2026-08-25	Coiffure L'instant	Caisson à tiroirs	Mobilier	Nadia	Site web	3	119
+BPF-3591-058	2026-08-26	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Yanis	Site web	10	18
+BPF-3591-059	2026-08-27	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Nadia	Magasin	6	159
+BPF-3591-060	2026-08-27	Coiffure L'instant	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-3591-061	2026-08-27	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	1	12
+BPF-3591-062	2026-08-28	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Nadia	Site web	8	40
+BPF-3591-063	2026-08-29	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-3591-064	2026-08-30	Optique Rousseau	Chaise de bureau	Mobilier	Léa	Téléphone	6	159
+BPF-3591-065	2026-08-31	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Yanis	Site web	3	169
+BPF-3591-066	2026-08-31	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-3591-067	2026-09-01	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	50	4
+BPF-3591-068	2026-09-03	Coiffure L'instant	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-3591-069	2026-09-04	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Yanis	Magasin	5	5
+BPF-3591-070	2026-09-05	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-3591-071	2026-09-07	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	40	4
+BPF-3591-072	2026-09-08	Coiffure L'instant	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-3591-073	2026-09-09	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	10	4
+BPF-3591-074	2026-09-19	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-3591-075	2026-09-22	Optique Rousseau	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-3591-076	2026-09-23	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Nadia	Site web	1	40
+BPF-3591-077	2026-09-24	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-3591-078	2026-09-25	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-3591-079	2026-09-25	Optique Rousseau	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-3591-080	2026-09-26	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-3591-081	2026-09-26	Coiffure L'instant	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-3591-082	2026-09-27	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Clara	Magasin	3	18
+BPF-3591-083	2026-09-30	Optique Rousseau	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-3591-084	2026-10-01	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-3591-085	2026-10-02	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Téléphone	3	159
+BPF-3591-086	2026-10-05	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-3591-087	2026-10-06	Coiffure L'instant	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-3591-088	2026-10-09	Optique Rousseau	Chaise de bureau	Mobilier	Léa	Magasin	3	159
+BPF-3591-089	2026-10-11	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Nadia	Site web	3	40
+BPF-3591-090	2026-10-13	Coiffure L'instant	Cartouche d'encre	Informatique	Nadia	Site web	6	35
+BPF-3591-091	2026-10-14	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Yanis	Site web	5	169
+BPF-3591-092	2026-10-14	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-3591-093	2026-10-14	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-3591-094	2026-10-14	Coiffure L'instant	Clavier sans fil	Informatique	Nadia	Site web	8	40
+BPF-3591-095	2026-10-15	Coiffure L'instant	Chaise de bureau	Mobilier	Nadia	Site web	6	159
+BPF-3591-096	2026-10-17	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-3591-097	2026-10-21	Optique Rousseau	Clavier sans fil	Informatique	Clara	Site web	3	40
+BPF-3591-098	2026-10-22	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-3591-099	2026-10-23	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-3591-100	2026-10-24	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	5	4
+BPF-3591-101	2026-10-27	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	3	18
+BPF-3591-102	2026-10-28	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Clara	Magasin	4	12
+BPF-3591-103	2026-10-28	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-3591-104	2026-10-31	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Magasin	50	5
+BPF-3591-105	2026-11-02	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-3591-106	2026-11-02	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-3591-107	2026-11-02	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-3591-108	2026-11-03	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-3591-109	2026-11-06	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Clara	Magasin	1	159
+BPF-3591-110	2026-11-06	Hôtel Les Tilleuls	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-3591-111	2026-11-06	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-3591-112	2026-11-07	Coiffure L'instant	Chaise de bureau	Mobilier	Nadia	Magasin	4	159
+BPF-3591-113	2026-11-08	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-3591-114	2026-11-08	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-3591-115	2026-11-08	Optique Rousseau	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-3591-116	2026-11-09	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	10	4
+BPF-3591-117	2026-11-10	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Yanis	Site web	100	5
+BPF-3591-118	2026-11-12	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-3591-119	2026-11-12	Pharmacie De La Basilique	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-3591-120	2026-11-12	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Clara	Site web	6	159
+BPF-3591-121	2026-11-14	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-3591-122	2026-11-16	Coiffure L'instant	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-3591-123	2026-11-19	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-3591-124	2026-11-19	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-3591-125	2026-11-19	Ferreira Rénovation	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-3591-126	2026-11-21	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Yanis	Téléphone	40	5
+BPF-3591-127	2026-11-22	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-3591-128	2026-11-23	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-3591-129	2026-11-24	Optique Rousseau	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-3591-130	2026-11-25	Coiffure L'instant	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-3591-131	2026-11-26	Optique Rousseau	Ramette papier A4	Papeterie	Léa	Site web	5	5
+BPF-3591-132	2026-11-26	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Clara	Site web	1	12
+BPF-3591-133	2026-11-26	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4
+BPF-3591-134	2026-11-27	Optique Rousseau	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-3591-135	2026-11-30	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-3591-136	2026-12-01	Agence Mercier Immobilier	Clavier sans fil	Informatique	Yanis	Magasin	5	40
+BPF-3591-137	2026-12-02	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-3591-138	2026-12-03	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-3591-139	2026-12-09	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-3591-140	2026-12-11	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-3591-141	2026-12-11	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	50	4
+BPF-3591-142	2026-12-12	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	5	12
+BPF-3591-143	2026-12-15	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-3591-144	2026-12-20	Optique Rousseau	Clavier sans fil	Informatique	Léa	Téléphone	5	40
+BPF-3591-145	2026-12-20	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Téléphone	20	7
+BPF-3591-146	2026-12-23	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-3591-147	2026-12-24	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-3591-148	2026-12-25	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Magasin	2	7
+BPF-3591-149	2026-12-27	Coiffure L'instant	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-3591-150	2026-12-28	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-3591-151	2026-12-28	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-3591-152	2026-12-31	Ferreira Rénovation	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-3591-153	2026-12-31	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7

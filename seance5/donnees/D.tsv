@@ -1,0 +1,167 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2664-001	2026-07-01	Garage Diallo Auto	Écran 24 pouces	Informatique	Mehdi	Site web	5	169
+BPF-2664-002	2026-07-02	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-2664-003	2026-07-02	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	5	12
+BPF-2664-004	2026-07-03	Imprimerie Du Stade	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-2664-005	2026-07-03	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-2664-006	2026-07-03	Transports Kaya	Ramette papier A4	Papeterie	Nadia	Magasin	40	5
+BPF-2664-007	2026-07-04	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-2664-008	2026-07-05	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Site web	20	5
+BPF-2664-009	2026-07-07	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Téléphone	5	5
+BPF-2664-010	2026-07-07	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-2664-011	2026-07-07	Menuiserie Bouzid	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-2664-012	2026-07-07	Librairie Folies D'encre	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-2664-013	2026-07-09	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-2664-014	2026-07-09	Optique Rousseau	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-2664-015	2026-07-10	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-2664-016	2026-07-11	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-2664-017	2026-07-12	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-2664-018	2026-07-12	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Nadia	Site web	1	18
+BPF-2664-019	2026-07-13	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	20	4
+BPF-2664-020	2026-07-14	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-2664-021	2026-07-15	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-2664-022	2026-07-15	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	20	7
+BPF-2664-023	2026-07-15	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	50	4
+BPF-2664-024	2026-07-15	Boulangerie Le Fournil	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-2664-025	2026-07-16	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-2664-026	2026-07-18	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Léa	Magasin	2	7
+BPF-2664-027	2026-07-21	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Fatou	Site web	4	18
+BPF-2664-028	2026-07-24	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-2664-029	2026-07-24	Menuiserie Bouzid	Clavier sans fil	Informatique	Nadia	Magasin	1	40
+BPF-2664-030	2026-07-25	Garage Diallo Auto	Ramette papier A4	Papeterie	Nadia	Site web	50	5
+BPF-2664-031	2026-07-25	Imprimerie Du Stade	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-2664-032	2026-07-25	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2664-033	2026-07-26	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-2664-034	2026-07-27	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Léa	Site web	10	18
+BPF-2664-035	2026-07-28	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-2664-036	2026-07-28	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2664-037	2026-07-31	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-2664-038	2026-08-03	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-2664-039	2026-08-04	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-2664-040	2026-08-04	Librairie Folies D'encre	Écran 24 pouces	Informatique	Léa	Site web	5	169
+BPF-2664-041	2026-08-04	Librairie Folies D'encre	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-2664-042	2026-08-07	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	2	18
+BPF-2664-043	2026-08-09	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	2	18
+BPF-2664-044	2026-08-13	Optique Rousseau	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-2664-045	2026-08-14	Transports Kaya	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-2664-046	2026-08-15	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-2664-047	2026-08-16	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-2664-048	2026-08-17	Optique Rousseau	Cartouche d'encre	Informatique	Léa	Magasin	1	35
+BPF-2664-049	2026-08-17	Optique Rousseau	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-2664-050	2026-08-17	Menuiserie Bouzid	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-2664-051	2026-08-17	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Léa	Site web	5	18
+BPF-2664-052	2026-08-18	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	10	12
+BPF-2664-053	2026-08-18	Imprimerie Du Stade	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-2664-054	2026-08-20	Librairie Folies D'encre	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-2664-055	2026-08-21	Imprimerie Du Stade	Ramette papier A4	Papeterie	Nadia	Magasin	20	5
+BPF-2664-056	2026-08-24	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	3	12
+BPF-2664-057	2026-08-24	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-2664-058	2026-08-24	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	1	12
+BPF-2664-059	2026-08-26	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Site web	3	12
+BPF-2664-060	2026-08-28	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-2664-061	2026-08-28	Agence Mercier Immobilier	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-2664-062	2026-08-30	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Mehdi	Magasin	2	7
+BPF-2664-063	2026-08-31	Librairie Folies D'encre	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-2664-064	2026-09-01	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-2664-065	2026-09-01	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Léa	Magasin	10	12
+BPF-2664-066	2026-09-03	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-2664-067	2026-09-03	Transports Kaya	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-2664-068	2026-09-04	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Mehdi	Téléphone	2	169
+BPF-2664-069	2026-09-05	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-2664-070	2026-09-05	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-2664-071	2026-09-06	Menuiserie Bouzid	Cartouche d'encre	Informatique	Léa	Téléphone	6	35
+BPF-2664-072	2026-09-07	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-2664-073	2026-09-07	Laboratoire Analyses Plus	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-2664-074	2026-09-08	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-2664-075	2026-09-09	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	5	7
+BPF-2664-076	2026-09-09	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-2664-077	2026-09-11	Librairie Folies D'encre	Clavier sans fil	Informatique	Nadia	Téléphone	10	40
+BPF-2664-078	2026-09-13	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-2664-079	2026-09-13	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-2664-080	2026-09-14	Hôtel Les Tilleuls	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2664-081	2026-09-15	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-2664-082	2026-09-15	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-2664-083	2026-09-15	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-2664-084	2026-09-15	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Mehdi	Site web	40	5
+BPF-2664-085	2026-09-16	Librairie Folies D'encre	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-2664-086	2026-09-16	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-2664-087	2026-09-17	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-2664-088	2026-09-17	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-2664-089	2026-09-18	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	6	18
+BPF-2664-090	2026-09-18	Transports Kaya	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-2664-091	2026-09-20	Optique Rousseau	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-2664-092	2026-09-20	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-2664-093	2026-09-21	Agence Mercier Immobilier	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-2664-094	2026-09-22	Transports Kaya	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-2664-095	2026-09-23	Transports Kaya	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-2664-096	2026-09-23	Garage Diallo Auto	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-2664-097	2026-09-23	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-2664-098	2026-09-23	Auto-École Camara	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-2664-099	2026-09-24	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-2664-100	2026-09-24	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-2664-101	2026-09-24	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-2664-102	2026-09-25	Menuiserie Bouzid	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-2664-103	2026-09-26	Restaurant Le Saint-Do	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-2664-104	2026-09-26	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	20	7
+BPF-2664-105	2026-09-27	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	2	18
+BPF-2664-106	2026-09-27	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2664-107	2026-09-29	Librairie Folies D'encre	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-2664-108	2026-10-02	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-2664-109	2026-10-03	Transports Kaya	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	2	12
+BPF-2664-110	2026-10-04	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-2664-111	2026-10-06	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Site web	25	5
+BPF-2664-112	2026-10-07	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Nadia	Téléphone	50	5
+BPF-2664-113	2026-10-08	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-2664-114	2026-10-09	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-2664-115	2026-10-09	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	2	18
+BPF-2664-116	2026-10-10	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	6	18
+BPF-2664-117	2026-10-11	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Fatou	Site web	5	18
+BPF-2664-118	2026-10-12	Optique Rousseau	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-2664-119	2026-10-13	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-2664-120	2026-10-13	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-2664-121	2026-10-15	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Nadia	Magasin	30	7
+BPF-2664-122	2026-10-15	Garage Diallo Auto	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-2664-123	2026-10-20	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Léa	Magasin	6	35
+BPF-2664-124	2026-10-22	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Mehdi	Téléphone	50	5
+BPF-2664-125	2026-10-22	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-2664-126	2026-10-23	Optique Rousseau	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-2664-127	2026-10-26	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-2664-128	2026-10-27	Optique Rousseau	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-2664-129	2026-10-27	Imprimerie Du Stade	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-2664-130	2026-10-27	Transports Kaya	Cartouche d'encre	Informatique	Léa	Téléphone	8	35
+BPF-2664-131	2026-10-30	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-2664-132	2026-10-30	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-2664-133	2026-10-31	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-2664-134	2026-11-05	Librairie Folies D'encre	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-2664-135	2026-11-06	Transports Kaya	Ramette papier A4	Papeterie	Mehdi	Magasin	25	5
+BPF-2664-136	2026-11-09	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	3	18
+BPF-2664-137	2026-11-11	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-2664-138	2026-11-12	Librairie Folies D'encre	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-2664-139	2026-11-13	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-2664-140	2026-11-17	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-2664-141	2026-11-22	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-2664-142	2026-11-23	Auto-École Camara	Ramette papier A4	Papeterie	Léa	Site web	25	5
+BPF-2664-143	2026-11-24	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	1	12
+BPF-2664-144	2026-11-25	Menuiserie Bouzid	Ramette papier A4	Papeterie	Nadia	Site web	20	5
+BPF-2664-145	2026-11-25	Librairie Folies D'encre	Clavier sans fil	Informatique	Nadia	Magasin	10	40
+BPF-2664-146	2026-11-27	Menuiserie Bouzid	Ramette papier A4	Papeterie	Mehdi	Téléphone	25	5
+BPF-2664-147	2026-11-27	Optique Rousseau	Clavier sans fil	Informatique	Mehdi	Magasin	10	40
+BPF-2664-148	2026-11-28	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-2664-149	2026-12-02	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-2664-150	2026-12-04	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-2664-151	2026-12-07	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-2664-152	2026-12-10	Auto-École Camara	Lingettes nettoyantes	Entretien	Léa	Site web	30	7
+BPF-2664-153	2026-12-10	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	4	12
+BPF-2664-154	2026-12-12	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-2664-155	2026-12-12	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	10	18
+BPF-2664-156	2026-12-14	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-2664-157	2026-12-15	Optique Rousseau	Clavier sans fil	Informatique	Fatou	Téléphone	5	40
+BPF-2664-158	2026-12-15	Optique Rousseau	Lingettes nettoyantes	Entretien	Nadia	Site web	2	7
+BPF-2664-159	2026-12-17	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-2664-160	2026-12-20	Transports Kaya	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-2664-161	2026-12-22	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-2664-162	2026-12-23	Hôtel Les Tilleuls	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-2664-163	2026-12-24	Hôtel Les Tilleuls	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-2664-164	2026-12-27	Librairie Folies D'encre	Clavier sans fil	Informatique	Léa	Téléphone	5	40
+BPF-2664-165	2026-12-28	Imprimerie Du Stade	Écran 24 pouces	Informatique	Mehdi	Magasin	3	169
+BPF-2664-166	2026-12-31	Agence Mercier Immobilier	Clavier sans fil	Informatique	Fatou	Site web	8	40

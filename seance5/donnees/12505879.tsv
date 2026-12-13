@@ -1,0 +1,154 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-6040-001	2026-07-01	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-6040-002	2026-07-02	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-6040-003	2026-07-04	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	10	40
+BPF-6040-004	2026-07-04	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-6040-005	2026-07-06	Transports Kaya	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-6040-006	2026-07-07	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-6040-007	2026-07-08	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-6040-008	2026-07-08	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-6040-009	2026-07-09	Transports Kaya	Cartouche d'encre	Informatique	Léa	Site web	1	35
+BPF-6040-010	2026-07-18	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-6040-011	2026-07-19	Transports Kaya	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	3	18
+BPF-6040-012	2026-07-19	Librairie Folies D'encre	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-6040-013	2026-07-20	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-6040-014	2026-07-20	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-6040-015	2026-07-22	Agence Mercier Immobilier	Clavier sans fil	Informatique	Nadia	Téléphone	3	40
+BPF-6040-016	2026-07-23	Pharmacie De La Basilique	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-6040-017	2026-07-23	Auto-École Camara	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-6040-018	2026-07-24	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-6040-019	2026-07-24	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	1	12
+BPF-6040-020	2026-07-25	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-6040-021	2026-07-30	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-6040-022	2026-08-01	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Magasin	8	35
+BPF-6040-023	2026-08-01	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-6040-024	2026-08-01	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Nadia	Téléphone	1	159
+BPF-6040-025	2026-08-02	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Hugo	Magasin	1	40
+BPF-6040-026	2026-08-03	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Magasin	8	35
+BPF-6040-027	2026-08-04	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-6040-028	2026-08-05	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Nadia	Site web	5	12
+BPF-6040-029	2026-08-05	Transports Kaya	Bureau droit	Mobilier	Nadia	Magasin	3	289
+BPF-6040-030	2026-08-06	Auto-École Camara	Caisson à tiroirs	Mobilier	Hugo	Magasin	3	119
+BPF-6040-031	2026-08-07	Transports Kaya	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-6040-032	2026-08-08	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-6040-033	2026-08-10	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Nadia	Téléphone	50	5
+BPF-6040-034	2026-08-12	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Léa	Téléphone	6	159
+BPF-6040-035	2026-08-12	Auto-École Camara	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-6040-036	2026-08-13	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-6040-037	2026-08-13	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-6040-038	2026-08-14	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-6040-039	2026-08-15	Transports Kaya	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-6040-040	2026-08-15	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-6040-041	2026-08-16	Pharmacie De La Basilique	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-6040-042	2026-08-17	Librairie Folies D'encre	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-6040-043	2026-08-18	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-6040-044	2026-08-19	Transports Kaya	Clavier sans fil	Informatique	Léa	Téléphone	5	40
+BPF-6040-045	2026-08-19	Auto-École Camara	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-6040-046	2026-08-22	Ferreira Rénovation	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-6040-047	2026-08-24	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-6040-048	2026-08-24	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-6040-049	2026-08-25	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-6040-050	2026-08-27	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-6040-051	2026-08-30	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-6040-052	2026-08-31	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-6040-053	2026-09-02	Transports Kaya	Cartouche d'encre	Informatique	Léa	Téléphone	8	35
+BPF-6040-054	2026-09-02	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Téléphone	5	40
+BPF-6040-055	2026-09-03	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Nadia	Téléphone	5	7
+BPF-6040-056	2026-09-06	Crèche Les Petits Pas	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-6040-057	2026-09-09	Garage Diallo Auto	Cartouche d'encre	Informatique	Léa	Site web	4	35
+BPF-6040-058	2026-09-09	Boulangerie Le Fournil	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-6040-059	2026-09-12	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-6040-060	2026-09-12	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-6040-061	2026-09-12	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-6040-062	2026-09-12	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-6040-063	2026-09-12	Librairie Folies D'encre	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-6040-064	2026-09-15	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Fatou	Site web	3	119
+BPF-6040-065	2026-09-15	Transports Kaya	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-6040-066	2026-09-15	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-6040-067	2026-09-18	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Léa	Téléphone	40	5
+BPF-6040-068	2026-09-18	Menuiserie Bouzid	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-6040-069	2026-09-19	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-6040-070	2026-09-19	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-6040-071	2026-09-19	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-6040-072	2026-09-20	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Hugo	Site web	1	18
+BPF-6040-073	2026-09-20	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-6040-074	2026-09-21	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Magasin	100	5
+BPF-6040-075	2026-09-23	Transports Kaya	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-6040-076	2026-09-23	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Téléphone	40	5
+BPF-6040-077	2026-09-25	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-6040-078	2026-09-25	Transports Kaya	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-6040-079	2026-09-25	Auto-École Camara	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-6040-080	2026-09-28	Garage Diallo Auto	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-6040-081	2026-09-29	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-6040-082	2026-09-29	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	10	4
+BPF-6040-083	2026-09-29	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	1	18
+BPF-6040-084	2026-10-01	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-6040-085	2026-10-01	Librairie Folies D'encre	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-6040-086	2026-10-02	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Nadia	Magasin	3	40
+BPF-6040-087	2026-10-02	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Magasin	6	159
+BPF-6040-088	2026-10-03	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-6040-089	2026-10-07	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-6040-090	2026-10-07	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Léa	Site web	5	169
+BPF-6040-091	2026-10-08	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-6040-092	2026-10-08	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-6040-093	2026-10-09	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-6040-094	2026-10-09	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-6040-095	2026-10-11	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-6040-096	2026-10-12	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-6040-097	2026-10-15	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-6040-098	2026-10-18	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	2	12
+BPF-6040-099	2026-10-19	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-6040-100	2026-10-19	Auto-École Camara	Clavier sans fil	Informatique	Fatou	Magasin	3	40
+BPF-6040-101	2026-10-21	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Hugo	Site web	5	12
+BPF-6040-102	2026-10-21	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Hugo	Site web	2	18
+BPF-6040-103	2026-10-22	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-6040-104	2026-10-22	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-6040-105	2026-10-22	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-6040-106	2026-10-23	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-6040-107	2026-10-25	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Léa	Magasin	6	159
+BPF-6040-108	2026-10-25	Pharmacie De La Basilique	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-6040-109	2026-10-26	Menuiserie Bouzid	Clavier sans fil	Informatique	Nadia	Téléphone	8	40
+BPF-6040-110	2026-10-29	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Site web	25	5
+BPF-6040-111	2026-10-29	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-6040-112	2026-11-01	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Magasin	50	5
+BPF-6040-113	2026-11-02	Ferreira Rénovation	Cartouche d'encre	Informatique	Léa	Téléphone	8	35
+BPF-6040-114	2026-11-03	Garage Diallo Auto	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-6040-115	2026-11-04	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-6040-116	2026-11-04	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Léa	Téléphone	3	40
+BPF-6040-117	2026-11-06	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-6040-118	2026-11-08	Garage Diallo Auto	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-6040-119	2026-11-09	Auto-École Camara	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-6040-120	2026-11-09	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Téléphone	1	159
+BPF-6040-121	2026-11-10	Auto-École Camara	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-6040-122	2026-11-10	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-6040-123	2026-11-13	Transports Kaya	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-6040-124	2026-11-15	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Téléphone	5	7
+BPF-6040-125	2026-11-19	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	2	18
+BPF-6040-126	2026-11-25	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-6040-127	2026-11-26	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-6040-128	2026-11-29	Transports Kaya	Caisson à tiroirs	Mobilier	Hugo	Téléphone	4	119
+BPF-6040-129	2026-12-01	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-6040-130	2026-12-03	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-6040-131	2026-12-04	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-6040-132	2026-12-04	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Léa	Téléphone	4	159
+BPF-6040-133	2026-12-09	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-6040-134	2026-12-10	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-6040-135	2026-12-11	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Site web	40	5
+BPF-6040-136	2026-12-12	Librairie Folies D'encre	Clavier sans fil	Informatique	Léa	Magasin	5	40
+BPF-6040-137	2026-12-15	Ferreira Rénovation	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-6040-138	2026-12-15	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Hugo	Téléphone	25	5
+BPF-6040-139	2026-12-16	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	10	4
+BPF-6040-140	2026-12-16	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-6040-141	2026-12-17	Transports Kaya	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-6040-142	2026-12-19	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-6040-143	2026-12-19	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-6040-144	2026-12-20	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-6040-145	2026-12-21	Transports Kaya	Lingettes nettoyantes	Entretien	Léa	Site web	5	7
+BPF-6040-146	2026-12-24	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-6040-147	2026-12-24	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-6040-148	2026-12-25	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-6040-149	2026-12-25	Garage Diallo Auto	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-6040-150	2026-12-26	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-6040-151	2026-12-26	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Fatou	Site web	4	159
+BPF-6040-152	2026-12-27	Librairie Folies D'encre	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-6040-153	2026-12-27	Menuiserie Bouzid	Cartouche d'encre	Informatique	Fatou	Magasin	2	35

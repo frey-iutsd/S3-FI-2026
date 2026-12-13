@@ -1,0 +1,179 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-6409-001	2026-07-01	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-6409-002	2026-07-01	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-6409-003	2026-07-02	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-6409-004	2026-07-03	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	10	18
+BPF-6409-005	2026-07-04	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-6409-006	2026-07-04	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Mehdi	Magasin	50	5
+BPF-6409-007	2026-07-06	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-6409-008	2026-07-07	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-6409-009	2026-07-07	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Téléphone	1	40
+BPF-6409-010	2026-07-07	Imprimerie Du Stade	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-6409-011	2026-07-11	Imprimerie Du Stade	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-6409-012	2026-07-11	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	50	4
+BPF-6409-013	2026-07-12	Garage Diallo Auto	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-6409-014	2026-07-12	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-6409-015	2026-07-13	Boulangerie Le Fournil	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-6409-016	2026-07-13	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Léa	Magasin	6	35
+BPF-6409-017	2026-07-14	Imprimerie Du Stade	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-6409-018	2026-07-14	Imprimerie Du Stade	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-6409-019	2026-07-14	Transports Kaya	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-6409-020	2026-07-15	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-6409-021	2026-07-17	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-6409-022	2026-07-17	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-6409-023	2026-07-19	Transports Kaya	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	1	18
+BPF-6409-024	2026-07-19	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-6409-025	2026-07-19	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-6409-026	2026-07-22	Transports Kaya	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-6409-027	2026-07-24	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-6409-028	2026-07-25	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-6409-029	2026-07-26	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-6409-030	2026-07-30	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-6409-031	2026-07-30	Imprimerie Du Stade	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6409-032	2026-07-31	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-6409-033	2026-08-02	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-6409-034	2026-08-05	Garage Diallo Auto	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-6409-035	2026-08-09	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-6409-036	2026-08-10	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-6409-037	2026-08-11	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-6409-038	2026-08-12	Transports Kaya	Ramette papier A4	Papeterie	Clara	Téléphone	40	5
+BPF-6409-039	2026-08-12	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Magasin	100	5
+BPF-6409-040	2026-08-14	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	10	4
+BPF-6409-041	2026-08-15	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-6409-042	2026-08-15	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-6409-043	2026-08-16	Coiffure L'instant	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6409-044	2026-08-17	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-6409-045	2026-08-18	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Téléphone	40	5
+BPF-6409-046	2026-08-19	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Site web	1	40
+BPF-6409-047	2026-08-23	Cabinet Haddad Conseil	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6409-048	2026-08-24	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-6409-049	2026-08-24	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Magasin	8	40
+BPF-6409-050	2026-08-25	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-6409-051	2026-08-25	Optique Rousseau	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-6409-052	2026-08-27	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-6409-053	2026-08-27	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-6409-054	2026-08-28	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	3	18
+BPF-6409-055	2026-08-29	Fleurs Et Compagnie	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-6409-056	2026-09-02	Transports Kaya	Écran 24 pouces	Informatique	Mehdi	Magasin	2	169
+BPF-6409-057	2026-09-03	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	10	4
+BPF-6409-058	2026-09-03	Pressing Moderne	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-6409-059	2026-09-04	Coiffure L'instant	Bureau droit	Mobilier	Clara	Téléphone	3	289
+BPF-6409-060	2026-09-04	Optique Rousseau	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-6409-061	2026-09-04	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-6409-062	2026-09-05	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Site web	10	12
+BPF-6409-063	2026-09-06	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-6409-064	2026-09-06	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Site web	6	159
+BPF-6409-065	2026-09-06	Transports Kaya	Bureau droit	Mobilier	Léa	Téléphone	3	289
+BPF-6409-066	2026-09-07	Transports Kaya	Clavier sans fil	Informatique	Mehdi	Téléphone	8	40
+BPF-6409-067	2026-09-09	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Mehdi	Magasin	20	5
+BPF-6409-068	2026-09-09	Cabinet Haddad Conseil	Bureau droit	Mobilier	Mehdi	Téléphone	3	289
+BPF-6409-069	2026-09-10	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-6409-070	2026-09-10	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-6409-071	2026-09-10	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-6409-072	2026-09-11	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Mehdi	Téléphone	100	5
+BPF-6409-073	2026-09-11	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-6409-074	2026-09-11	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Magasin	10	5
+BPF-6409-075	2026-09-14	Imprimerie Du Stade	Ramette papier A4	Papeterie	Clara	Magasin	100	5
+BPF-6409-076	2026-09-15	Transports Kaya	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-6409-077	2026-09-15	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	5	12
+BPF-6409-078	2026-09-16	Imprimerie Du Stade	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-6409-079	2026-09-17	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-6409-080	2026-09-17	Imprimerie Du Stade	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-6409-081	2026-09-17	Fleurs Et Compagnie	Clavier sans fil	Informatique	Léa	Téléphone	3	40
+BPF-6409-082	2026-09-17	Boulangerie Le Fournil	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-6409-083	2026-09-19	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Léa	Site web	100	5
+BPF-6409-084	2026-09-20	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-6409-085	2026-09-20	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Site web	1	18
+BPF-6409-086	2026-09-20	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Magasin	8	40
+BPF-6409-087	2026-09-21	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Clara	Magasin	10	18
+BPF-6409-088	2026-09-22	Transports Kaya	Ramette papier A4	Papeterie	Léa	Site web	50	5
+BPF-6409-089	2026-09-23	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	5	12
+BPF-6409-090	2026-09-25	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	10	4
+BPF-6409-091	2026-09-28	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-6409-092	2026-09-29	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Léa	Magasin	2	7
+BPF-6409-093	2026-10-01	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Léa	Site web	6	159
+BPF-6409-094	2026-10-03	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-6409-095	2026-10-03	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	5	18
+BPF-6409-096	2026-10-05	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-6409-097	2026-10-06	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Léa	Téléphone	40	5
+BPF-6409-098	2026-10-07	Agence Mercier Immobilier	Clavier sans fil	Informatique	Mehdi	Magasin	3	40
+BPF-6409-099	2026-10-07	Garage Diallo Auto	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-6409-100	2026-10-07	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-6409-101	2026-10-07	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-6409-102	2026-10-09	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Clara	Magasin	1	18
+BPF-6409-103	2026-10-10	Agence Mercier Immobilier	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-6409-104	2026-10-13	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-6409-105	2026-10-13	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Fatou	Site web	4	35
+BPF-6409-106	2026-10-13	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-6409-107	2026-10-14	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	20	7
+BPF-6409-108	2026-10-16	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-6409-109	2026-10-16	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Clara	Magasin	4	159
+BPF-6409-110	2026-10-17	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Magasin	50	5
+BPF-6409-111	2026-10-19	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	20	4
+BPF-6409-112	2026-10-19	Imprimerie Du Stade	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-6409-113	2026-10-20	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Magasin	40	5
+BPF-6409-114	2026-10-20	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Fatou	Site web	5	18
+BPF-6409-115	2026-10-20	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Fatou	Site web	3	40
+BPF-6409-116	2026-10-21	Imprimerie Du Stade	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-6409-117	2026-10-21	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-6409-118	2026-10-22	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	4	12
+BPF-6409-119	2026-10-22	Cabinet Haddad Conseil	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-6409-120	2026-10-22	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-6409-121	2026-10-22	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-6409-122	2026-10-23	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-6409-123	2026-10-25	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Fatou	Site web	40	5
+BPF-6409-124	2026-10-26	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-6409-125	2026-10-28	Imprimerie Du Stade	Clavier sans fil	Informatique	Léa	Téléphone	8	40
+BPF-6409-126	2026-10-28	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Téléphone	3	169
+BPF-6409-127	2026-10-28	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-6409-128	2026-10-30	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-6409-129	2026-10-30	Cabinet Haddad Conseil	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-6409-130	2026-10-31	Boulangerie Le Fournil	Bureau droit	Mobilier	Clara	Magasin	3	289
+BPF-6409-131	2026-11-01	Coiffure L'instant	Lingettes nettoyantes	Entretien	Fatou	Téléphone	20	7
+BPF-6409-132	2026-11-01	Transports Kaya	Clavier sans fil	Informatique	Léa	Téléphone	3	40
+BPF-6409-133	2026-11-02	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-6409-134	2026-11-03	Imprimerie Du Stade	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-6409-135	2026-11-04	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-6409-136	2026-11-06	Transports Kaya	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-6409-137	2026-11-08	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-6409-138	2026-11-09	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	2	12
+BPF-6409-139	2026-11-09	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	50	4
+BPF-6409-140	2026-11-10	Garage Diallo Auto	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-6409-141	2026-11-13	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Clara	Magasin	6	18
+BPF-6409-142	2026-11-17	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Téléphone	6	159
+BPF-6409-143	2026-11-17	Garage Diallo Auto	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-6409-144	2026-11-18	Transports Kaya	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-6409-145	2026-11-21	Imprimerie Du Stade	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-6409-146	2026-11-23	Garage Diallo Auto	Écran 24 pouces	Informatique	Mehdi	Téléphone	2	169
+BPF-6409-147	2026-11-24	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-6409-148	2026-11-24	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-6409-149	2026-11-24	Optique Rousseau	Clavier sans fil	Informatique	Mehdi	Téléphone	5	40
+BPF-6409-150	2026-11-25	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-6409-151	2026-11-25	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-6409-152	2026-11-26	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-6409-153	2026-11-28	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Léa	Téléphone	5	5
+BPF-6409-154	2026-11-28	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-6409-155	2026-11-28	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-6409-156	2026-11-30	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Téléphone	1	40
+BPF-6409-157	2026-11-30	Imprimerie Du Stade	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-6409-158	2026-12-01	Coiffure L'instant	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-6409-159	2026-12-01	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-6409-160	2026-12-02	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-6409-161	2026-12-04	Optique Rousseau	Bureau droit	Mobilier	Léa	Téléphone	3	289
+BPF-6409-162	2026-12-04	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	10	4
+BPF-6409-163	2026-12-05	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-6409-164	2026-12-07	Transports Kaya	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-6409-165	2026-12-07	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-6409-166	2026-12-15	Optique Rousseau	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-6409-167	2026-12-15	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-6409-168	2026-12-16	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-6409-169	2026-12-18	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-6409-170	2026-12-19	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Clara	Téléphone	25	5
+BPF-6409-171	2026-12-20	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Magasin	40	5
+BPF-6409-172	2026-12-21	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-6409-173	2026-12-21	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-6409-174	2026-12-22	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	10	4
+BPF-6409-175	2026-12-27	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-6409-176	2026-12-28	Garage Diallo Auto	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-6409-177	2026-12-30	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-6409-178	2026-12-31	Optique Rousseau	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35

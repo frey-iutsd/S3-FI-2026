@@ -1,0 +1,184 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-5293-001	2026-07-01	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Nadia	Téléphone	25	5
+BPF-5293-002	2026-07-02	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-5293-003	2026-07-07	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Site web	5	5
+BPF-5293-004	2026-07-08	Coiffure L'instant	Clavier sans fil	Informatique	Yanis	Téléphone	3	40
+BPF-5293-005	2026-07-10	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Téléphone	1	169
+BPF-5293-006	2026-07-10	Ferreira Rénovation	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-5293-007	2026-07-11	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-5293-008	2026-07-11	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Hugo	Magasin	25	5
+BPF-5293-009	2026-07-13	Imprimerie Du Stade	Ramette papier A4	Papeterie	Yanis	Téléphone	25	5
+BPF-5293-010	2026-07-13	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	40	4
+BPF-5293-011	2026-07-14	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	40	4
+BPF-5293-012	2026-07-14	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-5293-013	2026-07-14	Imprimerie Du Stade	Bureau droit	Mobilier	Nadia	Magasin	3	289
+BPF-5293-014	2026-07-15	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Téléphone	1	159
+BPF-5293-015	2026-07-15	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-5293-016	2026-07-16	Imprimerie Du Stade	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-5293-017	2026-07-17	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-5293-018	2026-07-18	Coiffure L'instant	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-5293-019	2026-07-18	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-5293-020	2026-07-22	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-5293-021	2026-07-24	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Nadia	Téléphone	25	5
+BPF-5293-022	2026-07-24	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-5293-023	2026-07-25	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-5293-024	2026-07-25	Auto-École Camara	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-5293-025	2026-07-25	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Mehdi	Téléphone	3	159
+BPF-5293-026	2026-07-26	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Yanis	Site web	5	12
+BPF-5293-027	2026-07-26	Imprimerie Du Stade	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-5293-028	2026-07-27	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	2	12
+BPF-5293-029	2026-07-29	Pharmacie De La Basilique	Clavier sans fil	Informatique	Hugo	Magasin	10	40
+BPF-5293-030	2026-07-31	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-5293-031	2026-08-02	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	6	18
+BPF-5293-032	2026-08-02	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	5	4
+BPF-5293-033	2026-08-04	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-5293-034	2026-08-04	Ferreira Rénovation	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-5293-035	2026-08-09	Imprimerie Du Stade	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-5293-036	2026-08-09	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-5293-037	2026-08-10	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-5293-038	2026-08-11	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-5293-039	2026-08-13	Coiffure L'instant	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-5293-040	2026-08-13	Taxi Plaine Express	Chaise de bureau	Mobilier	Yanis	Site web	6	159
+BPF-5293-041	2026-08-13	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Yanis	Site web	6	159
+BPF-5293-042	2026-08-14	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-5293-043	2026-08-17	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-5293-044	2026-08-18	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-5293-045	2026-08-20	Ferreira Rénovation	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-5293-046	2026-08-20	Imprimerie Du Stade	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-5293-047	2026-08-21	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Yanis	Site web	4	35
+BPF-5293-048	2026-08-25	Imprimerie Du Stade	Bureau droit	Mobilier	Yanis	Site web	3	289
+BPF-5293-049	2026-08-28	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-5293-050	2026-08-28	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-5293-051	2026-08-29	Imprimerie Du Stade	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-5293-052	2026-08-30	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-5293-053	2026-09-01	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-5293-054	2026-09-03	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Hugo	Site web	20	7
+BPF-5293-055	2026-09-05	Imprimerie Du Stade	Écran 24 pouces	Informatique	Yanis	Téléphone	1	169
+BPF-5293-056	2026-09-05	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-5293-057	2026-09-07	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	6	159
+BPF-5293-058	2026-09-08	Taxi Plaine Express	Cartouche d'encre	Informatique	Yanis	Site web	6	35
+BPF-5293-059	2026-09-09	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	2	18
+BPF-5293-060	2026-09-09	Coiffure L'instant	Écran 24 pouces	Informatique	Nadia	Téléphone	1	169
+BPF-5293-061	2026-09-09	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Nadia	Magasin	3	159
+BPF-5293-062	2026-09-10	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Nadia	Téléphone	100	5
+BPF-5293-063	2026-09-10	Fleurs Et Compagnie	Clavier sans fil	Informatique	Yanis	Site web	5	40
+BPF-5293-064	2026-09-10	Optique Rousseau	Écran 24 pouces	Informatique	Nadia	Téléphone	1	169
+BPF-5293-065	2026-09-11	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	5	18
+BPF-5293-066	2026-09-12	Coiffure L'instant	Lingettes nettoyantes	Entretien	Yanis	Téléphone	20	7
+BPF-5293-067	2026-09-14	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	5	18
+BPF-5293-068	2026-09-14	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-5293-069	2026-09-17	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-5293-070	2026-09-17	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-5293-071	2026-09-18	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	10	18
+BPF-5293-072	2026-09-19	Ferreira Rénovation	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-5293-073	2026-09-19	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-5293-074	2026-09-20	Optique Rousseau	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-5293-075	2026-09-20	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-5293-076	2026-09-20	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Téléphone	10	7
+BPF-5293-077	2026-09-23	Agence Mercier Immobilier	Bureau droit	Mobilier	Yanis	Téléphone	3	289
+BPF-5293-078	2026-09-23	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-5293-079	2026-09-24	Coiffure L'instant	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-5293-080	2026-09-26	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Yanis	Site web	4	18
+BPF-5293-081	2026-09-27	Coiffure L'instant	Ramette papier A4	Papeterie	Hugo	Magasin	5	5
+BPF-5293-082	2026-09-27	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	5	4
+BPF-5293-083	2026-09-28	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Yanis	Site web	3	12
+BPF-5293-084	2026-09-29	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-5293-085	2026-10-01	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-5293-086	2026-10-03	Optique Rousseau	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-5293-087	2026-10-06	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-5293-088	2026-10-06	Pressing Moderne	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-5293-089	2026-10-08	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	10	12
+BPF-5293-090	2026-10-08	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-5293-091	2026-10-09	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-5293-092	2026-10-09	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-5293-093	2026-10-09	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-5293-094	2026-10-11	Ferreira Rénovation	Écran 24 pouces	Informatique	Mehdi	Site web	5	169
+BPF-5293-095	2026-10-12	Boulangerie Le Fournil	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-5293-096	2026-10-14	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-5293-097	2026-10-14	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Nadia	Magasin	5	169
+BPF-5293-098	2026-10-16	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-5293-099	2026-10-20	Imprimerie Du Stade	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-5293-100	2026-10-20	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Nadia	Téléphone	1	169
+BPF-5293-101	2026-10-22	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Nadia	Site web	6	159
+BPF-5293-102	2026-10-22	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-5293-103	2026-10-22	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-5293-104	2026-10-23	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-5293-105	2026-10-23	Agence Mercier Immobilier	Clavier sans fil	Informatique	Yanis	Téléphone	2	40
+BPF-5293-106	2026-10-24	Imprimerie Du Stade	Cartouche d'encre	Informatique	Yanis	Téléphone	8	35
+BPF-5293-107	2026-10-25	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	10	4
+BPF-5293-108	2026-10-28	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	40	4
+BPF-5293-109	2026-10-28	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	5	7
+BPF-5293-110	2026-10-28	Imprimerie Du Stade	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-5293-111	2026-10-29	Coiffure L'instant	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-5293-112	2026-10-30	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-5293-113	2026-11-01	Imprimerie Du Stade	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-5293-114	2026-11-01	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-5293-115	2026-11-01	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-5293-116	2026-11-02	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-5293-117	2026-11-02	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-5293-118	2026-11-04	Pressing Moderne	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-5293-119	2026-11-04	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	10	4
+BPF-5293-120	2026-11-04	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	1	18
+BPF-5293-121	2026-11-05	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	4	18
+BPF-5293-122	2026-11-05	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-5293-123	2026-11-06	Pressing Moderne	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-5293-124	2026-11-07	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	3	12
+BPF-5293-125	2026-11-08	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Yanis	Téléphone	30	7
+BPF-5293-126	2026-11-08	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-5293-127	2026-11-08	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	5	4
+BPF-5293-128	2026-11-09	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-5293-129	2026-11-10	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-5293-130	2026-11-11	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	10	12
+BPF-5293-131	2026-11-11	Ferreira Rénovation	Ramette papier A4	Papeterie	Nadia	Téléphone	50	5
+BPF-5293-132	2026-11-11	Taxi Plaine Express	Cartouche d'encre	Informatique	Yanis	Magasin	8	35
+BPF-5293-133	2026-11-12	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-5293-134	2026-11-14	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-5293-135	2026-11-15	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Téléphone	6	159
+BPF-5293-136	2026-11-17	Coiffure L'instant	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-5293-137	2026-11-17	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-5293-138	2026-11-19	Coiffure L'instant	Ramette papier A4	Papeterie	Nadia	Téléphone	50	5
+BPF-5293-139	2026-11-19	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	1	12
+BPF-5293-140	2026-11-20	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Yanis	Magasin	4	119
+BPF-5293-141	2026-11-21	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-5293-142	2026-11-21	Imprimerie Du Stade	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-5293-143	2026-11-22	Ferreira Rénovation	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-5293-144	2026-11-23	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-5293-145	2026-11-25	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-5293-146	2026-11-25	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-5293-147	2026-11-26	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-5293-148	2026-11-28	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-5293-149	2026-11-28	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Yanis	Site web	25	5
+BPF-5293-150	2026-11-29	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	5	12
+BPF-5293-151	2026-11-29	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Site web	2	18
+BPF-5293-152	2026-12-01	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-5293-153	2026-12-01	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-5293-154	2026-12-03	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	5	18
+BPF-5293-155	2026-12-04	Taxi Plaine Express	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-5293-156	2026-12-04	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-5293-157	2026-12-04	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-5293-158	2026-12-06	Agence Mercier Immobilier	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-5293-159	2026-12-06	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	8	40
+BPF-5293-160	2026-12-07	Imprimerie Du Stade	Ramette papier A4	Papeterie	Nadia	Magasin	25	5
+BPF-5293-161	2026-12-07	Imprimerie Du Stade	Bureau droit	Mobilier	Nadia	Magasin	3	289
+BPF-5293-162	2026-12-08	Coiffure L'instant	Cartouche d'encre	Informatique	Yanis	Magasin	4	35
+BPF-5293-163	2026-12-08	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-5293-164	2026-12-09	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-5293-165	2026-12-10	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Nadia	Site web	10	18
+BPF-5293-166	2026-12-10	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Yanis	Site web	5	169
+BPF-5293-167	2026-12-11	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Nadia	Magasin	3	159
+BPF-5293-168	2026-12-12	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-5293-169	2026-12-12	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-5293-170	2026-12-14	Pressing Moderne	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-5293-171	2026-12-16	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-5293-172	2026-12-17	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-5293-173	2026-12-17	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-5293-174	2026-12-20	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-5293-175	2026-12-21	Imprimerie Du Stade	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-5293-176	2026-12-22	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Yanis	Site web	4	18
+BPF-5293-177	2026-12-22	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-5293-178	2026-12-23	Auto-École Camara	Ramette papier A4	Papeterie	Nadia	Magasin	5	5
+BPF-5293-179	2026-12-23	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-5293-180	2026-12-27	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Yanis	Téléphone	30	7
+BPF-5293-181	2026-12-28	Coiffure L'instant	Ramette papier A4	Papeterie	Nadia	Téléphone	20	5
+BPF-5293-182	2026-12-30	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Téléphone	100	5
+BPF-5293-183	2026-12-31	Pharmacie De La Basilique	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40

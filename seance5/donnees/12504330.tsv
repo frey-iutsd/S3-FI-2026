@@ -1,0 +1,188 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1711-001	2026-07-01	Coiffure L'instant	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-1711-002	2026-07-04	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-1711-003	2026-07-04	Auto-École Camara	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-1711-004	2026-07-05	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-1711-005	2026-07-06	Cabinet Haddad Conseil	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1711-006	2026-07-06	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Clara	Téléphone	2	7
+BPF-1711-007	2026-07-07	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Hugo	Site web	25	5
+BPF-1711-008	2026-07-09	Auto-École Camara	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-1711-009	2026-07-09	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-1711-010	2026-07-09	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-1711-011	2026-07-11	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-1711-012	2026-07-12	Auto-École Camara	Lingettes nettoyantes	Entretien	Léa	Site web	2	7
+BPF-1711-013	2026-07-12	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Hugo	Site web	30	7
+BPF-1711-014	2026-07-15	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-1711-015	2026-07-17	Menuiserie Bouzid	Cartouche d'encre	Informatique	Clara	Téléphone	4	35
+BPF-1711-016	2026-07-18	Boulangerie Le Fournil	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-1711-017	2026-07-19	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-1711-018	2026-07-19	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-1711-019	2026-07-20	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1711-020	2026-07-20	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-1711-021	2026-07-21	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-1711-022	2026-07-22	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-1711-023	2026-07-22	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1711-024	2026-07-22	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-1711-025	2026-07-25	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1711-026	2026-07-28	Transports Kaya	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-1711-027	2026-07-28	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-1711-028	2026-07-29	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-1711-029	2026-07-30	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-1711-030	2026-08-03	Fleurs Et Compagnie	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-1711-031	2026-08-03	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1711-032	2026-08-05	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-1711-033	2026-08-06	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	5	12
+BPF-1711-034	2026-08-08	Coiffure L'instant	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-1711-035	2026-08-08	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Site web	4	159
+BPF-1711-036	2026-08-09	Menuiserie Bouzid	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-1711-037	2026-08-09	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-1711-038	2026-08-10	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-1711-039	2026-08-11	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-1711-040	2026-08-11	Menuiserie Bouzid	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-1711-041	2026-08-14	Coiffure L'instant	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-1711-042	2026-08-16	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-1711-043	2026-08-18	Menuiserie Bouzid	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-1711-044	2026-08-20	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-1711-045	2026-08-20	Coiffure L'instant	Cartouche d'encre	Informatique	Léa	Site web	6	35
+BPF-1711-046	2026-08-21	Garage Diallo Auto	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-1711-047	2026-08-24	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-1711-048	2026-08-25	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Clara	Téléphone	2	7
+BPF-1711-049	2026-08-26	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-1711-050	2026-08-26	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-1711-051	2026-08-27	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Clara	Magasin	1	18
+BPF-1711-052	2026-08-28	Auto-École Camara	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-1711-053	2026-08-28	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Clara	Site web	2	18
+BPF-1711-054	2026-08-30	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-1711-055	2026-08-30	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-1711-056	2026-08-30	Auto-École Camara	Lingettes nettoyantes	Entretien	Hugo	Site web	30	7
+BPF-1711-057	2026-09-02	Cabinet Haddad Conseil	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-1711-058	2026-09-02	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Téléphone	1	35
+BPF-1711-059	2026-09-02	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Téléphone	40	5
+BPF-1711-060	2026-09-02	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-1711-061	2026-09-03	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1711-062	2026-09-03	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Léa	Magasin	30	7
+BPF-1711-063	2026-09-04	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	10	12
+BPF-1711-064	2026-09-04	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-1711-065	2026-09-05	Coiffure L'instant	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-1711-066	2026-09-06	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-1711-067	2026-09-07	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-1711-068	2026-09-08	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-1711-069	2026-09-08	Auto-École Camara	Cartouche d'encre	Informatique	Léa	Magasin	6	35
+BPF-1711-070	2026-09-09	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	5	4
+BPF-1711-071	2026-09-09	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Léa	Site web	4	35
+BPF-1711-072	2026-09-10	Auto-École Camara	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-1711-073	2026-09-10	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Téléphone	8	35
+BPF-1711-074	2026-09-10	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-1711-075	2026-09-11	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-1711-076	2026-09-11	Transports Kaya	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-1711-077	2026-09-12	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-1711-078	2026-09-13	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-1711-079	2026-09-14	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Hugo	Magasin	2	7
+BPF-1711-080	2026-09-18	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1711-081	2026-09-19	Crèche Les Petits Pas	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1711-082	2026-09-19	Boulangerie Le Fournil	Clavier sans fil	Informatique	Clara	Site web	1	40
+BPF-1711-083	2026-09-21	Transports Kaya	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1711-084	2026-09-21	Coiffure L'instant	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-1711-085	2026-09-23	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Fatou	Téléphone	8	35
+BPF-1711-086	2026-09-24	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Clara	Magasin	3	12
+BPF-1711-087	2026-09-25	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1711-088	2026-09-25	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-1711-089	2026-09-25	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-1711-090	2026-09-26	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Site web	1	159
+BPF-1711-091	2026-10-01	Coiffure L'instant	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-1711-092	2026-10-01	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-1711-093	2026-10-02	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Clara	Magasin	10	18
+BPF-1711-094	2026-10-02	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Léa	Magasin	3	12
+BPF-1711-095	2026-10-03	Auto-École Camara	Clavier sans fil	Informatique	Léa	Site web	3	40
+BPF-1711-096	2026-10-03	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	4	12
+BPF-1711-097	2026-10-04	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-1711-098	2026-10-04	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Téléphone	1	40
+BPF-1711-099	2026-10-05	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	10	18
+BPF-1711-100	2026-10-06	Auto-École Camara	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-1711-101	2026-10-06	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Téléphone	8	35
+BPF-1711-102	2026-10-07	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-1711-103	2026-10-07	Auto-École Camara	Clavier sans fil	Informatique	Clara	Site web	10	40
+BPF-1711-104	2026-10-08	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-1711-105	2026-10-08	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-1711-106	2026-10-10	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-1711-107	2026-10-12	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Hugo	Téléphone	4	119
+BPF-1711-108	2026-10-13	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	40	4
+BPF-1711-109	2026-10-15	Auto-École Camara	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-1711-110	2026-10-15	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-1711-111	2026-10-15	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Hugo	Magasin	3	159
+BPF-1711-112	2026-10-16	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Clara	Site web	10	12
+BPF-1711-113	2026-10-17	Menuiserie Bouzid	Chaise de bureau	Mobilier	Fatou	Site web	6	159
+BPF-1711-114	2026-10-17	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-1711-115	2026-10-18	Transports Kaya	Classeurs (lot de 10)	Papeterie	Clara	Magasin	3	18
+BPF-1711-116	2026-10-18	Coiffure L'instant	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-1711-117	2026-10-19	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1711-118	2026-10-20	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-1711-119	2026-10-22	Auto-École Camara	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-1711-120	2026-10-23	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Clara	Téléphone	8	35
+BPF-1711-121	2026-10-23	Transports Kaya	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-1711-122	2026-10-24	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-1711-123	2026-10-24	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-1711-124	2026-10-27	Transports Kaya	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-1711-125	2026-10-27	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-1711-126	2026-10-28	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-1711-127	2026-10-28	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-1711-128	2026-11-01	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-1711-129	2026-11-02	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-1711-130	2026-11-02	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-1711-131	2026-11-03	Auto-École Camara	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-1711-132	2026-11-03	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-1711-133	2026-11-04	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-1711-134	2026-11-06	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-1711-135	2026-11-06	Auto-École Camara	Caisson à tiroirs	Mobilier	Fatou	Site web	4	119
+BPF-1711-136	2026-11-06	Menuiserie Bouzid	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-1711-137	2026-11-08	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-1711-138	2026-11-08	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Léa	Magasin	4	35
+BPF-1711-139	2026-11-10	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-1711-140	2026-11-10	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-1711-141	2026-11-11	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Hugo	Téléphone	20	7
+BPF-1711-142	2026-11-12	Garage Diallo Auto	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1711-143	2026-11-12	Menuiserie Bouzid	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-1711-144	2026-11-13	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1711-145	2026-11-14	Menuiserie Bouzid	Ramette papier A4	Papeterie	Hugo	Magasin	100	5
+BPF-1711-146	2026-11-15	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1711-147	2026-11-15	Menuiserie Bouzid	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1711-148	2026-11-15	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Fatou	Magasin	8	35
+BPF-1711-149	2026-11-15	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-1711-150	2026-11-16	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-1711-151	2026-11-17	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1711-152	2026-11-17	Garage Diallo Auto	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-1711-153	2026-11-18	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-1711-154	2026-11-18	Coiffure L'instant	Écran 24 pouces	Informatique	Fatou	Magasin	3	169
+BPF-1711-155	2026-11-20	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Léa	Site web	1	35
+BPF-1711-156	2026-11-21	Fleurs Et Compagnie	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-1711-157	2026-11-24	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Hugo	Site web	50	5
+BPF-1711-158	2026-11-25	Transports Kaya	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-1711-159	2026-11-26	Auto-École Camara	Chaise de bureau	Mobilier	Léa	Site web	3	159
+BPF-1711-160	2026-11-27	Coiffure L'instant	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-1711-161	2026-11-28	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Site web	6	35
+BPF-1711-162	2026-11-29	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1711-163	2026-11-29	Transports Kaya	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1711-164	2026-11-29	Cabinet Haddad Conseil	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1711-165	2026-11-30	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-1711-166	2026-12-01	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Hugo	Site web	2	119
+BPF-1711-167	2026-12-01	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-1711-168	2026-12-02	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-1711-169	2026-12-03	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-1711-170	2026-12-04	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-1711-171	2026-12-07	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-1711-172	2026-12-07	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	10	4
+BPF-1711-173	2026-12-08	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-1711-174	2026-12-10	Transports Kaya	Clavier sans fil	Informatique	Fatou	Téléphone	5	40
+BPF-1711-175	2026-12-11	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	50	4
+BPF-1711-176	2026-12-11	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-1711-177	2026-12-14	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-1711-178	2026-12-17	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-1711-179	2026-12-21	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	1	18
+BPF-1711-180	2026-12-21	Auto-École Camara	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1711-181	2026-12-24	Transports Kaya	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-1711-182	2026-12-25	Transports Kaya	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-1711-183	2026-12-28	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	1	12
+BPF-1711-184	2026-12-28	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-1711-185	2026-12-30	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Clara	Magasin	4	159
+BPF-1711-186	2026-12-30	Transports Kaya	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-1711-187	2026-12-31	Coiffure L'instant	Clavier sans fil	Informatique	Clara	Site web	8	40

@@ -1,0 +1,182 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1627-001	2026-07-01	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-1627-002	2026-07-01	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Nadia	Site web	3	119
+BPF-1627-003	2026-07-04	Librairie Folies D'encre	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-1627-004	2026-07-04	Transports Kaya	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-1627-005	2026-07-05	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-1627-006	2026-07-07	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-1627-007	2026-07-09	Auto-École Camara	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-1627-008	2026-07-09	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Site web	6	159
+BPF-1627-009	2026-07-17	Librairie Folies D'encre	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-1627-010	2026-07-18	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-1627-011	2026-07-18	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-1627-012	2026-07-18	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	20	4
+BPF-1627-013	2026-07-18	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-1627-014	2026-07-19	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-1627-015	2026-07-19	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-1627-016	2026-07-20	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-1627-017	2026-07-22	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Yanis	Téléphone	6	35
+BPF-1627-018	2026-07-24	Pressing Moderne	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-1627-019	2026-07-25	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Nadia	Téléphone	20	7
+BPF-1627-020	2026-07-25	Pressing Moderne	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-1627-021	2026-07-25	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-1627-022	2026-07-29	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-1627-023	2026-07-29	Auto-École Camara	Écran 24 pouces	Informatique	Yanis	Magasin	3	169
+BPF-1627-024	2026-07-31	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Nadia	Site web	30	7
+BPF-1627-025	2026-08-01	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-1627-026	2026-08-01	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-1627-027	2026-08-02	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Nadia	Site web	30	7
+BPF-1627-028	2026-08-04	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-1627-029	2026-08-05	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-1627-030	2026-08-05	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-1627-031	2026-08-05	Coiffure L'instant	Ramette papier A4	Papeterie	Fatou	Téléphone	40	5
+BPF-1627-032	2026-08-06	Auto-École Camara	Écran 24 pouces	Informatique	Yanis	Site web	3	169
+BPF-1627-033	2026-08-08	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Téléphone	10	40
+BPF-1627-034	2026-08-09	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Nadia	Téléphone	1	40
+BPF-1627-035	2026-08-09	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	3	12
+BPF-1627-036	2026-08-10	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-1627-037	2026-08-10	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Yanis	Magasin	10	40
+BPF-1627-038	2026-08-10	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	2	18
+BPF-1627-039	2026-08-10	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-1627-040	2026-08-11	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-1627-041	2026-08-11	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Nadia	Magasin	8	35
+BPF-1627-042	2026-08-12	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	5	4
+BPF-1627-043	2026-08-13	Pressing Moderne	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-1627-044	2026-08-13	Coiffure L'instant	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-1627-045	2026-08-15	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-1627-046	2026-08-15	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-1627-047	2026-08-16	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Nadia	Site web	5	18
+BPF-1627-048	2026-08-19	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-1627-049	2026-08-19	Transports Kaya	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-1627-050	2026-08-20	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Yanis	Téléphone	50	5
+BPF-1627-051	2026-08-21	Coiffure L'instant	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-1627-052	2026-08-22	Auto-École Camara	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-1627-053	2026-08-24	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-1627-054	2026-08-25	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-1627-055	2026-08-27	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-1627-056	2026-08-30	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	2	18
+BPF-1627-057	2026-09-02	Transports Kaya	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-1627-058	2026-09-02	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-1627-059	2026-09-02	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	4	12
+BPF-1627-060	2026-09-03	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-1627-061	2026-09-03	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	5	4
+BPF-1627-062	2026-09-04	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-1627-063	2026-09-05	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Nadia	Site web	5	12
+BPF-1627-064	2026-09-05	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-1627-065	2026-09-06	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-1627-066	2026-09-08	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-1627-067	2026-09-09	Auto-École Camara	Chaise de bureau	Mobilier	Yanis	Magasin	4	159
+BPF-1627-068	2026-09-10	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-1627-069	2026-09-10	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-1627-070	2026-09-10	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	10	12
+BPF-1627-071	2026-09-11	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	10	4
+BPF-1627-072	2026-09-12	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Fatou	Magasin	8	35
+BPF-1627-073	2026-09-12	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-1627-074	2026-09-12	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-1627-075	2026-09-14	Ferreira Rénovation	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-1627-076	2026-09-15	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-1627-077	2026-09-16	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Mehdi	Site web	5	7
+BPF-1627-078	2026-09-19	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	2	18
+BPF-1627-079	2026-09-20	Ferreira Rénovation	Cartouche d'encre	Informatique	Fatou	Site web	6	35
+BPF-1627-080	2026-09-20	Librairie Folies D'encre	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-1627-081	2026-09-20	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	2	18
+BPF-1627-082	2026-09-20	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Nadia	Site web	1	35
+BPF-1627-083	2026-09-21	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-1627-084	2026-09-22	Fleurs Et Compagnie	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-1627-085	2026-09-22	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-1627-086	2026-09-22	Bureau D'études Lambert	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-1627-087	2026-09-26	Transports Kaya	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-1627-088	2026-09-26	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Magasin	3	169
+BPF-1627-089	2026-09-26	Cabinet Haddad Conseil	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-1627-090	2026-09-29	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-1627-091	2026-09-29	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Nadia	Site web	1	35
+BPF-1627-092	2026-09-29	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Yanis	Téléphone	20	7
+BPF-1627-093	2026-10-01	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4
+BPF-1627-094	2026-10-02	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-1627-095	2026-10-05	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-1627-096	2026-10-07	Transports Kaya	Chaise de bureau	Mobilier	Nadia	Téléphone	3	159
+BPF-1627-097	2026-10-08	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-1627-098	2026-10-08	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Nadia	Site web	1	35
+BPF-1627-099	2026-10-10	Transports Kaya	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-1627-100	2026-10-10	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-1627-101	2026-10-10	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-1627-102	2026-10-12	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Fatou	Magasin	8	35
+BPF-1627-103	2026-10-13	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-1627-104	2026-10-13	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-1627-105	2026-10-13	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	3	18
+BPF-1627-106	2026-10-14	Librairie Folies D'encre	Clavier sans fil	Informatique	Yanis	Téléphone	1	40
+BPF-1627-107	2026-10-15	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-1627-108	2026-10-16	Transports Kaya	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	10	18
+BPF-1627-109	2026-10-16	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Yanis	Magasin	50	5
+BPF-1627-110	2026-10-18	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-1627-111	2026-10-18	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	1	12
+BPF-1627-112	2026-10-20	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-1627-113	2026-10-20	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-1627-114	2026-10-21	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Magasin	3	289
+BPF-1627-115	2026-10-23	Fleurs Et Compagnie	Clavier sans fil	Informatique	Nadia	Site web	10	40
+BPF-1627-116	2026-10-24	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	5	4
+BPF-1627-117	2026-10-25	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-1627-118	2026-10-25	Fleurs Et Compagnie	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-1627-119	2026-10-26	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Nadia	Site web	30	7
+BPF-1627-120	2026-10-26	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-1627-121	2026-10-27	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1627-122	2026-10-27	Coiffure L'instant	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-1627-123	2026-10-27	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Yanis	Site web	3	12
+BPF-1627-124	2026-10-28	Cabinet Haddad Conseil	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-1627-125	2026-10-28	Pressing Moderne	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-1627-126	2026-10-30	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-1627-127	2026-10-30	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-1627-128	2026-10-31	Librairie Folies D'encre	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-1627-129	2026-10-31	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-1627-130	2026-10-31	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-1627-131	2026-11-04	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	50	4
+BPF-1627-132	2026-11-05	Coiffure L'instant	Lingettes nettoyantes	Entretien	Fatou	Téléphone	20	7
+BPF-1627-133	2026-11-06	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	4	18
+BPF-1627-134	2026-11-06	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-1627-135	2026-11-08	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-1627-136	2026-11-08	Bureau D'études Lambert	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-1627-137	2026-11-13	Coiffure L'instant	Ramette papier A4	Papeterie	Yanis	Site web	50	5
+BPF-1627-138	2026-11-13	Pressing Moderne	Cartouche d'encre	Informatique	Nadia	Magasin	1	35
+BPF-1627-139	2026-11-14	Coiffure L'instant	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-1627-140	2026-11-17	Coiffure L'instant	Lingettes nettoyantes	Entretien	Nadia	Téléphone	5	7
+BPF-1627-141	2026-11-18	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-1627-142	2026-11-18	Fleurs Et Compagnie	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-1627-143	2026-11-19	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Yanis	Téléphone	4	159
+BPF-1627-144	2026-11-20	Librairie Folies D'encre	Cartouche d'encre	Informatique	Yanis	Site web	4	35
+BPF-1627-145	2026-11-20	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	5	4
+BPF-1627-146	2026-11-23	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-1627-147	2026-11-23	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-1627-148	2026-11-25	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-1627-149	2026-11-25	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	5	18
+BPF-1627-150	2026-11-25	Transports Kaya	Lingettes nettoyantes	Entretien	Nadia	Magasin	30	7
+BPF-1627-151	2026-11-25	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	5	4
+BPF-1627-152	2026-11-26	Transports Kaya	Lingettes nettoyantes	Entretien	Yanis	Téléphone	20	7
+BPF-1627-153	2026-11-27	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-1627-154	2026-11-28	Transports Kaya	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-1627-155	2026-11-29	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-1627-156	2026-12-01	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Téléphone	6	35
+BPF-1627-157	2026-12-02	Coiffure L'instant	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-1627-158	2026-12-03	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Site web	10	12
+BPF-1627-159	2026-12-04	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-1627-160	2026-12-04	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-1627-161	2026-12-05	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Magasin	10	40
+BPF-1627-162	2026-12-05	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	5	18
+BPF-1627-163	2026-12-06	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-1627-164	2026-12-10	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Nadia	Téléphone	3	169
+BPF-1627-165	2026-12-11	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	50	4
+BPF-1627-166	2026-12-13	Ferreira Rénovation	Clavier sans fil	Informatique	Yanis	Téléphone	10	40
+BPF-1627-167	2026-12-15	Librairie Folies D'encre	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1627-168	2026-12-18	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	5	12
+BPF-1627-169	2026-12-18	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-1627-170	2026-12-19	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-1627-171	2026-12-19	Ferreira Rénovation	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-1627-172	2026-12-19	Ferreira Rénovation	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-1627-173	2026-12-20	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-1627-174	2026-12-20	Pressing Moderne	Cartouche d'encre	Informatique	Nadia	Magasin	1	35
+BPF-1627-175	2026-12-22	Transports Kaya	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-1627-176	2026-12-23	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-1627-177	2026-12-23	Ferreira Rénovation	Cartouche d'encre	Informatique	Nadia	Site web	8	35
+BPF-1627-178	2026-12-25	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-1627-179	2026-12-26	Bureau D'études Lambert	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-1627-180	2026-12-30	Coiffure L'instant	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-1627-181	2026-12-31	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4

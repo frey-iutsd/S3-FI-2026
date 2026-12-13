@@ -1,0 +1,156 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8983-001	2026-07-01	Auto-École Camara	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-8983-002	2026-07-01	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-8983-003	2026-07-02	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-8983-004	2026-07-02	Pressing Moderne	Caisson à tiroirs	Mobilier	Mehdi	Magasin	3	119
+BPF-8983-005	2026-07-03	Ferreira Rénovation	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-8983-006	2026-07-05	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-8983-007	2026-07-09	Auto-École Camara	Chaise de bureau	Mobilier	Mehdi	Magasin	6	159
+BPF-8983-008	2026-07-10	Pressing Moderne	Écran 24 pouces	Informatique	Nadia	Site web	5	169
+BPF-8983-009	2026-07-10	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-8983-010	2026-07-11	Pressing Moderne	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-8983-011	2026-07-13	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Clara	Magasin	6	18
+BPF-8983-012	2026-07-13	Ferreira Rénovation	Cartouche d'encre	Informatique	Nadia	Magasin	6	35
+BPF-8983-013	2026-07-17	Crèche Les Petits Pas	Clavier sans fil	Informatique	Clara	Magasin	8	40
+BPF-8983-014	2026-07-18	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-8983-015	2026-07-18	Pressing Moderne	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-8983-016	2026-07-19	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-8983-017	2026-07-21	Auto-École Camara	Lingettes nettoyantes	Entretien	Nadia	Site web	20	7
+BPF-8983-018	2026-07-21	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	10	4
+BPF-8983-019	2026-07-22	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-8983-020	2026-07-24	Pharmacie De La Basilique	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-8983-021	2026-07-25	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Clara	Téléphone	8	35
+BPF-8983-022	2026-07-27	Optique Rousseau	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-8983-023	2026-07-28	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Nadia	Téléphone	50	5
+BPF-8983-024	2026-07-28	Ferreira Rénovation	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-8983-025	2026-07-29	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Magasin	2	40
+BPF-8983-026	2026-07-29	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Clara	Téléphone	50	5
+BPF-8983-027	2026-07-30	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Site web	1	40
+BPF-8983-028	2026-08-01	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-8983-029	2026-08-05	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-8983-030	2026-08-08	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	4	18
+BPF-8983-031	2026-08-09	Pressing Moderne	Clavier sans fil	Informatique	Nadia	Magasin	8	40
+BPF-8983-032	2026-08-10	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-8983-033	2026-08-10	Pressing Moderne	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-8983-034	2026-08-11	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Mehdi	Téléphone	1	40
+BPF-8983-035	2026-08-15	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-8983-036	2026-08-17	Transports Kaya	Clavier sans fil	Informatique	Mehdi	Magasin	3	40
+BPF-8983-037	2026-08-18	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	1	18
+BPF-8983-038	2026-08-20	Pressing Moderne	Clavier sans fil	Informatique	Mehdi	Site web	2	40
+BPF-8983-039	2026-08-20	Optique Rousseau	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8983-040	2026-08-20	Transports Kaya	Écran 24 pouces	Informatique	Mehdi	Site web	5	169
+BPF-8983-041	2026-08-23	Transports Kaya	Lingettes nettoyantes	Entretien	Clara	Magasin	30	7
+BPF-8983-042	2026-08-23	Coiffure L'instant	Ramette papier A4	Papeterie	Fatou	Téléphone	25	5
+BPF-8983-043	2026-08-23	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-8983-044	2026-08-23	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Magasin	3	159
+BPF-8983-045	2026-08-25	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-8983-046	2026-08-26	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-8983-047	2026-08-26	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35
+BPF-8983-048	2026-08-27	Ferreira Rénovation	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-8983-049	2026-08-30	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Nadia	Téléphone	8	40
+BPF-8983-050	2026-08-31	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-8983-051	2026-09-01	Transports Kaya	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-8983-052	2026-09-02	Transports Kaya	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-8983-053	2026-09-02	Pressing Moderne	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-8983-054	2026-09-03	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-8983-055	2026-09-04	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-8983-056	2026-09-04	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-8983-057	2026-09-05	Pressing Moderne	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-8983-058	2026-09-06	Pressing Moderne	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-8983-059	2026-09-06	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-8983-060	2026-09-06	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	6	18
+BPF-8983-061	2026-09-09	Pressing Moderne	Cartouche d'encre	Informatique	Nadia	Magasin	6	35
+BPF-8983-062	2026-09-15	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Magasin	3	40
+BPF-8983-063	2026-09-16	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-8983-064	2026-09-17	Ferreira Rénovation	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-8983-065	2026-09-24	Transports Kaya	Clavier sans fil	Informatique	Clara	Magasin	8	40
+BPF-8983-066	2026-09-24	Transports Kaya	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-8983-067	2026-09-25	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-8983-068	2026-09-26	Auto-École Camara	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-8983-069	2026-09-28	Auto-École Camara	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-8983-070	2026-09-30	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	40	4
+BPF-8983-071	2026-10-02	Restaurant Le Saint-Do	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-8983-072	2026-10-04	Ferreira Rénovation	Chaise de bureau	Mobilier	Nadia	Téléphone	3	159
+BPF-8983-073	2026-10-04	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-8983-074	2026-10-04	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-8983-075	2026-10-06	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-8983-076	2026-10-06	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-8983-077	2026-10-09	Auto-École Camara	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8983-078	2026-10-10	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	10	4
+BPF-8983-079	2026-10-11	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	1	12
+BPF-8983-080	2026-10-13	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Clara	Magasin	5	18
+BPF-8983-081	2026-10-14	Transports Kaya	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-8983-082	2026-10-17	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-8983-083	2026-10-17	Auto-École Camara	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-8983-084	2026-10-17	Coiffure L'instant	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-8983-085	2026-10-19	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	1	18
+BPF-8983-086	2026-10-21	Optique Rousseau	Cartouche d'encre	Informatique	Clara	Magasin	8	35
+BPF-8983-087	2026-10-23	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-8983-088	2026-10-23	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Clara	Téléphone	3	119
+BPF-8983-089	2026-10-26	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Magasin	8	40
+BPF-8983-090	2026-10-28	Ferreira Rénovation	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-8983-091	2026-10-28	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	2	7
+BPF-8983-092	2026-10-29	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Magasin	3	169
+BPF-8983-093	2026-10-30	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Nadia	Magasin	40	5
+BPF-8983-094	2026-10-30	Cabinet Haddad Conseil	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-8983-095	2026-11-02	Transports Kaya	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-8983-096	2026-11-02	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Téléphone	40	5
+BPF-8983-097	2026-11-02	Coiffure L'instant	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-8983-098	2026-11-02	Ferreira Rénovation	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-8983-099	2026-11-02	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Nadia	Site web	6	159
+BPF-8983-100	2026-11-03	Auto-École Camara	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-8983-101	2026-11-03	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-8983-102	2026-11-03	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	3	12
+BPF-8983-103	2026-11-04	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	5	12
+BPF-8983-104	2026-11-08	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-8983-105	2026-11-09	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Nadia	Téléphone	6	159
+BPF-8983-106	2026-11-11	Optique Rousseau	Ramette papier A4	Papeterie	Fatou	Téléphone	40	5
+BPF-8983-107	2026-11-13	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-8983-108	2026-11-14	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-8983-109	2026-11-14	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-8983-110	2026-11-15	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-8983-111	2026-11-19	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Mehdi	Magasin	2	169
+BPF-8983-112	2026-11-20	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-8983-113	2026-11-22	Transports Kaya	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-8983-114	2026-11-23	Auto-École Camara	Caisson à tiroirs	Mobilier	Mehdi	Site web	3	119
+BPF-8983-115	2026-11-24	Coiffure L'instant	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-8983-116	2026-11-26	Pressing Moderne	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-8983-117	2026-11-29	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-8983-118	2026-12-01	Transports Kaya	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-8983-119	2026-12-01	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-8983-120	2026-12-02	Pressing Moderne	Clavier sans fil	Informatique	Nadia	Site web	5	40
+BPF-8983-121	2026-12-03	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-8983-122	2026-12-03	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	6	18
+BPF-8983-123	2026-12-04	Transports Kaya	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-8983-124	2026-12-06	Laboratoire Analyses Plus	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-8983-125	2026-12-06	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	4	119
+BPF-8983-126	2026-12-08	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Clara	Téléphone	2	7
+BPF-8983-127	2026-12-08	Auto-École Camara	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-8983-128	2026-12-11	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-8983-129	2026-12-12	Restaurant Le Saint-Do	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-8983-130	2026-12-13	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	10	18
+BPF-8983-131	2026-12-14	Auto-École Camara	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-8983-132	2026-12-14	Transports Kaya	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-8983-133	2026-12-14	Ferreira Rénovation	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-8983-134	2026-12-16	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Nadia	Téléphone	1	40
+BPF-8983-135	2026-12-17	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	1	12
+BPF-8983-136	2026-12-18	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-8983-137	2026-12-18	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Clara	Site web	5	18
+BPF-8983-138	2026-12-19	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Site web	5	169
+BPF-8983-139	2026-12-20	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-8983-140	2026-12-20	Pharmacie De La Basilique	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-8983-141	2026-12-20	Pressing Moderne	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-8983-142	2026-12-21	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	5	12
+BPF-8983-143	2026-12-23	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Site web	4	159
+BPF-8983-144	2026-12-24	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Magasin	40	5
+BPF-8983-145	2026-12-24	Auto-École Camara	Clavier sans fil	Informatique	Mehdi	Site web	10	40
+BPF-8983-146	2026-12-24	Ferreira Rénovation	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-8983-147	2026-12-25	Pressing Moderne	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-8983-148	2026-12-25	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-8983-149	2026-12-25	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-8983-150	2026-12-25	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-8983-151	2026-12-26	Transports Kaya	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-8983-152	2026-12-27	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-8983-153	2026-12-28	Coiffure L'instant	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-8983-154	2026-12-29	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-8983-155	2026-12-29	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Téléphone	100	5

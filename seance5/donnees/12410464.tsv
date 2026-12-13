@@ -1,0 +1,153 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-6112-001	2026-07-03	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-6112-002	2026-07-05	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Hugo	Site web	20	5
+BPF-6112-003	2026-07-05	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-6112-004	2026-07-07	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Fatou	Site web	1	18
+BPF-6112-005	2026-07-08	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-6112-006	2026-07-08	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-6112-007	2026-07-09	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-6112-008	2026-07-09	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Hugo	Magasin	20	7
+BPF-6112-009	2026-07-11	Bureau D'études Lambert	Ramette papier A4	Papeterie	Hugo	Site web	5	5
+BPF-6112-010	2026-07-13	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Hugo	Site web	5	12
+BPF-6112-011	2026-07-16	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	40	4
+BPF-6112-012	2026-07-19	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Hugo	Site web	10	5
+BPF-6112-013	2026-07-19	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-6112-014	2026-07-21	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	5	18
+BPF-6112-015	2026-07-22	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Fatou	Site web	3	40
+BPF-6112-016	2026-07-24	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Clara	Magasin	1	40
+BPF-6112-017	2026-07-24	Coiffure L'instant	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-6112-018	2026-07-26	Bureau D'études Lambert	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-6112-019	2026-07-27	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Hugo	Magasin	6	159
+BPF-6112-020	2026-07-29	Hôtel Les Tilleuls	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-6112-021	2026-07-29	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-6112-022	2026-07-30	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-6112-023	2026-07-30	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Clara	Téléphone	5	7
+BPF-6112-024	2026-07-31	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Téléphone	5	7
+BPF-6112-025	2026-08-02	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-6112-026	2026-08-04	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Mehdi	Magasin	4	119
+BPF-6112-027	2026-08-06	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Mehdi	Téléphone	50	5
+BPF-6112-028	2026-08-07	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	3	12
+BPF-6112-029	2026-08-09	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-6112-030	2026-08-11	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-6112-031	2026-08-14	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-6112-032	2026-08-14	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-6112-033	2026-08-16	Menuiserie Bouzid	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-6112-034	2026-08-16	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-6112-035	2026-08-16	Boulangerie Le Fournil	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-6112-036	2026-08-16	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Clara	Magasin	6	159
+BPF-6112-037	2026-08-18	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-6112-038	2026-08-19	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Téléphone	4	119
+BPF-6112-039	2026-08-20	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-6112-040	2026-08-22	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-6112-041	2026-08-22	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-6112-042	2026-08-23	Menuiserie Bouzid	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-6112-043	2026-08-26	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-6112-044	2026-08-27	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-6112-045	2026-08-28	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Site web	5	169
+BPF-6112-046	2026-08-30	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Mehdi	Site web	3	119
+BPF-6112-047	2026-08-31	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Hugo	Site web	5	12
+BPF-6112-048	2026-09-06	Bureau D'études Lambert	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-6112-049	2026-09-07	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-6112-050	2026-09-08	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Site web	6	18
+BPF-6112-051	2026-09-10	Transports Kaya	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-6112-052	2026-09-11	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-6112-053	2026-09-11	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-6112-054	2026-09-11	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Magasin	5	40
+BPF-6112-055	2026-09-12	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	10	4
+BPF-6112-056	2026-09-13	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-6112-057	2026-09-13	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-6112-058	2026-09-13	Hôtel Les Tilleuls	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-6112-059	2026-09-14	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-6112-060	2026-09-14	Bureau D'études Lambert	Clavier sans fil	Informatique	Fatou	Site web	3	40
+BPF-6112-061	2026-09-16	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-6112-062	2026-09-16	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-6112-063	2026-09-16	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	50	4
+BPF-6112-064	2026-09-17	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Magasin	2	40
+BPF-6112-065	2026-09-19	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-6112-066	2026-09-21	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-6112-067	2026-09-23	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Magasin	5	5
+BPF-6112-068	2026-09-24	Agence Mercier Immobilier	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-6112-069	2026-09-26	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Hugo	Site web	1	35
+BPF-6112-070	2026-09-28	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Magasin	4	159
+BPF-6112-071	2026-09-28	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-6112-072	2026-09-29	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-6112-073	2026-09-29	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-6112-074	2026-09-29	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Hugo	Téléphone	40	5
+BPF-6112-075	2026-10-01	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Site web	10	40
+BPF-6112-076	2026-10-02	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-6112-077	2026-10-04	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-6112-078	2026-10-06	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Clara	Téléphone	3	289
+BPF-6112-079	2026-10-08	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-6112-080	2026-10-09	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-6112-081	2026-10-11	Coiffure L'instant	Clavier sans fil	Informatique	Clara	Magasin	1	40
+BPF-6112-082	2026-10-12	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-6112-083	2026-10-17	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-6112-084	2026-10-18	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-6112-085	2026-10-20	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Mehdi	Site web	3	159
+BPF-6112-086	2026-10-20	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-6112-087	2026-10-21	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Mehdi	Magasin	5	7
+BPF-6112-088	2026-10-21	Boulangerie Le Fournil	Clavier sans fil	Informatique	Mehdi	Site web	3	40
+BPF-6112-089	2026-10-24	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-6112-090	2026-10-26	Menuiserie Bouzid	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-6112-091	2026-10-26	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-6112-092	2026-10-26	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-6112-093	2026-10-27	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-6112-094	2026-10-27	Coiffure L'instant	Écran 24 pouces	Informatique	Fatou	Magasin	5	169
+BPF-6112-095	2026-10-28	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-6112-096	2026-10-28	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-6112-097	2026-10-29	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-6112-098	2026-10-29	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	10	18
+BPF-6112-099	2026-10-29	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Site web	3	289
+BPF-6112-100	2026-10-31	Menuiserie Bouzid	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-6112-101	2026-11-03	Boulangerie Le Fournil	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-6112-102	2026-11-04	Menuiserie Bouzid	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-6112-103	2026-11-04	Cabinet Haddad Conseil	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-6112-104	2026-11-06	Cabinet Haddad Conseil	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-6112-105	2026-11-06	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-6112-106	2026-11-07	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-6112-107	2026-11-08	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-6112-108	2026-11-09	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-6112-109	2026-11-10	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-6112-110	2026-11-11	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-6112-111	2026-11-11	Menuiserie Bouzid	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-6112-112	2026-11-11	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-6112-113	2026-11-12	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	3	18
+BPF-6112-114	2026-11-14	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	10	18
+BPF-6112-115	2026-11-14	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-6112-116	2026-11-15	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Clara	Magasin	6	18
+BPF-6112-117	2026-11-15	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-6112-118	2026-11-16	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Mehdi	Magasin	1	40
+BPF-6112-119	2026-11-17	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-6112-120	2026-11-17	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-6112-121	2026-11-18	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-6112-122	2026-11-18	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	3	12
+BPF-6112-123	2026-11-19	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Site web	5	7
+BPF-6112-124	2026-11-20	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	2	12
+BPF-6112-125	2026-11-21	Bureau D'études Lambert	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-6112-126	2026-11-25	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Mehdi	Magasin	4	119
+BPF-6112-127	2026-11-26	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-6112-128	2026-11-27	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Téléphone	8	40
+BPF-6112-129	2026-11-28	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Mehdi	Site web	50	5
+BPF-6112-130	2026-11-29	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-6112-131	2026-11-29	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-6112-132	2026-12-08	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Clara	Magasin	5	18
+BPF-6112-133	2026-12-09	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Hugo	Site web	3	18
+BPF-6112-134	2026-12-09	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-6112-135	2026-12-09	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	30	7
+BPF-6112-136	2026-12-11	Menuiserie Bouzid	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-6112-137	2026-12-14	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Clara	Téléphone	3	119
+BPF-6112-138	2026-12-18	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6112-139	2026-12-19	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Mehdi	Site web	5	7
+BPF-6112-140	2026-12-20	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	5	18
+BPF-6112-141	2026-12-20	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	5	7
+BPF-6112-142	2026-12-22	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	40	4
+BPF-6112-143	2026-12-22	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-6112-144	2026-12-22	Boulangerie Le Fournil	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-6112-145	2026-12-23	Coiffure L'instant	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-6112-146	2026-12-23	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-6112-147	2026-12-24	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-6112-148	2026-12-25	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-6112-149	2026-12-26	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	6	18
+BPF-6112-150	2026-12-26	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Magasin	1	40
+BPF-6112-151	2026-12-27	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	50	4
+BPF-6112-152	2026-12-29	Coiffure L'instant	Clavier sans fil	Informatique	Hugo	Magasin	2	40

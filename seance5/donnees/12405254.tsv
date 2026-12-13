@@ -1,0 +1,173 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1983-001	2026-07-02	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-1983-002	2026-07-03	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Yanis	Magasin	2	7
+BPF-1983-003	2026-07-05	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-1983-004	2026-07-06	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-1983-005	2026-07-06	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-1983-006	2026-07-06	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Théo	Magasin	5	40
+BPF-1983-007	2026-07-08	Menuiserie Bouzid	Chaise de bureau	Mobilier	Théo	Magasin	3	159
+BPF-1983-008	2026-07-08	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Yanis	Site web	2	35
+BPF-1983-009	2026-07-08	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Léa	Site web	5	7
+BPF-1983-010	2026-07-08	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-1983-011	2026-07-10	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-1983-012	2026-07-12	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Théo	Téléphone	3	119
+BPF-1983-013	2026-07-13	Imprimerie Du Stade	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-1983-014	2026-07-13	Bureau D'études Lambert	Écran 24 pouces	Informatique	Théo	Téléphone	5	169
+BPF-1983-015	2026-07-13	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Léa	Site web	50	5
+BPF-1983-016	2026-07-14	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Site web	3	169
+BPF-1983-017	2026-07-16	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-1983-018	2026-07-16	Taxi Plaine Express	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-1983-019	2026-07-20	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-1983-020	2026-07-23	Crèche Les Petits Pas	Clavier sans fil	Informatique	Yanis	Téléphone	2	40
+BPF-1983-021	2026-07-25	Coiffure L'instant	Clavier sans fil	Informatique	Yanis	Téléphone	10	40
+BPF-1983-022	2026-07-27	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-1983-023	2026-07-28	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-1983-024	2026-07-28	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-1983-025	2026-07-28	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-1983-026	2026-07-31	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Yanis	Magasin	1	119
+BPF-1983-027	2026-08-01	Menuiserie Bouzid	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-1983-028	2026-08-02	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Site web	20	7
+BPF-1983-029	2026-08-03	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Théo	Téléphone	50	5
+BPF-1983-030	2026-08-04	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	5	18
+BPF-1983-031	2026-08-06	Transports Kaya	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-1983-032	2026-08-07	Ferreira Rénovation	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-1983-033	2026-08-10	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-1983-034	2026-08-10	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-1983-035	2026-08-11	Transports Kaya	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-1983-036	2026-08-12	Laboratoire Analyses Plus	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-1983-037	2026-08-13	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Site web	4	159
+BPF-1983-038	2026-08-17	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-1983-039	2026-08-17	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Léa	Site web	3	40
+BPF-1983-040	2026-08-17	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-1983-041	2026-08-20	Imprimerie Du Stade	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-1983-042	2026-08-22	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-1983-043	2026-08-22	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Léa	Site web	4	159
+BPF-1983-044	2026-08-23	Restaurant Le Saint-Do	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-1983-045	2026-08-24	Bureau D'études Lambert	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-1983-046	2026-08-24	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-1983-047	2026-08-24	Ferreira Rénovation	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-1983-048	2026-08-24	Transports Kaya	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-1983-049	2026-08-26	Ferreira Rénovation	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-1983-050	2026-08-31	Transports Kaya	Clavier sans fil	Informatique	Léa	Magasin	3	40
+BPF-1983-051	2026-09-03	Imprimerie Du Stade	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-1983-052	2026-09-04	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1983-053	2026-09-04	Transports Kaya	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-1983-054	2026-09-06	Coiffure L'instant	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-1983-055	2026-09-08	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-1983-056	2026-09-10	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-1983-057	2026-09-11	Bureau D'études Lambert	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-1983-058	2026-09-11	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-1983-059	2026-09-11	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Site web	1	159
+BPF-1983-060	2026-09-11	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Fatou	Site web	20	7
+BPF-1983-061	2026-09-12	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Théo	Site web	3	159
+BPF-1983-062	2026-09-12	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-1983-063	2026-09-14	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-1983-064	2026-09-14	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-1983-065	2026-09-17	Bureau D'études Lambert	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-1983-066	2026-09-18	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-1983-067	2026-09-18	Imprimerie Du Stade	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-1983-068	2026-09-19	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-1983-069	2026-09-20	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	6	18
+BPF-1983-070	2026-09-21	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-1983-071	2026-09-21	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-1983-072	2026-09-22	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-1983-073	2026-09-23	Crèche Les Petits Pas	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1983-074	2026-09-23	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-1983-075	2026-09-24	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-1983-076	2026-09-25	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Site web	3	159
+BPF-1983-077	2026-09-27	Imprimerie Du Stade	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-1983-078	2026-09-27	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Yanis	Site web	100	5
+BPF-1983-079	2026-09-28	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-1983-080	2026-09-28	Ferreira Rénovation	Ramette papier A4	Papeterie	Théo	Magasin	25	5
+BPF-1983-081	2026-09-29	Coiffure L'instant	Chaise de bureau	Mobilier	Théo	Magasin	3	159
+BPF-1983-082	2026-09-29	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-1983-083	2026-10-01	Coiffure L'instant	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-1983-084	2026-10-01	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Théo	Téléphone	4	119
+BPF-1983-085	2026-10-02	Imprimerie Du Stade	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-1983-086	2026-10-05	Transports Kaya	Clavier sans fil	Informatique	Théo	Site web	5	40
+BPF-1983-087	2026-10-05	Transports Kaya	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-1983-088	2026-10-05	Transports Kaya	Cartouche d'encre	Informatique	Yanis	Téléphone	8	35
+BPF-1983-089	2026-10-06	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	10	12
+BPF-1983-090	2026-10-08	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-1983-091	2026-10-12	Bureau D'études Lambert	Bureau droit	Mobilier	Yanis	Magasin	3	289
+BPF-1983-092	2026-10-12	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1983-093	2026-10-13	Transports Kaya	Cartouche d'encre	Informatique	Yanis	Magasin	1	35
+BPF-1983-094	2026-10-15	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1983-095	2026-10-17	Coiffure L'instant	Chaise de bureau	Mobilier	Léa	Téléphone	1	159
+BPF-1983-096	2026-10-18	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-1983-097	2026-10-18	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-1983-098	2026-10-19	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-1983-099	2026-10-21	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-1983-100	2026-10-21	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Site web	10	7
+BPF-1983-101	2026-10-21	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-1983-102	2026-10-21	Crèche Les Petits Pas	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-1983-103	2026-10-22	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-1983-104	2026-10-22	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-1983-105	2026-10-23	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-1983-106	2026-10-23	Transports Kaya	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-1983-107	2026-10-24	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Yanis	Téléphone	3	289
+BPF-1983-108	2026-10-25	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-1983-109	2026-10-25	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Théo	Site web	3	12
+BPF-1983-110	2026-10-25	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-1983-111	2026-10-27	Coiffure L'instant	Cartouche d'encre	Informatique	Yanis	Téléphone	6	35
+BPF-1983-112	2026-10-27	Coiffure L'instant	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-1983-113	2026-10-28	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Site web	6	159
+BPF-1983-114	2026-10-28	Coiffure L'instant	Lingettes nettoyantes	Entretien	Léa	Site web	5	7
+BPF-1983-115	2026-10-28	Restaurant Le Saint-Do	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-1983-116	2026-11-01	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-1983-117	2026-11-02	Coiffure L'instant	Lingettes nettoyantes	Entretien	Léa	Magasin	20	7
+BPF-1983-118	2026-11-02	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-1983-119	2026-11-03	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-1983-120	2026-11-03	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-1983-121	2026-11-03	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1983-122	2026-11-06	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Léa	Magasin	4	35
+BPF-1983-123	2026-11-06	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-1983-124	2026-11-07	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Théo	Magasin	2	169
+BPF-1983-125	2026-11-07	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Magasin	40	5
+BPF-1983-126	2026-11-07	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-1983-127	2026-11-09	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-1983-128	2026-11-10	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-1983-129	2026-11-10	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-1983-130	2026-11-11	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-1983-131	2026-11-15	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-1983-132	2026-11-15	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	1	18
+BPF-1983-133	2026-11-16	Menuiserie Bouzid	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-1983-134	2026-11-17	Imprimerie Du Stade	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-1983-135	2026-11-22	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-1983-136	2026-11-23	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-1983-137	2026-11-25	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-1983-138	2026-11-25	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Site web	3	159
+BPF-1983-139	2026-11-27	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-1983-140	2026-11-27	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-1983-141	2026-11-30	Ferreira Rénovation	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-1983-142	2026-11-30	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-1983-143	2026-12-01	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-1983-144	2026-12-02	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-1983-145	2026-12-04	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	10	4
+BPF-1983-146	2026-12-04	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	4	18
+BPF-1983-147	2026-12-05	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Fatou	Site web	3	12
+BPF-1983-148	2026-12-06	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-1983-149	2026-12-09	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Fatou	Site web	10	18
+BPF-1983-150	2026-12-09	Transports Kaya	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-1983-151	2026-12-09	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1983-152	2026-12-10	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-1983-153	2026-12-10	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-1983-154	2026-12-11	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Léa	Magasin	4	18
+BPF-1983-155	2026-12-12	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-1983-156	2026-12-13	Transports Kaya	Bureau droit	Mobilier	Théo	Site web	2	289
+BPF-1983-157	2026-12-14	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-1983-158	2026-12-19	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Site web	50	5
+BPF-1983-159	2026-12-20	Imprimerie Du Stade	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-1983-160	2026-12-21	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-1983-161	2026-12-21	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Magasin	8	35
+BPF-1983-162	2026-12-23	Transports Kaya	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-1983-163	2026-12-24	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-1983-164	2026-12-25	Transports Kaya	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-1983-165	2026-12-25	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-1983-166	2026-12-26	Transports Kaya	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-1983-167	2026-12-26	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-1983-168	2026-12-27	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-1983-169	2026-12-28	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Site web	40	5
+BPF-1983-170	2026-12-29	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1983-171	2026-12-29	Transports Kaya	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-1983-172	2026-12-30	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Yanis	Téléphone	6	35

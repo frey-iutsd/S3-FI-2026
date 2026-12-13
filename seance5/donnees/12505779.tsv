@@ -1,0 +1,191 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1951-001	2026-07-04	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	1	18
+BPF-1951-002	2026-07-06	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	4	12
+BPF-1951-003	2026-07-07	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-1951-004	2026-07-08	Transports Kaya	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-1951-005	2026-07-08	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-1951-006	2026-07-10	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-1951-007	2026-07-11	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Site web	6	35
+BPF-1951-008	2026-07-12	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1951-009	2026-07-14	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-1951-010	2026-07-14	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-1951-011	2026-07-14	Bureau D'études Lambert	Cartouche d'encre	Informatique	Clara	Site web	1	35
+BPF-1951-012	2026-07-14	Transports Kaya	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-1951-013	2026-07-18	Auto-École Camara	Cartouche d'encre	Informatique	Clara	Téléphone	4	35
+BPF-1951-014	2026-07-18	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-1951-015	2026-07-19	Coiffure L'instant	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-1951-016	2026-07-20	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-1951-017	2026-07-21	Coiffure L'instant	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-1951-018	2026-07-21	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-1951-019	2026-07-22	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1951-020	2026-07-24	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-1951-021	2026-07-25	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Site web	1	159
+BPF-1951-022	2026-07-28	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-1951-023	2026-07-30	Imprimerie Du Stade	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-1951-024	2026-07-31	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1951-025	2026-08-01	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-1951-026	2026-08-02	Librairie Folies D'encre	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-1951-027	2026-08-02	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-1951-028	2026-08-03	Auto-École Camara	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-1951-029	2026-08-04	Auto-École Camara	Clavier sans fil	Informatique	Hugo	Site web	5	40
+BPF-1951-030	2026-08-05	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-1951-031	2026-08-06	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-1951-032	2026-08-08	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	4	12
+BPF-1951-033	2026-08-09	Ferreira Rénovation	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-1951-034	2026-08-09	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Clara	Site web	1	12
+BPF-1951-035	2026-08-12	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-1951-036	2026-08-14	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-1951-037	2026-08-15	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1951-038	2026-08-16	Fleurs Et Compagnie	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1951-039	2026-08-16	Imprimerie Du Stade	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-1951-040	2026-08-17	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Clara	Site web	20	5
+BPF-1951-041	2026-08-18	Librairie Folies D'encre	Cartouche d'encre	Informatique	Léa	Magasin	6	35
+BPF-1951-042	2026-08-18	Agence Mercier Immobilier	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1951-043	2026-08-18	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Fatou	Téléphone	8	35
+BPF-1951-044	2026-08-19	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-1951-045	2026-08-19	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Magasin	4	18
+BPF-1951-046	2026-08-20	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	2	18
+BPF-1951-047	2026-08-23	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-1951-048	2026-08-23	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-1951-049	2026-08-25	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-1951-050	2026-08-25	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-1951-051	2026-08-25	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-1951-052	2026-08-27	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Hugo	Site web	20	5
+BPF-1951-053	2026-08-28	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-1951-054	2026-08-28	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Hugo	Magasin	3	119
+BPF-1951-055	2026-08-29	Bureau D'études Lambert	Cartouche d'encre	Informatique	Léa	Magasin	1	35
+BPF-1951-056	2026-08-30	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-1951-057	2026-08-30	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1951-058	2026-08-31	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-1951-059	2026-08-31	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-1951-060	2026-08-31	Auto-École Camara	Cartouche d'encre	Informatique	Clara	Magasin	1	35
+BPF-1951-061	2026-09-01	Bureau D'études Lambert	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-1951-062	2026-09-03	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-1951-063	2026-09-04	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-1951-064	2026-09-05	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Clara	Téléphone	4	119
+BPF-1951-065	2026-09-05	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-1951-066	2026-09-07	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-1951-067	2026-09-07	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Léa	Magasin	5	18
+BPF-1951-068	2026-09-07	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Hugo	Site web	2	7
+BPF-1951-069	2026-09-08	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Magasin	50	5
+BPF-1951-070	2026-09-08	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-1951-071	2026-09-10	Transports Kaya	Classeurs (lot de 10)	Papeterie	Léa	Site web	1	18
+BPF-1951-072	2026-09-11	Imprimerie Du Stade	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-1951-073	2026-09-12	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-1951-074	2026-09-13	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	4	18
+BPF-1951-075	2026-09-13	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-1951-076	2026-09-15	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-1951-077	2026-09-15	Imprimerie Du Stade	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-1951-078	2026-09-17	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-1951-079	2026-09-20	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Site web	1	35
+BPF-1951-080	2026-09-20	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-1951-081	2026-09-21	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-1951-082	2026-09-22	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-1951-083	2026-09-23	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-1951-084	2026-09-23	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Léa	Site web	20	5
+BPF-1951-085	2026-09-24	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-1951-086	2026-09-26	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-1951-087	2026-09-27	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-1951-088	2026-09-27	Bureau D'études Lambert	Cartouche d'encre	Informatique	Léa	Magasin	8	35
+BPF-1951-089	2026-09-28	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1951-090	2026-09-28	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	50	4
+BPF-1951-091	2026-09-29	Auto-École Camara	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-1951-092	2026-09-30	Fleurs Et Compagnie	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-1951-093	2026-10-01	Imprimerie Du Stade	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-1951-094	2026-10-05	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-1951-095	2026-10-06	Ferreira Rénovation	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-1951-096	2026-10-07	Pharmacie De La Basilique	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-1951-097	2026-10-09	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1951-098	2026-10-09	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-1951-099	2026-10-11	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-1951-100	2026-10-11	Imprimerie Du Stade	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-1951-101	2026-10-12	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Hugo	Site web	6	35
+BPF-1951-102	2026-10-14	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Magasin	3	18
+BPF-1951-103	2026-10-14	Pharmacie De La Basilique	Clavier sans fil	Informatique	Hugo	Magasin	1	40
+BPF-1951-104	2026-10-16	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	4	12
+BPF-1951-105	2026-10-16	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1951-106	2026-10-17	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-1951-107	2026-10-17	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Clara	Téléphone	4	35
+BPF-1951-108	2026-10-17	Imprimerie Du Stade	Chaise de bureau	Mobilier	Léa	Site web	4	159
+BPF-1951-109	2026-10-17	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-1951-110	2026-10-18	Ferreira Rénovation	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-1951-111	2026-10-19	Imprimerie Du Stade	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-1951-112	2026-10-20	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Magasin	5	169
+BPF-1951-113	2026-10-20	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-1951-114	2026-10-21	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Hugo	Site web	6	18
+BPF-1951-115	2026-10-22	Transports Kaya	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	1	12
+BPF-1951-116	2026-10-23	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-1951-117	2026-10-23	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-1951-118	2026-10-24	Imprimerie Du Stade	Ramette papier A4	Papeterie	Fatou	Téléphone	20	5
+BPF-1951-119	2026-10-24	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-1951-120	2026-10-25	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Clara	Téléphone	2	7
+BPF-1951-121	2026-10-25	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-1951-122	2026-10-25	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Fatou	Site web	10	18
+BPF-1951-123	2026-10-26	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-1951-124	2026-10-26	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Léa	Site web	10	12
+BPF-1951-125	2026-10-27	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-1951-126	2026-10-28	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-1951-127	2026-10-29	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-1951-128	2026-10-30	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-1951-129	2026-11-04	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-1951-130	2026-11-05	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-1951-131	2026-11-05	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	1	12
+BPF-1951-132	2026-11-05	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-1951-133	2026-11-08	Imprimerie Du Stade	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-1951-134	2026-11-08	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Hugo	Site web	2	119
+BPF-1951-135	2026-11-09	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-1951-136	2026-11-10	Coiffure L'instant	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-1951-137	2026-11-14	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-1951-138	2026-11-16	Imprimerie Du Stade	Chaise de bureau	Mobilier	Hugo	Site web	1	159
+BPF-1951-139	2026-11-16	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Clara	Téléphone	4	159
+BPF-1951-140	2026-11-16	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-1951-141	2026-11-16	Bureau D'études Lambert	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-1951-142	2026-11-16	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Téléphone	3	40
+BPF-1951-143	2026-11-17	Fleurs Et Compagnie	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-1951-144	2026-11-22	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-1951-145	2026-11-23	Fleurs Et Compagnie	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1951-146	2026-11-24	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-1951-147	2026-11-26	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-1951-148	2026-11-27	Auto-École Camara	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-1951-149	2026-11-27	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-1951-150	2026-11-29	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-1951-151	2026-11-29	Auto-École Camara	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-1951-152	2026-11-29	Bureau D'études Lambert	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-1951-153	2026-12-02	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-1951-154	2026-12-02	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-1951-155	2026-12-03	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-1951-156	2026-12-04	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-1951-157	2026-12-04	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-1951-158	2026-12-05	Agence Mercier Immobilier	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1951-159	2026-12-05	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-1951-160	2026-12-06	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Magasin	5	40
+BPF-1951-161	2026-12-08	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Magasin	6	35
+BPF-1951-162	2026-12-09	Coiffure L'instant	Cartouche d'encre	Informatique	Léa	Site web	6	35
+BPF-1951-163	2026-12-12	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-1951-164	2026-12-13	Bureau D'études Lambert	Ramette papier A4	Papeterie	Clara	Téléphone	40	5
+BPF-1951-165	2026-12-14	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-1951-166	2026-12-14	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Clara	Site web	2	7
+BPF-1951-167	2026-12-14	Imprimerie Du Stade	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-1951-168	2026-12-16	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-1951-169	2026-12-17	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-1951-170	2026-12-17	Librairie Folies D'encre	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-1951-171	2026-12-18	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-1951-172	2026-12-19	Imprimerie Du Stade	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-1951-173	2026-12-19	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Fatou	Téléphone	20	5
+BPF-1951-174	2026-12-19	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Léa	Site web	25	5
+BPF-1951-175	2026-12-20	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-1951-176	2026-12-20	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-1951-177	2026-12-21	Transports Kaya	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-1951-178	2026-12-24	Transports Kaya	Caisson à tiroirs	Mobilier	Fatou	Site web	4	119
+BPF-1951-179	2026-12-24	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-1951-180	2026-12-24	Librairie Folies D'encre	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-1951-181	2026-12-25	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-1951-182	2026-12-25	Bureau D'études Lambert	Ramette papier A4	Papeterie	Clara	Téléphone	25	5
+BPF-1951-183	2026-12-25	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-1951-184	2026-12-26	Librairie Folies D'encre	Chaise de bureau	Mobilier	Léa	Téléphone	4	159
+BPF-1951-185	2026-12-26	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Clara	Téléphone	20	5
+BPF-1951-186	2026-12-29	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-1951-187	2026-12-29	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-1951-188	2026-12-30	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	6	18
+BPF-1951-189	2026-12-30	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Fatou	Téléphone	5	5
+BPF-1951-190	2026-12-31	Coiffure L'instant	Écran 24 pouces	Informatique	Hugo	Magasin	5	169

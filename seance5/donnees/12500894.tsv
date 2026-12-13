@@ -1,0 +1,179 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1467-001	2026-07-03	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-1467-002	2026-07-04	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-1467-003	2026-07-06	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-1467-004	2026-07-07	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-1467-005	2026-07-08	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-1467-006	2026-07-09	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-1467-007	2026-07-09	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Site web	1	159
+BPF-1467-008	2026-07-10	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	3	12
+BPF-1467-009	2026-07-10	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Yanis	Site web	3	119
+BPF-1467-010	2026-07-11	Menuiserie Bouzid	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-1467-011	2026-07-12	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Nadia	Site web	3	119
+BPF-1467-012	2026-07-15	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-1467-013	2026-07-15	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	2	12
+BPF-1467-014	2026-07-17	Cabinet Haddad Conseil	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-1467-015	2026-07-17	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Yanis	Téléphone	50	5
+BPF-1467-016	2026-07-20	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-1467-017	2026-07-22	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Clara	Magasin	1	12
+BPF-1467-018	2026-07-23	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	5	4
+BPF-1467-019	2026-07-24	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	40	4
+BPF-1467-020	2026-07-25	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Site web	6	35
+BPF-1467-021	2026-07-28	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-1467-022	2026-07-28	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Clara	Site web	6	159
+BPF-1467-023	2026-07-28	Bureau D'études Lambert	Écran 24 pouces	Informatique	Nadia	Téléphone	3	169
+BPF-1467-024	2026-07-29	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-1467-025	2026-07-31	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Nadia	Site web	4	12
+BPF-1467-026	2026-08-01	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-1467-027	2026-08-02	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-1467-028	2026-08-02	Menuiserie Bouzid	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-1467-029	2026-08-03	Bureau D'études Lambert	Chaise de bureau	Mobilier	Nadia	Téléphone	6	159
+BPF-1467-030	2026-08-03	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Clara	Magasin	3	159
+BPF-1467-031	2026-08-04	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-1467-032	2026-08-05	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Magasin	2	159
+BPF-1467-033	2026-08-06	Boulangerie Le Fournil	Clavier sans fil	Informatique	Hugo	Site web	3	40
+BPF-1467-034	2026-08-07	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Site web	3	119
+BPF-1467-035	2026-08-07	Menuiserie Bouzid	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-1467-036	2026-08-08	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-1467-037	2026-08-08	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Hugo	Magasin	2	159
+BPF-1467-038	2026-08-09	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-1467-039	2026-08-10	Bureau D'études Lambert	Clavier sans fil	Informatique	Yanis	Site web	1	40
+BPF-1467-040	2026-08-10	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-1467-041	2026-08-10	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-1467-042	2026-08-11	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-1467-043	2026-08-15	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-1467-044	2026-08-16	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-1467-045	2026-08-17	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-1467-046	2026-08-18	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-1467-047	2026-08-18	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	3	289
+BPF-1467-048	2026-08-21	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-1467-049	2026-08-21	Transports Kaya	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-1467-050	2026-08-23	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-1467-051	2026-08-25	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-1467-052	2026-08-26	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	5	4
+BPF-1467-053	2026-08-26	Menuiserie Bouzid	Ramette papier A4	Papeterie	Hugo	Magasin	100	5
+BPF-1467-054	2026-08-26	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Site web	4	159
+BPF-1467-055	2026-08-27	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Site web	4	159
+BPF-1467-056	2026-08-27	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Nadia	Magasin	6	35
+BPF-1467-057	2026-08-28	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	5	12
+BPF-1467-058	2026-08-28	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1467-059	2026-08-28	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-1467-060	2026-08-28	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-1467-061	2026-08-29	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Magasin	3	159
+BPF-1467-062	2026-08-30	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	50	4
+BPF-1467-063	2026-08-31	Cabinet Haddad Conseil	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1467-064	2026-09-02	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Magasin	5	12
+BPF-1467-065	2026-09-02	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Yanis	Site web	1	12
+BPF-1467-066	2026-09-03	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-1467-067	2026-09-03	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Clara	Téléphone	50	5
+BPF-1467-068	2026-09-04	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-1467-069	2026-09-04	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Yanis	Site web	3	169
+BPF-1467-070	2026-09-04	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Nadia	Site web	1	18
+BPF-1467-071	2026-09-04	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-1467-072	2026-09-06	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-1467-073	2026-09-07	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-1467-074	2026-09-07	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Nadia	Téléphone	6	159
+BPF-1467-075	2026-09-09	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-1467-076	2026-09-10	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Téléphone	3	40
+BPF-1467-077	2026-09-13	Bureau D'études Lambert	Cartouche d'encre	Informatique	Nadia	Site web	4	35
+BPF-1467-078	2026-09-16	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-1467-079	2026-09-16	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Yanis	Site web	8	40
+BPF-1467-080	2026-09-16	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-1467-081	2026-09-17	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-1467-082	2026-09-19	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-1467-083	2026-09-19	Menuiserie Bouzid	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-1467-084	2026-09-19	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-1467-085	2026-09-21	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Site web	5	40
+BPF-1467-086	2026-09-22	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-1467-087	2026-09-22	Pressing Moderne	Chaise de bureau	Mobilier	Hugo	Magasin	4	159
+BPF-1467-088	2026-09-22	Menuiserie Bouzid	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-1467-089	2026-09-22	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-1467-090	2026-09-23	Cabinet Haddad Conseil	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1467-091	2026-09-24	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Hugo	Magasin	4	119
+BPF-1467-092	2026-09-24	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-1467-093	2026-09-24	Bureau D'études Lambert	Clavier sans fil	Informatique	Hugo	Site web	3	40
+BPF-1467-094	2026-09-24	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-1467-095	2026-09-25	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-1467-096	2026-09-26	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-1467-097	2026-09-26	Bureau D'études Lambert	Clavier sans fil	Informatique	Yanis	Téléphone	10	40
+BPF-1467-098	2026-09-27	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	5	18
+BPF-1467-099	2026-09-27	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	10	12
+BPF-1467-100	2026-09-28	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-1467-101	2026-09-29	Pressing Moderne	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-1467-102	2026-09-30	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-1467-103	2026-10-03	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	5	4
+BPF-1467-104	2026-10-04	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	3	12
+BPF-1467-105	2026-10-06	Pressing Moderne	Ramette papier A4	Papeterie	Yanis	Magasin	10	5
+BPF-1467-106	2026-10-07	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-1467-107	2026-10-08	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-1467-108	2026-10-10	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-1467-109	2026-10-14	Bureau D'études Lambert	Clavier sans fil	Informatique	Yanis	Téléphone	1	40
+BPF-1467-110	2026-10-15	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	10	12
+BPF-1467-111	2026-10-16	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Magasin	3	159
+BPF-1467-112	2026-10-19	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	1	12
+BPF-1467-113	2026-10-20	Cabinet Haddad Conseil	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-1467-114	2026-10-20	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-1467-115	2026-10-21	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Nadia	Site web	8	40
+BPF-1467-116	2026-10-21	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-1467-117	2026-10-21	Librairie Folies D'encre	Chaise de bureau	Mobilier	Nadia	Site web	4	159
+BPF-1467-118	2026-10-23	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-1467-119	2026-10-23	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Hugo	Téléphone	40	5
+BPF-1467-120	2026-10-24	Menuiserie Bouzid	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-1467-121	2026-10-25	Pressing Moderne	Cartouche d'encre	Informatique	Hugo	Magasin	6	35
+BPF-1467-122	2026-10-26	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-1467-123	2026-10-27	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-1467-124	2026-10-28	Pressing Moderne	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-1467-125	2026-10-28	Cabinet Haddad Conseil	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-1467-126	2026-10-29	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Hugo	Magasin	40	5
+BPF-1467-127	2026-10-29	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-1467-128	2026-10-30	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-1467-129	2026-10-31	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-1467-130	2026-11-01	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-1467-131	2026-11-01	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-1467-132	2026-11-02	Cabinet Haddad Conseil	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1467-133	2026-11-06	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-1467-134	2026-11-07	Crèche Les Petits Pas	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-1467-135	2026-11-07	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-1467-136	2026-11-07	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-1467-137	2026-11-10	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-1467-138	2026-11-11	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-1467-139	2026-11-11	Librairie Folies D'encre	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1467-140	2026-11-12	Crèche Les Petits Pas	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-1467-141	2026-11-13	Agence Mercier Immobilier	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-1467-142	2026-11-16	Menuiserie Bouzid	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-1467-143	2026-11-17	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Nadia	Site web	30	7
+BPF-1467-144	2026-11-18	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Clara	Site web	6	159
+BPF-1467-145	2026-11-19	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-1467-146	2026-11-20	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Hugo	Site web	3	18
+BPF-1467-147	2026-11-22	Librairie Folies D'encre	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-1467-148	2026-11-23	Crèche Les Petits Pas	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-1467-149	2026-11-24	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-1467-150	2026-11-24	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-1467-151	2026-11-28	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-1467-152	2026-11-28	Bureau D'études Lambert	Clavier sans fil	Informatique	Hugo	Site web	8	40
+BPF-1467-153	2026-11-29	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-1467-154	2026-11-30	Bureau D'études Lambert	Bureau droit	Mobilier	Yanis	Site web	3	289
+BPF-1467-155	2026-12-06	Librairie Folies D'encre	Chaise de bureau	Mobilier	Nadia	Magasin	1	159
+BPF-1467-156	2026-12-06	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-1467-157	2026-12-06	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-1467-158	2026-12-07	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Yanis	Site web	4	119
+BPF-1467-159	2026-12-08	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	10	4
+BPF-1467-160	2026-12-09	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	3	12
+BPF-1467-161	2026-12-09	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-1467-162	2026-12-10	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-1467-163	2026-12-10	Crèche Les Petits Pas	Clavier sans fil	Informatique	Hugo	Magasin	1	40
+BPF-1467-164	2026-12-11	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-1467-165	2026-12-12	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-1467-166	2026-12-13	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	1	18
+BPF-1467-167	2026-12-14	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-1467-168	2026-12-17	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	40	4
+BPF-1467-169	2026-12-17	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Yanis	Site web	2	35
+BPF-1467-170	2026-12-18	Pressing Moderne	Caisson à tiroirs	Mobilier	Yanis	Téléphone	4	119
+BPF-1467-171	2026-12-22	Bureau D'études Lambert	Clavier sans fil	Informatique	Nadia	Magasin	8	40
+BPF-1467-172	2026-12-23	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Hugo	Site web	1	12
+BPF-1467-173	2026-12-23	Librairie Folies D'encre	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-1467-174	2026-12-23	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Magasin	6	159
+BPF-1467-175	2026-12-25	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-1467-176	2026-12-26	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Hugo	Magasin	3	119
+BPF-1467-177	2026-12-28	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Hugo	Site web	3	12
+BPF-1467-178	2026-12-30	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7

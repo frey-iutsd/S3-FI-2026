@@ -1,0 +1,185 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2324-001	2026-07-01	Optique Rousseau	Clavier sans fil	Informatique	Hugo	Téléphone	10	40
+BPF-2324-002	2026-07-01	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Magasin	4	159
+BPF-2324-003	2026-07-02	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-2324-004	2026-07-02	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Yanis	Magasin	5	7
+BPF-2324-005	2026-07-02	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	50	4
+BPF-2324-006	2026-07-04	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Hugo	Magasin	20	7
+BPF-2324-007	2026-07-05	Garage Diallo Auto	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-2324-008	2026-07-08	Ferreira Rénovation	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-2324-009	2026-07-08	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-2324-010	2026-07-08	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-2324-011	2026-07-08	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-2324-012	2026-07-08	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	2	18
+BPF-2324-013	2026-07-09	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Clara	Magasin	1	35
+BPF-2324-014	2026-07-11	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-2324-015	2026-07-11	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Hugo	Site web	2	119
+BPF-2324-016	2026-07-11	Librairie Folies D'encre	Clavier sans fil	Informatique	Yanis	Téléphone	3	40
+BPF-2324-017	2026-07-12	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-2324-018	2026-07-12	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-2324-019	2026-07-14	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-2324-020	2026-07-15	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-2324-021	2026-07-15	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Téléphone	4	119
+BPF-2324-022	2026-07-15	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-2324-023	2026-07-15	Transports Kaya	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	3	12
+BPF-2324-024	2026-07-16	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-2324-025	2026-07-16	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-2324-026	2026-07-18	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-2324-027	2026-07-18	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-2324-028	2026-07-19	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-2324-029	2026-07-20	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Yanis	Site web	3	159
+BPF-2324-030	2026-07-20	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-2324-031	2026-07-22	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-2324-032	2026-07-23	Transports Kaya	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-2324-033	2026-07-25	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-2324-034	2026-07-26	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	5	4
+BPF-2324-035	2026-07-28	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-2324-036	2026-07-29	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	3	18
+BPF-2324-037	2026-07-30	Garage Diallo Auto	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-2324-038	2026-07-30	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-2324-039	2026-07-31	Garage Diallo Auto	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-2324-040	2026-08-01	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	1	12
+BPF-2324-041	2026-08-02	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-2324-042	2026-08-03	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-2324-043	2026-08-05	Librairie Folies D'encre	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-2324-044	2026-08-06	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	4	12
+BPF-2324-045	2026-08-06	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Site web	10	18
+BPF-2324-046	2026-08-08	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Yanis	Téléphone	30	7
+BPF-2324-047	2026-08-12	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-2324-048	2026-08-12	Optique Rousseau	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-2324-049	2026-08-14	Transports Kaya	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-2324-050	2026-08-17	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Hugo	Magasin	40	5
+BPF-2324-051	2026-08-17	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	4	18
+BPF-2324-052	2026-08-18	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-2324-053	2026-08-22	Transports Kaya	Lingettes nettoyantes	Entretien	Yanis	Magasin	5	7
+BPF-2324-054	2026-08-23	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-2324-055	2026-08-23	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Yanis	Site web	1	159
+BPF-2324-056	2026-08-24	Transports Kaya	Clavier sans fil	Informatique	Hugo	Magasin	8	40
+BPF-2324-057	2026-08-24	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-2324-058	2026-08-25	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-2324-059	2026-08-25	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-2324-060	2026-08-27	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Magasin	100	5
+BPF-2324-061	2026-08-31	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-2324-062	2026-09-02	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-2324-063	2026-09-02	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-2324-064	2026-09-02	Transports Kaya	Chaise de bureau	Mobilier	Clara	Magasin	3	159
+BPF-2324-065	2026-09-04	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Fatou	Site web	5	169
+BPF-2324-066	2026-09-04	Librairie Folies D'encre	Ramette papier A4	Papeterie	Yanis	Téléphone	10	5
+BPF-2324-067	2026-09-05	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-2324-068	2026-09-05	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-2324-069	2026-09-06	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Yanis	Magasin	10	5
+BPF-2324-070	2026-09-06	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-2324-071	2026-09-07	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-2324-072	2026-09-08	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Yanis	Site web	10	12
+BPF-2324-073	2026-09-09	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-2324-074	2026-09-09	Garage Diallo Auto	Ramette papier A4	Papeterie	Fatou	Site web	40	5
+BPF-2324-075	2026-09-09	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-2324-076	2026-09-10	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-2324-077	2026-09-12	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Fatou	Site web	3	18
+BPF-2324-078	2026-09-13	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-2324-079	2026-09-13	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Clara	Site web	1	18
+BPF-2324-080	2026-09-14	Optique Rousseau	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-2324-081	2026-09-14	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Magasin	3	159
+BPF-2324-082	2026-09-15	Transports Kaya	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-2324-083	2026-09-16	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-2324-084	2026-09-17	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Magasin	4	159
+BPF-2324-085	2026-09-18	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-2324-086	2026-09-18	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-2324-087	2026-09-19	Cabinet Haddad Conseil	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-2324-088	2026-09-20	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Hugo	Téléphone	20	5
+BPF-2324-089	2026-09-22	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-2324-090	2026-09-22	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Yanis	Téléphone	4	119
+BPF-2324-091	2026-09-24	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Téléphone	100	5
+BPF-2324-092	2026-09-25	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	5	4
+BPF-2324-093	2026-09-25	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	10	4
+BPF-2324-094	2026-09-25	Optique Rousseau	Cartouche d'encre	Informatique	Yanis	Site web	2	35
+BPF-2324-095	2026-09-27	Transports Kaya	Stylos (boîte de 50)	Papeterie	Hugo	Site web	3	12
+BPF-2324-096	2026-09-29	Optique Rousseau	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-2324-097	2026-09-29	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-2324-098	2026-10-03	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Yanis	Magasin	4	159
+BPF-2324-099	2026-10-05	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	2	18
+BPF-2324-100	2026-10-06	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	10	12
+BPF-2324-101	2026-10-06	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Site web	5	5
+BPF-2324-102	2026-10-06	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Clara	Téléphone	20	7
+BPF-2324-103	2026-10-09	Garage Diallo Auto	Clavier sans fil	Informatique	Hugo	Magasin	3	40
+BPF-2324-104	2026-10-10	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-2324-105	2026-10-11	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-2324-106	2026-10-11	Librairie Folies D'encre	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-2324-107	2026-10-14	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-2324-108	2026-10-14	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-2324-109	2026-10-14	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Magasin	50	5
+BPF-2324-110	2026-10-15	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-2324-111	2026-10-17	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Clara	Site web	30	7
+BPF-2324-112	2026-10-19	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-2324-113	2026-10-19	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-2324-114	2026-10-20	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-2324-115	2026-10-21	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-2324-116	2026-10-22	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-2324-117	2026-10-22	Transports Kaya	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-2324-118	2026-10-24	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	10	4
+BPF-2324-119	2026-10-25	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Magasin	2	7
+BPF-2324-120	2026-10-26	Optique Rousseau	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-2324-121	2026-10-31	Ferreira Rénovation	Ramette papier A4	Papeterie	Clara	Site web	10	5
+BPF-2324-122	2026-11-01	Garage Diallo Auto	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-2324-123	2026-11-01	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-2324-124	2026-11-01	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Clara	Magasin	1	12
+BPF-2324-125	2026-11-03	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-2324-126	2026-11-06	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-2324-127	2026-11-07	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Magasin	6	159
+BPF-2324-128	2026-11-09	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	40	4
+BPF-2324-129	2026-11-09	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	40	4
+BPF-2324-130	2026-11-10	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-2324-131	2026-11-11	Garage Diallo Auto	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-2324-132	2026-11-12	Transports Kaya	Cartouche d'encre	Informatique	Fatou	Téléphone	8	35
+BPF-2324-133	2026-11-13	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Site web	10	18
+BPF-2324-134	2026-11-13	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-2324-135	2026-11-13	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-2324-136	2026-11-14	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-2324-137	2026-11-15	Optique Rousseau	Ramette papier A4	Papeterie	Yanis	Téléphone	25	5
+BPF-2324-138	2026-11-16	Garage Diallo Auto	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-2324-139	2026-11-18	Transports Kaya	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-2324-140	2026-11-23	Librairie Folies D'encre	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-2324-141	2026-11-24	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Yanis	Site web	1	18
+BPF-2324-142	2026-11-25	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Site web	2	7
+BPF-2324-143	2026-11-26	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-2324-144	2026-11-27	Optique Rousseau	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-2324-145	2026-11-28	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-2324-146	2026-11-30	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2324-147	2026-11-30	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Magasin	6	159
+BPF-2324-148	2026-12-01	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	1	18
+BPF-2324-149	2026-12-02	Transports Kaya	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-2324-150	2026-12-02	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-2324-151	2026-12-03	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Clara	Site web	10	12
+BPF-2324-152	2026-12-04	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	40	4
+BPF-2324-153	2026-12-04	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	4	12
+BPF-2324-154	2026-12-05	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-2324-155	2026-12-05	Garage Diallo Auto	Ramette papier A4	Papeterie	Fatou	Site web	20	5
+BPF-2324-156	2026-12-08	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Clara	Magasin	4	18
+BPF-2324-157	2026-12-08	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	4	18
+BPF-2324-158	2026-12-08	Librairie Folies D'encre	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-2324-159	2026-12-09	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Site web	5	5
+BPF-2324-160	2026-12-10	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	1	18
+BPF-2324-161	2026-12-10	Librairie Folies D'encre	Ramette papier A4	Papeterie	Hugo	Magasin	100	5
+BPF-2324-162	2026-12-11	Garage Diallo Auto	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-2324-163	2026-12-12	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	4	18
+BPF-2324-164	2026-12-12	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	40	4
+BPF-2324-165	2026-12-14	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	4	18
+BPF-2324-166	2026-12-14	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-2324-167	2026-12-14	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	6	18
+BPF-2324-168	2026-12-15	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-2324-169	2026-12-16	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Clara	Magasin	5	12
+BPF-2324-170	2026-12-16	Optique Rousseau	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-2324-171	2026-12-16	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-2324-172	2026-12-16	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	4	18
+BPF-2324-173	2026-12-17	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-2324-174	2026-12-18	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Yanis	Site web	5	18
+BPF-2324-175	2026-12-22	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-2324-176	2026-12-22	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Téléphone	8	35
+BPF-2324-177	2026-12-24	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	40	4
+BPF-2324-178	2026-12-25	Ferreira Rénovation	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-2324-179	2026-12-26	Boulangerie Le Fournil	Clavier sans fil	Informatique	Hugo	Téléphone	3	40
+BPF-2324-180	2026-12-27	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-2324-181	2026-12-28	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-2324-182	2026-12-29	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-2324-183	2026-12-29	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-2324-184	2026-12-31	Librairie Folies D'encre	Bureau droit	Mobilier	Clara	Magasin	2	289

@@ -1,0 +1,179 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-6068-001	2026-07-01	Optique Rousseau	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-6068-002	2026-07-02	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	10	12
+BPF-6068-003	2026-07-02	Optique Rousseau	Écran 24 pouces	Informatique	Mehdi	Magasin	3	169
+BPF-6068-004	2026-07-03	Menuiserie Bouzid	Écran 24 pouces	Informatique	Clara	Téléphone	3	169
+BPF-6068-005	2026-07-03	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-6068-006	2026-07-03	Transports Kaya	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	4	18
+BPF-6068-007	2026-07-04	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-6068-008	2026-07-05	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Mehdi	Magasin	4	159
+BPF-6068-009	2026-07-05	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	10	12
+BPF-6068-010	2026-07-07	Garage Diallo Auto	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-6068-011	2026-07-08	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-6068-012	2026-07-09	Coiffure L'instant	Ramette papier A4	Papeterie	Hugo	Téléphone	100	5
+BPF-6068-013	2026-07-11	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-6068-014	2026-07-11	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-6068-015	2026-07-13	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-6068-016	2026-07-16	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-6068-017	2026-07-16	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	20	4
+BPF-6068-018	2026-07-19	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Théo	Téléphone	10	40
+BPF-6068-019	2026-07-21	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-6068-020	2026-07-23	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Clara	Site web	2	7
+BPF-6068-021	2026-07-25	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	5	12
+BPF-6068-022	2026-07-25	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Site web	2	7
+BPF-6068-023	2026-07-25	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	1	12
+BPF-6068-024	2026-07-25	Auto-École Camara	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-6068-025	2026-07-29	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-6068-026	2026-07-29	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-6068-027	2026-07-29	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-6068-028	2026-07-30	Auto-École Camara	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-6068-029	2026-08-01	Menuiserie Bouzid	Ramette papier A4	Papeterie	Hugo	Magasin	100	5
+BPF-6068-030	2026-08-04	Auto-École Camara	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6068-031	2026-08-06	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-6068-032	2026-08-06	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-6068-033	2026-08-09	Menuiserie Bouzid	Ramette papier A4	Papeterie	Hugo	Site web	50	5
+BPF-6068-034	2026-08-09	Auto-École Camara	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-6068-035	2026-08-10	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-6068-036	2026-08-11	Auto-École Camara	Clavier sans fil	Informatique	Mehdi	Téléphone	5	40
+BPF-6068-037	2026-08-12	Menuiserie Bouzid	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-6068-038	2026-08-12	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-6068-039	2026-08-13	Transports Kaya	Ramette papier A4	Papeterie	Clara	Site web	5	5
+BPF-6068-040	2026-08-15	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Mehdi	Magasin	20	7
+BPF-6068-041	2026-08-16	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-6068-042	2026-08-19	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-6068-043	2026-08-21	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Mehdi	Magasin	1	40
+BPF-6068-044	2026-08-23	Transports Kaya	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-6068-045	2026-08-27	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-6068-046	2026-08-27	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-6068-047	2026-08-28	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-6068-048	2026-08-29	Optique Rousseau	Lingettes nettoyantes	Entretien	Théo	Magasin	2	7
+BPF-6068-049	2026-08-29	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-6068-050	2026-08-30	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-6068-051	2026-08-30	Transports Kaya	Classeurs (lot de 10)	Papeterie	Théo	Magasin	6	18
+BPF-6068-052	2026-09-01	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Clara	Site web	2	18
+BPF-6068-053	2026-09-02	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-6068-054	2026-09-03	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Magasin	4	12
+BPF-6068-055	2026-09-04	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Magasin	50	5
+BPF-6068-056	2026-09-05	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-6068-057	2026-09-06	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Mehdi	Site web	50	5
+BPF-6068-058	2026-09-06	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	1	18
+BPF-6068-059	2026-09-07	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-6068-060	2026-09-10	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-6068-061	2026-09-10	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Clara	Site web	10	12
+BPF-6068-062	2026-09-12	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Clara	Téléphone	4	159
+BPF-6068-063	2026-09-14	Transports Kaya	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-6068-064	2026-09-14	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Site web	1	169
+BPF-6068-065	2026-09-14	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	2	12
+BPF-6068-066	2026-09-16	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-6068-067	2026-09-18	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Clara	Site web	4	35
+BPF-6068-068	2026-09-19	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Magasin	40	5
+BPF-6068-069	2026-09-19	Transports Kaya	Ramette papier A4	Papeterie	Clara	Téléphone	5	5
+BPF-6068-070	2026-09-19	Transports Kaya	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-6068-071	2026-09-19	Transports Kaya	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-6068-072	2026-09-20	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-6068-073	2026-09-21	Menuiserie Bouzid	Bureau droit	Mobilier	Clara	Téléphone	3	289
+BPF-6068-074	2026-09-22	Transports Kaya	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	2	18
+BPF-6068-075	2026-09-22	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Théo	Site web	3	289
+BPF-6068-076	2026-09-23	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-6068-077	2026-09-23	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Clara	Site web	10	12
+BPF-6068-078	2026-09-24	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Clara	Site web	5	18
+BPF-6068-079	2026-09-25	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-6068-080	2026-09-26	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Clara	Magasin	1	12
+BPF-6068-081	2026-09-27	Menuiserie Bouzid	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-6068-082	2026-09-27	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Magasin	100	5
+BPF-6068-083	2026-09-27	Transports Kaya	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-6068-084	2026-09-28	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-6068-085	2026-09-29	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-6068-086	2026-09-29	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-6068-087	2026-09-29	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Clara	Magasin	3	159
+BPF-6068-088	2026-09-29	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-6068-089	2026-09-29	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Hugo	Site web	4	18
+BPF-6068-090	2026-10-01	Transports Kaya	Ramette papier A4	Papeterie	Théo	Téléphone	25	5
+BPF-6068-091	2026-10-02	Transports Kaya	Chaise de bureau	Mobilier	Théo	Site web	3	159
+BPF-6068-092	2026-10-03	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Magasin	3	159
+BPF-6068-093	2026-10-04	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Site web	6	35
+BPF-6068-094	2026-10-05	Menuiserie Bouzid	Clavier sans fil	Informatique	Hugo	Magasin	8	40
+BPF-6068-095	2026-10-06	Transports Kaya	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	3	18
+BPF-6068-096	2026-10-08	Transports Kaya	Clavier sans fil	Informatique	Théo	Téléphone	2	40
+BPF-6068-097	2026-10-09	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Mehdi	Magasin	4	159
+BPF-6068-098	2026-10-11	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-6068-099	2026-10-11	Auto-École Camara	Ramette papier A4	Papeterie	Clara	Site web	50	5
+BPF-6068-100	2026-10-14	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-6068-101	2026-10-15	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Théo	Magasin	40	5
+BPF-6068-102	2026-10-15	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Mehdi	Téléphone	6	35
+BPF-6068-103	2026-10-17	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Hugo	Magasin	30	7
+BPF-6068-104	2026-10-18	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Théo	Site web	3	289
+BPF-6068-105	2026-10-18	Auto-École Camara	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-6068-106	2026-10-18	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	6	18
+BPF-6068-107	2026-10-21	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	3	119
+BPF-6068-108	2026-10-22	Optique Rousseau	Chaise de bureau	Mobilier	Mehdi	Magasin	3	159
+BPF-6068-109	2026-10-23	Transports Kaya	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-6068-110	2026-10-23	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	1	18
+BPF-6068-111	2026-10-26	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-6068-112	2026-10-27	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-6068-113	2026-10-27	Optique Rousseau	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-6068-114	2026-10-29	Coiffure L'instant	Ramette papier A4	Papeterie	Clara	Site web	10	5
+BPF-6068-115	2026-10-29	Transports Kaya	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-6068-116	2026-10-30	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-6068-117	2026-10-31	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Théo	Site web	6	35
+BPF-6068-118	2026-11-02	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-6068-119	2026-11-04	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Théo	Téléphone	4	35
+BPF-6068-120	2026-11-05	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-6068-121	2026-11-06	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-6068-122	2026-11-08	Transports Kaya	Ramette papier A4	Papeterie	Mehdi	Magasin	50	5
+BPF-6068-123	2026-11-08	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	2	18
+BPF-6068-124	2026-11-08	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	4	18
+BPF-6068-125	2026-11-08	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-6068-126	2026-11-09	Menuiserie Bouzid	Ramette papier A4	Papeterie	Clara	Site web	50	5
+BPF-6068-127	2026-11-10	Transports Kaya	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-6068-128	2026-11-11	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-6068-129	2026-11-12	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-6068-130	2026-11-15	Optique Rousseau	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-6068-131	2026-11-15	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-6068-132	2026-11-15	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	4	12
+BPF-6068-133	2026-11-16	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Clara	Site web	3	18
+BPF-6068-134	2026-11-16	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-6068-135	2026-11-16	Menuiserie Bouzid	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-6068-136	2026-11-17	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Théo	Site web	5	169
+BPF-6068-137	2026-11-19	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Mehdi	Magasin	2	159
+BPF-6068-138	2026-11-20	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Hugo	Téléphone	20	5
+BPF-6068-139	2026-11-21	Ferreira Rénovation	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-6068-140	2026-11-21	Auto-École Camara	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-6068-141	2026-11-23	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-6068-142	2026-11-25	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Téléphone	20	7
+BPF-6068-143	2026-11-25	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-6068-144	2026-11-26	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-6068-145	2026-11-29	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Site web	4	159
+BPF-6068-146	2026-11-30	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-6068-147	2026-12-02	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Clara	Magasin	10	12
+BPF-6068-148	2026-12-02	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-6068-149	2026-12-02	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	2	18
+BPF-6068-150	2026-12-04	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Mehdi	Site web	30	7
+BPF-6068-151	2026-12-05	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	5	18
+BPF-6068-152	2026-12-06	Ferreira Rénovation	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-6068-153	2026-12-07	Auto-École Camara	Bureau droit	Mobilier	Mehdi	Site web	3	289
+BPF-6068-154	2026-12-08	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-6068-155	2026-12-08	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-6068-156	2026-12-09	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-6068-157	2026-12-09	Auto-École Camara	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-6068-158	2026-12-12	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-6068-159	2026-12-13	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-6068-160	2026-12-14	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	5	18
+BPF-6068-161	2026-12-15	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6068-162	2026-12-15	Auto-École Camara	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-6068-163	2026-12-15	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-6068-164	2026-12-17	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	4	18
+BPF-6068-165	2026-12-19	Ferreira Rénovation	Clavier sans fil	Informatique	Théo	Site web	8	40
+BPF-6068-166	2026-12-19	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	4	18
+BPF-6068-167	2026-12-19	Auto-École Camara	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-6068-168	2026-12-20	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-6068-169	2026-12-22	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-6068-170	2026-12-23	Hôtel Les Tilleuls	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-6068-171	2026-12-24	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-6068-172	2026-12-25	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-6068-173	2026-12-25	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-6068-174	2026-12-26	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Téléphone	2	7
+BPF-6068-175	2026-12-27	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-6068-176	2026-12-27	Transports Kaya	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-6068-177	2026-12-27	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-6068-178	2026-12-31	Transports Kaya	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	6	18

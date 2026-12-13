@@ -1,0 +1,154 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-5143-001	2026-07-01	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-5143-002	2026-07-02	Auto-École Camara	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-5143-003	2026-07-02	Ferreira Rénovation	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-5143-004	2026-07-02	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-5143-005	2026-07-03	Imprimerie Du Stade	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-5143-006	2026-07-04	Imprimerie Du Stade	Clavier sans fil	Informatique	Mehdi	Magasin	2	40
+BPF-5143-007	2026-07-04	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-5143-008	2026-07-05	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Site web	3	119
+BPF-5143-009	2026-07-07	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	5	12
+BPF-5143-010	2026-07-08	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	1	18
+BPF-5143-011	2026-07-08	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Mehdi	Magasin	20	7
+BPF-5143-012	2026-07-10	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Nadia	Téléphone	3	40
+BPF-5143-013	2026-07-11	Ferreira Rénovation	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-5143-014	2026-07-11	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-5143-015	2026-07-13	Imprimerie Du Stade	Écran 24 pouces	Informatique	Mehdi	Site web	5	169
+BPF-5143-016	2026-07-13	Boulangerie Le Fournil	Bureau droit	Mobilier	Nadia	Téléphone	3	289
+BPF-5143-017	2026-07-15	Boulangerie Le Fournil	Clavier sans fil	Informatique	Nadia	Magasin	1	40
+BPF-5143-018	2026-07-16	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-5143-019	2026-07-17	Imprimerie Du Stade	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-5143-020	2026-07-17	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-5143-021	2026-07-18	Ferreira Rénovation	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-5143-022	2026-07-19	Transports Kaya	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-5143-023	2026-07-20	Ferreira Rénovation	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-5143-024	2026-07-21	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-5143-025	2026-07-21	Ferreira Rénovation	Cartouche d'encre	Informatique	Léa	Site web	6	35
+BPF-5143-026	2026-07-23	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-5143-027	2026-07-23	Imprimerie Du Stade	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35
+BPF-5143-028	2026-07-24	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Yanis	Magasin	1	35
+BPF-5143-029	2026-07-24	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-5143-030	2026-07-25	Garage Diallo Auto	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-5143-031	2026-07-26	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-5143-032	2026-07-28	Auto-École Camara	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-5143-033	2026-07-30	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	1	18
+BPF-5143-034	2026-07-31	Agence Mercier Immobilier	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-5143-035	2026-07-31	Transports Kaya	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-5143-036	2026-08-01	Librairie Folies D'encre	Chaise de bureau	Mobilier	Mehdi	Site web	4	159
+BPF-5143-037	2026-08-01	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-5143-038	2026-08-01	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Mehdi	Site web	3	119
+BPF-5143-039	2026-08-02	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Mehdi	Site web	2	7
+BPF-5143-040	2026-08-03	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-5143-041	2026-08-03	Auto-École Camara	Cartouche d'encre	Informatique	Léa	Magasin	8	35
+BPF-5143-042	2026-08-04	Librairie Folies D'encre	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-5143-043	2026-08-10	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-5143-044	2026-08-13	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-5143-045	2026-08-14	Imprimerie Du Stade	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-5143-046	2026-08-15	Transports Kaya	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-5143-047	2026-08-16	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-5143-048	2026-08-16	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Yanis	Site web	4	18
+BPF-5143-049	2026-08-16	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Site web	30	7
+BPF-5143-050	2026-08-18	Librairie Folies D'encre	Clavier sans fil	Informatique	Nadia	Téléphone	10	40
+BPF-5143-051	2026-08-20	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-5143-052	2026-08-22	Ferreira Rénovation	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-5143-053	2026-08-22	Imprimerie Du Stade	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-5143-054	2026-08-23	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	6	18
+BPF-5143-055	2026-08-23	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-5143-056	2026-08-23	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	2	7
+BPF-5143-057	2026-08-25	Pharmacie De La Basilique	Clavier sans fil	Informatique	Mehdi	Site web	2	40
+BPF-5143-058	2026-08-26	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Nadia	Site web	20	7
+BPF-5143-059	2026-08-28	Pharmacie De La Basilique	Clavier sans fil	Informatique	Yanis	Magasin	8	40
+BPF-5143-060	2026-08-31	Auto-École Camara	Clavier sans fil	Informatique	Nadia	Téléphone	5	40
+BPF-5143-061	2026-09-01	Transports Kaya	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-5143-062	2026-09-01	Transports Kaya	Cartouche d'encre	Informatique	Mehdi	Magasin	2	35
+BPF-5143-063	2026-09-02	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Nadia	Site web	5	18
+BPF-5143-064	2026-09-03	Garage Diallo Auto	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-5143-065	2026-09-03	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-5143-066	2026-09-04	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-5143-067	2026-09-08	Auto-École Camara	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-5143-068	2026-09-09	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Magasin	30	7
+BPF-5143-069	2026-09-09	Ferreira Rénovation	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-5143-070	2026-09-10	Imprimerie Du Stade	Cartouche d'encre	Informatique	Léa	Téléphone	6	35
+BPF-5143-071	2026-09-13	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Mehdi	Site web	30	7
+BPF-5143-072	2026-09-13	Ferreira Rénovation	Clavier sans fil	Informatique	Yanis	Site web	10	40
+BPF-5143-073	2026-09-13	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-5143-074	2026-09-13	Librairie Folies D'encre	Chaise de bureau	Mobilier	Léa	Site web	4	159
+BPF-5143-075	2026-09-18	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-5143-076	2026-09-18	Transports Kaya	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-5143-077	2026-09-19	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-5143-078	2026-09-20	Transports Kaya	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-5143-079	2026-09-28	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Nadia	Site web	10	18
+BPF-5143-080	2026-09-28	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-5143-081	2026-09-29	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-5143-082	2026-10-02	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-5143-083	2026-10-03	Auto-École Camara	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-5143-084	2026-10-03	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-5143-085	2026-10-05	Transports Kaya	Clavier sans fil	Informatique	Nadia	Magasin	8	40
+BPF-5143-086	2026-10-08	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-5143-087	2026-10-09	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	30	7
+BPF-5143-088	2026-10-10	Transports Kaya	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-5143-089	2026-10-10	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-5143-090	2026-10-11	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-5143-091	2026-10-12	Agence Mercier Immobilier	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-5143-092	2026-10-16	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	2	12
+BPF-5143-093	2026-10-18	Transports Kaya	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-5143-094	2026-10-18	Imprimerie Du Stade	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-5143-095	2026-10-19	Librairie Folies D'encre	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-5143-096	2026-10-20	Librairie Folies D'encre	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-5143-097	2026-10-21	Transports Kaya	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-5143-098	2026-10-21	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-5143-099	2026-10-23	Auto-École Camara	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-5143-100	2026-10-24	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-5143-101	2026-10-24	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-5143-102	2026-10-26	Pharmacie De La Basilique	Clavier sans fil	Informatique	Yanis	Site web	8	40
+BPF-5143-103	2026-10-28	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Mehdi	Téléphone	8	35
+BPF-5143-104	2026-10-28	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Yanis	Site web	50	5
+BPF-5143-105	2026-10-28	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-5143-106	2026-10-29	Ferreira Rénovation	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-5143-107	2026-10-31	Librairie Folies D'encre	Écran 24 pouces	Informatique	Léa	Site web	5	169
+BPF-5143-108	2026-11-02	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-5143-109	2026-11-02	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-5143-110	2026-11-02	Transports Kaya	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-5143-111	2026-11-02	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-5143-112	2026-11-04	Auto-École Camara	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-5143-113	2026-11-04	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	5	4
+BPF-5143-114	2026-11-05	Auto-École Camara	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-5143-115	2026-11-05	Imprimerie Du Stade	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-5143-116	2026-11-06	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Léa	Téléphone	3	169
+BPF-5143-117	2026-11-07	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-5143-118	2026-11-07	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Nadia	Site web	5	7
+BPF-5143-119	2026-11-07	Imprimerie Du Stade	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-5143-120	2026-11-08	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-5143-121	2026-11-09	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Yanis	Site web	1	12
+BPF-5143-122	2026-11-10	Ferreira Rénovation	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-5143-123	2026-11-10	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	4	18
+BPF-5143-124	2026-11-10	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-5143-125	2026-11-11	Ferreira Rénovation	Écran 24 pouces	Informatique	Mehdi	Téléphone	2	169
+BPF-5143-126	2026-11-15	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	4	12
+BPF-5143-127	2026-11-17	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-5143-128	2026-11-17	Imprimerie Du Stade	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-5143-129	2026-11-18	Transports Kaya	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-5143-130	2026-11-21	Transports Kaya	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-5143-131	2026-11-23	Ferreira Rénovation	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-5143-132	2026-11-23	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-5143-133	2026-11-23	Transports Kaya	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-5143-134	2026-11-25	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-5143-135	2026-11-25	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-5143-136	2026-11-29	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-5143-137	2026-12-04	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Léa	Site web	3	119
+BPF-5143-138	2026-12-09	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-5143-139	2026-12-09	Ferreira Rénovation	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-5143-140	2026-12-11	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-5143-141	2026-12-12	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-5143-142	2026-12-12	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Léa	Téléphone	3	119
+BPF-5143-143	2026-12-13	Garage Diallo Auto	Ramette papier A4	Papeterie	Nadia	Site web	50	5
+BPF-5143-144	2026-12-13	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-5143-145	2026-12-14	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Mehdi	Téléphone	2	169
+BPF-5143-146	2026-12-15	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-5143-147	2026-12-16	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Magasin	40	5
+BPF-5143-148	2026-12-17	Transports Kaya	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	4	12
+BPF-5143-149	2026-12-18	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Yanis	Site web	2	7
+BPF-5143-150	2026-12-23	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-5143-151	2026-12-23	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Mehdi	Magasin	2	169
+BPF-5143-152	2026-12-24	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Yanis	Site web	3	119
+BPF-5143-153	2026-12-28	Transports Kaya	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35

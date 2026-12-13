@@ -1,0 +1,156 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3197-001	2026-07-02	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Hugo	Magasin	5	169
+BPF-3197-002	2026-07-02	Imprimerie Du Stade	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-3197-003	2026-07-07	Taxi Plaine Express	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-3197-004	2026-07-08	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Léa	Téléphone	5	5
+BPF-3197-005	2026-07-09	Restaurant Le Saint-Do	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-3197-006	2026-07-10	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	1	12
+BPF-3197-007	2026-07-11	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Hugo	Site web	10	5
+BPF-3197-008	2026-07-20	Menuiserie Bouzid	Cartouche d'encre	Informatique	Nadia	Site web	4	35
+BPF-3197-009	2026-07-20	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Théo	Site web	1	35
+BPF-3197-010	2026-07-21	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Nadia	Site web	10	12
+BPF-3197-011	2026-07-22	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-3197-012	2026-07-24	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-3197-013	2026-07-25	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	5	18
+BPF-3197-014	2026-07-28	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Théo	Téléphone	5	5
+BPF-3197-015	2026-07-28	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	3	18
+BPF-3197-016	2026-07-28	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-3197-017	2026-08-01	Auto-École Camara	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-3197-018	2026-08-02	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Théo	Magasin	2	169
+BPF-3197-019	2026-08-02	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-3197-020	2026-08-02	Imprimerie Du Stade	Ramette papier A4	Papeterie	Hugo	Téléphone	50	5
+BPF-3197-021	2026-08-03	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	20	4
+BPF-3197-022	2026-08-04	Taxi Plaine Express	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-3197-023	2026-08-04	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	50	4
+BPF-3197-024	2026-08-05	Auto-École Camara	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-3197-025	2026-08-06	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Hugo	Magasin	5	40
+BPF-3197-026	2026-08-06	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Hugo	Site web	4	18
+BPF-3197-027	2026-08-08	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	3	18
+BPF-3197-028	2026-08-08	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	4	18
+BPF-3197-029	2026-08-09	Menuiserie Bouzid	Ramette papier A4	Papeterie	Théo	Site web	25	5
+BPF-3197-030	2026-08-12	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-3197-031	2026-08-12	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	50	4
+BPF-3197-032	2026-08-13	Menuiserie Bouzid	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-3197-033	2026-08-13	Imprimerie Du Stade	Ramette papier A4	Papeterie	Léa	Magasin	20	5
+BPF-3197-034	2026-08-13	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-3197-035	2026-08-13	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	50	4
+BPF-3197-036	2026-08-14	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-3197-037	2026-08-15	Fleurs Et Compagnie	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-3197-038	2026-08-16	Imprimerie Du Stade	Ramette papier A4	Papeterie	Hugo	Site web	20	5
+BPF-3197-039	2026-08-16	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-3197-040	2026-08-18	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Nadia	Site web	20	7
+BPF-3197-041	2026-08-19	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-3197-042	2026-08-21	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Théo	Site web	2	40
+BPF-3197-043	2026-08-25	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-3197-044	2026-08-26	Menuiserie Bouzid	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-3197-045	2026-08-27	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Léa	Magasin	3	40
+BPF-3197-046	2026-08-28	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-3197-047	2026-08-28	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	1	12
+BPF-3197-048	2026-08-29	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-3197-049	2026-09-01	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-3197-050	2026-09-01	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Théo	Magasin	2	7
+BPF-3197-051	2026-09-03	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-3197-052	2026-09-04	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-3197-053	2026-09-04	Imprimerie Du Stade	Cartouche d'encre	Informatique	Nadia	Magasin	8	35
+BPF-3197-054	2026-09-04	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Léa	Téléphone	4	159
+BPF-3197-055	2026-09-05	Auto-École Camara	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-3197-056	2026-09-06	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-3197-057	2026-09-08	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-3197-058	2026-09-08	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	5	18
+BPF-3197-059	2026-09-09	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-3197-060	2026-09-11	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-3197-061	2026-09-13	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-3197-062	2026-09-14	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Théo	Site web	2	18
+BPF-3197-063	2026-09-16	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Hugo	Magasin	25	5
+BPF-3197-064	2026-09-16	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Théo	Site web	30	7
+BPF-3197-065	2026-09-18	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	4	12
+BPF-3197-066	2026-09-19	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-3197-067	2026-09-20	Imprimerie Du Stade	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-3197-068	2026-09-20	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Léa	Magasin	3	119
+BPF-3197-069	2026-09-20	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Hugo	Magasin	20	7
+BPF-3197-070	2026-09-21	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-3197-071	2026-09-21	Menuiserie Bouzid	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-3197-072	2026-09-22	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	50	4
+BPF-3197-073	2026-09-23	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Léa	Magasin	2	18
+BPF-3197-074	2026-09-26	Taxi Plaine Express	Chaise de bureau	Mobilier	Théo	Site web	3	159
+BPF-3197-075	2026-09-28	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-3197-076	2026-09-30	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Hugo	Magasin	3	159
+BPF-3197-077	2026-10-01	Menuiserie Bouzid	Bureau droit	Mobilier	Léa	Site web	3	289
+BPF-3197-078	2026-10-01	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Hugo	Site web	1	18
+BPF-3197-079	2026-10-03	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-3197-080	2026-10-03	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-3197-081	2026-10-03	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-3197-082	2026-10-04	Auto-École Camara	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-3197-083	2026-10-09	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-3197-084	2026-10-09	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Léa	Magasin	4	12
+BPF-3197-085	2026-10-10	Taxi Plaine Express	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-3197-086	2026-10-11	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-3197-087	2026-10-12	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-3197-088	2026-10-13	Cabinet Haddad Conseil	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-3197-089	2026-10-14	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Téléphone	5	40
+BPF-3197-090	2026-10-14	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-3197-091	2026-10-14	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-3197-092	2026-10-18	Menuiserie Bouzid	Clavier sans fil	Informatique	Nadia	Site web	1	40
+BPF-3197-093	2026-10-21	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-3197-094	2026-10-21	Menuiserie Bouzid	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-3197-095	2026-10-22	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Théo	Magasin	3	18
+BPF-3197-096	2026-10-23	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-3197-097	2026-10-23	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-3197-098	2026-10-27	Taxi Plaine Express	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-3197-099	2026-10-28	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-3197-100	2026-10-31	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-3197-101	2026-11-01	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	10	18
+BPF-3197-102	2026-11-01	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-3197-103	2026-11-01	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-3197-104	2026-11-05	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	2	18
+BPF-3197-105	2026-11-05	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-3197-106	2026-11-06	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Théo	Magasin	10	18
+BPF-3197-107	2026-11-08	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-3197-108	2026-11-09	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Hugo	Téléphone	3	159
+BPF-3197-109	2026-11-10	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-3197-110	2026-11-11	Cabinet Haddad Conseil	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-3197-111	2026-11-11	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	40	4
+BPF-3197-112	2026-11-15	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Hugo	Magasin	3	119
+BPF-3197-113	2026-11-18	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Site web	10	18
+BPF-3197-114	2026-11-18	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-3197-115	2026-11-18	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-3197-116	2026-11-19	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-3197-117	2026-11-19	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-3197-118	2026-11-19	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	2	18
+BPF-3197-119	2026-11-21	Taxi Plaine Express	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-3197-120	2026-11-23	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-3197-121	2026-11-24	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Théo	Magasin	1	40
+BPF-3197-122	2026-11-24	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-3197-123	2026-11-25	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-3197-124	2026-11-25	Taxi Plaine Express	Ramette papier A4	Papeterie	Léa	Site web	100	5
+BPF-3197-125	2026-11-27	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Hugo	Téléphone	2	7
+BPF-3197-126	2026-11-28	Cabinet Haddad Conseil	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-3197-127	2026-11-28	Menuiserie Bouzid	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-3197-128	2026-11-28	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-3197-129	2026-11-30	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-3197-130	2026-12-02	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Léa	Téléphone	3	119
+BPF-3197-131	2026-12-06	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	3	12
+BPF-3197-132	2026-12-06	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Hugo	Site web	4	18
+BPF-3197-133	2026-12-07	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-3197-134	2026-12-07	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-3197-135	2026-12-08	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-3197-136	2026-12-08	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-3197-137	2026-12-08	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	10	12
+BPF-3197-138	2026-12-09	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-3197-139	2026-12-12	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Hugo	Magasin	20	5
+BPF-3197-140	2026-12-12	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3197-141	2026-12-16	Imprimerie Du Stade	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-3197-142	2026-12-16	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Léa	Téléphone	8	35
+BPF-3197-143	2026-12-16	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Théo	Site web	20	5
+BPF-3197-144	2026-12-19	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Site web	6	18
+BPF-3197-145	2026-12-20	Taxi Plaine Express	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-3197-146	2026-12-21	Taxi Plaine Express	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-3197-147	2026-12-21	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-3197-148	2026-12-24	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Téléphone	3	40
+BPF-3197-149	2026-12-25	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Hugo	Magasin	2	7
+BPF-3197-150	2026-12-27	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-3197-151	2026-12-27	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Site web	4	12
+BPF-3197-152	2026-12-28	Auto-École Camara	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-3197-153	2026-12-28	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-3197-154	2026-12-30	Menuiserie Bouzid	Ramette papier A4	Papeterie	Théo	Téléphone	10	5
+BPF-3197-155	2026-12-30	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	1	18

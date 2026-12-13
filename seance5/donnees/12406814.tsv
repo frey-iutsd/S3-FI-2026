@@ -1,0 +1,171 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1840-001	2026-07-01	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1840-002	2026-07-02	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-1840-003	2026-07-02	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Hugo	Téléphone	25	5
+BPF-1840-004	2026-07-04	Bureau D'études Lambert	Ramette papier A4	Papeterie	Hugo	Magasin	50	5
+BPF-1840-005	2026-07-05	Bureau D'études Lambert	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-1840-006	2026-07-06	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Site web	4	159
+BPF-1840-007	2026-07-07	Bureau D'études Lambert	Clavier sans fil	Informatique	Fatou	Magasin	10	40
+BPF-1840-008	2026-07-08	Optique Rousseau	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1840-009	2026-07-08	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-1840-010	2026-07-10	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-1840-011	2026-07-11	Transports Kaya	Cartouche d'encre	Informatique	Clara	Magasin	6	35
+BPF-1840-012	2026-07-11	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	5	4
+BPF-1840-013	2026-07-12	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	2	18
+BPF-1840-014	2026-07-12	Optique Rousseau	Clavier sans fil	Informatique	Fatou	Magasin	5	40
+BPF-1840-015	2026-07-12	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-1840-016	2026-07-13	Optique Rousseau	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1840-017	2026-07-13	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	4	12
+BPF-1840-018	2026-07-13	Pressing Moderne	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-1840-019	2026-07-13	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-1840-020	2026-07-20	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Magasin	5	5
+BPF-1840-021	2026-07-21	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-1840-022	2026-07-21	Optique Rousseau	Cartouche d'encre	Informatique	Clara	Site web	4	35
+BPF-1840-023	2026-07-23	Transports Kaya	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-1840-024	2026-07-24	Transports Kaya	Clavier sans fil	Informatique	Yanis	Téléphone	8	40
+BPF-1840-025	2026-07-25	Crèche Les Petits Pas	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1840-026	2026-07-27	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-1840-027	2026-07-30	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	5	4
+BPF-1840-028	2026-07-31	Fleurs Et Compagnie	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-1840-029	2026-08-02	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Magasin	1	159
+BPF-1840-030	2026-08-02	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	10	18
+BPF-1840-031	2026-08-02	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-1840-032	2026-08-03	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	10	4
+BPF-1840-033	2026-08-03	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-1840-034	2026-08-04	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Hugo	Téléphone	5	5
+BPF-1840-035	2026-08-06	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	40	4
+BPF-1840-036	2026-08-08	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Yanis	Magasin	100	5
+BPF-1840-037	2026-08-09	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-1840-038	2026-08-10	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-1840-039	2026-08-11	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-1840-040	2026-08-12	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-1840-041	2026-08-12	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-1840-042	2026-08-13	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-1840-043	2026-08-14	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	3	12
+BPF-1840-044	2026-08-14	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-1840-045	2026-08-17	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-1840-046	2026-08-18	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-1840-047	2026-08-19	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-1840-048	2026-08-20	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-1840-049	2026-08-21	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-1840-050	2026-08-21	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	3	12
+BPF-1840-051	2026-08-22	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-1840-052	2026-08-24	Pressing Moderne	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-1840-053	2026-08-24	Optique Rousseau	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-1840-054	2026-08-26	Laboratoire Analyses Plus	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-1840-055	2026-08-26	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Magasin	50	5
+BPF-1840-056	2026-08-27	Transports Kaya	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	5	12
+BPF-1840-057	2026-08-29	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-1840-058	2026-08-30	Optique Rousseau	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1840-059	2026-08-31	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-1840-060	2026-09-02	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Site web	6	18
+BPF-1840-061	2026-09-03	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Yanis	Magasin	4	159
+BPF-1840-062	2026-09-03	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Site web	5	5
+BPF-1840-063	2026-09-04	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-1840-064	2026-09-04	Optique Rousseau	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-1840-065	2026-09-05	Librairie Folies D'encre	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-1840-066	2026-09-05	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-1840-067	2026-09-06	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-1840-068	2026-09-09	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-1840-069	2026-09-10	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Magasin	3	40
+BPF-1840-070	2026-09-11	Optique Rousseau	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-1840-071	2026-09-12	Pressing Moderne	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-1840-072	2026-09-12	Librairie Folies D'encre	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1840-073	2026-09-13	Pressing Moderne	Clavier sans fil	Informatique	Yanis	Magasin	10	40
+BPF-1840-074	2026-09-15	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-1840-075	2026-09-17	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-1840-076	2026-09-19	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Magasin	20	7
+BPF-1840-077	2026-09-20	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Magasin	6	159
+BPF-1840-078	2026-09-21	Bureau D'études Lambert	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1840-079	2026-09-22	Optique Rousseau	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1840-080	2026-09-22	Optique Rousseau	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-1840-081	2026-09-23	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	20	4
+BPF-1840-082	2026-09-23	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	50	4
+BPF-1840-083	2026-09-24	Transports Kaya	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-1840-084	2026-09-24	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Clara	Magasin	6	159
+BPF-1840-085	2026-09-27	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Yanis	Magasin	5	7
+BPF-1840-086	2026-09-27	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	50	4
+BPF-1840-087	2026-09-28	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-1840-088	2026-09-28	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-1840-089	2026-09-30	Transports Kaya	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-1840-090	2026-10-02	Optique Rousseau	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-1840-091	2026-10-02	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	4	18
+BPF-1840-092	2026-10-06	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Hugo	Site web	6	18
+BPF-1840-093	2026-10-06	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-1840-094	2026-10-07	Pressing Moderne	Ramette papier A4	Papeterie	Yanis	Magasin	20	5
+BPF-1840-095	2026-10-07	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-1840-096	2026-10-08	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-1840-097	2026-10-08	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	4	12
+BPF-1840-098	2026-10-09	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-1840-099	2026-10-10	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-1840-100	2026-10-12	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-1840-101	2026-10-12	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-1840-102	2026-10-14	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-1840-103	2026-10-14	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1840-104	2026-10-18	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-1840-105	2026-10-21	Pressing Moderne	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-1840-106	2026-10-23	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	5	4
+BPF-1840-107	2026-10-24	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-1840-108	2026-10-24	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-1840-109	2026-10-25	Crèche Les Petits Pas	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-1840-110	2026-10-25	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-1840-111	2026-10-26	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Hugo	Site web	2	119
+BPF-1840-112	2026-10-27	Pressing Moderne	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-1840-113	2026-10-27	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	5	4
+BPF-1840-114	2026-10-27	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-1840-115	2026-10-28	Optique Rousseau	Clavier sans fil	Informatique	Yanis	Magasin	2	40
+BPF-1840-116	2026-10-28	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1840-117	2026-10-31	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Site web	5	12
+BPF-1840-118	2026-11-01	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Clara	Magasin	50	5
+BPF-1840-119	2026-11-03	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-1840-120	2026-11-03	Optique Rousseau	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-1840-121	2026-11-04	Pressing Moderne	Écran 24 pouces	Informatique	Yanis	Téléphone	1	169
+BPF-1840-122	2026-11-04	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-1840-123	2026-11-04	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-1840-124	2026-11-05	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1840-125	2026-11-06	Transports Kaya	Ramette papier A4	Papeterie	Clara	Magasin	25	5
+BPF-1840-126	2026-11-07	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-1840-127	2026-11-09	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-1840-128	2026-11-10	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Magasin	3	40
+BPF-1840-129	2026-11-10	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-1840-130	2026-11-13	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	40	4
+BPF-1840-131	2026-11-14	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-1840-132	2026-11-14	Optique Rousseau	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-1840-133	2026-11-14	Crèche Les Petits Pas	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-1840-134	2026-11-16	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Yanis	Site web	30	7
+BPF-1840-135	2026-11-19	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-1840-136	2026-11-21	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-1840-137	2026-11-23	Transports Kaya	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-1840-138	2026-11-23	Transports Kaya	Ramette papier A4	Papeterie	Yanis	Téléphone	50	5
+BPF-1840-139	2026-11-25	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-1840-140	2026-11-26	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-1840-141	2026-11-26	Optique Rousseau	Ramette papier A4	Papeterie	Clara	Magasin	20	5
+BPF-1840-142	2026-11-27	Transports Kaya	Stylos (boîte de 50)	Papeterie	Hugo	Site web	10	12
+BPF-1840-143	2026-11-27	Librairie Folies D'encre	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-1840-144	2026-11-28	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-1840-145	2026-11-30	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-1840-146	2026-12-01	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	10	12
+BPF-1840-147	2026-12-02	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Fatou	Téléphone	100	5
+BPF-1840-148	2026-12-03	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-1840-149	2026-12-05	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Yanis	Téléphone	40	5
+BPF-1840-150	2026-12-06	Laboratoire Analyses Plus	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-1840-151	2026-12-08	Optique Rousseau	Chaise de bureau	Mobilier	Yanis	Magasin	6	159
+BPF-1840-152	2026-12-08	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Clara	Téléphone	50	5
+BPF-1840-153	2026-12-08	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Site web	25	5
+BPF-1840-154	2026-12-11	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-1840-155	2026-12-11	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Fatou	Magasin	3	40
+BPF-1840-156	2026-12-14	Transports Kaya	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1840-157	2026-12-20	Bureau D'études Lambert	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-1840-158	2026-12-21	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-1840-159	2026-12-21	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-1840-160	2026-12-23	Librairie Folies D'encre	Ramette papier A4	Papeterie	Fatou	Magasin	50	5
+BPF-1840-161	2026-12-23	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-1840-162	2026-12-23	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-1840-163	2026-12-24	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-1840-164	2026-12-24	Crèche Les Petits Pas	Clavier sans fil	Informatique	Yanis	Magasin	2	40
+BPF-1840-165	2026-12-25	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-1840-166	2026-12-26	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-1840-167	2026-12-27	Optique Rousseau	Ramette papier A4	Papeterie	Fatou	Magasin	25	5
+BPF-1840-168	2026-12-27	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Fatou	Site web	3	18
+BPF-1840-169	2026-12-28	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	10	4
+BPF-1840-170	2026-12-31	Crèche Les Petits Pas	Bureau droit	Mobilier	Hugo	Site web	1	289

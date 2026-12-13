@@ -1,0 +1,166 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3039-001	2026-07-01	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-3039-002	2026-07-02	Agence Mercier Immobilier	Clavier sans fil	Informatique	Théo	Téléphone	8	40
+BPF-3039-003	2026-07-03	Ferreira Rénovation	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-3039-004	2026-07-05	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-3039-005	2026-07-06	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Léa	Site web	3	12
+BPF-3039-006	2026-07-07	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3039-007	2026-07-08	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-3039-008	2026-07-09	Optique Rousseau	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-3039-009	2026-07-11	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-3039-010	2026-07-11	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Magasin	4	159
+BPF-3039-011	2026-07-11	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-3039-012	2026-07-12	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	5	4
+BPF-3039-013	2026-07-12	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	10	4
+BPF-3039-014	2026-07-15	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-3039-015	2026-07-16	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-3039-016	2026-07-16	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-3039-017	2026-07-17	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Nadia	Téléphone	6	159
+BPF-3039-018	2026-07-18	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Léa	Magasin	3	119
+BPF-3039-019	2026-07-20	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	10	18
+BPF-3039-020	2026-07-22	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Téléphone	10	7
+BPF-3039-021	2026-07-23	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	50	4
+BPF-3039-022	2026-07-24	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	10	4
+BPF-3039-023	2026-07-26	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Théo	Téléphone	8	40
+BPF-3039-024	2026-07-28	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-3039-025	2026-07-28	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-3039-026	2026-07-28	Ferreira Rénovation	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-3039-027	2026-07-29	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Nadia	Magasin	8	40
+BPF-3039-028	2026-07-30	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Hugo	Magasin	8	40
+BPF-3039-029	2026-07-31	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-3039-030	2026-08-04	Bureau D'études Lambert	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-3039-031	2026-08-04	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-3039-032	2026-08-04	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Théo	Site web	6	159
+BPF-3039-033	2026-08-07	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-3039-034	2026-08-07	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Téléphone	20	5
+BPF-3039-035	2026-08-08	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-3039-036	2026-08-08	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-3039-037	2026-08-08	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Léa	Site web	3	18
+BPF-3039-038	2026-08-10	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-3039-039	2026-08-14	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-3039-040	2026-08-15	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-3039-041	2026-08-15	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3039-042	2026-08-16	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Léa	Site web	3	289
+BPF-3039-043	2026-08-17	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	10	4
+BPF-3039-044	2026-08-19	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-3039-045	2026-08-21	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-3039-046	2026-08-22	Agence Mercier Immobilier	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-3039-047	2026-08-22	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Site web	50	5
+BPF-3039-048	2026-08-23	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Site web	2	18
+BPF-3039-049	2026-08-25	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-3039-050	2026-08-27	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-3039-051	2026-08-27	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Nadia	Téléphone	5	5
+BPF-3039-052	2026-08-27	Coiffure L'instant	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-3039-053	2026-08-27	Menuiserie Bouzid	Écran 24 pouces	Informatique	Théo	Téléphone	3	169
+BPF-3039-054	2026-08-28	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Site web	40	5
+BPF-3039-055	2026-09-01	Optique Rousseau	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-3039-056	2026-09-01	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Théo	Site web	1	40
+BPF-3039-057	2026-09-03	Bureau D'études Lambert	Écran 24 pouces	Informatique	Hugo	Site web	3	169
+BPF-3039-058	2026-09-04	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Hugo	Magasin	20	5
+BPF-3039-059	2026-09-08	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-3039-060	2026-09-08	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-3039-061	2026-09-09	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Site web	5	169
+BPF-3039-062	2026-09-10	Menuiserie Bouzid	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-3039-063	2026-09-12	Bureau D'études Lambert	Ramette papier A4	Papeterie	Théo	Site web	50	5
+BPF-3039-064	2026-09-16	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-3039-065	2026-09-17	Optique Rousseau	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-3039-066	2026-09-18	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-3039-067	2026-09-19	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-3039-068	2026-09-21	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	40	4
+BPF-3039-069	2026-09-22	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-3039-070	2026-09-23	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Téléphone	3	159
+BPF-3039-071	2026-09-25	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-3039-072	2026-09-26	Ferreira Rénovation	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-3039-073	2026-09-28	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-3039-074	2026-09-29	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Léa	Site web	1	12
+BPF-3039-075	2026-09-29	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Théo	Magasin	2	169
+BPF-3039-076	2026-09-29	Optique Rousseau	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-3039-077	2026-10-01	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-3039-078	2026-10-02	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Théo	Magasin	1	40
+BPF-3039-079	2026-10-04	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-3039-080	2026-10-04	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	40	4
+BPF-3039-081	2026-10-08	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Nadia	Site web	30	7
+BPF-3039-082	2026-10-08	Optique Rousseau	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-3039-083	2026-10-10	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Magasin	10	5
+BPF-3039-084	2026-10-10	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-3039-085	2026-10-11	Optique Rousseau	Clavier sans fil	Informatique	Léa	Téléphone	3	40
+BPF-3039-086	2026-10-12	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-3039-087	2026-10-15	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-3039-088	2026-10-17	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-3039-089	2026-10-18	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Site web	100	5
+BPF-3039-090	2026-10-24	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-3039-091	2026-10-28	Bureau D'études Lambert	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-3039-092	2026-10-31	Optique Rousseau	Caisson à tiroirs	Mobilier	Théo	Magasin	3	119
+BPF-3039-093	2026-11-02	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-3039-094	2026-11-02	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-3039-095	2026-11-02	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Hugo	Téléphone	2	7
+BPF-3039-096	2026-11-04	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-3039-097	2026-11-05	Coiffure L'instant	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-3039-098	2026-11-05	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Léa	Site web	2	7
+BPF-3039-099	2026-11-05	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Magasin	25	5
+BPF-3039-100	2026-11-07	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Site web	3	119
+BPF-3039-101	2026-11-07	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-3039-102	2026-11-10	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-3039-103	2026-11-10	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Téléphone	2	7
+BPF-3039-104	2026-11-11	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-3039-105	2026-11-13	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Théo	Téléphone	3	169
+BPF-3039-106	2026-11-13	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Léa	Site web	1	35
+BPF-3039-107	2026-11-15	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	50	4
+BPF-3039-108	2026-11-17	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Magasin	4	18
+BPF-3039-109	2026-11-20	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Hugo	Téléphone	20	5
+BPF-3039-110	2026-11-20	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-3039-111	2026-11-20	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-3039-112	2026-11-20	Bureau D'études Lambert	Clavier sans fil	Informatique	Hugo	Magasin	10	40
+BPF-3039-113	2026-11-22	Menuiserie Bouzid	Clavier sans fil	Informatique	Nadia	Magasin	2	40
+BPF-3039-114	2026-11-24	Agence Mercier Immobilier	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-3039-115	2026-11-24	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Hugo	Site web	4	119
+BPF-3039-116	2026-11-24	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-3039-117	2026-11-25	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Site web	5	5
+BPF-3039-118	2026-11-26	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-3039-119	2026-11-27	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Théo	Site web	6	159
+BPF-3039-120	2026-11-27	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Léa	Site web	8	40
+BPF-3039-121	2026-11-27	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-3039-122	2026-11-28	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-3039-123	2026-12-01	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Théo	Téléphone	5	5
+BPF-3039-124	2026-12-02	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3039-125	2026-12-02	Optique Rousseau	Cartouche d'encre	Informatique	Léa	Téléphone	8	35
+BPF-3039-126	2026-12-02	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Hugo	Téléphone	40	5
+BPF-3039-127	2026-12-03	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-3039-128	2026-12-05	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	40	4
+BPF-3039-129	2026-12-05	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	1	18
+BPF-3039-130	2026-12-05	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-3039-131	2026-12-05	Ferreira Rénovation	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-3039-132	2026-12-07	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Site web	40	5
+BPF-3039-133	2026-12-08	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-3039-134	2026-12-08	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Théo	Magasin	10	7
+BPF-3039-135	2026-12-09	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Théo	Site web	2	40
+BPF-3039-136	2026-12-09	Ferreira Rénovation	Ramette papier A4	Papeterie	Nadia	Magasin	20	5
+BPF-3039-137	2026-12-09	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Théo	Magasin	5	12
+BPF-3039-138	2026-12-10	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Théo	Magasin	5	7
+BPF-3039-139	2026-12-10	Menuiserie Bouzid	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-3039-140	2026-12-11	Optique Rousseau	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-3039-141	2026-12-11	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-3039-142	2026-12-11	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-3039-143	2026-12-12	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-3039-144	2026-12-12	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-3039-145	2026-12-13	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Théo	Magasin	4	119
+BPF-3039-146	2026-12-13	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-3039-147	2026-12-14	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Hugo	Magasin	10	40
+BPF-3039-148	2026-12-15	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-3039-149	2026-12-16	Coiffure L'instant	Clavier sans fil	Informatique	Théo	Magasin	2	40
+BPF-3039-150	2026-12-16	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-3039-151	2026-12-16	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-3039-152	2026-12-17	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Site web	100	5
+BPF-3039-153	2026-12-19	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Théo	Site web	1	169
+BPF-3039-154	2026-12-20	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Léa	Magasin	1	40
+BPF-3039-155	2026-12-22	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-3039-156	2026-12-23	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Théo	Magasin	8	40
+BPF-3039-157	2026-12-24	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Hugo	Site web	4	12
+BPF-3039-158	2026-12-25	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-3039-159	2026-12-25	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-3039-160	2026-12-25	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-3039-161	2026-12-25	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	10	12
+BPF-3039-162	2026-12-25	Optique Rousseau	Ramette papier A4	Papeterie	Hugo	Téléphone	100	5
+BPF-3039-163	2026-12-27	Coiffure L'instant	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-3039-164	2026-12-29	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Téléphone	1	35
+BPF-3039-165	2026-12-29	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Théo	Téléphone	40	5

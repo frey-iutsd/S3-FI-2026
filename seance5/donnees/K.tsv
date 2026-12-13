@@ -1,0 +1,163 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1293-001	2026-07-04	Librairie Folies D'encre	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-1293-002	2026-07-05	Optique Rousseau	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1293-003	2026-07-06	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Mehdi	Magasin	30	7
+BPF-1293-004	2026-07-08	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-1293-005	2026-07-08	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	40	4
+BPF-1293-006	2026-07-09	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-1293-007	2026-07-12	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-1293-008	2026-07-12	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-1293-009	2026-07-12	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Théo	Magasin	6	18
+BPF-1293-010	2026-07-13	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	2	18
+BPF-1293-011	2026-07-14	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Léa	Magasin	4	35
+BPF-1293-012	2026-07-15	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	40	4
+BPF-1293-013	2026-07-16	Transports Kaya	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-1293-014	2026-07-16	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	5	12
+BPF-1293-015	2026-07-17	Auto-École Camara	Cartouche d'encre	Informatique	Yanis	Site web	4	35
+BPF-1293-016	2026-07-20	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-1293-017	2026-07-20	Librairie Folies D'encre	Cartouche d'encre	Informatique	Théo	Téléphone	6	35
+BPF-1293-018	2026-07-21	Auto-École Camara	Cartouche d'encre	Informatique	Yanis	Site web	4	35
+BPF-1293-019	2026-07-25	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Site web	50	5
+BPF-1293-020	2026-07-25	Auto-École Camara	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-1293-021	2026-07-27	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-1293-022	2026-07-29	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-1293-023	2026-07-31	Auto-École Camara	Ramette papier A4	Papeterie	Théo	Téléphone	5	5
+BPF-1293-024	2026-08-01	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-1293-025	2026-08-03	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Léa	Magasin	6	159
+BPF-1293-026	2026-08-05	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	10	4
+BPF-1293-027	2026-08-06	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Théo	Magasin	5	18
+BPF-1293-028	2026-08-06	Boulangerie Le Fournil	Clavier sans fil	Informatique	Théo	Site web	8	40
+BPF-1293-029	2026-08-10	Auto-École Camara	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-1293-030	2026-08-11	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	10	12
+BPF-1293-031	2026-08-13	Auto-École Camara	Clavier sans fil	Informatique	Léa	Téléphone	5	40
+BPF-1293-032	2026-08-13	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-1293-033	2026-08-14	Auto-École Camara	Clavier sans fil	Informatique	Théo	Magasin	3	40
+BPF-1293-034	2026-08-15	Boulangerie Le Fournil	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-1293-035	2026-08-16	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-1293-036	2026-08-16	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-1293-037	2026-08-17	Auto-École Camara	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-1293-038	2026-08-19	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	40	4
+BPF-1293-039	2026-08-21	Auto-École Camara	Lingettes nettoyantes	Entretien	Théo	Site web	5	7
+BPF-1293-040	2026-08-21	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	5	18
+BPF-1293-041	2026-08-21	Transports Kaya	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-1293-042	2026-08-22	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	50	4
+BPF-1293-043	2026-08-23	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	3	12
+BPF-1293-044	2026-08-23	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-1293-045	2026-08-24	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Léa	Magasin	4	18
+BPF-1293-046	2026-08-27	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1293-047	2026-08-27	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	2	18
+BPF-1293-048	2026-08-29	Bureau D'études Lambert	Ramette papier A4	Papeterie	Mehdi	Téléphone	50	5
+BPF-1293-049	2026-09-01	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Léa	Téléphone	3	119
+BPF-1293-050	2026-09-01	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Théo	Téléphone	4	119
+BPF-1293-051	2026-09-04	Optique Rousseau	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-1293-052	2026-09-05	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-1293-053	2026-09-11	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	10	12
+BPF-1293-054	2026-09-12	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Yanis	Magasin	3	169
+BPF-1293-055	2026-09-15	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	5	4
+BPF-1293-056	2026-09-17	Auto-École Camara	Lingettes nettoyantes	Entretien	Théo	Site web	5	7
+BPF-1293-057	2026-09-18	Imprimerie Du Stade	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-1293-058	2026-09-18	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-1293-059	2026-09-19	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-1293-060	2026-09-20	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-1293-061	2026-09-20	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	2	18
+BPF-1293-062	2026-09-22	Auto-École Camara	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-1293-063	2026-09-22	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-1293-064	2026-09-22	Transports Kaya	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-1293-065	2026-09-25	Bureau D'études Lambert	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-1293-066	2026-10-02	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-1293-067	2026-10-03	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-1293-068	2026-10-04	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Yanis	Site web	2	18
+BPF-1293-069	2026-10-05	Optique Rousseau	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-1293-070	2026-10-06	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-1293-071	2026-10-07	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-1293-072	2026-10-08	Optique Rousseau	Lingettes nettoyantes	Entretien	Léa	Magasin	2	7
+BPF-1293-073	2026-10-08	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-1293-074	2026-10-09	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-1293-075	2026-10-09	Transports Kaya	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-1293-076	2026-10-13	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-1293-077	2026-10-15	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-1293-078	2026-10-15	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	10	4
+BPF-1293-079	2026-10-16	Bureau D'études Lambert	Ramette papier A4	Papeterie	Théo	Téléphone	25	5
+BPF-1293-080	2026-10-17	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-1293-081	2026-10-19	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-1293-082	2026-10-22	Librairie Folies D'encre	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-1293-083	2026-10-23	Bureau D'études Lambert	Écran 24 pouces	Informatique	Yanis	Site web	5	169
+BPF-1293-084	2026-10-23	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	40	4
+BPF-1293-085	2026-10-24	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Magasin	3	12
+BPF-1293-086	2026-10-25	Librairie Folies D'encre	Ramette papier A4	Papeterie	Léa	Téléphone	5	5
+BPF-1293-087	2026-10-28	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-1293-088	2026-10-29	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	5	4
+BPF-1293-089	2026-10-29	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4
+BPF-1293-090	2026-10-30	Fleurs Et Compagnie	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1293-091	2026-10-31	Transports Kaya	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-1293-092	2026-10-31	Boulangerie Le Fournil	Clavier sans fil	Informatique	Léa	Téléphone	10	40
+BPF-1293-093	2026-11-02	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Mehdi	Site web	3	119
+BPF-1293-094	2026-11-03	Optique Rousseau	Cartouche d'encre	Informatique	Yanis	Magasin	8	35
+BPF-1293-095	2026-11-04	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-1293-096	2026-11-05	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Théo	Site web	5	169
+BPF-1293-097	2026-11-09	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Léa	Magasin	5	12
+BPF-1293-098	2026-11-11	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Théo	Téléphone	2	119
+BPF-1293-099	2026-11-12	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Léa	Téléphone	3	119
+BPF-1293-100	2026-11-13	Optique Rousseau	Clavier sans fil	Informatique	Mehdi	Site web	5	40
+BPF-1293-101	2026-11-13	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-1293-102	2026-11-13	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Théo	Téléphone	6	159
+BPF-1293-103	2026-11-14	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Mehdi	Magasin	4	35
+BPF-1293-104	2026-11-16	Transports Kaya	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-1293-105	2026-11-16	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-1293-106	2026-11-16	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Yanis	Magasin	10	5
+BPF-1293-107	2026-11-17	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Yanis	Magasin	1	119
+BPF-1293-108	2026-11-17	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-1293-109	2026-11-18	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-1293-110	2026-11-19	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Théo	Site web	50	5
+BPF-1293-111	2026-11-20	Librairie Folies D'encre	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-1293-112	2026-11-20	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-1293-113	2026-11-23	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-1293-114	2026-11-26	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-1293-115	2026-11-28	Librairie Folies D'encre	Clavier sans fil	Informatique	Mehdi	Site web	10	40
+BPF-1293-116	2026-11-29	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Théo	Magasin	20	7
+BPF-1293-117	2026-11-29	Auto-École Camara	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-1293-118	2026-11-29	Optique Rousseau	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-1293-119	2026-11-30	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-1293-120	2026-12-01	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-1293-121	2026-12-04	Librairie Folies D'encre	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-1293-122	2026-12-04	Imprimerie Du Stade	Écran 24 pouces	Informatique	Mehdi	Magasin	2	169
+BPF-1293-123	2026-12-04	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	2	18
+BPF-1293-124	2026-12-05	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Léa	Magasin	1	18
+BPF-1293-125	2026-12-05	Optique Rousseau	Cartouche d'encre	Informatique	Théo	Site web	4	35
+BPF-1293-126	2026-12-06	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-1293-127	2026-12-06	Boulangerie Le Fournil	Clavier sans fil	Informatique	Théo	Site web	5	40
+BPF-1293-128	2026-12-07	Crèche Les Petits Pas	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-1293-129	2026-12-08	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-1293-130	2026-12-09	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-1293-131	2026-12-09	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-1293-132	2026-12-09	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Théo	Téléphone	2	119
+BPF-1293-133	2026-12-10	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Yanis	Téléphone	30	7
+BPF-1293-134	2026-12-10	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-1293-135	2026-12-11	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	5	4
+BPF-1293-136	2026-12-13	Transports Kaya	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-1293-137	2026-12-13	Auto-École Camara	Caisson à tiroirs	Mobilier	Léa	Magasin	3	119
+BPF-1293-138	2026-12-13	Optique Rousseau	Caisson à tiroirs	Mobilier	Théo	Site web	3	119
+BPF-1293-139	2026-12-14	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	4	12
+BPF-1293-140	2026-12-16	Optique Rousseau	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-1293-141	2026-12-16	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	1	18
+BPF-1293-142	2026-12-17	Transports Kaya	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-1293-143	2026-12-17	Imprimerie Du Stade	Clavier sans fil	Informatique	Léa	Magasin	3	40
+BPF-1293-144	2026-12-18	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-1293-145	2026-12-18	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Mehdi	Téléphone	25	5
+BPF-1293-146	2026-12-20	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-1293-147	2026-12-22	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-1293-148	2026-12-22	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	10	4
+BPF-1293-149	2026-12-23	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Léa	Site web	20	7
+BPF-1293-150	2026-12-24	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-1293-151	2026-12-24	Auto-École Camara	Lingettes nettoyantes	Entretien	Théo	Téléphone	2	7
+BPF-1293-152	2026-12-24	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-1293-153	2026-12-25	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-1293-154	2026-12-25	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-1293-155	2026-12-26	Auto-École Camara	Écran 24 pouces	Informatique	Théo	Site web	3	169
+BPF-1293-156	2026-12-27	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Téléphone	3	169
+BPF-1293-157	2026-12-27	Auto-École Camara	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	5	7
+BPF-1293-158	2026-12-28	Librairie Folies D'encre	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-1293-159	2026-12-29	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	3	12
+BPF-1293-160	2026-12-30	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Mehdi	Magasin	2	159
+BPF-1293-161	2026-12-30	Auto-École Camara	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-1293-162	2026-12-30	Optique Rousseau	Ramette papier A4	Papeterie	Yanis	Site web	5	5

@@ -1,0 +1,162 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3864-001	2026-07-01	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-3864-002	2026-07-01	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-3864-003	2026-07-01	Optique Rousseau	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-3864-004	2026-07-03	Imprimerie Du Stade	Chaise de bureau	Mobilier	Yanis	Site web	1	159
+BPF-3864-005	2026-07-04	Garage Diallo Auto	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-3864-006	2026-07-07	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Théo	Site web	5	7
+BPF-3864-007	2026-07-08	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	10	12
+BPF-3864-008	2026-07-09	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Hugo	Téléphone	2	7
+BPF-3864-009	2026-07-10	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	1	12
+BPF-3864-010	2026-07-10	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Nadia	Site web	6	18
+BPF-3864-011	2026-07-15	Pressing Moderne	Clavier sans fil	Informatique	Nadia	Téléphone	1	40
+BPF-3864-012	2026-07-17	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-3864-013	2026-07-18	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Hugo	Magasin	20	7
+BPF-3864-014	2026-07-21	Imprimerie Du Stade	Bureau droit	Mobilier	Nadia	Magasin	3	289
+BPF-3864-015	2026-07-22	Optique Rousseau	Ramette papier A4	Papeterie	Yanis	Site web	40	5
+BPF-3864-016	2026-07-24	Taxi Plaine Express	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-3864-017	2026-07-25	Coiffure L'instant	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-3864-018	2026-07-25	Ferreira Rénovation	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-3864-019	2026-07-26	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-3864-020	2026-07-31	Pressing Moderne	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-3864-021	2026-08-01	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-3864-022	2026-08-03	Ferreira Rénovation	Clavier sans fil	Informatique	Yanis	Magasin	1	40
+BPF-3864-023	2026-08-05	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-3864-024	2026-08-06	Bureau D'études Lambert	Clavier sans fil	Informatique	Yanis	Site web	3	40
+BPF-3864-025	2026-08-06	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	3	40
+BPF-3864-026	2026-08-06	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-3864-027	2026-08-12	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Yanis	Téléphone	30	7
+BPF-3864-028	2026-08-12	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-3864-029	2026-08-12	Coiffure L'instant	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-3864-030	2026-08-14	Transports Kaya	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-3864-031	2026-08-15	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Yanis	Site web	2	7
+BPF-3864-032	2026-08-16	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-3864-033	2026-08-16	Coiffure L'instant	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-3864-034	2026-08-20	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-3864-035	2026-08-21	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Théo	Téléphone	30	7
+BPF-3864-036	2026-08-21	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-3864-037	2026-08-22	Taxi Plaine Express	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-3864-038	2026-08-24	Taxi Plaine Express	Clavier sans fil	Informatique	Théo	Site web	1	40
+BPF-3864-039	2026-08-25	Bureau D'études Lambert	Écran 24 pouces	Informatique	Hugo	Site web	2	169
+BPF-3864-040	2026-08-28	Coiffure L'instant	Écran 24 pouces	Informatique	Hugo	Site web	2	169
+BPF-3864-041	2026-08-28	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-3864-042	2026-08-29	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-3864-043	2026-08-29	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-3864-044	2026-09-01	Coiffure L'instant	Caisson à tiroirs	Mobilier	Nadia	Site web	4	119
+BPF-3864-045	2026-09-03	Transports Kaya	Écran 24 pouces	Informatique	Nadia	Magasin	5	169
+BPF-3864-046	2026-09-04	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-3864-047	2026-09-05	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-3864-048	2026-09-06	Optique Rousseau	Caisson à tiroirs	Mobilier	Hugo	Magasin	4	119
+BPF-3864-049	2026-09-06	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-3864-050	2026-09-06	Pharmacie De La Basilique	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-3864-051	2026-09-06	Taxi Plaine Express	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-3864-052	2026-09-07	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-3864-053	2026-09-07	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Nadia	Site web	2	7
+BPF-3864-054	2026-09-07	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Théo	Site web	3	12
+BPF-3864-055	2026-09-11	Taxi Plaine Express	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-3864-056	2026-09-11	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-3864-057	2026-09-12	Pressing Moderne	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-3864-058	2026-09-14	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	5	12
+BPF-3864-059	2026-09-14	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Yanis	Site web	2	7
+BPF-3864-060	2026-09-15	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-3864-061	2026-09-16	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-3864-062	2026-09-17	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Nadia	Magasin	5	7
+BPF-3864-063	2026-09-17	Pharmacie De La Basilique	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-3864-064	2026-09-17	Coiffure L'instant	Clavier sans fil	Informatique	Théo	Magasin	10	40
+BPF-3864-065	2026-09-19	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-3864-066	2026-09-21	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-3864-067	2026-09-21	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-3864-068	2026-09-22	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Théo	Magasin	10	12
+BPF-3864-069	2026-09-23	Imprimerie Du Stade	Ramette papier A4	Papeterie	Théo	Magasin	25	5
+BPF-3864-070	2026-09-23	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-3864-071	2026-09-24	Taxi Plaine Express	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-3864-072	2026-09-25	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Hugo	Magasin	6	159
+BPF-3864-073	2026-09-26	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-3864-074	2026-09-26	Coiffure L'instant	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-3864-075	2026-09-26	Transports Kaya	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	1	18
+BPF-3864-076	2026-09-27	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-3864-077	2026-09-28	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-3864-078	2026-09-28	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Magasin	3	119
+BPF-3864-079	2026-09-28	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Yanis	Site web	10	18
+BPF-3864-080	2026-09-29	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-3864-081	2026-09-29	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Théo	Téléphone	4	119
+BPF-3864-082	2026-09-29	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-3864-083	2026-09-30	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-3864-084	2026-10-01	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	10	12
+BPF-3864-085	2026-10-06	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Hugo	Téléphone	10	7
+BPF-3864-086	2026-10-06	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-3864-087	2026-10-07	Coiffure L'instant	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-3864-088	2026-10-08	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	50	4
+BPF-3864-089	2026-10-10	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-3864-090	2026-10-10	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-3864-091	2026-10-12	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-3864-092	2026-10-12	Optique Rousseau	Ramette papier A4	Papeterie	Yanis	Magasin	25	5
+BPF-3864-093	2026-10-14	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Théo	Site web	5	7
+BPF-3864-094	2026-10-14	Pressing Moderne	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-3864-095	2026-10-14	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-3864-096	2026-10-17	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-3864-097	2026-10-17	Imprimerie Du Stade	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-3864-098	2026-10-19	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-3864-099	2026-10-19	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-3864-100	2026-10-23	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	5	12
+BPF-3864-101	2026-10-23	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-3864-102	2026-10-24	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	10	4
+BPF-3864-103	2026-10-24	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-3864-104	2026-10-24	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	3	12
+BPF-3864-105	2026-10-25	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-3864-106	2026-10-25	Optique Rousseau	Clavier sans fil	Informatique	Nadia	Magasin	5	40
+BPF-3864-107	2026-10-26	Coiffure L'instant	Clavier sans fil	Informatique	Yanis	Magasin	5	40
+BPF-3864-108	2026-10-26	Coiffure L'instant	Lingettes nettoyantes	Entretien	Hugo	Site web	20	7
+BPF-3864-109	2026-10-26	Transports Kaya	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-3864-110	2026-10-27	Imprimerie Du Stade	Clavier sans fil	Informatique	Yanis	Téléphone	10	40
+BPF-3864-111	2026-10-27	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-3864-112	2026-10-30	Fleurs Et Compagnie	Clavier sans fil	Informatique	Yanis	Téléphone	2	40
+BPF-3864-113	2026-10-31	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Nadia	Site web	4	119
+BPF-3864-114	2026-11-02	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	40	4
+BPF-3864-115	2026-11-02	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	40	4
+BPF-3864-116	2026-11-03	Coiffure L'instant	Bureau droit	Mobilier	Théo	Site web	3	289
+BPF-3864-117	2026-11-03	Taxi Plaine Express	Ramette papier A4	Papeterie	Nadia	Magasin	20	5
+BPF-3864-118	2026-11-03	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Hugo	Magasin	4	119
+BPF-3864-119	2026-11-03	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-3864-120	2026-11-05	Coiffure L'instant	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-3864-121	2026-11-07	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-3864-122	2026-11-07	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-3864-123	2026-11-08	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Hugo	Site web	10	18
+BPF-3864-124	2026-11-10	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Yanis	Magasin	6	159
+BPF-3864-125	2026-11-11	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-3864-126	2026-11-11	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Yanis	Site web	3	18
+BPF-3864-127	2026-11-12	Bureau D'études Lambert	Ramette papier A4	Papeterie	Théo	Site web	20	5
+BPF-3864-128	2026-11-13	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-3864-129	2026-11-13	Bureau D'études Lambert	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-3864-130	2026-11-15	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-3864-131	2026-11-18	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Nadia	Magasin	30	7
+BPF-3864-132	2026-11-18	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	2	12
+BPF-3864-133	2026-11-24	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	5	4
+BPF-3864-134	2026-11-26	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-3864-135	2026-11-26	Optique Rousseau	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-3864-136	2026-11-26	Ferreira Rénovation	Clavier sans fil	Informatique	Nadia	Magasin	5	40
+BPF-3864-137	2026-11-26	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-3864-138	2026-11-30	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-3864-139	2026-12-01	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-3864-140	2026-12-04	Pharmacie De La Basilique	Clavier sans fil	Informatique	Théo	Site web	1	40
+BPF-3864-141	2026-12-08	Coiffure L'instant	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-3864-142	2026-12-09	Optique Rousseau	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-3864-143	2026-12-09	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-3864-144	2026-12-12	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-3864-145	2026-12-13	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-3864-146	2026-12-13	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	3	12
+BPF-3864-147	2026-12-14	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Yanis	Téléphone	4	119
+BPF-3864-148	2026-12-15	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	10	4
+BPF-3864-149	2026-12-19	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-3864-150	2026-12-19	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-3864-151	2026-12-22	Transports Kaya	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-3864-152	2026-12-23	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-3864-153	2026-12-24	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-3864-154	2026-12-25	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-3864-155	2026-12-25	Pharmacie De La Basilique	Clavier sans fil	Informatique	Yanis	Site web	8	40
+BPF-3864-156	2026-12-26	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-3864-157	2026-12-27	Ferreira Rénovation	Écran 24 pouces	Informatique	Hugo	Site web	5	169
+BPF-3864-158	2026-12-30	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-3864-159	2026-12-30	Imprimerie Du Stade	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-3864-160	2026-12-30	Taxi Plaine Express	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-3864-161	2026-12-31	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119

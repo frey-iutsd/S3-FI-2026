@@ -1,0 +1,191 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2625-001	2026-07-01	Coiffure L'instant	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-2625-002	2026-07-03	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-2625-003	2026-07-03	Pharmacie De La Basilique	Clavier sans fil	Informatique	Théo	Magasin	2	40
+BPF-2625-004	2026-07-04	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-2625-005	2026-07-04	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	4	12
+BPF-2625-006	2026-07-05	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-2625-007	2026-07-07	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-2625-008	2026-07-07	Crèche Les Petits Pas	Clavier sans fil	Informatique	Mehdi	Téléphone	5	40
+BPF-2625-009	2026-07-07	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-2625-010	2026-07-09	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	1	12
+BPF-2625-011	2026-07-09	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Téléphone	5	5
+BPF-2625-012	2026-07-10	Coiffure L'instant	Bureau droit	Mobilier	Théo	Site web	3	289
+BPF-2625-013	2026-07-11	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-2625-014	2026-07-11	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	5	4
+BPF-2625-015	2026-07-12	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-2625-016	2026-07-12	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-2625-017	2026-07-15	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-2625-018	2026-07-15	Bureau D'études Lambert	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-2625-019	2026-07-16	Coiffure L'instant	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-2625-020	2026-07-16	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	4	12
+BPF-2625-021	2026-07-16	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-2625-022	2026-07-16	Crèche Les Petits Pas	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-2625-023	2026-07-19	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Clara	Site web	10	12
+BPF-2625-024	2026-07-20	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	1	12
+BPF-2625-025	2026-07-21	Bureau D'études Lambert	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-2625-026	2026-07-21	Pharmacie De La Basilique	Clavier sans fil	Informatique	Yanis	Téléphone	3	40
+BPF-2625-027	2026-07-22	Coiffure L'instant	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-2625-028	2026-07-22	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-2625-029	2026-07-22	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-2625-030	2026-07-23	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Yanis	Téléphone	20	7
+BPF-2625-031	2026-07-23	Ferreira Rénovation	Clavier sans fil	Informatique	Mehdi	Téléphone	8	40
+BPF-2625-032	2026-07-26	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-2625-033	2026-07-28	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Mehdi	Magasin	8	40
+BPF-2625-034	2026-07-29	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Magasin	2	35
+BPF-2625-035	2026-07-31	Bureau D'études Lambert	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-2625-036	2026-08-03	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-2625-037	2026-08-05	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	40	4
+BPF-2625-038	2026-08-05	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Théo	Site web	10	12
+BPF-2625-039	2026-08-07	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Yanis	Téléphone	30	7
+BPF-2625-040	2026-08-08	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Clara	Site web	2	18
+BPF-2625-041	2026-08-08	Transports Kaya	Stylos (boîte de 50)	Papeterie	Théo	Magasin	10	12
+BPF-2625-042	2026-08-08	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-2625-043	2026-08-11	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-2625-044	2026-08-12	Laboratoire Analyses Plus	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-2625-045	2026-08-13	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-2625-046	2026-08-14	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Magasin	40	5
+BPF-2625-047	2026-08-16	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-2625-048	2026-08-17	Crèche Les Petits Pas	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-2625-049	2026-08-17	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-2625-050	2026-08-17	Transports Kaya	Clavier sans fil	Informatique	Théo	Magasin	5	40
+BPF-2625-051	2026-08-18	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-2625-052	2026-08-19	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-2625-053	2026-08-19	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Site web	40	5
+BPF-2625-054	2026-08-19	Pharmacie De La Basilique	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-2625-055	2026-08-19	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-2625-056	2026-08-20	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Yanis	Site web	4	119
+BPF-2625-057	2026-08-21	Coiffure L'instant	Clavier sans fil	Informatique	Théo	Téléphone	2	40
+BPF-2625-058	2026-08-22	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Théo	Téléphone	10	5
+BPF-2625-059	2026-08-22	Crèche Les Petits Pas	Clavier sans fil	Informatique	Mehdi	Site web	2	40
+BPF-2625-060	2026-08-22	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	5	12
+BPF-2625-061	2026-08-22	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-2625-062	2026-08-23	Transports Kaya	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-2625-063	2026-08-27	Bureau D'études Lambert	Clavier sans fil	Informatique	Clara	Site web	8	40
+BPF-2625-064	2026-08-28	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-2625-065	2026-08-28	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-2625-066	2026-08-28	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-2625-067	2026-08-29	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	10	18
+BPF-2625-068	2026-08-29	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	50	4
+BPF-2625-069	2026-08-30	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-2625-070	2026-08-30	Pressing Moderne	Lingettes nettoyantes	Entretien	Théo	Téléphone	30	7
+BPF-2625-071	2026-08-30	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-2625-072	2026-08-30	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-2625-073	2026-08-31	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	2	12
+BPF-2625-074	2026-09-01	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-2625-075	2026-09-02	Bureau D'études Lambert	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-2625-076	2026-09-03	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-2625-077	2026-09-03	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	5	4
+BPF-2625-078	2026-09-03	Transports Kaya	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-2625-079	2026-09-07	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-2625-080	2026-09-10	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	1	18
+BPF-2625-081	2026-09-11	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-2625-082	2026-09-13	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	5	18
+BPF-2625-083	2026-09-15	Crèche Les Petits Pas	Clavier sans fil	Informatique	Yanis	Magasin	10	40
+BPF-2625-084	2026-09-16	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-2625-085	2026-09-17	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Magasin	4	35
+BPF-2625-086	2026-09-18	Transports Kaya	Ramette papier A4	Papeterie	Mehdi	Téléphone	50	5
+BPF-2625-087	2026-09-18	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-2625-088	2026-09-21	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-2625-089	2026-09-24	Pharmacie De La Basilique	Bureau droit	Mobilier	Théo	Magasin	3	289
+BPF-2625-090	2026-09-24	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	4	12
+BPF-2625-091	2026-09-25	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Yanis	Site web	3	119
+BPF-2625-092	2026-09-25	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-2625-093	2026-09-27	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	2	12
+BPF-2625-094	2026-09-27	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-2625-095	2026-09-27	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	2	12
+BPF-2625-096	2026-09-28	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Yanis	Site web	2	7
+BPF-2625-097	2026-09-28	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-2625-098	2026-09-28	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Mehdi	Magasin	2	7
+BPF-2625-099	2026-09-28	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-2625-100	2026-09-28	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-2625-101	2026-09-30	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-2625-102	2026-10-01	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Site web	8	40
+BPF-2625-103	2026-10-02	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	40	4
+BPF-2625-104	2026-10-02	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-2625-105	2026-10-03	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-2625-106	2026-10-03	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-2625-107	2026-10-04	Ferreira Rénovation	Chaise de bureau	Mobilier	Mehdi	Magasin	4	159
+BPF-2625-108	2026-10-04	Pressing Moderne	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-2625-109	2026-10-05	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-2625-110	2026-10-05	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-2625-111	2026-10-07	Coiffure L'instant	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-2625-112	2026-10-10	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-2625-113	2026-10-11	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-2625-114	2026-10-11	Pressing Moderne	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-2625-115	2026-10-11	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-2625-116	2026-10-12	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-2625-117	2026-10-12	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-2625-118	2026-10-13	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-2625-119	2026-10-13	Bureau D'études Lambert	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-2625-120	2026-10-14	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-2625-121	2026-10-15	Menuiserie Bouzid	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-2625-122	2026-10-17	Bureau D'études Lambert	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-2625-123	2026-10-19	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Yanis	Téléphone	1	169
+BPF-2625-124	2026-10-21	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Yanis	Site web	20	7
+BPF-2625-125	2026-10-22	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	5	4
+BPF-2625-126	2026-10-22	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Magasin	2	159
+BPF-2625-127	2026-10-24	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-2625-128	2026-10-26	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-2625-129	2026-10-27	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	10	18
+BPF-2625-130	2026-10-29	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Théo	Site web	3	119
+BPF-2625-131	2026-10-30	Coiffure L'instant	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-2625-132	2026-10-30	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-2625-133	2026-11-01	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Yanis	Téléphone	20	7
+BPF-2625-134	2026-11-04	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-2625-135	2026-11-05	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	4	119
+BPF-2625-136	2026-11-07	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-2625-137	2026-11-07	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-2625-138	2026-11-09	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-2625-139	2026-11-11	Transports Kaya	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-2625-140	2026-11-12	Bureau D'études Lambert	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-2625-141	2026-11-12	Transports Kaya	Stylos (boîte de 50)	Papeterie	Théo	Magasin	3	12
+BPF-2625-142	2026-11-14	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-2625-143	2026-11-15	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Yanis	Site web	3	12
+BPF-2625-144	2026-11-15	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-2625-145	2026-11-16	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-2625-146	2026-11-16	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Yanis	Site web	6	159
+BPF-2625-147	2026-11-16	Transports Kaya	Clavier sans fil	Informatique	Clara	Site web	1	40
+BPF-2625-148	2026-11-17	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-2625-149	2026-11-18	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Magasin	3	119
+BPF-2625-150	2026-11-19	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	10	4
+BPF-2625-151	2026-11-20	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-2625-152	2026-11-21	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Mehdi	Magasin	40	5
+BPF-2625-153	2026-11-23	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-2625-154	2026-11-23	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	3	18
+BPF-2625-155	2026-11-23	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	10	12
+BPF-2625-156	2026-11-24	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-2625-157	2026-11-26	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-2625-158	2026-11-27	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-2625-159	2026-11-27	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	3	12
+BPF-2625-160	2026-11-28	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-2625-161	2026-11-28	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Site web	4	159
+BPF-2625-162	2026-11-30	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Magasin	2	35
+BPF-2625-163	2026-12-01	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Théo	Magasin	5	169
+BPF-2625-164	2026-12-02	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-2625-165	2026-12-02	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-2625-166	2026-12-03	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	4	12
+BPF-2625-167	2026-12-03	Menuiserie Bouzid	Ramette papier A4	Papeterie	Clara	Téléphone	40	5
+BPF-2625-168	2026-12-04	Pharmacie De La Basilique	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-2625-169	2026-12-05	Pressing Moderne	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-2625-170	2026-12-08	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-2625-171	2026-12-11	Fleurs Et Compagnie	Clavier sans fil	Informatique	Clara	Site web	10	40
+BPF-2625-172	2026-12-11	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-2625-173	2026-12-11	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-2625-174	2026-12-12	Coiffure L'instant	Clavier sans fil	Informatique	Théo	Magasin	8	40
+BPF-2625-175	2026-12-12	Transports Kaya	Ramette papier A4	Papeterie	Yanis	Site web	25	5
+BPF-2625-176	2026-12-15	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Magasin	4	119
+BPF-2625-177	2026-12-15	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	20	7
+BPF-2625-178	2026-12-15	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-2625-179	2026-12-18	Transports Kaya	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	5	12
+BPF-2625-180	2026-12-18	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Yanis	Site web	8	40
+BPF-2625-181	2026-12-19	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Théo	Site web	5	7
+BPF-2625-182	2026-12-21	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Théo	Site web	4	119
+BPF-2625-183	2026-12-21	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-2625-184	2026-12-21	Bureau D'études Lambert	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-2625-185	2026-12-23	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-2625-186	2026-12-23	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-2625-187	2026-12-24	Pharmacie De La Basilique	Clavier sans fil	Informatique	Yanis	Téléphone	2	40
+BPF-2625-188	2026-12-27	Coiffure L'instant	Lingettes nettoyantes	Entretien	Théo	Magasin	2	7
+BPF-2625-189	2026-12-28	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-2625-190	2026-12-31	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12

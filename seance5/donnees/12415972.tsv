@@ -1,0 +1,159 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8493-001	2026-07-03	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-8493-002	2026-07-04	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Magasin	20	5
+BPF-8493-003	2026-07-05	Garage Diallo Auto	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-8493-004	2026-07-07	Menuiserie Bouzid	Ramette papier A4	Papeterie	Nadia	Magasin	25	5
+BPF-8493-005	2026-07-08	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-8493-006	2026-07-09	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Nadia	Téléphone	4	159
+BPF-8493-007	2026-07-10	Auto-École Camara	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-8493-008	2026-07-11	Imprimerie Du Stade	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-8493-009	2026-07-12	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-8493-010	2026-07-12	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-8493-011	2026-07-13	Transports Kaya	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-8493-012	2026-07-13	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	5	12
+BPF-8493-013	2026-07-17	Auto-École Camara	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-8493-014	2026-07-18	Imprimerie Du Stade	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-8493-015	2026-07-19	Transports Kaya	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-8493-016	2026-07-20	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-8493-017	2026-07-22	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Site web	5	169
+BPF-8493-018	2026-07-23	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-8493-019	2026-07-24	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Nadia	Magasin	25	5
+BPF-8493-020	2026-07-24	Garage Diallo Auto	Chaise de bureau	Mobilier	Nadia	Site web	1	159
+BPF-8493-021	2026-07-27	Bureau D'études Lambert	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-8493-022	2026-07-27	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-8493-023	2026-07-27	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Nadia	Magasin	5	7
+BPF-8493-024	2026-07-28	Garage Diallo Auto	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-8493-025	2026-07-28	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	1	18
+BPF-8493-026	2026-07-29	Imprimerie Du Stade	Ramette papier A4	Papeterie	Fatou	Téléphone	25	5
+BPF-8493-027	2026-07-29	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-8493-028	2026-07-31	Bureau D'études Lambert	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-8493-029	2026-08-02	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Site web	10	12
+BPF-8493-030	2026-08-03	Auto-École Camara	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-8493-031	2026-08-03	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-8493-032	2026-08-05	Imprimerie Du Stade	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-8493-033	2026-08-08	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-8493-034	2026-08-09	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Clara	Magasin	1	12
+BPF-8493-035	2026-08-10	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	3	12
+BPF-8493-036	2026-08-11	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Nadia	Site web	5	18
+BPF-8493-037	2026-08-11	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Site web	30	7
+BPF-8493-038	2026-08-11	Librairie Folies D'encre	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-8493-039	2026-08-12	Bureau D'études Lambert	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-8493-040	2026-08-12	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-8493-041	2026-08-13	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-8493-042	2026-08-14	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	2	18
+BPF-8493-043	2026-08-15	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Site web	3	40
+BPF-8493-044	2026-08-16	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Site web	5	5
+BPF-8493-045	2026-08-16	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Hugo	Téléphone	4	119
+BPF-8493-046	2026-08-17	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-8493-047	2026-08-18	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-8493-048	2026-08-20	Menuiserie Bouzid	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-8493-049	2026-08-20	Menuiserie Bouzid	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-8493-050	2026-08-20	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-8493-051	2026-08-21	Menuiserie Bouzid	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-8493-052	2026-08-21	Auto-École Camara	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-8493-053	2026-08-23	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Fatou	Magasin	40	5
+BPF-8493-054	2026-08-24	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Site web	5	12
+BPF-8493-055	2026-08-24	Menuiserie Bouzid	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-8493-056	2026-08-27	Auto-École Camara	Ramette papier A4	Papeterie	Hugo	Site web	10	5
+BPF-8493-057	2026-08-30	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-8493-058	2026-08-31	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	3	18
+BPF-8493-059	2026-09-02	Bureau D'études Lambert	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-8493-060	2026-09-02	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-8493-061	2026-09-02	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Nadia	Magasin	10	40
+BPF-8493-062	2026-09-04	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-8493-063	2026-09-04	Boulangerie Le Fournil	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-8493-064	2026-09-05	Garage Diallo Auto	Écran 24 pouces	Informatique	Hugo	Site web	5	169
+BPF-8493-065	2026-09-06	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-8493-066	2026-09-10	Menuiserie Bouzid	Ramette papier A4	Papeterie	Hugo	Magasin	25	5
+BPF-8493-067	2026-09-11	Bureau D'études Lambert	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-8493-068	2026-09-13	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-8493-069	2026-09-14	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-8493-070	2026-09-15	Transports Kaya	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-8493-071	2026-09-20	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-8493-072	2026-09-23	Imprimerie Du Stade	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-8493-073	2026-09-23	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-8493-074	2026-09-24	Menuiserie Bouzid	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-8493-075	2026-09-25	Bureau D'études Lambert	Chaise de bureau	Mobilier	Nadia	Magasin	4	159
+BPF-8493-076	2026-09-26	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	6	18
+BPF-8493-077	2026-09-27	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-8493-078	2026-09-27	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Nadia	Magasin	5	7
+BPF-8493-079	2026-09-27	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-8493-080	2026-09-29	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-8493-081	2026-09-29	Bureau D'études Lambert	Clavier sans fil	Informatique	Nadia	Magasin	3	40
+BPF-8493-082	2026-10-01	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	5	12
+BPF-8493-083	2026-10-01	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-8493-084	2026-10-03	Auto-École Camara	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-8493-085	2026-10-04	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Hugo	Téléphone	10	7
+BPF-8493-086	2026-10-06	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Clara	Magasin	4	12
+BPF-8493-087	2026-10-07	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	1	18
+BPF-8493-088	2026-10-08	Garage Diallo Auto	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-8493-089	2026-10-11	Menuiserie Bouzid	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-8493-090	2026-10-11	Imprimerie Du Stade	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-8493-091	2026-10-13	Bureau D'études Lambert	Cartouche d'encre	Informatique	Clara	Magasin	1	35
+BPF-8493-092	2026-10-13	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-8493-093	2026-10-14	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-8493-094	2026-10-15	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-8493-095	2026-10-15	Transports Kaya	Chaise de bureau	Mobilier	Clara	Magasin	3	159
+BPF-8493-096	2026-10-18	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-8493-097	2026-10-18	Librairie Folies D'encre	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-8493-098	2026-10-19	Transports Kaya	Stylos (boîte de 50)	Papeterie	Clara	Magasin	10	12
+BPF-8493-099	2026-10-20	Bureau D'études Lambert	Bureau droit	Mobilier	Clara	Magasin	3	289
+BPF-8493-100	2026-10-20	Menuiserie Bouzid	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-8493-101	2026-10-20	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-8493-102	2026-10-21	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-8493-103	2026-10-22	Imprimerie Du Stade	Clavier sans fil	Informatique	Nadia	Téléphone	5	40
+BPF-8493-104	2026-10-22	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-8493-105	2026-10-23	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Magasin	3	159
+BPF-8493-106	2026-10-24	Auto-École Camara	Lingettes nettoyantes	Entretien	Clara	Téléphone	20	7
+BPF-8493-107	2026-10-24	Transports Kaya	Bureau droit	Mobilier	Nadia	Magasin	3	289
+BPF-8493-108	2026-10-24	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Site web	8	35
+BPF-8493-109	2026-10-25	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-8493-110	2026-10-26	Imprimerie Du Stade	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-8493-111	2026-10-27	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-8493-112	2026-10-28	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Hugo	Site web	10	12
+BPF-8493-113	2026-10-28	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-8493-114	2026-10-28	Menuiserie Bouzid	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-8493-115	2026-10-28	Auto-École Camara	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-8493-116	2026-10-29	Menuiserie Bouzid	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-8493-117	2026-10-31	Imprimerie Du Stade	Clavier sans fil	Informatique	Hugo	Téléphone	10	40
+BPF-8493-118	2026-11-01	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	4	12
+BPF-8493-119	2026-11-02	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-8493-120	2026-11-02	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-8493-121	2026-11-04	Imprimerie Du Stade	Clavier sans fil	Informatique	Hugo	Magasin	8	40
+BPF-8493-122	2026-11-07	Imprimerie Du Stade	Cartouche d'encre	Informatique	Fatou	Site web	4	35
+BPF-8493-123	2026-11-07	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Site web	6	159
+BPF-8493-124	2026-11-09	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-8493-125	2026-11-09	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	3	18
+BPF-8493-126	2026-11-10	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-8493-127	2026-11-14	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-8493-128	2026-11-15	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	4	12
+BPF-8493-129	2026-11-15	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-8493-130	2026-11-15	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Magasin	2	159
+BPF-8493-131	2026-11-16	Transports Kaya	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-8493-132	2026-11-16	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Fatou	Site web	3	12
+BPF-8493-133	2026-11-16	Imprimerie Du Stade	Clavier sans fil	Informatique	Clara	Site web	10	40
+BPF-8493-134	2026-11-16	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-8493-135	2026-11-20	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Clara	Site web	10	5
+BPF-8493-136	2026-11-21	Auto-École Camara	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-8493-137	2026-11-23	Imprimerie Du Stade	Cartouche d'encre	Informatique	Clara	Téléphone	8	35
+BPF-8493-138	2026-11-25	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-8493-139	2026-11-25	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Clara	Site web	3	18
+BPF-8493-140	2026-11-28	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-8493-141	2026-11-29	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-8493-142	2026-11-30	Auto-École Camara	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-8493-143	2026-11-30	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-8493-144	2026-12-01	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-8493-145	2026-12-03	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-8493-146	2026-12-10	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Nadia	Téléphone	3	40
+BPF-8493-147	2026-12-11	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-8493-148	2026-12-14	Transports Kaya	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-8493-149	2026-12-16	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-8493-150	2026-12-17	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Site web	4	35
+BPF-8493-151	2026-12-18	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-8493-152	2026-12-25	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-8493-153	2026-12-25	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-8493-154	2026-12-25	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	5	18
+BPF-8493-155	2026-12-28	Bureau D'études Lambert	Chaise de bureau	Mobilier	Nadia	Site web	3	159
+BPF-8493-156	2026-12-29	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Téléphone	40	5
+BPF-8493-157	2026-12-29	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-8493-158	2026-12-31	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4

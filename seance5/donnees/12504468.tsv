@@ -1,0 +1,185 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2406-001	2026-07-01	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-2406-002	2026-07-02	Menuiserie Bouzid	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-2406-003	2026-07-02	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-2406-004	2026-07-03	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-2406-005	2026-07-04	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-2406-006	2026-07-04	Ferreira Rénovation	Clavier sans fil	Informatique	Théo	Site web	5	40
+BPF-2406-007	2026-07-05	Optique Rousseau	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-2406-008	2026-07-05	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Fatou	Téléphone	4	119
+BPF-2406-009	2026-07-05	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Léa	Magasin	4	18
+BPF-2406-010	2026-07-06	Garage Diallo Auto	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-2406-011	2026-07-07	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-2406-012	2026-07-09	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-2406-013	2026-07-09	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Magasin	3	169
+BPF-2406-014	2026-07-09	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-2406-015	2026-07-11	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4
+BPF-2406-016	2026-07-11	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Léa	Magasin	6	18
+BPF-2406-017	2026-07-11	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Théo	Magasin	3	12
+BPF-2406-018	2026-07-12	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Léa	Magasin	100	5
+BPF-2406-019	2026-07-13	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Théo	Magasin	1	18
+BPF-2406-020	2026-07-13	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-2406-021	2026-07-14	Laboratoire Analyses Plus	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-2406-022	2026-07-14	Optique Rousseau	Clavier sans fil	Informatique	Théo	Téléphone	3	40
+BPF-2406-023	2026-07-16	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	50	4
+BPF-2406-024	2026-07-16	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Léa	Magasin	4	12
+BPF-2406-025	2026-07-17	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Magasin	40	5
+BPF-2406-026	2026-07-23	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-2406-027	2026-07-23	Pressing Moderne	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-2406-028	2026-07-25	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-2406-029	2026-07-26	Pressing Moderne	Clavier sans fil	Informatique	Théo	Téléphone	8	40
+BPF-2406-030	2026-07-26	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-2406-031	2026-07-26	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-2406-032	2026-07-26	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-2406-033	2026-07-27	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-2406-034	2026-07-27	Pressing Moderne	Bureau droit	Mobilier	Théo	Site web	2	289
+BPF-2406-035	2026-07-27	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-2406-036	2026-07-28	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Léa	Téléphone	20	7
+BPF-2406-037	2026-07-29	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-2406-038	2026-07-29	Optique Rousseau	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-2406-039	2026-07-30	Pressing Moderne	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-2406-040	2026-07-30	Optique Rousseau	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-2406-041	2026-07-30	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-2406-042	2026-07-31	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	3	12
+BPF-2406-043	2026-07-31	Pressing Moderne	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-2406-044	2026-08-02	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-2406-045	2026-08-03	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Léa	Magasin	6	18
+BPF-2406-046	2026-08-07	Crèche Les Petits Pas	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-2406-047	2026-08-07	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Site web	25	5
+BPF-2406-048	2026-08-12	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Léa	Site web	4	35
+BPF-2406-049	2026-08-13	Pressing Moderne	Bureau droit	Mobilier	Théo	Site web	3	289
+BPF-2406-050	2026-08-13	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-2406-051	2026-08-13	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-2406-052	2026-08-16	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-2406-053	2026-08-18	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-2406-054	2026-08-19	Ferreira Rénovation	Chaise de bureau	Mobilier	Léa	Téléphone	1	159
+BPF-2406-055	2026-08-19	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-2406-056	2026-08-21	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Magasin	10	5
+BPF-2406-057	2026-08-25	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-2406-058	2026-08-26	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-2406-059	2026-08-29	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-2406-060	2026-08-30	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-2406-061	2026-08-31	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-2406-062	2026-09-01	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-2406-063	2026-09-01	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-2406-064	2026-09-02	Garage Diallo Auto	Cartouche d'encre	Informatique	Léa	Magasin	6	35
+BPF-2406-065	2026-09-05	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Fatou	Téléphone	5	40
+BPF-2406-066	2026-09-05	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-2406-067	2026-09-06	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-2406-068	2026-09-07	Laboratoire Analyses Plus	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-2406-069	2026-09-08	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-2406-070	2026-09-10	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Théo	Site web	1	12
+BPF-2406-071	2026-09-10	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Théo	Téléphone	4	119
+BPF-2406-072	2026-09-11	Optique Rousseau	Ramette papier A4	Papeterie	Léa	Téléphone	50	5
+BPF-2406-073	2026-09-11	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4
+BPF-2406-074	2026-09-12	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-2406-075	2026-09-12	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Fatou	Site web	2	18
+BPF-2406-076	2026-09-12	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Léa	Magasin	20	7
+BPF-2406-077	2026-09-14	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-2406-078	2026-09-14	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-2406-079	2026-09-15	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	20	4
+BPF-2406-080	2026-09-15	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-2406-081	2026-09-16	Ferreira Rénovation	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-2406-082	2026-09-16	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Fatou	Site web	5	5
+BPF-2406-083	2026-09-21	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-2406-084	2026-09-21	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-2406-085	2026-09-21	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-2406-086	2026-09-24	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-2406-087	2026-09-26	Garage Diallo Auto	Cartouche d'encre	Informatique	Théo	Site web	8	35
+BPF-2406-088	2026-09-27	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Fatou	Site web	3	12
+BPF-2406-089	2026-09-28	Menuiserie Bouzid	Clavier sans fil	Informatique	Hugo	Site web	10	40
+BPF-2406-090	2026-09-29	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Théo	Magasin	5	12
+BPF-2406-091	2026-09-30	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-2406-092	2026-09-30	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-2406-093	2026-10-01	Garage Diallo Auto	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-2406-094	2026-10-01	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-2406-095	2026-10-05	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-2406-096	2026-10-07	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	1	12
+BPF-2406-097	2026-10-07	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-2406-098	2026-10-08	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2406-099	2026-10-09	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-2406-100	2026-10-10	Pressing Moderne	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-2406-101	2026-10-10	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-2406-102	2026-10-10	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-2406-103	2026-10-11	Pressing Moderne	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-2406-104	2026-10-12	Crèche Les Petits Pas	Clavier sans fil	Informatique	Théo	Téléphone	2	40
+BPF-2406-105	2026-10-12	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-2406-106	2026-10-13	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-2406-107	2026-10-13	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-2406-108	2026-10-13	Optique Rousseau	Lingettes nettoyantes	Entretien	Théo	Magasin	5	7
+BPF-2406-109	2026-10-15	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Site web	4	159
+BPF-2406-110	2026-10-15	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Léa	Site web	4	35
+BPF-2406-111	2026-10-16	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Théo	Magasin	10	12
+BPF-2406-112	2026-10-16	Optique Rousseau	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-2406-113	2026-10-17	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-2406-114	2026-10-17	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Téléphone	3	289
+BPF-2406-115	2026-10-17	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Théo	Site web	3	18
+BPF-2406-116	2026-10-18	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-2406-117	2026-10-18	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Fatou	Site web	4	119
+BPF-2406-118	2026-10-18	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-2406-119	2026-10-18	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-2406-120	2026-10-19	Pressing Moderne	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-2406-121	2026-10-20	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-2406-122	2026-10-24	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-2406-123	2026-10-24	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Léa	Téléphone	3	169
+BPF-2406-124	2026-10-24	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-2406-125	2026-10-25	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-2406-126	2026-10-27	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-2406-127	2026-10-28	Pressing Moderne	Ramette papier A4	Papeterie	Hugo	Téléphone	100	5
+BPF-2406-128	2026-10-29	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-2406-129	2026-11-02	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-2406-130	2026-11-03	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-2406-131	2026-11-04	Garage Diallo Auto	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-2406-132	2026-11-06	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-2406-133	2026-11-09	Garage Diallo Auto	Ramette papier A4	Papeterie	Théo	Magasin	50	5
+BPF-2406-134	2026-11-11	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Magasin	10	40
+BPF-2406-135	2026-11-12	Garage Diallo Auto	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-2406-136	2026-11-12	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-2406-137	2026-11-13	Pressing Moderne	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-2406-138	2026-11-13	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-2406-139	2026-11-14	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-2406-140	2026-11-15	Garage Diallo Auto	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-2406-141	2026-11-15	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-2406-142	2026-11-16	Coiffure L'instant	Ramette papier A4	Papeterie	Théo	Magasin	5	5
+BPF-2406-143	2026-11-18	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-2406-144	2026-11-18	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Léa	Magasin	100	5
+BPF-2406-145	2026-11-19	Garage Diallo Auto	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-2406-146	2026-11-22	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-2406-147	2026-11-23	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-2406-148	2026-11-23	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Léa	Magasin	10	5
+BPF-2406-149	2026-11-27	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-2406-150	2026-11-28	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Léa	Téléphone	5	7
+BPF-2406-151	2026-11-29	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-2406-152	2026-11-30	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	50	4
+BPF-2406-153	2026-11-30	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-2406-154	2026-11-30	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Téléphone	20	5
+BPF-2406-155	2026-12-02	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Léa	Magasin	3	12
+BPF-2406-156	2026-12-03	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Fatou	Téléphone	25	5
+BPF-2406-157	2026-12-04	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Fatou	Magasin	5	40
+BPF-2406-158	2026-12-04	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Léa	Téléphone	20	7
+BPF-2406-159	2026-12-05	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-2406-160	2026-12-07	Pressing Moderne	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-2406-161	2026-12-08	Pressing Moderne	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-2406-162	2026-12-09	Coiffure L'instant	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-2406-163	2026-12-10	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-2406-164	2026-12-10	Garage Diallo Auto	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-2406-165	2026-12-10	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-2406-166	2026-12-11	Pressing Moderne	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-2406-167	2026-12-11	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-2406-168	2026-12-14	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Magasin	25	5
+BPF-2406-169	2026-12-15	Pressing Moderne	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-2406-170	2026-12-16	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Fatou	Site web	5	18
+BPF-2406-171	2026-12-16	Coiffure L'instant	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-2406-172	2026-12-17	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-2406-173	2026-12-21	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Magasin	25	5
+BPF-2406-174	2026-12-22	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-2406-175	2026-12-23	Pressing Moderne	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-2406-176	2026-12-24	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Site web	10	12
+BPF-2406-177	2026-12-24	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Fatou	Site web	1	12
+BPF-2406-178	2026-12-24	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-2406-179	2026-12-25	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	10	12
+BPF-2406-180	2026-12-25	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-2406-181	2026-12-27	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-2406-182	2026-12-27	Optique Rousseau	Clavier sans fil	Informatique	Fatou	Magasin	5	40
+BPF-2406-183	2026-12-31	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-2406-184	2026-12-31	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Magasin	4	35

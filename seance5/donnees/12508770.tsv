@@ -1,0 +1,161 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2707-001	2026-07-01	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-2707-002	2026-07-03	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-2707-003	2026-07-03	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Clara	Magasin	4	18
+BPF-2707-004	2026-07-07	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-2707-005	2026-07-10	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-2707-006	2026-07-12	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-2707-007	2026-07-13	Pressing Moderne	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-2707-008	2026-07-16	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Nadia	Site web	2	7
+BPF-2707-009	2026-07-17	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-2707-010	2026-07-18	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-2707-011	2026-07-18	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-2707-012	2026-07-23	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-2707-013	2026-07-26	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Téléphone	1	35
+BPF-2707-014	2026-07-26	Laboratoire Analyses Plus	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-2707-015	2026-07-27	Auto-École Camara	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2707-016	2026-07-27	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-2707-017	2026-07-28	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Hugo	Magasin	6	35
+BPF-2707-018	2026-07-30	Transports Kaya	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-2707-019	2026-08-01	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Nadia	Téléphone	1	159
+BPF-2707-020	2026-08-01	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-2707-021	2026-08-02	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-2707-022	2026-08-03	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-2707-023	2026-08-03	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Site web	3	119
+BPF-2707-024	2026-08-04	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Nadia	Site web	2	18
+BPF-2707-025	2026-08-05	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-2707-026	2026-08-06	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-2707-027	2026-08-06	Auto-École Camara	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-2707-028	2026-08-08	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	4	18
+BPF-2707-029	2026-08-09	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-2707-030	2026-08-12	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-2707-031	2026-08-16	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-2707-032	2026-08-17	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-2707-033	2026-08-17	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Clara	Site web	4	18
+BPF-2707-034	2026-08-18	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-2707-035	2026-08-18	Taxi Plaine Express	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-2707-036	2026-08-20	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-2707-037	2026-08-22	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-2707-038	2026-08-23	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-2707-039	2026-08-23	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	8	40
+BPF-2707-040	2026-08-24	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-2707-041	2026-08-25	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-2707-042	2026-08-25	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-2707-043	2026-08-25	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-2707-044	2026-08-26	Garage Diallo Auto	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-2707-045	2026-08-27	Pharmacie De La Basilique	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-2707-046	2026-08-28	Auto-École Camara	Ramette papier A4	Papeterie	Hugo	Magasin	5	5
+BPF-2707-047	2026-08-28	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-2707-048	2026-08-28	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-2707-049	2026-08-28	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-2707-050	2026-08-29	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Magasin	8	40
+BPF-2707-051	2026-08-29	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Téléphone	100	5
+BPF-2707-052	2026-08-29	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-2707-053	2026-08-30	Taxi Plaine Express	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-2707-054	2026-09-01	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-2707-055	2026-09-02	Taxi Plaine Express	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-2707-056	2026-09-02	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-2707-057	2026-09-03	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-2707-058	2026-09-04	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-2707-059	2026-09-05	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-2707-060	2026-09-05	Pressing Moderne	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-2707-061	2026-09-06	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-2707-062	2026-09-08	Auto-École Camara	Clavier sans fil	Informatique	Clara	Magasin	8	40
+BPF-2707-063	2026-09-08	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-2707-064	2026-09-10	Pharmacie De La Basilique	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-2707-065	2026-09-10	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-2707-066	2026-09-11	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-2707-067	2026-09-12	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-2707-068	2026-09-15	Imprimerie Du Stade	Ramette papier A4	Papeterie	Fatou	Magasin	40	5
+BPF-2707-069	2026-09-15	Pharmacie De La Basilique	Clavier sans fil	Informatique	Hugo	Téléphone	1	40
+BPF-2707-070	2026-09-16	Taxi Plaine Express	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-2707-071	2026-09-20	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-2707-072	2026-09-21	Menuiserie Bouzid	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2707-073	2026-09-21	Imprimerie Du Stade	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-2707-074	2026-09-21	Imprimerie Du Stade	Bureau droit	Mobilier	Hugo	Site web	3	289
+BPF-2707-075	2026-09-22	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-2707-076	2026-09-22	Menuiserie Bouzid	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-2707-077	2026-09-22	Auto-École Camara	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-2707-078	2026-09-22	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-2707-079	2026-09-26	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Site web	6	18
+BPF-2707-080	2026-09-26	Pressing Moderne	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-2707-081	2026-09-27	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	10	18
+BPF-2707-082	2026-09-29	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-2707-083	2026-09-29	Taxi Plaine Express	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-2707-084	2026-09-30	Taxi Plaine Express	Clavier sans fil	Informatique	Clara	Site web	8	40
+BPF-2707-085	2026-10-06	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-2707-086	2026-10-11	Auto-École Camara	Écran 24 pouces	Informatique	Hugo	Site web	3	169
+BPF-2707-087	2026-10-13	Taxi Plaine Express	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-2707-088	2026-10-14	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-2707-089	2026-10-14	Transports Kaya	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-2707-090	2026-10-14	Garage Diallo Auto	Ramette papier A4	Papeterie	Clara	Site web	25	5
+BPF-2707-091	2026-10-18	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-2707-092	2026-10-22	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Clara	Magasin	5	12
+BPF-2707-093	2026-10-22	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	6	18
+BPF-2707-094	2026-10-28	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-2707-095	2026-10-30	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-2707-096	2026-10-30	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-2707-097	2026-10-31	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-2707-098	2026-11-02	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Clara	Site web	10	5
+BPF-2707-099	2026-11-04	Imprimerie Du Stade	Ramette papier A4	Papeterie	Clara	Site web	100	5
+BPF-2707-100	2026-11-04	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Fatou	Site web	5	12
+BPF-2707-101	2026-11-05	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-2707-102	2026-11-07	Taxi Plaine Express	Cartouche d'encre	Informatique	Nadia	Site web	8	35
+BPF-2707-103	2026-11-07	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-2707-104	2026-11-07	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-2707-105	2026-11-08	Taxi Plaine Express	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-2707-106	2026-11-09	Garage Diallo Auto	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-2707-107	2026-11-10	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-2707-108	2026-11-10	Pressing Moderne	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-2707-109	2026-11-10	Menuiserie Bouzid	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-2707-110	2026-11-10	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-2707-111	2026-11-10	Transports Kaya	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-2707-112	2026-11-11	Transports Kaya	Lingettes nettoyantes	Entretien	Nadia	Site web	5	7
+BPF-2707-113	2026-11-12	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-2707-114	2026-11-13	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	4	18
+BPF-2707-115	2026-11-13	Pharmacie De La Basilique	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-2707-116	2026-11-13	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Hugo	Magasin	50	5
+BPF-2707-117	2026-11-13	Pharmacie De La Basilique	Clavier sans fil	Informatique	Clara	Site web	5	40
+BPF-2707-118	2026-11-15	Pressing Moderne	Clavier sans fil	Informatique	Nadia	Magasin	5	40
+BPF-2707-119	2026-11-16	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Hugo	Magasin	5	169
+BPF-2707-120	2026-11-17	Pressing Moderne	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-2707-121	2026-11-17	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Hugo	Magasin	40	5
+BPF-2707-122	2026-11-17	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-2707-123	2026-11-19	Imprimerie Du Stade	Écran 24 pouces	Informatique	Hugo	Magasin	5	169
+BPF-2707-124	2026-11-19	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	40	4
+BPF-2707-125	2026-11-21	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-2707-126	2026-11-23	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-2707-127	2026-11-24	Transports Kaya	Classeurs (lot de 10)	Papeterie	Clara	Magasin	3	18
+BPF-2707-128	2026-11-26	Auto-École Camara	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-2707-129	2026-11-26	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-2707-130	2026-11-26	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-2707-131	2026-11-27	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-2707-132	2026-11-29	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	4	18
+BPF-2707-133	2026-11-29	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-2707-134	2026-11-30	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Fatou	Magasin	5	169
+BPF-2707-135	2026-12-01	Pressing Moderne	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-2707-136	2026-12-04	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-2707-137	2026-12-05	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Clara	Téléphone	4	119
+BPF-2707-138	2026-12-06	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-2707-139	2026-12-06	Taxi Plaine Express	Cartouche d'encre	Informatique	Clara	Magasin	8	35
+BPF-2707-140	2026-12-07	Pressing Moderne	Clavier sans fil	Informatique	Fatou	Site web	8	40
+BPF-2707-141	2026-12-09	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	50	4
+BPF-2707-142	2026-12-09	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	4	12
+BPF-2707-143	2026-12-09	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2707-144	2026-12-10	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-2707-145	2026-12-11	Auto-École Camara	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-2707-146	2026-12-12	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-2707-147	2026-12-13	Menuiserie Bouzid	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-2707-148	2026-12-14	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Hugo	Site web	4	12
+BPF-2707-149	2026-12-15	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-2707-150	2026-12-19	Laboratoire Analyses Plus	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-2707-151	2026-12-20	Transports Kaya	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-2707-152	2026-12-21	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-2707-153	2026-12-23	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-2707-154	2026-12-23	Menuiserie Bouzid	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-2707-155	2026-12-25	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Hugo	Site web	3	18
+BPF-2707-156	2026-12-28	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Hugo	Site web	3	40
+BPF-2707-157	2026-12-29	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-2707-158	2026-12-30	Imprimerie Du Stade	Clavier sans fil	Informatique	Clara	Site web	10	40
+BPF-2707-159	2026-12-30	Transports Kaya	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-2707-160	2026-12-31	Imprimerie Du Stade	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169

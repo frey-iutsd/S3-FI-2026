@@ -1,0 +1,191 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1536-001	2026-07-02	Librairie Folies D'encre	Cartouche d'encre	Informatique	Léa	Magasin	6	35
+BPF-1536-002	2026-07-03	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-1536-003	2026-07-03	Optique Rousseau	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-1536-004	2026-07-03	Crèche Les Petits Pas	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-1536-005	2026-07-04	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	3	12
+BPF-1536-006	2026-07-05	Librairie Folies D'encre	Cartouche d'encre	Informatique	Hugo	Magasin	4	35
+BPF-1536-007	2026-07-07	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Yanis	Téléphone	6	35
+BPF-1536-008	2026-07-08	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-1536-009	2026-07-11	Boulangerie Le Fournil	Clavier sans fil	Informatique	Léa	Site web	1	40
+BPF-1536-010	2026-07-14	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Yanis	Téléphone	5	5
+BPF-1536-011	2026-07-16	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Yanis	Téléphone	50	5
+BPF-1536-012	2026-07-17	Crèche Les Petits Pas	Clavier sans fil	Informatique	Yanis	Site web	10	40
+BPF-1536-013	2026-07-19	Imprimerie Du Stade	Ramette papier A4	Papeterie	Yanis	Site web	100	5
+BPF-1536-014	2026-07-20	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Léa	Magasin	10	7
+BPF-1536-015	2026-07-20	Bureau D'études Lambert	Clavier sans fil	Informatique	Léa	Téléphone	8	40
+BPF-1536-016	2026-07-21	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Hugo	Magasin	25	5
+BPF-1536-017	2026-07-21	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-1536-018	2026-07-22	Ferreira Rénovation	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-1536-019	2026-07-22	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-1536-020	2026-07-25	Optique Rousseau	Clavier sans fil	Informatique	Mehdi	Téléphone	8	40
+BPF-1536-021	2026-07-25	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-1536-022	2026-07-26	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-1536-023	2026-07-27	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-1536-024	2026-07-28	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-1536-025	2026-07-29	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-1536-026	2026-07-30	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-1536-027	2026-07-31	Bureau D'études Lambert	Cartouche d'encre	Informatique	Léa	Magasin	4	35
+BPF-1536-028	2026-08-01	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-1536-029	2026-08-03	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	10	18
+BPF-1536-030	2026-08-05	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-1536-031	2026-08-06	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Hugo	Téléphone	5	5
+BPF-1536-032	2026-08-09	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-1536-033	2026-08-10	Optique Rousseau	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-1536-034	2026-08-11	Laboratoire Analyses Plus	Bureau droit	Mobilier	Léa	Site web	3	289
+BPF-1536-035	2026-08-11	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Hugo	Magasin	25	5
+BPF-1536-036	2026-08-12	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-1536-037	2026-08-12	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Hugo	Site web	10	12
+BPF-1536-038	2026-08-13	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	5	12
+BPF-1536-039	2026-08-13	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	4	12
+BPF-1536-040	2026-08-14	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Léa	Téléphone	5	7
+BPF-1536-041	2026-08-15	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-1536-042	2026-08-15	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-1536-043	2026-08-17	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	2	12
+BPF-1536-044	2026-08-17	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-1536-045	2026-08-18	Librairie Folies D'encre	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-1536-046	2026-08-20	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-1536-047	2026-08-20	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	4	12
+BPF-1536-048	2026-08-21	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-1536-049	2026-08-21	Optique Rousseau	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-1536-050	2026-08-21	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Léa	Magasin	5	18
+BPF-1536-051	2026-08-24	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-1536-052	2026-08-24	Ferreira Rénovation	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-1536-053	2026-08-25	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-1536-054	2026-08-26	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-1536-055	2026-08-27	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Yanis	Site web	2	18
+BPF-1536-056	2026-08-27	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	10	4
+BPF-1536-057	2026-08-27	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-1536-058	2026-08-27	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-1536-059	2026-08-28	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-1536-060	2026-08-29	Boulangerie Le Fournil	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-1536-061	2026-08-29	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	50	4
+BPF-1536-062	2026-08-29	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-1536-063	2026-08-30	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	5	18
+BPF-1536-064	2026-08-31	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	3	18
+BPF-1536-065	2026-08-31	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-1536-066	2026-09-02	Ferreira Rénovation	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-1536-067	2026-09-03	Crèche Les Petits Pas	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-1536-068	2026-09-04	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1536-069	2026-09-04	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-1536-070	2026-09-05	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-1536-071	2026-09-05	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Léa	Site web	1	12
+BPF-1536-072	2026-09-05	Librairie Folies D'encre	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-1536-073	2026-09-06	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	2	18
+BPF-1536-074	2026-09-08	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-1536-075	2026-09-10	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-1536-076	2026-09-10	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Yanis	Téléphone	4	159
+BPF-1536-077	2026-09-10	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-1536-078	2026-09-11	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Mehdi	Téléphone	4	35
+BPF-1536-079	2026-09-11	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-1536-080	2026-09-12	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Site web	50	5
+BPF-1536-081	2026-09-13	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	10	4
+BPF-1536-082	2026-09-13	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Yanis	Site web	3	119
+BPF-1536-083	2026-09-14	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-1536-084	2026-09-14	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-1536-085	2026-09-17	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Hugo	Site web	20	7
+BPF-1536-086	2026-09-18	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-1536-087	2026-09-18	Librairie Folies D'encre	Clavier sans fil	Informatique	Mehdi	Site web	3	40
+BPF-1536-088	2026-09-20	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-1536-089	2026-09-20	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	5	4
+BPF-1536-090	2026-09-28	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Léa	Site web	5	12
+BPF-1536-091	2026-09-30	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-1536-092	2026-09-30	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	30	7
+BPF-1536-093	2026-10-01	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	5	4
+BPF-1536-094	2026-10-02	Imprimerie Du Stade	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-1536-095	2026-10-02	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Léa	Magasin	5	12
+BPF-1536-096	2026-10-04	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Magasin	5	5
+BPF-1536-097	2026-10-04	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Mehdi	Magasin	25	5
+BPF-1536-098	2026-10-05	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-1536-099	2026-10-05	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-1536-100	2026-10-05	Bureau D'études Lambert	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-1536-101	2026-10-06	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Hugo	Téléphone	10	40
+BPF-1536-102	2026-10-06	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	5	12
+BPF-1536-103	2026-10-08	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-1536-104	2026-10-09	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Léa	Magasin	20	7
+BPF-1536-105	2026-10-10	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-1536-106	2026-10-11	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Mehdi	Site web	5	7
+BPF-1536-107	2026-10-11	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-1536-108	2026-10-11	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Magasin	50	5
+BPF-1536-109	2026-10-12	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-1536-110	2026-10-12	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-1536-111	2026-10-13	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Magasin	100	5
+BPF-1536-112	2026-10-14	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-1536-113	2026-10-14	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	10	12
+BPF-1536-114	2026-10-15	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-1536-115	2026-10-15	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-1536-116	2026-10-15	Librairie Folies D'encre	Ramette papier A4	Papeterie	Léa	Magasin	10	5
+BPF-1536-117	2026-10-16	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-1536-118	2026-10-17	Ferreira Rénovation	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-1536-119	2026-10-18	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	10	12
+BPF-1536-120	2026-10-19	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-1536-121	2026-10-20	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	2	12
+BPF-1536-122	2026-10-24	Boulangerie Le Fournil	Bureau droit	Mobilier	Yanis	Téléphone	3	289
+BPF-1536-123	2026-10-25	Bureau D'études Lambert	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-1536-124	2026-10-27	Optique Rousseau	Clavier sans fil	Informatique	Yanis	Téléphone	1	40
+BPF-1536-125	2026-10-27	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	1	12
+BPF-1536-126	2026-10-27	Optique Rousseau	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-1536-127	2026-10-27	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1536-128	2026-10-27	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-1536-129	2026-10-29	Bureau D'études Lambert	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-1536-130	2026-10-30	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1536-131	2026-11-02	Ferreira Rénovation	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-1536-132	2026-11-03	Ferreira Rénovation	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-1536-133	2026-11-03	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-1536-134	2026-11-04	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Yanis	Magasin	5	40
+BPF-1536-135	2026-11-04	Optique Rousseau	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-1536-136	2026-11-05	Pharmacie De La Basilique	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1536-137	2026-11-06	Ferreira Rénovation	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-1536-138	2026-11-07	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-1536-139	2026-11-09	Bureau D'études Lambert	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-1536-140	2026-11-10	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-1536-141	2026-11-10	Restaurant Le Saint-Do	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-1536-142	2026-11-12	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Mehdi	Magasin	10	5
+BPF-1536-143	2026-11-12	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-1536-144	2026-11-12	Optique Rousseau	Bureau droit	Mobilier	Hugo	Site web	3	289
+BPF-1536-145	2026-11-15	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	6	18
+BPF-1536-146	2026-11-17	Librairie Folies D'encre	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-1536-147	2026-11-17	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	3	119
+BPF-1536-148	2026-11-19	Ferreira Rénovation	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-1536-149	2026-11-19	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-1536-150	2026-11-20	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1536-151	2026-11-20	Optique Rousseau	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-1536-152	2026-11-21	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-1536-153	2026-11-21	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-1536-154	2026-11-22	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	10	4
+BPF-1536-155	2026-11-22	Laboratoire Analyses Plus	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1536-156	2026-11-22	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Mehdi	Téléphone	100	5
+BPF-1536-157	2026-11-24	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	3	119
+BPF-1536-158	2026-11-25	Optique Rousseau	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-1536-159	2026-11-27	Imprimerie Du Stade	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-1536-160	2026-11-27	Librairie Folies D'encre	Cartouche d'encre	Informatique	Mehdi	Téléphone	4	35
+BPF-1536-161	2026-11-29	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-1536-162	2026-11-30	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Léa	Site web	6	18
+BPF-1536-163	2026-12-01	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Yanis	Site web	4	159
+BPF-1536-164	2026-12-01	Optique Rousseau	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1536-165	2026-12-01	Crèche Les Petits Pas	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-1536-166	2026-12-02	Restaurant Le Saint-Do	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-1536-167	2026-12-05	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-1536-168	2026-12-05	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-1536-169	2026-12-06	Librairie Folies D'encre	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-1536-170	2026-12-06	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-1536-171	2026-12-09	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Léa	Site web	3	18
+BPF-1536-172	2026-12-10	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-1536-173	2026-12-10	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-1536-174	2026-12-12	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Léa	Site web	6	35
+BPF-1536-175	2026-12-13	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-1536-176	2026-12-13	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-1536-177	2026-12-14	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Magasin	40	5
+BPF-1536-178	2026-12-15	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-1536-179	2026-12-18	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Yanis	Site web	4	18
+BPF-1536-180	2026-12-18	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-1536-181	2026-12-18	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Mehdi	Site web	25	5
+BPF-1536-182	2026-12-19	Agence Mercier Immobilier	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1536-183	2026-12-21	Bureau D'études Lambert	Chaise de bureau	Mobilier	Léa	Magasin	6	159
+BPF-1536-184	2026-12-22	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Yanis	Magasin	25	5
+BPF-1536-185	2026-12-23	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-1536-186	2026-12-28	Optique Rousseau	Ramette papier A4	Papeterie	Yanis	Téléphone	10	5
+BPF-1536-187	2026-12-30	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Hugo	Site web	3	12
+BPF-1536-188	2026-12-30	Optique Rousseau	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-1536-189	2026-12-31	Imprimerie Du Stade	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-1536-190	2026-12-31	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	5	12

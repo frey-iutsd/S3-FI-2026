@@ -1,0 +1,179 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2846-001	2026-07-01	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-2846-002	2026-07-01	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-2846-003	2026-07-02	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-2846-004	2026-07-03	Coiffure L'instant	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-2846-005	2026-07-04	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Téléphone	20	7
+BPF-2846-006	2026-07-04	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-2846-007	2026-07-05	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Magasin	6	159
+BPF-2846-008	2026-07-08	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Théo	Magasin	2	40
+BPF-2846-009	2026-07-09	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-2846-010	2026-07-09	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Nadia	Magasin	3	119
+BPF-2846-011	2026-07-10	Coiffure L'instant	Ramette papier A4	Papeterie	Théo	Téléphone	25	5
+BPF-2846-012	2026-07-10	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-2846-013	2026-07-10	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	3	12
+BPF-2846-014	2026-07-12	Crèche Les Petits Pas	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-2846-015	2026-07-13	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-2846-016	2026-07-13	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-2846-017	2026-07-14	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-2846-018	2026-07-14	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-2846-019	2026-07-15	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Fatou	Téléphone	25	5
+BPF-2846-020	2026-07-17	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-2846-021	2026-07-19	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-2846-022	2026-07-19	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	10	4
+BPF-2846-023	2026-07-19	Coiffure L'instant	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-2846-024	2026-07-21	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	5	4
+BPF-2846-025	2026-07-22	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-2846-026	2026-07-25	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Théo	Magasin	10	18
+BPF-2846-027	2026-07-25	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-2846-028	2026-07-27	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-2846-029	2026-07-28	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-2846-030	2026-07-28	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-2846-031	2026-07-28	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-2846-032	2026-07-29	Taxi Plaine Express	Clavier sans fil	Informatique	Théo	Magasin	10	40
+BPF-2846-033	2026-07-30	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-2846-034	2026-07-30	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Hugo	Site web	50	5
+BPF-2846-035	2026-08-03	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Fatou	Téléphone	10	40
+BPF-2846-036	2026-08-04	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-2846-037	2026-08-05	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	5	4
+BPF-2846-038	2026-08-05	Taxi Plaine Express	Chaise de bureau	Mobilier	Nadia	Téléphone	4	159
+BPF-2846-039	2026-08-06	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-2846-040	2026-08-07	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Nadia	Téléphone	5	7
+BPF-2846-041	2026-08-09	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-2846-042	2026-08-10	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-2846-043	2026-08-11	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Théo	Magasin	8	40
+BPF-2846-044	2026-08-11	Ferreira Rénovation	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-2846-045	2026-08-11	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-2846-046	2026-08-12	Agence Mercier Immobilier	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-2846-047	2026-08-15	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Nadia	Magasin	10	7
+BPF-2846-048	2026-08-15	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-2846-049	2026-08-15	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-2846-050	2026-08-18	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Téléphone	40	5
+BPF-2846-051	2026-08-21	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-2846-052	2026-08-21	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Magasin	8	35
+BPF-2846-053	2026-08-22	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-2846-054	2026-08-22	Pressing Moderne	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-2846-055	2026-08-22	Fleurs Et Compagnie	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-2846-056	2026-08-24	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Hugo	Site web	6	18
+BPF-2846-057	2026-08-26	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Nadia	Site web	6	159
+BPF-2846-058	2026-08-27	Taxi Plaine Express	Clavier sans fil	Informatique	Nadia	Téléphone	3	40
+BPF-2846-059	2026-08-28	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-2846-060	2026-08-30	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2846-061	2026-08-31	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-2846-062	2026-09-02	Coiffure L'instant	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-2846-063	2026-09-03	Ferreira Rénovation	Cartouche d'encre	Informatique	Fatou	Site web	4	35
+BPF-2846-064	2026-09-03	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Site web	5	12
+BPF-2846-065	2026-09-05	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-2846-066	2026-09-06	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Fatou	Site web	2	18
+BPF-2846-067	2026-09-06	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Théo	Magasin	5	40
+BPF-2846-068	2026-09-08	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	5	4
+BPF-2846-069	2026-09-08	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-2846-070	2026-09-12	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Hugo	Site web	1	18
+BPF-2846-071	2026-09-12	Coiffure L'instant	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-2846-072	2026-09-13	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-2846-073	2026-09-13	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	30	7
+BPF-2846-074	2026-09-14	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-2846-075	2026-09-15	Taxi Plaine Express	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-2846-076	2026-09-17	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Nadia	Site web	4	18
+BPF-2846-077	2026-09-20	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-2846-078	2026-09-20	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-2846-079	2026-09-20	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-2846-080	2026-09-22	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-2846-081	2026-09-23	Pressing Moderne	Caisson à tiroirs	Mobilier	Nadia	Site web	4	119
+BPF-2846-082	2026-09-25	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Nadia	Téléphone	5	7
+BPF-2846-083	2026-09-25	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-2846-084	2026-09-25	Coiffure L'instant	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-2846-085	2026-09-26	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Téléphone	25	5
+BPF-2846-086	2026-09-26	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-2846-087	2026-09-27	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-2846-088	2026-09-27	Coiffure L'instant	Clavier sans fil	Informatique	Hugo	Magasin	10	40
+BPF-2846-089	2026-09-27	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-2846-090	2026-09-27	Coiffure L'instant	Écran 24 pouces	Informatique	Nadia	Site web	5	169
+BPF-2846-091	2026-09-28	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Théo	Téléphone	4	35
+BPF-2846-092	2026-09-28	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	3	18
+BPF-2846-093	2026-09-28	Pharmacie De La Basilique	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-2846-094	2026-09-30	Fleurs Et Compagnie	Clavier sans fil	Informatique	Hugo	Téléphone	3	40
+BPF-2846-095	2026-09-30	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-2846-096	2026-10-01	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-2846-097	2026-10-02	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Fatou	Site web	4	119
+BPF-2846-098	2026-10-02	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Magasin	3	40
+BPF-2846-099	2026-10-05	Fleurs Et Compagnie	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-2846-100	2026-10-06	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-2846-101	2026-10-07	Coiffure L'instant	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-2846-102	2026-10-08	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-2846-103	2026-10-08	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-2846-104	2026-10-09	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Théo	Magasin	5	169
+BPF-2846-105	2026-10-10	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-2846-106	2026-10-12	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-2846-107	2026-10-12	Pressing Moderne	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-2846-108	2026-10-13	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Téléphone	8	35
+BPF-2846-109	2026-10-13	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-2846-110	2026-10-13	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Hugo	Site web	3	289
+BPF-2846-111	2026-10-14	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Magasin	2	7
+BPF-2846-112	2026-10-14	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-2846-113	2026-10-15	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-2846-114	2026-10-15	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Nadia	Magasin	10	7
+BPF-2846-115	2026-10-15	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-2846-116	2026-10-17	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	1	18
+BPF-2846-117	2026-10-17	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	10	4
+BPF-2846-118	2026-10-17	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Théo	Magasin	10	40
+BPF-2846-119	2026-10-19	Boulangerie Le Fournil	Clavier sans fil	Informatique	Fatou	Site web	8	40
+BPF-2846-120	2026-10-19	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-2846-121	2026-10-19	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Fatou	Site web	5	169
+BPF-2846-122	2026-10-20	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Théo	Magasin	4	12
+BPF-2846-123	2026-10-20	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-2846-124	2026-10-22	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-2846-125	2026-10-23	Boulangerie Le Fournil	Clavier sans fil	Informatique	Fatou	Magasin	8	40
+BPF-2846-126	2026-10-24	Coiffure L'instant	Clavier sans fil	Informatique	Nadia	Magasin	8	40
+BPF-2846-127	2026-10-24	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Théo	Magasin	10	18
+BPF-2846-128	2026-10-26	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-2846-129	2026-11-01	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-2846-130	2026-11-01	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-2846-131	2026-11-02	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-2846-132	2026-11-04	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Théo	Magasin	40	5
+BPF-2846-133	2026-11-04	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-2846-134	2026-11-04	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Téléphone	6	159
+BPF-2846-135	2026-11-06	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Magasin	5	5
+BPF-2846-136	2026-11-07	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-2846-137	2026-11-07	Ferreira Rénovation	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-2846-138	2026-11-11	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Site web	40	5
+BPF-2846-139	2026-11-12	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-2846-140	2026-11-15	Coiffure L'instant	Clavier sans fil	Informatique	Nadia	Téléphone	3	40
+BPF-2846-141	2026-11-18	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Nadia	Site web	100	5
+BPF-2846-142	2026-11-19	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Site web	50	5
+BPF-2846-143	2026-11-19	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-2846-144	2026-11-21	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	1	12
+BPF-2846-145	2026-11-22	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Théo	Site web	5	169
+BPF-2846-146	2026-11-24	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-2846-147	2026-11-24	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Théo	Magasin	3	289
+BPF-2846-148	2026-11-24	Coiffure L'instant	Caisson à tiroirs	Mobilier	Théo	Site web	3	119
+BPF-2846-149	2026-11-25	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Théo	Magasin	2	40
+BPF-2846-150	2026-11-26	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-2846-151	2026-11-27	Crèche Les Petits Pas	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-2846-152	2026-12-02	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-2846-153	2026-12-03	Pressing Moderne	Cartouche d'encre	Informatique	Nadia	Magasin	1	35
+BPF-2846-154	2026-12-04	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-2846-155	2026-12-07	Coiffure L'instant	Lingettes nettoyantes	Entretien	Théo	Magasin	10	7
+BPF-2846-156	2026-12-10	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-2846-157	2026-12-11	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Théo	Téléphone	40	5
+BPF-2846-158	2026-12-11	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-2846-159	2026-12-13	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	50	4
+BPF-2846-160	2026-12-13	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Théo	Magasin	3	159
+BPF-2846-161	2026-12-13	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-2846-162	2026-12-13	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Fatou	Site web	6	35
+BPF-2846-163	2026-12-15	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Théo	Magasin	1	169
+BPF-2846-164	2026-12-15	Taxi Plaine Express	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-2846-165	2026-12-16	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	20	4
+BPF-2846-166	2026-12-16	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Hugo	Site web	1	18
+BPF-2846-167	2026-12-16	Ferreira Rénovation	Clavier sans fil	Informatique	Théo	Site web	10	40
+BPF-2846-168	2026-12-17	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Site web	6	159
+BPF-2846-169	2026-12-18	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Fatou	Magasin	3	40
+BPF-2846-170	2026-12-22	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	50	4
+BPF-2846-171	2026-12-23	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Hugo	Téléphone	10	40
+BPF-2846-172	2026-12-24	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Théo	Magasin	100	5
+BPF-2846-173	2026-12-26	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Site web	100	5
+BPF-2846-174	2026-12-27	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-2846-175	2026-12-27	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-2846-176	2026-12-29	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-2846-177	2026-12-29	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	3	18
+BPF-2846-178	2026-12-31	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Hugo	Site web	8	35

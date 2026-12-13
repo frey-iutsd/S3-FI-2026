@@ -1,0 +1,188 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3179-001	2026-07-01	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-3179-002	2026-07-01	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3179-003	2026-07-02	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-3179-004	2026-07-03	Coiffure L'instant	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-3179-005	2026-07-03	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Léa	Téléphone	8	40
+BPF-3179-006	2026-07-03	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	4	12
+BPF-3179-007	2026-07-04	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Site web	6	18
+BPF-3179-008	2026-07-04	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Théo	Magasin	5	169
+BPF-3179-009	2026-07-08	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	3	18
+BPF-3179-010	2026-07-08	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	3	12
+BPF-3179-011	2026-07-10	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-3179-012	2026-07-13	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-3179-013	2026-07-13	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-3179-014	2026-07-15	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-3179-015	2026-07-16	Coiffure L'instant	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-3179-016	2026-07-18	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-3179-017	2026-07-19	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-3179-018	2026-07-20	Garage Diallo Auto	Clavier sans fil	Informatique	Théo	Magasin	1	40
+BPF-3179-019	2026-07-21	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-3179-020	2026-07-21	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-3179-021	2026-07-21	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-3179-022	2026-07-21	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Fatou	Magasin	6	159
+BPF-3179-023	2026-07-24	Crèche Les Petits Pas	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-3179-024	2026-07-25	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	10	4
+BPF-3179-025	2026-07-25	Menuiserie Bouzid	Ramette papier A4	Papeterie	Fatou	Téléphone	100	5
+BPF-3179-026	2026-07-25	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-3179-027	2026-07-25	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-3179-028	2026-07-26	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-3179-029	2026-07-26	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-3179-030	2026-07-26	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-3179-031	2026-07-26	Optique Rousseau	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-3179-032	2026-07-27	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-3179-033	2026-07-27	Garage Diallo Auto	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-3179-034	2026-07-30	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-3179-035	2026-07-31	Optique Rousseau	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-3179-036	2026-08-02	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Léa	Téléphone	8	35
+BPF-3179-037	2026-08-02	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	10	18
+BPF-3179-038	2026-08-03	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Clara	Site web	50	5
+BPF-3179-039	2026-08-03	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-3179-040	2026-08-05	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-3179-041	2026-08-05	Optique Rousseau	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-3179-042	2026-08-08	Crèche Les Petits Pas	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-3179-043	2026-08-09	Optique Rousseau	Clavier sans fil	Informatique	Clara	Magasin	1	40
+BPF-3179-044	2026-08-11	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Clara	Site web	1	12
+BPF-3179-045	2026-08-12	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Magasin	5	169
+BPF-3179-046	2026-08-12	Coiffure L'instant	Ramette papier A4	Papeterie	Théo	Magasin	40	5
+BPF-3179-047	2026-08-14	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Clara	Magasin	4	12
+BPF-3179-048	2026-08-15	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-3179-049	2026-08-15	Librairie Folies D'encre	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-3179-050	2026-08-16	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Théo	Téléphone	5	5
+BPF-3179-051	2026-08-17	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	20	4
+BPF-3179-052	2026-08-18	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-3179-053	2026-08-20	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	5	18
+BPF-3179-054	2026-08-21	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-3179-055	2026-08-21	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	10	4
+BPF-3179-056	2026-08-22	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Théo	Magasin	20	7
+BPF-3179-057	2026-08-22	Menuiserie Bouzid	Ramette papier A4	Papeterie	Théo	Site web	100	5
+BPF-3179-058	2026-08-24	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Léa	Site web	20	7
+BPF-3179-059	2026-08-26	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-3179-060	2026-08-27	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Magasin	3	169
+BPF-3179-061	2026-08-27	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-3179-062	2026-08-29	Optique Rousseau	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-3179-063	2026-08-29	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	4	18
+BPF-3179-064	2026-08-29	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	10	12
+BPF-3179-065	2026-08-31	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-3179-066	2026-08-31	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Théo	Téléphone	4	119
+BPF-3179-067	2026-09-01	Optique Rousseau	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-3179-068	2026-09-01	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-3179-069	2026-09-03	Optique Rousseau	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-3179-070	2026-09-03	Menuiserie Bouzid	Ramette papier A4	Papeterie	Clara	Site web	25	5
+BPF-3179-071	2026-09-04	Bureau D'études Lambert	Clavier sans fil	Informatique	Léa	Magasin	5	40
+BPF-3179-072	2026-09-07	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-3179-073	2026-09-07	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-3179-074	2026-09-08	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Magasin	10	40
+BPF-3179-075	2026-09-09	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-3179-076	2026-09-09	Menuiserie Bouzid	Clavier sans fil	Informatique	Clara	Magasin	8	40
+BPF-3179-077	2026-09-09	Bureau D'études Lambert	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-3179-078	2026-09-10	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-3179-079	2026-09-10	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-3179-080	2026-09-18	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-3179-081	2026-09-19	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-3179-082	2026-09-19	Garage Diallo Auto	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-3179-083	2026-09-22	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-3179-084	2026-09-23	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-3179-085	2026-09-25	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-3179-086	2026-09-25	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-3179-087	2026-09-27	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-3179-088	2026-09-27	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Clara	Magasin	4	12
+BPF-3179-089	2026-09-29	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-3179-090	2026-09-29	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-3179-091	2026-09-29	Optique Rousseau	Chaise de bureau	Mobilier	Léa	Téléphone	3	159
+BPF-3179-092	2026-10-01	Optique Rousseau	Ramette papier A4	Papeterie	Clara	Magasin	50	5
+BPF-3179-093	2026-10-02	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-3179-094	2026-10-07	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Clara	Magasin	100	5
+BPF-3179-095	2026-10-07	Coiffure L'instant	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-3179-096	2026-10-07	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	10	4
+BPF-3179-097	2026-10-07	Crèche Les Petits Pas	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-3179-098	2026-10-08	Menuiserie Bouzid	Clavier sans fil	Informatique	Clara	Téléphone	10	40
+BPF-3179-099	2026-10-08	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-3179-100	2026-10-09	Garage Diallo Auto	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-3179-101	2026-10-09	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-3179-102	2026-10-12	Bureau D'études Lambert	Chaise de bureau	Mobilier	Léa	Téléphone	4	159
+BPF-3179-103	2026-10-15	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Théo	Téléphone	3	169
+BPF-3179-104	2026-10-18	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-3179-105	2026-10-20	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Téléphone	8	35
+BPF-3179-106	2026-10-21	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	3	18
+BPF-3179-107	2026-10-22	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-3179-108	2026-10-22	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-3179-109	2026-10-26	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Clara	Magasin	10	12
+BPF-3179-110	2026-10-29	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Théo	Téléphone	25	5
+BPF-3179-111	2026-10-30	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Théo	Magasin	3	169
+BPF-3179-112	2026-10-31	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-3179-113	2026-11-01	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-3179-114	2026-11-02	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-3179-115	2026-11-02	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Léa	Magasin	1	35
+BPF-3179-116	2026-11-02	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Téléphone	25	5
+BPF-3179-117	2026-11-06	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-3179-118	2026-11-07	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-3179-119	2026-11-07	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-3179-120	2026-11-08	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Téléphone	50	5
+BPF-3179-121	2026-11-09	Optique Rousseau	Chaise de bureau	Mobilier	Théo	Magasin	2	159
+BPF-3179-122	2026-11-09	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-3179-123	2026-11-10	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Théo	Téléphone	100	5
+BPF-3179-124	2026-11-10	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-3179-125	2026-11-11	Optique Rousseau	Clavier sans fil	Informatique	Clara	Téléphone	1	40
+BPF-3179-126	2026-11-13	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-3179-127	2026-11-14	Optique Rousseau	Cartouche d'encre	Informatique	Clara	Téléphone	1	35
+BPF-3179-128	2026-11-14	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-3179-129	2026-11-14	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-3179-130	2026-11-15	Fleurs Et Compagnie	Clavier sans fil	Informatique	Clara	Téléphone	10	40
+BPF-3179-131	2026-11-16	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-3179-132	2026-11-17	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-3179-133	2026-11-17	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Téléphone	40	5
+BPF-3179-134	2026-11-18	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-3179-135	2026-11-18	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-3179-136	2026-11-18	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Théo	Téléphone	3	119
+BPF-3179-137	2026-11-19	Menuiserie Bouzid	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-3179-138	2026-11-19	Menuiserie Bouzid	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-3179-139	2026-11-20	Bureau D'études Lambert	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-3179-140	2026-11-21	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-3179-141	2026-11-21	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-3179-142	2026-11-21	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-3179-143	2026-11-22	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Clara	Magasin	10	12
+BPF-3179-144	2026-11-23	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-3179-145	2026-11-25	Bureau D'études Lambert	Cartouche d'encre	Informatique	Théo	Site web	4	35
+BPF-3179-146	2026-11-26	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	50	4
+BPF-3179-147	2026-11-27	Librairie Folies D'encre	Écran 24 pouces	Informatique	Théo	Site web	1	169
+BPF-3179-148	2026-11-28	Hôtel Les Tilleuls	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-3179-149	2026-11-30	Garage Diallo Auto	Clavier sans fil	Informatique	Théo	Magasin	2	40
+BPF-3179-150	2026-12-01	Optique Rousseau	Ramette papier A4	Papeterie	Clara	Téléphone	50	5
+BPF-3179-151	2026-12-02	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-3179-152	2026-12-02	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-3179-153	2026-12-03	Librairie Folies D'encre	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-3179-154	2026-12-03	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3179-155	2026-12-04	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-3179-156	2026-12-04	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	6	18
+BPF-3179-157	2026-12-04	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Théo	Magasin	20	7
+BPF-3179-158	2026-12-05	Optique Rousseau	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-3179-159	2026-12-10	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-3179-160	2026-12-12	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-3179-161	2026-12-14	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-3179-162	2026-12-14	Bureau D'études Lambert	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-3179-163	2026-12-15	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-3179-164	2026-12-16	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3179-165	2026-12-17	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Théo	Magasin	100	5
+BPF-3179-166	2026-12-17	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-3179-167	2026-12-18	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Léa	Téléphone	4	159
+BPF-3179-168	2026-12-18	Optique Rousseau	Ramette papier A4	Papeterie	Léa	Site web	25	5
+BPF-3179-169	2026-12-19	Crèche Les Petits Pas	Clavier sans fil	Informatique	Clara	Téléphone	10	40
+BPF-3179-170	2026-12-20	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-3179-171	2026-12-21	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Clara	Magasin	5	18
+BPF-3179-172	2026-12-21	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Téléphone	3	169
+BPF-3179-173	2026-12-21	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-3179-174	2026-12-21	Coiffure L'instant	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-3179-175	2026-12-21	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Léa	Site web	3	12
+BPF-3179-176	2026-12-22	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-3179-177	2026-12-23	Coiffure L'instant	Caisson à tiroirs	Mobilier	Clara	Téléphone	3	119
+BPF-3179-178	2026-12-24	Optique Rousseau	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-3179-179	2026-12-25	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-3179-180	2026-12-27	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-3179-181	2026-12-27	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-3179-182	2026-12-27	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Théo	Magasin	3	169
+BPF-3179-183	2026-12-28	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Clara	Magasin	3	18
+BPF-3179-184	2026-12-29	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-3179-185	2026-12-30	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Site web	3	40
+BPF-3179-186	2026-12-30	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-3179-187	2026-12-31	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4

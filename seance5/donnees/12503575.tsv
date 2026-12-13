@@ -1,0 +1,172 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8761-001	2026-07-01	Crèche Les Petits Pas	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-8761-002	2026-07-01	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-8761-003	2026-07-02	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-8761-004	2026-07-02	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-8761-005	2026-07-04	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Yanis	Site web	3	159
+BPF-8761-006	2026-07-04	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-8761-007	2026-07-04	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-8761-008	2026-07-05	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-8761-009	2026-07-06	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-8761-010	2026-07-07	Garage Diallo Auto	Clavier sans fil	Informatique	Nadia	Magasin	1	40
+BPF-8761-011	2026-07-07	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-8761-012	2026-07-08	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Yanis	Site web	10	18
+BPF-8761-013	2026-07-09	Cabinet Haddad Conseil	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-8761-014	2026-07-13	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	5	4
+BPF-8761-015	2026-07-13	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-8761-016	2026-07-13	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	10	4
+BPF-8761-017	2026-07-13	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Fatou	Site web	5	18
+BPF-8761-018	2026-07-15	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-8761-019	2026-07-16	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	5	12
+BPF-8761-020	2026-07-16	Crèche Les Petits Pas	Clavier sans fil	Informatique	Mehdi	Téléphone	5	40
+BPF-8761-021	2026-07-18	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Fatou	Site web	1	18
+BPF-8761-022	2026-07-18	Menuiserie Bouzid	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8761-023	2026-07-21	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-8761-024	2026-07-23	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-8761-025	2026-07-25	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-8761-026	2026-07-26	Crèche Les Petits Pas	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-8761-027	2026-08-02	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-8761-028	2026-08-03	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Magasin	5	169
+BPF-8761-029	2026-08-03	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-8761-030	2026-08-07	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Yanis	Site web	20	7
+BPF-8761-031	2026-08-07	Crèche Les Petits Pas	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-8761-032	2026-08-07	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Yanis	Téléphone	5	5
+BPF-8761-033	2026-08-07	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-8761-034	2026-08-08	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Nadia	Site web	3	40
+BPF-8761-035	2026-08-09	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-8761-036	2026-08-09	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-8761-037	2026-08-10	Crèche Les Petits Pas	Clavier sans fil	Informatique	Mehdi	Site web	10	40
+BPF-8761-038	2026-08-11	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Nadia	Site web	2	18
+BPF-8761-039	2026-08-12	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Nadia	Magasin	30	7
+BPF-8761-040	2026-08-12	Crèche Les Petits Pas	Bureau droit	Mobilier	Mehdi	Téléphone	3	289
+BPF-8761-041	2026-08-12	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Site web	20	7
+BPF-8761-042	2026-08-14	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Nadia	Site web	20	7
+BPF-8761-043	2026-08-15	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-8761-044	2026-08-15	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Site web	20	7
+BPF-8761-045	2026-08-15	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	50	4
+BPF-8761-046	2026-08-16	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Nadia	Téléphone	1	40
+BPF-8761-047	2026-08-18	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-8761-048	2026-08-18	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	10	18
+BPF-8761-049	2026-08-20	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-8761-050	2026-08-21	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-8761-051	2026-08-21	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-8761-052	2026-08-21	Laboratoire Analyses Plus	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-8761-053	2026-08-21	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	4	18
+BPF-8761-054	2026-08-21	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-8761-055	2026-08-22	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-8761-056	2026-08-22	Crèche Les Petits Pas	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-8761-057	2026-08-23	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Yanis	Téléphone	10	40
+BPF-8761-058	2026-08-23	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	6	18
+BPF-8761-059	2026-08-23	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Mehdi	Magasin	4	159
+BPF-8761-060	2026-08-24	Restaurant Le Saint-Do	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-8761-061	2026-08-24	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	4	18
+BPF-8761-062	2026-08-25	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	40	4
+BPF-8761-063	2026-08-25	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	10	18
+BPF-8761-064	2026-08-26	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-8761-065	2026-08-27	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-8761-066	2026-08-28	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-8761-067	2026-08-29	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	10	18
+BPF-8761-068	2026-08-30	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-8761-069	2026-08-31	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-8761-070	2026-08-31	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-8761-071	2026-09-01	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Nadia	Site web	6	35
+BPF-8761-072	2026-09-04	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-8761-073	2026-09-04	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-8761-074	2026-09-06	Cabinet Haddad Conseil	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8761-075	2026-09-06	Taxi Plaine Express	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-8761-076	2026-09-06	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-8761-077	2026-09-06	Librairie Folies D'encre	Clavier sans fil	Informatique	Fatou	Téléphone	5	40
+BPF-8761-078	2026-09-06	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8761-079	2026-09-07	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	50	4
+BPF-8761-080	2026-09-08	Pharmacie De La Basilique	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-8761-081	2026-09-09	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-8761-082	2026-09-10	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-8761-083	2026-09-10	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Mehdi	Téléphone	6	35
+BPF-8761-084	2026-09-10	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-8761-085	2026-09-11	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	6	18
+BPF-8761-086	2026-09-16	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-8761-087	2026-09-17	Menuiserie Bouzid	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-8761-088	2026-09-19	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Nadia	Magasin	10	7
+BPF-8761-089	2026-09-19	Menuiserie Bouzid	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-8761-090	2026-09-21	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	10	18
+BPF-8761-091	2026-09-21	Agence Mercier Immobilier	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-8761-092	2026-09-21	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-8761-093	2026-09-22	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-8761-094	2026-09-26	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-8761-095	2026-09-27	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Site web	2	7
+BPF-8761-096	2026-09-27	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Yanis	Site web	20	5
+BPF-8761-097	2026-09-28	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-8761-098	2026-09-28	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-8761-099	2026-09-29	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Nadia	Site web	100	5
+BPF-8761-100	2026-09-29	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	1	18
+BPF-8761-101	2026-09-29	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-8761-102	2026-09-30	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-8761-103	2026-10-02	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Mehdi	Téléphone	5	5
+BPF-8761-104	2026-10-02	Crèche Les Petits Pas	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-8761-105	2026-10-06	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	2	18
+BPF-8761-106	2026-10-08	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-8761-107	2026-10-11	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-8761-108	2026-10-15	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Fatou	Magasin	8	40
+BPF-8761-109	2026-10-15	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Nadia	Magasin	5	40
+BPF-8761-110	2026-10-17	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-8761-111	2026-10-18	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Mehdi	Magasin	4	35
+BPF-8761-112	2026-10-19	Pharmacie De La Basilique	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-8761-113	2026-10-19	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Yanis	Magasin	25	5
+BPF-8761-114	2026-10-20	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	40	4
+BPF-8761-115	2026-10-23	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	4	18
+BPF-8761-116	2026-10-28	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	4	12
+BPF-8761-117	2026-10-30	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-8761-118	2026-10-31	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-8761-119	2026-11-02	Librairie Folies D'encre	Ramette papier A4	Papeterie	Yanis	Site web	25	5
+BPF-8761-120	2026-11-02	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Site web	2	18
+BPF-8761-121	2026-11-05	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-8761-122	2026-11-06	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-8761-123	2026-11-08	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Yanis	Site web	4	12
+BPF-8761-124	2026-11-08	Crèche Les Petits Pas	Clavier sans fil	Informatique	Nadia	Magasin	3	40
+BPF-8761-125	2026-11-09	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-8761-126	2026-11-10	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Yanis	Site web	5	5
+BPF-8761-127	2026-11-12	Taxi Plaine Express	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-8761-128	2026-11-13	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-8761-129	2026-11-14	Crèche Les Petits Pas	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-8761-130	2026-11-16	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-8761-131	2026-11-17	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	3	18
+BPF-8761-132	2026-11-18	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-8761-133	2026-11-18	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-8761-134	2026-11-19	Pharmacie De La Basilique	Clavier sans fil	Informatique	Mehdi	Magasin	8	40
+BPF-8761-135	2026-11-19	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Téléphone	4	159
+BPF-8761-136	2026-11-22	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-8761-137	2026-11-23	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-8761-138	2026-11-25	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-8761-139	2026-11-26	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-8761-140	2026-11-27	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Nadia	Magasin	20	7
+BPF-8761-141	2026-11-29	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-8761-142	2026-11-29	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Magasin	5	7
+BPF-8761-143	2026-11-30	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-8761-144	2026-11-30	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-8761-145	2026-12-01	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	2	18
+BPF-8761-146	2026-12-03	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-8761-147	2026-12-04	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	5	4
+BPF-8761-148	2026-12-04	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-8761-149	2026-12-04	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Fatou	Site web	4	18
+BPF-8761-150	2026-12-06	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-8761-151	2026-12-06	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-8761-152	2026-12-07	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-8761-153	2026-12-08	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-8761-154	2026-12-09	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Nadia	Téléphone	2	7
+BPF-8761-155	2026-12-09	Agence Mercier Immobilier	Clavier sans fil	Informatique	Mehdi	Site web	10	40
+BPF-8761-156	2026-12-10	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Mehdi	Magasin	3	40
+BPF-8761-157	2026-12-10	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	3	18
+BPF-8761-158	2026-12-10	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Yanis	Site web	4	12
+BPF-8761-159	2026-12-11	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-8761-160	2026-12-12	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	2	12
+BPF-8761-161	2026-12-12	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-8761-162	2026-12-13	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Site web	5	7
+BPF-8761-163	2026-12-14	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-8761-164	2026-12-17	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-8761-165	2026-12-18	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-8761-166	2026-12-21	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	10	4
+BPF-8761-167	2026-12-27	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-8761-168	2026-12-28	Librairie Folies D'encre	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-8761-169	2026-12-28	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Site web	1	18
+BPF-8761-170	2026-12-28	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-8761-171	2026-12-29	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12

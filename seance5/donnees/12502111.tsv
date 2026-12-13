@@ -1,0 +1,180 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1710-001	2026-07-03	Boulangerie Le Fournil	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-1710-002	2026-07-04	Transports Kaya	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-1710-003	2026-07-05	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Clara	Magasin	8	35
+BPF-1710-004	2026-07-06	Optique Rousseau	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-1710-005	2026-07-09	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-1710-006	2026-07-09	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-1710-007	2026-07-10	Transports Kaya	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1710-008	2026-07-10	Bureau D'études Lambert	Ramette papier A4	Papeterie	Clara	Téléphone	5	5
+BPF-1710-009	2026-07-12	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-1710-010	2026-07-14	Optique Rousseau	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-1710-011	2026-07-16	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-1710-012	2026-07-17	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-1710-013	2026-07-17	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-1710-014	2026-07-19	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-1710-015	2026-07-20	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Léa	Site web	2	7
+BPF-1710-016	2026-07-21	Crèche Les Petits Pas	Bureau droit	Mobilier	Léa	Site web	2	289
+BPF-1710-017	2026-07-22	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-1710-018	2026-07-22	Crèche Les Petits Pas	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-1710-019	2026-07-22	Optique Rousseau	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-1710-020	2026-07-27	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	1	12
+BPF-1710-021	2026-07-28	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	5	4
+BPF-1710-022	2026-07-29	Taxi Plaine Express	Clavier sans fil	Informatique	Fatou	Téléphone	10	40
+BPF-1710-023	2026-07-31	Auto-École Camara	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-1710-024	2026-08-03	Bureau D'études Lambert	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1710-025	2026-08-05	Bureau D'études Lambert	Clavier sans fil	Informatique	Fatou	Magasin	8	40
+BPF-1710-026	2026-08-06	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Site web	5	12
+BPF-1710-027	2026-08-08	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	5	4
+BPF-1710-028	2026-08-08	Transports Kaya	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-1710-029	2026-08-09	Optique Rousseau	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-1710-030	2026-08-10	Bureau D'études Lambert	Chaise de bureau	Mobilier	Clara	Magasin	4	159
+BPF-1710-031	2026-08-12	Ferreira Rénovation	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-1710-032	2026-08-15	Taxi Plaine Express	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-1710-033	2026-08-16	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-1710-034	2026-08-17	Taxi Plaine Express	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-1710-035	2026-08-17	Transports Kaya	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-1710-036	2026-08-18	Transports Kaya	Clavier sans fil	Informatique	Clara	Magasin	10	40
+BPF-1710-037	2026-08-23	Boulangerie Le Fournil	Clavier sans fil	Informatique	Fatou	Magasin	5	40
+BPF-1710-038	2026-08-24	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-1710-039	2026-08-27	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-1710-040	2026-08-28	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Clara	Téléphone	5	5
+BPF-1710-041	2026-08-29	Optique Rousseau	Écran 24 pouces	Informatique	Hugo	Site web	2	169
+BPF-1710-042	2026-08-30	Taxi Plaine Express	Clavier sans fil	Informatique	Léa	Téléphone	8	40
+BPF-1710-043	2026-08-30	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-1710-044	2026-08-30	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-1710-045	2026-08-31	Transports Kaya	Clavier sans fil	Informatique	Clara	Magasin	5	40
+BPF-1710-046	2026-09-01	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Léa	Site web	1	18
+BPF-1710-047	2026-09-02	Garage Diallo Auto	Écran 24 pouces	Informatique	Léa	Site web	5	169
+BPF-1710-048	2026-09-04	Transports Kaya	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-1710-049	2026-09-05	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Téléphone	5	7
+BPF-1710-050	2026-09-06	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	5	12
+BPF-1710-051	2026-09-10	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1710-052	2026-09-10	Auto-École Camara	Ramette papier A4	Papeterie	Fatou	Magasin	40	5
+BPF-1710-053	2026-09-11	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-1710-054	2026-09-11	Transports Kaya	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-1710-055	2026-09-12	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Hugo	Téléphone	50	5
+BPF-1710-056	2026-09-12	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-1710-057	2026-09-13	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-1710-058	2026-09-15	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-1710-059	2026-09-15	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-1710-060	2026-09-16	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-1710-061	2026-09-16	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-1710-062	2026-09-16	Boulangerie Le Fournil	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-1710-063	2026-09-17	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-1710-064	2026-09-18	Transports Kaya	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-1710-065	2026-09-18	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-1710-066	2026-09-18	Transports Kaya	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-1710-067	2026-09-19	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Site web	3	40
+BPF-1710-068	2026-09-20	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1710-069	2026-09-20	Optique Rousseau	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-1710-070	2026-09-22	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Léa	Site web	3	12
+BPF-1710-071	2026-09-23	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-1710-072	2026-09-23	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-1710-073	2026-09-23	Transports Kaya	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-1710-074	2026-09-24	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-1710-075	2026-09-25	Transports Kaya	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-1710-076	2026-09-25	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Hugo	Site web	2	7
+BPF-1710-077	2026-09-25	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	2	18
+BPF-1710-078	2026-09-25	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-1710-079	2026-09-27	Boulangerie Le Fournil	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1710-080	2026-09-28	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Site web	5	12
+BPF-1710-081	2026-09-29	Bureau D'études Lambert	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-1710-082	2026-09-29	Bureau D'études Lambert	Clavier sans fil	Informatique	Fatou	Magasin	3	40
+BPF-1710-083	2026-10-01	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-1710-084	2026-10-02	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-1710-085	2026-10-03	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-1710-086	2026-10-03	Auto-École Camara	Clavier sans fil	Informatique	Léa	Site web	1	40
+BPF-1710-087	2026-10-04	Transports Kaya	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-1710-088	2026-10-06	Crèche Les Petits Pas	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1710-089	2026-10-06	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-1710-090	2026-10-08	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-1710-091	2026-10-08	Crèche Les Petits Pas	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-1710-092	2026-10-11	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Magasin	5	5
+BPF-1710-093	2026-10-11	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Magasin	10	12
+BPF-1710-094	2026-10-11	Optique Rousseau	Clavier sans fil	Informatique	Hugo	Site web	10	40
+BPF-1710-095	2026-10-12	Transports Kaya	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-1710-096	2026-10-14	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-1710-097	2026-10-15	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-1710-098	2026-10-15	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-1710-099	2026-10-16	Garage Diallo Auto	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-1710-100	2026-10-16	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	5	12
+BPF-1710-101	2026-10-16	Menuiserie Bouzid	Chaise de bureau	Mobilier	Clara	Magasin	1	159
+BPF-1710-102	2026-10-16	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-1710-103	2026-10-16	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Site web	5	169
+BPF-1710-104	2026-10-16	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-1710-105	2026-10-18	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	1	18
+BPF-1710-106	2026-10-18	Taxi Plaine Express	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-1710-107	2026-10-19	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-1710-108	2026-10-19	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-1710-109	2026-10-20	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-1710-110	2026-10-22	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-1710-111	2026-10-22	Crèche Les Petits Pas	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-1710-112	2026-10-22	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-1710-113	2026-10-23	Taxi Plaine Express	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-1710-114	2026-10-24	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	4	18
+BPF-1710-115	2026-10-24	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Téléphone	3	119
+BPF-1710-116	2026-10-25	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Site web	1	12
+BPF-1710-117	2026-10-27	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	1	12
+BPF-1710-118	2026-10-29	Bureau D'études Lambert	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-1710-119	2026-10-29	Transports Kaya	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-1710-120	2026-10-31	Garage Diallo Auto	Bureau droit	Mobilier	Léa	Magasin	3	289
+BPF-1710-121	2026-10-31	Bureau D'études Lambert	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-1710-122	2026-11-01	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-1710-123	2026-11-01	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Hugo	Site web	3	169
+BPF-1710-124	2026-11-02	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-1710-125	2026-11-02	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	1	12
+BPF-1710-126	2026-11-03	Fleurs Et Compagnie	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-1710-127	2026-11-03	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-1710-128	2026-11-05	Transports Kaya	Classeurs (lot de 10)	Papeterie	Clara	Site web	3	18
+BPF-1710-129	2026-11-06	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Clara	Téléphone	2	7
+BPF-1710-130	2026-11-07	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Hugo	Site web	4	119
+BPF-1710-131	2026-11-08	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-1710-132	2026-11-08	Garage Diallo Auto	Bureau droit	Mobilier	Clara	Magasin	3	289
+BPF-1710-133	2026-11-09	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-1710-134	2026-11-10	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-1710-135	2026-11-12	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	5	18
+BPF-1710-136	2026-11-12	Transports Kaya	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-1710-137	2026-11-14	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Hugo	Site web	4	119
+BPF-1710-138	2026-11-15	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-1710-139	2026-11-15	Fleurs Et Compagnie	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1710-140	2026-11-16	Optique Rousseau	Ramette papier A4	Papeterie	Hugo	Site web	40	5
+BPF-1710-141	2026-11-18	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Léa	Site web	5	5
+BPF-1710-142	2026-11-18	Transports Kaya	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	10	12
+BPF-1710-143	2026-11-20	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-1710-144	2026-11-23	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-1710-145	2026-11-23	Menuiserie Bouzid	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-1710-146	2026-11-23	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	1	12
+BPF-1710-147	2026-11-24	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-1710-148	2026-11-25	Transports Kaya	Caisson à tiroirs	Mobilier	Fatou	Site web	3	119
+BPF-1710-149	2026-11-26	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-1710-150	2026-11-26	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-1710-151	2026-11-26	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Hugo	Magasin	3	119
+BPF-1710-152	2026-11-28	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Léa	Site web	4	159
+BPF-1710-153	2026-11-29	Fleurs Et Compagnie	Bureau droit	Mobilier	Léa	Téléphone	3	289
+BPF-1710-154	2026-12-01	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-1710-155	2026-12-02	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-1710-156	2026-12-04	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-1710-157	2026-12-06	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-1710-158	2026-12-06	Ferreira Rénovation	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-1710-159	2026-12-08	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	1	12
+BPF-1710-160	2026-12-08	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Téléphone	100	5
+BPF-1710-161	2026-12-09	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-1710-162	2026-12-09	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-1710-163	2026-12-09	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Clara	Site web	1	12
+BPF-1710-164	2026-12-10	Auto-École Camara	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-1710-165	2026-12-14	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-1710-166	2026-12-17	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-1710-167	2026-12-18	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-1710-168	2026-12-18	Auto-École Camara	Ramette papier A4	Papeterie	Léa	Magasin	10	5
+BPF-1710-169	2026-12-18	Transports Kaya	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-1710-170	2026-12-20	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-1710-171	2026-12-20	Menuiserie Bouzid	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-1710-172	2026-12-21	Taxi Plaine Express	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1710-173	2026-12-22	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Site web	4	159
+BPF-1710-174	2026-12-24	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Clara	Site web	6	18
+BPF-1710-175	2026-12-27	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-1710-176	2026-12-30	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-1710-177	2026-12-30	Fleurs Et Compagnie	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-1710-178	2026-12-30	Optique Rousseau	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-1710-179	2026-12-31	Bureau D'études Lambert	Écran 24 pouces	Informatique	Hugo	Magasin	3	169

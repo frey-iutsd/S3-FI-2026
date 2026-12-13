@@ -1,0 +1,185 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1448-001	2026-07-01	Auto-École Camara	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-1448-002	2026-07-02	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-1448-003	2026-07-02	Crèche Les Petits Pas	Clavier sans fil	Informatique	Yanis	Magasin	2	40
+BPF-1448-004	2026-07-02	Pharmacie De La Basilique	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-1448-005	2026-07-04	Transports Kaya	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-1448-006	2026-07-05	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	10	4
+BPF-1448-007	2026-07-06	Pressing Moderne	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-1448-008	2026-07-07	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Téléphone	5	7
+BPF-1448-009	2026-07-08	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-1448-010	2026-07-08	Pressing Moderne	Ramette papier A4	Papeterie	Clara	Magasin	25	5
+BPF-1448-011	2026-07-09	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Yanis	Site web	1	12
+BPF-1448-012	2026-07-09	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Léa	Téléphone	1	159
+BPF-1448-013	2026-07-10	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1448-014	2026-07-10	Pressing Moderne	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-1448-015	2026-07-11	Transports Kaya	Ramette papier A4	Papeterie	Clara	Site web	100	5
+BPF-1448-016	2026-07-11	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Clara	Téléphone	4	159
+BPF-1448-017	2026-07-12	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-1448-018	2026-07-13	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Yanis	Site web	8	35
+BPF-1448-019	2026-07-13	Crèche Les Petits Pas	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-1448-020	2026-07-14	Auto-École Camara	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-1448-021	2026-07-15	Transports Kaya	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-1448-022	2026-07-16	Transports Kaya	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-1448-023	2026-07-16	Transports Kaya	Ramette papier A4	Papeterie	Théo	Téléphone	10	5
+BPF-1448-024	2026-07-18	Pressing Moderne	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-1448-025	2026-07-18	Agence Mercier Immobilier	Clavier sans fil	Informatique	Théo	Magasin	5	40
+BPF-1448-026	2026-07-20	Pressing Moderne	Ramette papier A4	Papeterie	Yanis	Site web	20	5
+BPF-1448-027	2026-07-21	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-1448-028	2026-07-21	Transports Kaya	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-1448-029	2026-07-21	Transports Kaya	Cartouche d'encre	Informatique	Yanis	Magasin	4	35
+BPF-1448-030	2026-07-22	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Léa	Site web	5	7
+BPF-1448-031	2026-07-22	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-1448-032	2026-07-23	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-1448-033	2026-07-24	Pressing Moderne	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-1448-034	2026-07-24	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-1448-035	2026-07-24	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Théo	Téléphone	100	5
+BPF-1448-036	2026-07-24	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Magasin	30	7
+BPF-1448-037	2026-07-24	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-1448-038	2026-07-27	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Théo	Téléphone	4	159
+BPF-1448-039	2026-07-30	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-1448-040	2026-07-30	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Léa	Téléphone	40	5
+BPF-1448-041	2026-07-31	Pressing Moderne	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-1448-042	2026-08-01	Transports Kaya	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-1448-043	2026-08-01	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	5	12
+BPF-1448-044	2026-08-02	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-1448-045	2026-08-04	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-1448-046	2026-08-06	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-1448-047	2026-08-06	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-1448-048	2026-08-07	Pharmacie De La Basilique	Clavier sans fil	Informatique	Théo	Téléphone	10	40
+BPF-1448-049	2026-08-08	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	3	12
+BPF-1448-050	2026-08-09	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Site web	3	12
+BPF-1448-051	2026-08-09	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	5	4
+BPF-1448-052	2026-08-09	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	5	12
+BPF-1448-053	2026-08-11	Pressing Moderne	Lingettes nettoyantes	Entretien	Léa	Téléphone	5	7
+BPF-1448-054	2026-08-12	Transports Kaya	Lingettes nettoyantes	Entretien	Clara	Site web	2	7
+BPF-1448-055	2026-08-13	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Léa	Site web	30	7
+BPF-1448-056	2026-08-13	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Téléphone	3	159
+BPF-1448-057	2026-08-13	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	3	18
+BPF-1448-058	2026-08-14	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Clara	Site web	3	12
+BPF-1448-059	2026-08-15	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Théo	Site web	3	159
+BPF-1448-060	2026-08-16	Pressing Moderne	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-1448-061	2026-08-16	Pressing Moderne	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-1448-062	2026-08-17	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Clara	Téléphone	6	159
+BPF-1448-063	2026-08-18	Pharmacie De La Basilique	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-1448-064	2026-08-18	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-1448-065	2026-08-21	Bureau D'études Lambert	Cartouche d'encre	Informatique	Clara	Site web	1	35
+BPF-1448-066	2026-08-21	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	50	4
+BPF-1448-067	2026-08-22	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Téléphone	8	40
+BPF-1448-068	2026-08-22	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	20	4
+BPF-1448-069	2026-08-23	Transports Kaya	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-1448-070	2026-08-24	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-1448-071	2026-08-24	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-1448-072	2026-08-26	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Clara	Site web	10	5
+BPF-1448-073	2026-08-28	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Léa	Site web	3	159
+BPF-1448-074	2026-08-30	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Yanis	Site web	10	40
+BPF-1448-075	2026-08-31	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Yanis	Site web	1	12
+BPF-1448-076	2026-08-31	Transports Kaya	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-1448-077	2026-09-03	Pressing Moderne	Écran 24 pouces	Informatique	Théo	Magasin	2	169
+BPF-1448-078	2026-09-05	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Yanis	Site web	5	169
+BPF-1448-079	2026-09-05	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Site web	4	12
+BPF-1448-080	2026-09-05	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-1448-081	2026-09-06	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-1448-082	2026-09-08	Pressing Moderne	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1448-083	2026-09-09	Pressing Moderne	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-1448-084	2026-09-09	Taxi Plaine Express	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-1448-085	2026-09-09	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1448-086	2026-09-10	Crèche Les Petits Pas	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-1448-087	2026-09-11	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-1448-088	2026-09-13	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Magasin	3	159
+BPF-1448-089	2026-09-13	Bureau D'études Lambert	Clavier sans fil	Informatique	Léa	Site web	5	40
+BPF-1448-090	2026-09-16	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Théo	Téléphone	50	5
+BPF-1448-091	2026-09-16	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Clara	Site web	2	7
+BPF-1448-092	2026-09-17	Transports Kaya	Stylos (boîte de 50)	Papeterie	Théo	Magasin	5	12
+BPF-1448-093	2026-09-24	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Yanis	Site web	1	18
+BPF-1448-094	2026-09-27	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Théo	Téléphone	40	5
+BPF-1448-095	2026-09-27	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	10	12
+BPF-1448-096	2026-09-28	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Léa	Téléphone	5	5
+BPF-1448-097	2026-09-29	Transports Kaya	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-1448-098	2026-09-29	Pressing Moderne	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-1448-099	2026-10-01	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-1448-100	2026-10-04	Bureau D'études Lambert	Écran 24 pouces	Informatique	Yanis	Site web	5	169
+BPF-1448-101	2026-10-04	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Théo	Magasin	30	7
+BPF-1448-102	2026-10-06	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-1448-103	2026-10-06	Pressing Moderne	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1448-104	2026-10-08	Crèche Les Petits Pas	Clavier sans fil	Informatique	Théo	Site web	5	40
+BPF-1448-105	2026-10-09	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-1448-106	2026-10-09	Bureau D'études Lambert	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-1448-107	2026-10-10	Transports Kaya	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	10	12
+BPF-1448-108	2026-10-11	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-1448-109	2026-10-13	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-1448-110	2026-10-13	Transports Kaya	Bureau droit	Mobilier	Yanis	Téléphone	3	289
+BPF-1448-111	2026-10-14	Bureau D'études Lambert	Chaise de bureau	Mobilier	Clara	Magasin	3	159
+BPF-1448-112	2026-10-15	Auto-École Camara	Clavier sans fil	Informatique	Yanis	Site web	5	40
+BPF-1448-113	2026-10-16	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Yanis	Site web	10	12
+BPF-1448-114	2026-10-17	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Théo	Téléphone	4	159
+BPF-1448-115	2026-10-17	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-1448-116	2026-10-19	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Clara	Magasin	1	18
+BPF-1448-117	2026-10-19	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-1448-118	2026-10-19	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Théo	Téléphone	50	5
+BPF-1448-119	2026-10-25	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-1448-120	2026-10-26	Imprimerie Du Stade	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-1448-121	2026-10-26	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	5	12
+BPF-1448-122	2026-10-26	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-1448-123	2026-10-28	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-1448-124	2026-10-29	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Yanis	Téléphone	6	35
+BPF-1448-125	2026-10-31	Transports Kaya	Stylos (boîte de 50)	Papeterie	Léa	Magasin	10	12
+BPF-1448-126	2026-11-03	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Léa	Site web	6	18
+BPF-1448-127	2026-11-03	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-1448-128	2026-11-03	Pressing Moderne	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-1448-129	2026-11-03	Imprimerie Du Stade	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-1448-130	2026-11-04	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Yanis	Site web	3	18
+BPF-1448-131	2026-11-05	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Clara	Magasin	6	159
+BPF-1448-132	2026-11-06	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Théo	Téléphone	20	7
+BPF-1448-133	2026-11-06	Pressing Moderne	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-1448-134	2026-11-08	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	10	18
+BPF-1448-135	2026-11-09	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-1448-136	2026-11-09	Taxi Plaine Express	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-1448-137	2026-11-09	Pressing Moderne	Lingettes nettoyantes	Entretien	Léa	Téléphone	5	7
+BPF-1448-138	2026-11-10	Pressing Moderne	Chaise de bureau	Mobilier	Théo	Téléphone	4	159
+BPF-1448-139	2026-11-10	Pressing Moderne	Ramette papier A4	Papeterie	Clara	Téléphone	50	5
+BPF-1448-140	2026-11-10	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Léa	Magasin	30	7
+BPF-1448-141	2026-11-10	Auto-École Camara	Ramette papier A4	Papeterie	Théo	Téléphone	10	5
+BPF-1448-142	2026-11-12	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-1448-143	2026-11-12	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Clara	Site web	6	18
+BPF-1448-144	2026-11-14	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Léa	Site web	1	119
+BPF-1448-145	2026-11-15	Imprimerie Du Stade	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1448-146	2026-11-15	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-1448-147	2026-11-16	Transports Kaya	Cartouche d'encre	Informatique	Léa	Magasin	6	35
+BPF-1448-148	2026-11-19	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-1448-149	2026-11-19	Transports Kaya	Ramette papier A4	Papeterie	Yanis	Magasin	5	5
+BPF-1448-150	2026-11-20	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	10	4
+BPF-1448-151	2026-11-22	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-1448-152	2026-11-22	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Léa	Site web	1	35
+BPF-1448-153	2026-11-23	Transports Kaya	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-1448-154	2026-11-24	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	5	4
+BPF-1448-155	2026-11-25	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-1448-156	2026-11-26	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-1448-157	2026-11-26	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-1448-158	2026-11-27	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-1448-159	2026-11-28	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-1448-160	2026-11-28	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-1448-161	2026-11-28	Cabinet Haddad Conseil	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-1448-162	2026-11-29	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Théo	Téléphone	2	40
+BPF-1448-163	2026-12-02	Pressing Moderne	Clavier sans fil	Informatique	Théo	Téléphone	10	40
+BPF-1448-164	2026-12-06	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-1448-165	2026-12-06	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Clara	Magasin	5	18
+BPF-1448-166	2026-12-07	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-1448-167	2026-12-07	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Clara	Site web	2	18
+BPF-1448-168	2026-12-10	Taxi Plaine Express	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-1448-169	2026-12-11	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-1448-170	2026-12-11	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-1448-171	2026-12-19	Pressing Moderne	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-1448-172	2026-12-19	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-1448-173	2026-12-20	Bureau D'études Lambert	Ramette papier A4	Papeterie	Théo	Site web	100	5
+BPF-1448-174	2026-12-21	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Léa	Téléphone	100	5
+BPF-1448-175	2026-12-21	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	10	18
+BPF-1448-176	2026-12-23	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Clara	Site web	4	12
+BPF-1448-177	2026-12-24	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-1448-178	2026-12-24	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-1448-179	2026-12-25	Transports Kaya	Clavier sans fil	Informatique	Théo	Téléphone	10	40
+BPF-1448-180	2026-12-27	Transports Kaya	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-1448-181	2026-12-27	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-1448-182	2026-12-29	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Yanis	Site web	4	119
+BPF-1448-183	2026-12-31	Pressing Moderne	Clavier sans fil	Informatique	Yanis	Site web	8	40
+BPF-1448-184	2026-12-31	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	5	4

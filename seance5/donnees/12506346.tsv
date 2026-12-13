@@ -1,0 +1,186 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1538-001	2026-07-01	Coiffure L'instant	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-1538-002	2026-07-01	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-1538-003	2026-07-02	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-1538-004	2026-07-04	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-1538-005	2026-07-05	Optique Rousseau	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-1538-006	2026-07-07	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-1538-007	2026-07-07	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Hugo	Site web	5	12
+BPF-1538-008	2026-07-07	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Mehdi	Magasin	5	7
+BPF-1538-009	2026-07-07	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-1538-010	2026-07-08	Taxi Plaine Express	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-1538-011	2026-07-08	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-1538-012	2026-07-09	Transports Kaya	Classeurs (lot de 10)	Papeterie	Théo	Magasin	6	18
+BPF-1538-013	2026-07-10	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Théo	Site web	1	18
+BPF-1538-014	2026-07-13	Optique Rousseau	Clavier sans fil	Informatique	Théo	Magasin	10	40
+BPF-1538-015	2026-07-13	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-1538-016	2026-07-13	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	3	18
+BPF-1538-017	2026-07-14	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-1538-018	2026-07-21	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-1538-019	2026-07-23	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-1538-020	2026-07-25	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-1538-021	2026-07-26	Transports Kaya	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	10	18
+BPF-1538-022	2026-07-27	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-1538-023	2026-07-27	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Site web	3	159
+BPF-1538-024	2026-07-28	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-1538-025	2026-07-31	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-1538-026	2026-08-01	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Théo	Magasin	2	7
+BPF-1538-027	2026-08-02	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-1538-028	2026-08-03	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Théo	Magasin	5	12
+BPF-1538-029	2026-08-04	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Théo	Magasin	20	5
+BPF-1538-030	2026-08-05	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Site web	40	5
+BPF-1538-031	2026-08-05	Transports Kaya	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-1538-032	2026-08-06	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-1538-033	2026-08-07	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-1538-034	2026-08-07	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	10	12
+BPF-1538-035	2026-08-09	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Théo	Site web	3	12
+BPF-1538-036	2026-08-11	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-1538-037	2026-08-13	Taxi Plaine Express	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-1538-038	2026-08-14	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-1538-039	2026-08-15	Auto-École Camara	Cartouche d'encre	Informatique	Hugo	Magasin	6	35
+BPF-1538-040	2026-08-15	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	4	12
+BPF-1538-041	2026-08-17	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-1538-042	2026-08-17	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-1538-043	2026-08-18	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	10	12
+BPF-1538-044	2026-08-18	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-1538-045	2026-08-20	Coiffure L'instant	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-1538-046	2026-08-20	Auto-École Camara	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-1538-047	2026-08-21	Crèche Les Petits Pas	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-1538-048	2026-08-21	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-1538-049	2026-08-22	Auto-École Camara	Lingettes nettoyantes	Entretien	Fatou	Téléphone	20	7
+BPF-1538-050	2026-08-22	Auto-École Camara	Ramette papier A4	Papeterie	Fatou	Magasin	50	5
+BPF-1538-051	2026-08-23	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-1538-052	2026-08-25	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-1538-053	2026-08-25	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-1538-054	2026-08-25	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Magasin	40	5
+BPF-1538-055	2026-08-29	Coiffure L'instant	Écran 24 pouces	Informatique	Théo	Site web	1	169
+BPF-1538-056	2026-08-31	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-1538-057	2026-08-31	Taxi Plaine Express	Cartouche d'encre	Informatique	Théo	Site web	8	35
+BPF-1538-058	2026-08-31	Ferreira Rénovation	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-1538-059	2026-09-02	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-1538-060	2026-09-05	Pressing Moderne	Lingettes nettoyantes	Entretien	Hugo	Téléphone	10	7
+BPF-1538-061	2026-09-05	Ferreira Rénovation	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-1538-062	2026-09-08	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	1	18
+BPF-1538-063	2026-09-08	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-1538-064	2026-09-08	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-1538-065	2026-09-10	Coiffure L'instant	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-1538-066	2026-09-10	Taxi Plaine Express	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-1538-067	2026-09-12	Auto-École Camara	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-1538-068	2026-09-12	Auto-École Camara	Clavier sans fil	Informatique	Mehdi	Site web	2	40
+BPF-1538-069	2026-09-13	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	40	4
+BPF-1538-070	2026-09-14	Coiffure L'instant	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-1538-071	2026-09-14	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-1538-072	2026-09-15	Boulangerie Le Fournil	Clavier sans fil	Informatique	Mehdi	Site web	10	40
+BPF-1538-073	2026-09-15	Auto-École Camara	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-1538-074	2026-09-16	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-1538-075	2026-09-17	Transports Kaya	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-1538-076	2026-09-17	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-1538-077	2026-09-18	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-1538-078	2026-09-19	Taxi Plaine Express	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-1538-079	2026-09-19	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-1538-080	2026-09-19	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Magasin	6	35
+BPF-1538-081	2026-09-20	Auto-École Camara	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-1538-082	2026-09-20	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-1538-083	2026-09-23	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-1538-084	2026-09-24	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	2	18
+BPF-1538-085	2026-09-24	Taxi Plaine Express	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-1538-086	2026-09-29	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Mehdi	Site web	30	7
+BPF-1538-087	2026-10-01	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-1538-088	2026-10-02	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-1538-089	2026-10-04	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-1538-090	2026-10-05	Optique Rousseau	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-1538-091	2026-10-05	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-1538-092	2026-10-05	Auto-École Camara	Cartouche d'encre	Informatique	Mehdi	Téléphone	6	35
+BPF-1538-093	2026-10-06	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Théo	Site web	30	7
+BPF-1538-094	2026-10-07	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-1538-095	2026-10-07	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	1	18
+BPF-1538-096	2026-10-07	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-1538-097	2026-10-07	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1538-098	2026-10-09	Crèche Les Petits Pas	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-1538-099	2026-10-10	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Mehdi	Site web	2	40
+BPF-1538-100	2026-10-12	Auto-École Camara	Lingettes nettoyantes	Entretien	Hugo	Téléphone	2	7
+BPF-1538-101	2026-10-15	Auto-École Camara	Chaise de bureau	Mobilier	Hugo	Magasin	2	159
+BPF-1538-102	2026-10-15	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Téléphone	20	5
+BPF-1538-103	2026-10-16	Transports Kaya	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-1538-104	2026-10-16	Pressing Moderne	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-1538-105	2026-10-17	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-1538-106	2026-10-17	Auto-École Camara	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-1538-107	2026-10-18	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	1	12
+BPF-1538-108	2026-10-18	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Théo	Magasin	3	119
+BPF-1538-109	2026-10-21	Taxi Plaine Express	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-1538-110	2026-10-22	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Site web	25	5
+BPF-1538-111	2026-10-23	Transports Kaya	Caisson à tiroirs	Mobilier	Théo	Téléphone	3	119
+BPF-1538-112	2026-10-23	Transports Kaya	Ramette papier A4	Papeterie	Théo	Site web	50	5
+BPF-1538-113	2026-10-23	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-1538-114	2026-10-25	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-1538-115	2026-10-29	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-1538-116	2026-10-29	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-1538-117	2026-10-29	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-1538-118	2026-10-29	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-1538-119	2026-10-30	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-1538-120	2026-10-31	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-1538-121	2026-10-31	Boulangerie Le Fournil	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-1538-122	2026-11-01	Pressing Moderne	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-1538-123	2026-11-02	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-1538-124	2026-11-03	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	10	18
+BPF-1538-125	2026-11-04	Transports Kaya	Classeurs (lot de 10)	Papeterie	Théo	Magasin	5	18
+BPF-1538-126	2026-11-05	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-1538-127	2026-11-05	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Fatou	Téléphone	10	40
+BPF-1538-128	2026-11-06	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-1538-129	2026-11-07	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-1538-130	2026-11-07	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-1538-131	2026-11-08	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-1538-132	2026-11-08	Pressing Moderne	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-1538-133	2026-11-10	Crèche Les Petits Pas	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-1538-134	2026-11-10	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-1538-135	2026-11-12	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Mehdi	Magasin	4	119
+BPF-1538-136	2026-11-13	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Site web	6	35
+BPF-1538-137	2026-11-13	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-1538-138	2026-11-14	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-1538-139	2026-11-15	Taxi Plaine Express	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-1538-140	2026-11-15	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-1538-141	2026-11-15	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-1538-142	2026-11-15	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-1538-143	2026-11-17	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-1538-144	2026-11-18	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Théo	Site web	10	12
+BPF-1538-145	2026-11-18	Auto-École Camara	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-1538-146	2026-11-21	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	2	18
+BPF-1538-147	2026-11-21	Ferreira Rénovation	Clavier sans fil	Informatique	Théo	Téléphone	2	40
+BPF-1538-148	2026-11-22	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Hugo	Magasin	10	5
+BPF-1538-149	2026-11-24	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	10	18
+BPF-1538-150	2026-11-24	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Téléphone	5	40
+BPF-1538-151	2026-11-24	Optique Rousseau	Écran 24 pouces	Informatique	Théo	Magasin	1	169
+BPF-1538-152	2026-11-26	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	3	12
+BPF-1538-153	2026-11-29	Auto-École Camara	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-1538-154	2026-12-01	Ferreira Rénovation	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-1538-155	2026-12-01	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-1538-156	2026-12-04	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-1538-157	2026-12-05	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Mehdi	Site web	6	159
+BPF-1538-158	2026-12-05	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-1538-159	2026-12-05	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Hugo	Site web	3	18
+BPF-1538-160	2026-12-06	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-1538-161	2026-12-08	Transports Kaya	Caisson à tiroirs	Mobilier	Théo	Téléphone	2	119
+BPF-1538-162	2026-12-09	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-1538-163	2026-12-09	Restaurant Le Saint-Do	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-1538-164	2026-12-10	Optique Rousseau	Clavier sans fil	Informatique	Théo	Téléphone	3	40
+BPF-1538-165	2026-12-11	Transports Kaya	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	3	12
+BPF-1538-166	2026-12-12	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Mehdi	Téléphone	4	35
+BPF-1538-167	2026-12-13	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-1538-168	2026-12-16	Ferreira Rénovation	Chaise de bureau	Mobilier	Théo	Magasin	4	159
+BPF-1538-169	2026-12-17	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-1538-170	2026-12-17	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-1538-171	2026-12-18	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-1538-172	2026-12-19	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-1538-173	2026-12-19	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-1538-174	2026-12-19	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-1538-175	2026-12-20	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Mehdi	Site web	30	7
+BPF-1538-176	2026-12-22	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	3	12
+BPF-1538-177	2026-12-24	Taxi Plaine Express	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-1538-178	2026-12-26	Coiffure L'instant	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-1538-179	2026-12-27	Optique Rousseau	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-1538-180	2026-12-27	Transports Kaya	Clavier sans fil	Informatique	Hugo	Site web	8	40
+BPF-1538-181	2026-12-28	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Mehdi	Magasin	20	5
+BPF-1538-182	2026-12-29	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-1538-183	2026-12-30	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-1538-184	2026-12-31	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-1538-185	2026-12-31	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Fatou	Téléphone	2	40

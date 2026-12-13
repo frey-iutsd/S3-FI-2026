@@ -1,0 +1,167 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-5648-001	2026-07-01	Optique Rousseau	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-5648-002	2026-07-01	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-5648-003	2026-07-03	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-5648-004	2026-07-06	Optique Rousseau	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-5648-005	2026-07-06	Agence Mercier Immobilier	Clavier sans fil	Informatique	Nadia	Site web	8	40
+BPF-5648-006	2026-07-06	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	4	18
+BPF-5648-007	2026-07-07	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-5648-008	2026-07-10	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-5648-009	2026-07-11	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-5648-010	2026-07-12	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	4	18
+BPF-5648-011	2026-07-15	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-5648-012	2026-07-17	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-5648-013	2026-07-17	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-5648-014	2026-07-17	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	10	18
+BPF-5648-015	2026-07-18	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-5648-016	2026-07-19	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Téléphone	5	7
+BPF-5648-017	2026-07-21	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-5648-018	2026-07-24	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	3	18
+BPF-5648-019	2026-07-24	Pressing Moderne	Caisson à tiroirs	Mobilier	Yanis	Site web	4	119
+BPF-5648-020	2026-07-26	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-5648-021	2026-07-29	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-5648-022	2026-07-30	Boulangerie Le Fournil	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-5648-023	2026-08-02	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Nadia	Site web	6	18
+BPF-5648-024	2026-08-02	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	20	4
+BPF-5648-025	2026-08-02	Crèche Les Petits Pas	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-5648-026	2026-08-03	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-5648-027	2026-08-04	Pressing Moderne	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-5648-028	2026-08-04	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	40	4
+BPF-5648-029	2026-08-05	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-5648-030	2026-08-06	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-5648-031	2026-08-12	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-5648-032	2026-08-12	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-5648-033	2026-08-13	Menuiserie Bouzid	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-5648-034	2026-08-13	Librairie Folies D'encre	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-5648-035	2026-08-14	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Mehdi	Site web	30	7
+BPF-5648-036	2026-08-18	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-5648-037	2026-08-18	Menuiserie Bouzid	Cartouche d'encre	Informatique	Yanis	Magasin	6	35
+BPF-5648-038	2026-08-19	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	6	18
+BPF-5648-039	2026-08-19	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Nadia	Téléphone	2	7
+BPF-5648-040	2026-08-20	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-5648-041	2026-08-20	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-5648-042	2026-08-22	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	5	18
+BPF-5648-043	2026-08-25	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-5648-044	2026-08-26	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-5648-045	2026-08-26	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	10	4
+BPF-5648-046	2026-08-28	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	10	12
+BPF-5648-047	2026-08-30	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-5648-048	2026-09-01	Auto-École Camara	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-5648-049	2026-09-01	Librairie Folies D'encre	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-5648-050	2026-09-02	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-5648-051	2026-09-03	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-5648-052	2026-09-03	Pressing Moderne	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-5648-053	2026-09-03	Imprimerie Du Stade	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-5648-054	2026-09-03	Pressing Moderne	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-5648-055	2026-09-06	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-5648-056	2026-09-07	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-5648-057	2026-09-07	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-5648-058	2026-09-13	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-5648-059	2026-09-14	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-5648-060	2026-09-15	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Nadia	Téléphone	4	159
+BPF-5648-061	2026-09-15	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Mehdi	Téléphone	8	35
+BPF-5648-062	2026-09-17	Auto-École Camara	Clavier sans fil	Informatique	Nadia	Site web	8	40
+BPF-5648-063	2026-09-18	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-5648-064	2026-09-18	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Fatou	Site web	2	18
+BPF-5648-065	2026-09-19	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-5648-066	2026-09-19	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-5648-067	2026-09-20	Pressing Moderne	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-5648-068	2026-09-20	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-5648-069	2026-09-20	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Mehdi	Magasin	2	35
+BPF-5648-070	2026-09-20	Librairie Folies D'encre	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-5648-071	2026-09-22	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-5648-072	2026-09-23	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Nadia	Magasin	6	35
+BPF-5648-073	2026-09-23	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-5648-074	2026-09-23	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	4	18
+BPF-5648-075	2026-09-25	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	4	159
+BPF-5648-076	2026-09-26	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-5648-077	2026-09-28	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-5648-078	2026-09-28	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Téléphone	3	159
+BPF-5648-079	2026-09-29	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-5648-080	2026-09-29	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-5648-081	2026-09-30	Auto-École Camara	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-5648-082	2026-10-01	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-5648-083	2026-10-01	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-5648-084	2026-10-03	Librairie Folies D'encre	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-5648-085	2026-10-03	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	2	18
+BPF-5648-086	2026-10-04	Imprimerie Du Stade	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-5648-087	2026-10-04	Librairie Folies D'encre	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-5648-088	2026-10-06	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-5648-089	2026-10-06	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-5648-090	2026-10-06	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-5648-091	2026-10-07	Imprimerie Du Stade	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-5648-092	2026-10-07	Optique Rousseau	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35
+BPF-5648-093	2026-10-09	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Yanis	Site web	2	18
+BPF-5648-094	2026-10-09	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-5648-095	2026-10-10	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-5648-096	2026-10-11	Imprimerie Du Stade	Ramette papier A4	Papeterie	Fatou	Magasin	100	5
+BPF-5648-097	2026-10-11	Menuiserie Bouzid	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-5648-098	2026-10-11	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-5648-099	2026-10-11	Pressing Moderne	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-5648-100	2026-10-11	Auto-École Camara	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-5648-101	2026-10-13	Pressing Moderne	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-5648-102	2026-10-13	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Yanis	Magasin	10	5
+BPF-5648-103	2026-10-13	Librairie Folies D'encre	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-5648-104	2026-10-14	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	4	12
+BPF-5648-105	2026-10-14	Imprimerie Du Stade	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-5648-106	2026-10-14	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-5648-107	2026-10-15	Pressing Moderne	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-5648-108	2026-10-15	Optique Rousseau	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-5648-109	2026-10-16	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	2	18
+BPF-5648-110	2026-10-16	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-5648-111	2026-10-17	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	5	4
+BPF-5648-112	2026-10-18	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	2	18
+BPF-5648-113	2026-10-18	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-5648-114	2026-10-19	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-5648-115	2026-10-20	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-5648-116	2026-10-21	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-5648-117	2026-10-22	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Fatou	Téléphone	20	5
+BPF-5648-118	2026-10-23	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-5648-119	2026-10-23	Librairie Folies D'encre	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-5648-120	2026-10-23	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Yanis	Site web	3	119
+BPF-5648-121	2026-10-24	Librairie Folies D'encre	Ramette papier A4	Papeterie	Fatou	Magasin	50	5
+BPF-5648-122	2026-10-24	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Yanis	Site web	1	35
+BPF-5648-123	2026-10-25	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-5648-124	2026-10-25	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Téléphone	5	169
+BPF-5648-125	2026-10-25	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	4	18
+BPF-5648-126	2026-10-28	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-5648-127	2026-10-28	Optique Rousseau	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-5648-128	2026-10-30	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-5648-129	2026-11-03	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	10	4
+BPF-5648-130	2026-11-04	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-5648-131	2026-11-05	Imprimerie Du Stade	Clavier sans fil	Informatique	Mehdi	Téléphone	1	40
+BPF-5648-132	2026-11-06	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-5648-133	2026-11-07	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	2	18
+BPF-5648-134	2026-11-07	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-5648-135	2026-11-07	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Nadia	Magasin	10	7
+BPF-5648-136	2026-11-10	Pressing Moderne	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-5648-137	2026-11-11	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Téléphone	30	7
+BPF-5648-138	2026-11-12	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-5648-139	2026-11-16	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-5648-140	2026-11-16	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	5	18
+BPF-5648-141	2026-11-17	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-5648-142	2026-11-18	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Nadia	Site web	4	18
+BPF-5648-143	2026-11-19	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	10	12
+BPF-5648-144	2026-11-20	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Téléphone	3	159
+BPF-5648-145	2026-11-20	Auto-École Camara	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-5648-146	2026-11-20	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-5648-147	2026-11-22	Agence Mercier Immobilier	Clavier sans fil	Informatique	Fatou	Site web	8	40
+BPF-5648-148	2026-11-23	Imprimerie Du Stade	Cartouche d'encre	Informatique	Fatou	Magasin	8	35
+BPF-5648-149	2026-11-25	Pressing Moderne	Ramette papier A4	Papeterie	Mehdi	Magasin	5	5
+BPF-5648-150	2026-11-28	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	10	18
+BPF-5648-151	2026-11-30	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-5648-152	2026-12-02	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35
+BPF-5648-153	2026-12-04	Agence Mercier Immobilier	Clavier sans fil	Informatique	Mehdi	Magasin	8	40
+BPF-5648-154	2026-12-06	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-5648-155	2026-12-06	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	10	18
+BPF-5648-156	2026-12-08	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	6	18
+BPF-5648-157	2026-12-11	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	4	12
+BPF-5648-158	2026-12-11	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Site web	1	18
+BPF-5648-159	2026-12-13	Librairie Folies D'encre	Ramette papier A4	Papeterie	Yanis	Site web	50	5
+BPF-5648-160	2026-12-16	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-5648-161	2026-12-26	Crèche Les Petits Pas	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-5648-162	2026-12-26	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-5648-163	2026-12-27	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-5648-164	2026-12-29	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-5648-165	2026-12-31	Auto-École Camara	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-5648-166	2026-12-31	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159

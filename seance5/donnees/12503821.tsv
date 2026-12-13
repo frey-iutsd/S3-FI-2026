@@ -1,0 +1,184 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8595-001	2026-07-03	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-8595-002	2026-07-03	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Léa	Magasin	4	35
+BPF-8595-003	2026-07-04	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-8595-004	2026-07-05	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-8595-005	2026-07-10	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-8595-006	2026-07-12	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Site web	4	119
+BPF-8595-007	2026-07-13	Coiffure L'instant	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-8595-008	2026-07-14	Taxi Plaine Express	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-8595-009	2026-07-16	Optique Rousseau	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-8595-010	2026-07-19	Ferreira Rénovation	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-8595-011	2026-07-19	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Yanis	Magasin	10	40
+BPF-8595-012	2026-07-19	Optique Rousseau	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-8595-013	2026-07-20	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-8595-014	2026-07-21	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Mehdi	Magasin	4	159
+BPF-8595-015	2026-07-21	Garage Diallo Auto	Ramette papier A4	Papeterie	Mehdi	Magasin	5	5
+BPF-8595-016	2026-07-24	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	2	18
+BPF-8595-017	2026-07-24	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	2	18
+BPF-8595-018	2026-07-26	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-8595-019	2026-07-26	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Nadia	Site web	2	18
+BPF-8595-020	2026-07-26	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Nadia	Site web	2	7
+BPF-8595-021	2026-07-26	Coiffure L'instant	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-8595-022	2026-07-28	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-8595-023	2026-07-29	Ferreira Rénovation	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-8595-024	2026-07-30	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Yanis	Magasin	50	5
+BPF-8595-025	2026-07-30	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-8595-026	2026-07-30	Menuiserie Bouzid	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8595-027	2026-07-31	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-8595-028	2026-08-01	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Site web	3	12
+BPF-8595-029	2026-08-01	Taxi Plaine Express	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-8595-030	2026-08-04	Librairie Folies D'encre	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-8595-031	2026-08-07	Menuiserie Bouzid	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-8595-032	2026-08-09	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-8595-033	2026-08-09	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-8595-034	2026-08-11	Fleurs Et Compagnie	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-8595-035	2026-08-12	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Yanis	Site web	100	5
+BPF-8595-036	2026-08-13	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Léa	Téléphone	20	7
+BPF-8595-037	2026-08-14	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Site web	4	159
+BPF-8595-038	2026-08-15	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Yanis	Magasin	4	35
+BPF-8595-039	2026-08-15	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Yanis	Site web	8	35
+BPF-8595-040	2026-08-17	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-8595-041	2026-08-18	Librairie Folies D'encre	Cartouche d'encre	Informatique	Nadia	Site web	8	35
+BPF-8595-042	2026-08-18	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Téléphone	4	35
+BPF-8595-043	2026-08-19	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-8595-044	2026-08-21	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Léa	Téléphone	1	35
+BPF-8595-045	2026-08-21	Taxi Plaine Express	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-8595-046	2026-08-24	Menuiserie Bouzid	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-8595-047	2026-08-25	Agence Mercier Immobilier	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-8595-048	2026-08-25	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-8595-049	2026-08-25	Optique Rousseau	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-8595-050	2026-08-26	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-8595-051	2026-08-27	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-8595-052	2026-08-28	Optique Rousseau	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-8595-053	2026-08-29	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-8595-054	2026-08-30	Hôtel Les Tilleuls	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-8595-055	2026-08-31	Taxi Plaine Express	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-8595-056	2026-08-31	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Site web	4	18
+BPF-8595-057	2026-09-01	Garage Diallo Auto	Clavier sans fil	Informatique	Yanis	Téléphone	2	40
+BPF-8595-058	2026-09-02	Optique Rousseau	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-8595-059	2026-09-02	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	10	12
+BPF-8595-060	2026-09-03	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-8595-061	2026-09-04	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	40	4
+BPF-8595-062	2026-09-05	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Nadia	Téléphone	2	7
+BPF-8595-063	2026-09-06	Optique Rousseau	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-8595-064	2026-09-07	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-8595-065	2026-09-07	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	10	18
+BPF-8595-066	2026-09-08	Coiffure L'instant	Cartouche d'encre	Informatique	Yanis	Site web	6	35
+BPF-8595-067	2026-09-10	Pressing Moderne	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-8595-068	2026-09-10	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-8595-069	2026-09-10	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Léa	Site web	5	12
+BPF-8595-070	2026-09-14	Librairie Folies D'encre	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-8595-071	2026-09-15	Hôtel Les Tilleuls	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-8595-072	2026-09-17	Pressing Moderne	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-8595-073	2026-09-21	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Yanis	Site web	3	119
+BPF-8595-074	2026-09-22	Optique Rousseau	Clavier sans fil	Informatique	Léa	Site web	5	40
+BPF-8595-075	2026-09-22	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	6	159
+BPF-8595-076	2026-09-23	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Yanis	Magasin	10	5
+BPF-8595-077	2026-09-24	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-8595-078	2026-09-24	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Yanis	Site web	6	18
+BPF-8595-079	2026-09-25	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-8595-080	2026-09-25	Menuiserie Bouzid	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-8595-081	2026-09-26	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-8595-082	2026-09-27	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4
+BPF-8595-083	2026-09-28	Pressing Moderne	Cartouche d'encre	Informatique	Nadia	Site web	4	35
+BPF-8595-084	2026-09-28	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Téléphone	100	5
+BPF-8595-085	2026-09-29	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-8595-086	2026-09-29	Menuiserie Bouzid	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-8595-087	2026-09-30	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	3	18
+BPF-8595-088	2026-10-01	Coiffure L'instant	Cartouche d'encre	Informatique	Yanis	Téléphone	1	35
+BPF-8595-089	2026-10-01	Pressing Moderne	Lingettes nettoyantes	Entretien	Léa	Site web	20	7
+BPF-8595-090	2026-10-02	Pressing Moderne	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-8595-091	2026-10-03	Ferreira Rénovation	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-8595-092	2026-10-07	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-8595-093	2026-10-07	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-8595-094	2026-10-08	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Nadia	Site web	5	7
+BPF-8595-095	2026-10-10	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-8595-096	2026-10-11	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Magasin	30	7
+BPF-8595-097	2026-10-12	Menuiserie Bouzid	Clavier sans fil	Informatique	Nadia	Téléphone	3	40
+BPF-8595-098	2026-10-13	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	3	18
+BPF-8595-099	2026-10-14	Optique Rousseau	Clavier sans fil	Informatique	Yanis	Magasin	2	40
+BPF-8595-100	2026-10-14	Menuiserie Bouzid	Chaise de bureau	Mobilier	Yanis	Magasin	4	159
+BPF-8595-101	2026-10-14	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	20	4
+BPF-8595-102	2026-10-16	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	5	4
+BPF-8595-103	2026-10-17	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-8595-104	2026-10-20	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	10	18
+BPF-8595-105	2026-10-20	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	4	12
+BPF-8595-106	2026-10-21	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Léa	Site web	30	7
+BPF-8595-107	2026-10-21	Optique Rousseau	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-8595-108	2026-10-25	Coiffure L'instant	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-8595-109	2026-10-25	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Téléphone	50	5
+BPF-8595-110	2026-10-26	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	20	4
+BPF-8595-111	2026-10-26	Pressing Moderne	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-8595-112	2026-10-26	Menuiserie Bouzid	Cartouche d'encre	Informatique	Yanis	Site web	6	35
+BPF-8595-113	2026-10-26	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	10	18
+BPF-8595-114	2026-10-27	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Léa	Magasin	3	169
+BPF-8595-115	2026-10-28	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-8595-116	2026-10-29	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-8595-117	2026-10-30	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-8595-118	2026-10-30	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Yanis	Site web	5	18
+BPF-8595-119	2026-10-30	Taxi Plaine Express	Ramette papier A4	Papeterie	Nadia	Magasin	20	5
+BPF-8595-120	2026-10-30	Taxi Plaine Express	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-8595-121	2026-10-31	Taxi Plaine Express	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-8595-122	2026-11-01	Hôtel Les Tilleuls	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-8595-123	2026-11-02	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	4	18
+BPF-8595-124	2026-11-05	Pressing Moderne	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-8595-125	2026-11-09	Taxi Plaine Express	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-8595-126	2026-11-09	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Léa	Site web	6	18
+BPF-8595-127	2026-11-10	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	4	18
+BPF-8595-128	2026-11-11	Optique Rousseau	Bureau droit	Mobilier	Mehdi	Téléphone	3	289
+BPF-8595-129	2026-11-12	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Léa	Site web	20	5
+BPF-8595-130	2026-11-12	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	4	119
+BPF-8595-131	2026-11-13	Librairie Folies D'encre	Ramette papier A4	Papeterie	Mehdi	Téléphone	5	5
+BPF-8595-132	2026-11-14	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-8595-133	2026-11-14	Ferreira Rénovation	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-8595-134	2026-11-14	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	6	18
+BPF-8595-135	2026-11-15	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-8595-136	2026-11-15	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-8595-137	2026-11-17	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Magasin	3	169
+BPF-8595-138	2026-11-18	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	20	4
+BPF-8595-139	2026-11-18	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-8595-140	2026-11-18	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-8595-141	2026-11-19	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-8595-142	2026-11-19	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	10	4
+BPF-8595-143	2026-11-21	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Yanis	Site web	20	7
+BPF-8595-144	2026-11-21	Pressing Moderne	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-8595-145	2026-11-21	Optique Rousseau	Clavier sans fil	Informatique	Léa	Site web	1	40
+BPF-8595-146	2026-11-22	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-8595-147	2026-11-24	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-8595-148	2026-11-25	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-8595-149	2026-11-25	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-8595-150	2026-11-25	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-8595-151	2026-11-25	Optique Rousseau	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-8595-152	2026-11-26	Optique Rousseau	Chaise de bureau	Mobilier	Nadia	Téléphone	1	159
+BPF-8595-153	2026-11-27	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-8595-154	2026-11-28	Taxi Plaine Express	Chaise de bureau	Mobilier	Mehdi	Téléphone	3	159
+BPF-8595-155	2026-11-28	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-8595-156	2026-11-28	Menuiserie Bouzid	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-8595-157	2026-11-29	Fleurs Et Compagnie	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-8595-158	2026-12-01	Agence Mercier Immobilier	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-8595-159	2026-12-03	Taxi Plaine Express	Ramette papier A4	Papeterie	Mehdi	Téléphone	25	5
+BPF-8595-160	2026-12-04	Menuiserie Bouzid	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-8595-161	2026-12-06	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Site web	2	18
+BPF-8595-162	2026-12-06	Pressing Moderne	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-8595-163	2026-12-07	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	10	18
+BPF-8595-164	2026-12-07	Librairie Folies D'encre	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-8595-165	2026-12-11	Menuiserie Bouzid	Écran 24 pouces	Informatique	Mehdi	Magasin	3	169
+BPF-8595-166	2026-12-13	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-8595-167	2026-12-13	Coiffure L'instant	Clavier sans fil	Informatique	Nadia	Téléphone	5	40
+BPF-8595-168	2026-12-14	Optique Rousseau	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-8595-169	2026-12-15	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-8595-170	2026-12-17	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-8595-171	2026-12-18	Pressing Moderne	Ramette papier A4	Papeterie	Mehdi	Magasin	10	5
+BPF-8595-172	2026-12-19	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	3	119
+BPF-8595-173	2026-12-22	Fleurs Et Compagnie	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8595-174	2026-12-22	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-8595-175	2026-12-23	Ferreira Rénovation	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-8595-176	2026-12-24	Coiffure L'instant	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-8595-177	2026-12-26	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-8595-178	2026-12-26	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-8595-179	2026-12-27	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Nadia	Site web	1	18
+BPF-8595-180	2026-12-28	Coiffure L'instant	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-8595-181	2026-12-29	Menuiserie Bouzid	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-8595-182	2026-12-30	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Nadia	Site web	4	18
+BPF-8595-183	2026-12-31	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119

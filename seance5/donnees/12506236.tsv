@@ -1,0 +1,185 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-7007-001	2026-07-06	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-7007-002	2026-07-07	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-7007-003	2026-07-07	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Mehdi	Magasin	25	5
+BPF-7007-004	2026-07-09	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-7007-005	2026-07-09	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-7007-006	2026-07-09	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-7007-007	2026-07-09	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-7007-008	2026-07-11	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	10	12
+BPF-7007-009	2026-07-12	Menuiserie Bouzid	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-7007-010	2026-07-14	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-7007-011	2026-07-15	Garage Diallo Auto	Clavier sans fil	Informatique	Mehdi	Magasin	2	40
+BPF-7007-012	2026-07-18	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-7007-013	2026-07-18	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Léa	Magasin	1	159
+BPF-7007-014	2026-07-20	Librairie Folies D'encre	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-7007-015	2026-07-20	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Léa	Site web	2	119
+BPF-7007-016	2026-07-20	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-7007-017	2026-07-20	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-7007-018	2026-07-20	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-7007-019	2026-07-21	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-7007-020	2026-07-24	Menuiserie Bouzid	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-7007-021	2026-07-25	Imprimerie Du Stade	Clavier sans fil	Informatique	Fatou	Site web	1	40
+BPF-7007-022	2026-07-26	Menuiserie Bouzid	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-7007-023	2026-07-26	Boulangerie Le Fournil	Clavier sans fil	Informatique	Fatou	Magasin	1	40
+BPF-7007-024	2026-07-26	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-7007-025	2026-07-28	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-7007-026	2026-07-28	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-7007-027	2026-07-30	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Fatou	Site web	4	35
+BPF-7007-028	2026-08-01	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-7007-029	2026-08-02	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-7007-030	2026-08-02	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	10	4
+BPF-7007-031	2026-08-03	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Site web	20	5
+BPF-7007-032	2026-08-03	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-7007-033	2026-08-05	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Mehdi	Téléphone	1	159
+BPF-7007-034	2026-08-05	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-7007-035	2026-08-09	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4
+BPF-7007-036	2026-08-09	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Mehdi	Magasin	30	7
+BPF-7007-037	2026-08-10	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-7007-038	2026-08-12	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-7007-039	2026-08-12	Coiffure L'instant	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	30	7
+BPF-7007-040	2026-08-12	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Fatou	Magasin	5	169
+BPF-7007-041	2026-08-13	Garage Diallo Auto	Clavier sans fil	Informatique	Mehdi	Site web	3	40
+BPF-7007-042	2026-08-13	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-7007-043	2026-08-14	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-7007-044	2026-08-16	Pharmacie De La Basilique	Clavier sans fil	Informatique	Léa	Site web	5	40
+BPF-7007-045	2026-08-16	Coiffure L'instant	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-7007-046	2026-08-16	Restaurant Le Saint-Do	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-7007-047	2026-08-17	Coiffure L'instant	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-7007-048	2026-08-18	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	30	7
+BPF-7007-049	2026-08-18	Garage Diallo Auto	Ramette papier A4	Papeterie	Fatou	Téléphone	25	5
+BPF-7007-050	2026-08-19	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-7007-051	2026-08-20	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Site web	3	40
+BPF-7007-052	2026-08-21	Garage Diallo Auto	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-7007-053	2026-08-23	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-7007-054	2026-08-23	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-7007-055	2026-08-25	Garage Diallo Auto	Chaise de bureau	Mobilier	Fatou	Site web	6	159
+BPF-7007-056	2026-08-25	Garage Diallo Auto	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-7007-057	2026-08-26	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Fatou	Site web	3	119
+BPF-7007-058	2026-08-27	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	4	12
+BPF-7007-059	2026-08-29	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	4	12
+BPF-7007-060	2026-08-29	Imprimerie Du Stade	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-7007-061	2026-08-30	Crèche Les Petits Pas	Clavier sans fil	Informatique	Fatou	Magasin	1	40
+BPF-7007-062	2026-08-30	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-7007-063	2026-08-31	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Léa	Site web	5	12
+BPF-7007-064	2026-08-31	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-7007-065	2026-09-03	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Léa	Téléphone	4	159
+BPF-7007-066	2026-09-03	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Léa	Site web	1	40
+BPF-7007-067	2026-09-03	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-7007-068	2026-09-04	Menuiserie Bouzid	Cartouche d'encre	Informatique	Léa	Site web	6	35
+BPF-7007-069	2026-09-04	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-7007-070	2026-09-04	Imprimerie Du Stade	Bureau droit	Mobilier	Nadia	Site web	3	289
+BPF-7007-071	2026-09-05	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Mehdi	Site web	3	40
+BPF-7007-072	2026-09-08	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-7007-073	2026-09-08	Menuiserie Bouzid	Ramette papier A4	Papeterie	Mehdi	Magasin	10	5
+BPF-7007-074	2026-09-10	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Léa	Site web	8	40
+BPF-7007-075	2026-09-13	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	5	4
+BPF-7007-076	2026-09-14	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Mehdi	Magasin	2	40
+BPF-7007-077	2026-09-14	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Léa	Site web	4	119
+BPF-7007-078	2026-09-16	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Nadia	Magasin	2	40
+BPF-7007-079	2026-09-16	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Mehdi	Magasin	40	5
+BPF-7007-080	2026-09-18	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Nadia	Site web	3	12
+BPF-7007-081	2026-09-20	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-7007-082	2026-09-26	Boulangerie Le Fournil	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-7007-083	2026-09-28	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Fatou	Site web	10	18
+BPF-7007-084	2026-09-28	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-7007-085	2026-09-30	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Nadia	Site web	3	12
+BPF-7007-086	2026-09-30	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-7007-087	2026-10-01	Menuiserie Bouzid	Bureau droit	Mobilier	Mehdi	Site web	3	289
+BPF-7007-088	2026-10-03	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-7007-089	2026-10-03	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Nadia	Téléphone	4	159
+BPF-7007-090	2026-10-06	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Magasin	3	40
+BPF-7007-091	2026-10-06	Imprimerie Du Stade	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-7007-092	2026-10-09	Coiffure L'instant	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-7007-093	2026-10-09	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	6	18
+BPF-7007-094	2026-10-14	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	5	4
+BPF-7007-095	2026-10-15	Coiffure L'instant	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-7007-096	2026-10-17	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	3	12
+BPF-7007-097	2026-10-18	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Nadia	Site web	5	12
+BPF-7007-098	2026-10-19	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Mehdi	Site web	20	5
+BPF-7007-099	2026-10-19	Librairie Folies D'encre	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-7007-100	2026-10-20	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-7007-101	2026-10-21	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	6	18
+BPF-7007-102	2026-10-22	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-7007-103	2026-10-26	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	4	18
+BPF-7007-104	2026-10-27	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Léa	Site web	2	18
+BPF-7007-105	2026-10-28	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-7007-106	2026-11-01	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-7007-107	2026-11-01	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Mehdi	Magasin	5	169
+BPF-7007-108	2026-11-02	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Nadia	Site web	8	35
+BPF-7007-109	2026-11-03	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Nadia	Téléphone	2	7
+BPF-7007-110	2026-11-03	Librairie Folies D'encre	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-7007-111	2026-11-04	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Mehdi	Magasin	6	159
+BPF-7007-112	2026-11-04	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-7007-113	2026-11-04	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-7007-114	2026-11-05	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-7007-115	2026-11-06	Imprimerie Du Stade	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-7007-116	2026-11-06	Librairie Folies D'encre	Cartouche d'encre	Informatique	Léa	Site web	1	35
+BPF-7007-117	2026-11-06	Coiffure L'instant	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-7007-118	2026-11-08	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Léa	Magasin	1	18
+BPF-7007-119	2026-11-09	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Mehdi	Site web	4	159
+BPF-7007-120	2026-11-09	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-7007-121	2026-11-10	Menuiserie Bouzid	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-7007-122	2026-11-11	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-7007-123	2026-11-12	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	4	18
+BPF-7007-124	2026-11-12	Menuiserie Bouzid	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-7007-125	2026-11-14	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Léa	Site web	10	18
+BPF-7007-126	2026-11-15	Coiffure L'instant	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-7007-127	2026-11-16	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Nadia	Site web	10	18
+BPF-7007-128	2026-11-16	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-7007-129	2026-11-19	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-7007-130	2026-11-19	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-7007-131	2026-11-20	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-7007-132	2026-11-20	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-7007-133	2026-11-21	Menuiserie Bouzid	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-7007-134	2026-11-22	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-7007-135	2026-11-22	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Nadia	Téléphone	2	7
+BPF-7007-136	2026-11-22	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-7007-137	2026-11-23	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-7007-138	2026-11-23	Menuiserie Bouzid	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-7007-139	2026-11-24	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Léa	Site web	10	7
+BPF-7007-140	2026-11-25	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-7007-141	2026-11-25	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-7007-142	2026-11-25	Coiffure L'instant	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-7007-143	2026-11-25	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-7007-144	2026-11-28	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-7007-145	2026-11-29	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Mehdi	Magasin	50	5
+BPF-7007-146	2026-11-29	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-7007-147	2026-11-29	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Téléphone	3	289
+BPF-7007-148	2026-11-30	Librairie Folies D'encre	Ramette papier A4	Papeterie	Nadia	Téléphone	25	5
+BPF-7007-149	2026-11-30	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	50	4
+BPF-7007-150	2026-11-30	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Léa	Site web	6	18
+BPF-7007-151	2026-12-01	Librairie Folies D'encre	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-7007-152	2026-12-02	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35
+BPF-7007-153	2026-12-02	Garage Diallo Auto	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-7007-154	2026-12-03	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	6	18
+BPF-7007-155	2026-12-05	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Mehdi	Magasin	8	40
+BPF-7007-156	2026-12-09	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	50	4
+BPF-7007-157	2026-12-11	Coiffure L'instant	Lingettes nettoyantes	Entretien	Nadia	Téléphone	20	7
+BPF-7007-158	2026-12-12	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-7007-159	2026-12-13	Librairie Folies D'encre	Clavier sans fil	Informatique	Nadia	Téléphone	10	40
+BPF-7007-160	2026-12-13	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-7007-161	2026-12-15	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-7007-162	2026-12-17	Coiffure L'instant	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-7007-163	2026-12-17	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Nadia	Site web	4	159
+BPF-7007-164	2026-12-18	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Site web	25	5
+BPF-7007-165	2026-12-19	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-7007-166	2026-12-19	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Nadia	Site web	3	12
+BPF-7007-167	2026-12-21	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-7007-168	2026-12-21	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Magasin	10	5
+BPF-7007-169	2026-12-21	Garage Diallo Auto	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-7007-170	2026-12-23	Librairie Folies D'encre	Clavier sans fil	Informatique	Nadia	Magasin	8	40
+BPF-7007-171	2026-12-24	Pharmacie De La Basilique	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-7007-172	2026-12-25	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Nadia	Magasin	50	5
+BPF-7007-173	2026-12-25	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4
+BPF-7007-174	2026-12-26	Garage Diallo Auto	Clavier sans fil	Informatique	Léa	Site web	8	40
+BPF-7007-175	2026-12-26	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Léa	Site web	10	40
+BPF-7007-176	2026-12-26	Coiffure L'instant	Écran 24 pouces	Informatique	Nadia	Téléphone	3	169
+BPF-7007-177	2026-12-27	Garage Diallo Auto	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-7007-178	2026-12-27	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Nadia	Site web	20	7
+BPF-7007-179	2026-12-28	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	10	4
+BPF-7007-180	2026-12-29	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-7007-181	2026-12-29	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-7007-182	2026-12-31	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	1	18
+BPF-7007-183	2026-12-31	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-7007-184	2026-12-31	Coiffure L'instant	Bureau droit	Mobilier	Mehdi	Téléphone	1	289

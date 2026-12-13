@@ -1,0 +1,187 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-5197-001	2026-07-01	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Fatou	Téléphone	10	40
+BPF-5197-002	2026-07-01	Agence Mercier Immobilier	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-5197-003	2026-07-02	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Fatou	Magasin	3	169
+BPF-5197-004	2026-07-03	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	1	12
+BPF-5197-005	2026-07-05	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-5197-006	2026-07-06	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-5197-007	2026-07-06	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Théo	Magasin	40	5
+BPF-5197-008	2026-07-06	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-5197-009	2026-07-07	Transports Kaya	Cartouche d'encre	Informatique	Yanis	Magasin	2	35
+BPF-5197-010	2026-07-08	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-5197-011	2026-07-08	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-5197-012	2026-07-08	Transports Kaya	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-5197-013	2026-07-10	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Théo	Magasin	5	40
+BPF-5197-014	2026-07-10	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	1	18
+BPF-5197-015	2026-07-11	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-5197-016	2026-07-12	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Théo	Site web	6	159
+BPF-5197-017	2026-07-14	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-5197-018	2026-07-15	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	4	18
+BPF-5197-019	2026-07-15	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	4	18
+BPF-5197-020	2026-07-16	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Site web	1	12
+BPF-5197-021	2026-07-18	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-5197-022	2026-07-19	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Hugo	Site web	25	5
+BPF-5197-023	2026-07-20	Pressing Moderne	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-5197-024	2026-07-21	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-5197-025	2026-07-21	Auto-École Camara	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-5197-026	2026-07-22	Auto-École Camara	Chaise de bureau	Mobilier	Yanis	Site web	3	159
+BPF-5197-027	2026-07-23	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-5197-028	2026-07-23	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-5197-029	2026-07-23	Transports Kaya	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-5197-030	2026-07-23	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-5197-031	2026-07-24	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-5197-032	2026-07-24	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-5197-033	2026-07-24	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Yanis	Site web	3	119
+BPF-5197-034	2026-07-24	Pressing Moderne	Ramette papier A4	Papeterie	Yanis	Magasin	25	5
+BPF-5197-035	2026-07-26	Pressing Moderne	Ramette papier A4	Papeterie	Yanis	Site web	5	5
+BPF-5197-036	2026-07-28	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-5197-037	2026-07-28	Ferreira Rénovation	Clavier sans fil	Informatique	Yanis	Site web	3	40
+BPF-5197-038	2026-07-30	Auto-École Camara	Chaise de bureau	Mobilier	Yanis	Téléphone	4	159
+BPF-5197-039	2026-07-30	Pressing Moderne	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-5197-040	2026-08-01	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-5197-041	2026-08-01	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-5197-042	2026-08-02	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Fatou	Téléphone	100	5
+BPF-5197-043	2026-08-02	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-5197-044	2026-08-02	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Théo	Magasin	3	12
+BPF-5197-045	2026-08-03	Pressing Moderne	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-5197-046	2026-08-04	Pressing Moderne	Lingettes nettoyantes	Entretien	Théo	Site web	20	7
+BPF-5197-047	2026-08-05	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Fatou	Téléphone	3	169
+BPF-5197-048	2026-08-06	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-5197-049	2026-08-06	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Théo	Site web	3	18
+BPF-5197-050	2026-08-07	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	2	18
+BPF-5197-051	2026-08-08	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-5197-052	2026-08-08	Auto-École Camara	Lingettes nettoyantes	Entretien	Yanis	Site web	20	7
+BPF-5197-053	2026-08-08	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Site web	5	18
+BPF-5197-054	2026-08-10	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Fatou	Site web	3	119
+BPF-5197-055	2026-08-13	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-5197-056	2026-08-13	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Téléphone	2	7
+BPF-5197-057	2026-08-14	Transports Kaya	Cartouche d'encre	Informatique	Yanis	Site web	2	35
+BPF-5197-058	2026-08-14	Auto-École Camara	Lingettes nettoyantes	Entretien	Théo	Téléphone	20	7
+BPF-5197-059	2026-08-16	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-5197-060	2026-08-16	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-5197-061	2026-08-16	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-5197-062	2026-08-17	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Théo	Magasin	6	159
+BPF-5197-063	2026-08-17	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Téléphone	1	159
+BPF-5197-064	2026-08-17	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Magasin	1	18
+BPF-5197-065	2026-08-17	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	40	4
+BPF-5197-066	2026-08-18	Agence Mercier Immobilier	Clavier sans fil	Informatique	Hugo	Magasin	5	40
+BPF-5197-067	2026-08-20	Ferreira Rénovation	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-5197-068	2026-08-20	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-5197-069	2026-08-21	Transports Kaya	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-5197-070	2026-08-21	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-5197-071	2026-08-21	Agence Mercier Immobilier	Clavier sans fil	Informatique	Yanis	Téléphone	3	40
+BPF-5197-072	2026-08-21	Auto-École Camara	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-5197-073	2026-08-21	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-5197-074	2026-08-22	Transports Kaya	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	4	12
+BPF-5197-075	2026-08-22	Auto-École Camara	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-5197-076	2026-08-23	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Site web	8	35
+BPF-5197-077	2026-08-24	Transports Kaya	Clavier sans fil	Informatique	Yanis	Téléphone	2	40
+BPF-5197-078	2026-08-27	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	6	18
+BPF-5197-079	2026-08-27	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	1	18
+BPF-5197-080	2026-08-27	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	6	18
+BPF-5197-081	2026-08-28	Auto-École Camara	Lingettes nettoyantes	Entretien	Fatou	Site web	20	7
+BPF-5197-082	2026-08-29	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	2	18
+BPF-5197-083	2026-08-30	Pressing Moderne	Lingettes nettoyantes	Entretien	Fatou	Site web	5	7
+BPF-5197-084	2026-08-30	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-5197-085	2026-08-31	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-5197-086	2026-08-31	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	20	4
+BPF-5197-087	2026-08-31	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Théo	Magasin	1	18
+BPF-5197-088	2026-08-31	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Site web	20	7
+BPF-5197-089	2026-09-02	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Hugo	Site web	3	40
+BPF-5197-090	2026-09-04	Auto-École Camara	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-5197-091	2026-09-07	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-5197-092	2026-09-07	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	10	4
+BPF-5197-093	2026-09-08	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	6	18
+BPF-5197-094	2026-09-09	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-5197-095	2026-09-10	Transports Kaya	Lingettes nettoyantes	Entretien	Hugo	Téléphone	2	7
+BPF-5197-096	2026-09-11	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-5197-097	2026-09-14	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	50	4
+BPF-5197-098	2026-09-14	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Téléphone	40	5
+BPF-5197-099	2026-09-15	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-5197-100	2026-09-19	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-5197-101	2026-09-22	Pressing Moderne	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-5197-102	2026-09-23	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-5197-103	2026-09-23	Ferreira Rénovation	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-5197-104	2026-09-25	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-5197-105	2026-09-26	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	2	12
+BPF-5197-106	2026-09-27	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	4	18
+BPF-5197-107	2026-09-29	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Hugo	Site web	4	18
+BPF-5197-108	2026-09-29	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-5197-109	2026-09-29	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	4	18
+BPF-5197-110	2026-10-01	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Hugo	Site web	1	12
+BPF-5197-111	2026-10-01	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-5197-112	2026-10-03	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-5197-113	2026-10-04	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-5197-114	2026-10-05	Transports Kaya	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-5197-115	2026-10-08	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-5197-116	2026-10-08	Pressing Moderne	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-5197-117	2026-10-08	Auto-École Camara	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-5197-118	2026-10-08	Auto-École Camara	Bureau droit	Mobilier	Théo	Site web	2	289
+BPF-5197-119	2026-10-09	Transports Kaya	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-5197-120	2026-10-09	Pressing Moderne	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-5197-121	2026-10-11	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-5197-122	2026-10-14	Boulangerie Le Fournil	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-5197-123	2026-10-15	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Yanis	Magasin	3	159
+BPF-5197-124	2026-10-15	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	3	18
+BPF-5197-125	2026-10-15	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Hugo	Site web	1	18
+BPF-5197-126	2026-10-18	Auto-École Camara	Clavier sans fil	Informatique	Hugo	Site web	10	40
+BPF-5197-127	2026-10-19	Transports Kaya	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-5197-128	2026-10-19	Transports Kaya	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-5197-129	2026-10-21	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Site web	4	159
+BPF-5197-130	2026-10-21	Pressing Moderne	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-5197-131	2026-10-23	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Yanis	Site web	3	40
+BPF-5197-132	2026-10-23	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-5197-133	2026-10-25	Auto-École Camara	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-5197-134	2026-10-29	Auto-École Camara	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-5197-135	2026-10-30	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Yanis	Magasin	8	35
+BPF-5197-136	2026-10-30	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-5197-137	2026-11-01	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-5197-138	2026-11-03	Ferreira Rénovation	Ramette papier A4	Papeterie	Théo	Téléphone	5	5
+BPF-5197-139	2026-11-04	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-5197-140	2026-11-05	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	5	4
+BPF-5197-141	2026-11-05	Auto-École Camara	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-5197-142	2026-11-05	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Site web	4	159
+BPF-5197-143	2026-11-09	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Yanis	Site web	3	40
+BPF-5197-144	2026-11-09	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Théo	Site web	1	40
+BPF-5197-145	2026-11-12	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Hugo	Site web	4	119
+BPF-5197-146	2026-11-13	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-5197-147	2026-11-14	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Hugo	Site web	1	18
+BPF-5197-148	2026-11-14	Transports Kaya	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-5197-149	2026-11-16	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-5197-150	2026-11-16	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-5197-151	2026-11-17	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-5197-152	2026-11-18	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	3	18
+BPF-5197-153	2026-11-21	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-5197-154	2026-11-21	Pressing Moderne	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-5197-155	2026-11-22	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Site web	3	289
+BPF-5197-156	2026-11-23	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	4	18
+BPF-5197-157	2026-11-24	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-5197-158	2026-11-25	Transports Kaya	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-5197-159	2026-11-26	Agence Mercier Immobilier	Clavier sans fil	Informatique	Hugo	Téléphone	3	40
+BPF-5197-160	2026-11-27	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-5197-161	2026-11-29	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-5197-162	2026-11-30	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-5197-163	2026-12-01	Auto-École Camara	Chaise de bureau	Mobilier	Théo	Site web	3	159
+BPF-5197-164	2026-12-02	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Théo	Téléphone	1	40
+BPF-5197-165	2026-12-02	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Yanis	Site web	2	35
+BPF-5197-166	2026-12-03	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-5197-167	2026-12-03	Auto-École Camara	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-5197-168	2026-12-04	Hôtel Les Tilleuls	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-5197-169	2026-12-06	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-5197-170	2026-12-10	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-5197-171	2026-12-15	Transports Kaya	Écran 24 pouces	Informatique	Fatou	Téléphone	5	169
+BPF-5197-172	2026-12-16	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-5197-173	2026-12-17	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-5197-174	2026-12-18	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	5	4
+BPF-5197-175	2026-12-20	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-5197-176	2026-12-21	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Site web	5	18
+BPF-5197-177	2026-12-22	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-5197-178	2026-12-24	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	10	18
+BPF-5197-179	2026-12-24	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-5197-180	2026-12-25	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-5197-181	2026-12-25	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-5197-182	2026-12-26	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Théo	Site web	2	40
+BPF-5197-183	2026-12-27	Auto-École Camara	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-5197-184	2026-12-29	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-5197-185	2026-12-30	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Hugo	Site web	10	12
+BPF-5197-186	2026-12-31	Auto-École Camara	Clavier sans fil	Informatique	Yanis	Magasin	8	40

@@ -1,0 +1,184 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1341-001	2026-07-01	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Mehdi	Site web	100	5
+BPF-1341-002	2026-07-02	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	1	18
+BPF-1341-003	2026-07-02	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-1341-004	2026-07-03	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Théo	Site web	1	169
+BPF-1341-005	2026-07-03	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-1341-006	2026-07-03	Pressing Moderne	Clavier sans fil	Informatique	Mehdi	Site web	5	40
+BPF-1341-007	2026-07-04	Coiffure L'instant	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-1341-008	2026-07-05	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-1341-009	2026-07-05	Auto-École Camara	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-1341-010	2026-07-06	Coiffure L'instant	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-1341-011	2026-07-08	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-1341-012	2026-07-09	Hôtel Les Tilleuls	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-1341-013	2026-07-13	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-1341-014	2026-07-14	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Théo	Magasin	10	12
+BPF-1341-015	2026-07-16	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Magasin	3	159
+BPF-1341-016	2026-07-17	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	2	18
+BPF-1341-017	2026-07-18	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Théo	Site web	1	12
+BPF-1341-018	2026-07-18	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-1341-019	2026-07-20	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-1341-020	2026-07-20	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-1341-021	2026-07-21	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Mehdi	Téléphone	1	159
+BPF-1341-022	2026-07-23	Coiffure L'instant	Écran 24 pouces	Informatique	Hugo	Site web	2	169
+BPF-1341-023	2026-07-24	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-1341-024	2026-07-26	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	4	12
+BPF-1341-025	2026-07-27	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	1	18
+BPF-1341-026	2026-07-29	Auto-École Camara	Ramette papier A4	Papeterie	Hugo	Téléphone	40	5
+BPF-1341-027	2026-07-29	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-1341-028	2026-07-31	Auto-École Camara	Ramette papier A4	Papeterie	Nadia	Magasin	25	5
+BPF-1341-029	2026-07-31	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-1341-030	2026-08-05	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-1341-031	2026-08-07	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Théo	Magasin	1	169
+BPF-1341-032	2026-08-08	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Nadia	Site web	4	12
+BPF-1341-033	2026-08-08	Optique Rousseau	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-1341-034	2026-08-09	Optique Rousseau	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-1341-035	2026-08-10	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Théo	Magasin	3	12
+BPF-1341-036	2026-08-12	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	1	12
+BPF-1341-037	2026-08-12	Coiffure L'instant	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-1341-038	2026-08-18	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	3	12
+BPF-1341-039	2026-08-18	Pressing Moderne	Clavier sans fil	Informatique	Théo	Téléphone	3	40
+BPF-1341-040	2026-08-20	Garage Diallo Auto	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-1341-041	2026-08-22	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-1341-042	2026-08-23	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-1341-043	2026-08-24	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-1341-044	2026-08-25	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-1341-045	2026-08-26	Auto-École Camara	Écran 24 pouces	Informatique	Théo	Magasin	2	169
+BPF-1341-046	2026-08-29	Auto-École Camara	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-1341-047	2026-08-30	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-1341-048	2026-08-31	Auto-École Camara	Lingettes nettoyantes	Entretien	Théo	Téléphone	5	7
+BPF-1341-049	2026-09-01	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-1341-050	2026-09-01	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-1341-051	2026-09-02	Pressing Moderne	Chaise de bureau	Mobilier	Théo	Téléphone	3	159
+BPF-1341-052	2026-09-03	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	50	4
+BPF-1341-053	2026-09-07	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Mehdi	Site web	3	159
+BPF-1341-054	2026-09-07	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Magasin	4	159
+BPF-1341-055	2026-09-08	Laboratoire Analyses Plus	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-1341-056	2026-09-09	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-1341-057	2026-09-09	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	1	12
+BPF-1341-058	2026-09-09	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	1	12
+BPF-1341-059	2026-09-10	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-1341-060	2026-09-10	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-1341-061	2026-09-11	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-1341-062	2026-09-12	Auto-École Camara	Lingettes nettoyantes	Entretien	Mehdi	Magasin	5	7
+BPF-1341-063	2026-09-12	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-1341-064	2026-09-12	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-1341-065	2026-09-12	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-1341-066	2026-09-13	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-1341-067	2026-09-13	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-1341-068	2026-09-13	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-1341-069	2026-09-14	Garage Diallo Auto	Clavier sans fil	Informatique	Théo	Site web	8	40
+BPF-1341-070	2026-09-15	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-1341-071	2026-09-16	Auto-École Camara	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-1341-072	2026-09-16	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Nadia	Magasin	10	7
+BPF-1341-073	2026-09-16	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-1341-074	2026-09-16	Optique Rousseau	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-1341-075	2026-09-18	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Téléphone	10	5
+BPF-1341-076	2026-09-19	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Théo	Téléphone	5	5
+BPF-1341-077	2026-09-19	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Site web	40	5
+BPF-1341-078	2026-09-19	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-1341-079	2026-09-20	Optique Rousseau	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-1341-080	2026-09-20	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-1341-081	2026-09-21	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	2	18
+BPF-1341-082	2026-09-24	Auto-École Camara	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	20	7
+BPF-1341-083	2026-09-24	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4
+BPF-1341-084	2026-09-25	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-1341-085	2026-09-26	Auto-École Camara	Clavier sans fil	Informatique	Nadia	Téléphone	5	40
+BPF-1341-086	2026-09-26	Coiffure L'instant	Caisson à tiroirs	Mobilier	Théo	Téléphone	2	119
+BPF-1341-087	2026-09-26	Pressing Moderne	Clavier sans fil	Informatique	Théo	Magasin	8	40
+BPF-1341-088	2026-09-26	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-1341-089	2026-09-27	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	3	18
+BPF-1341-090	2026-09-29	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Site web	1	12
+BPF-1341-091	2026-09-29	Optique Rousseau	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-1341-092	2026-09-30	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-1341-093	2026-10-01	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Mehdi	Téléphone	1	159
+BPF-1341-094	2026-10-01	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Mehdi	Téléphone	100	5
+BPF-1341-095	2026-10-02	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-1341-096	2026-10-02	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Théo	Téléphone	6	35
+BPF-1341-097	2026-10-02	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-1341-098	2026-10-04	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	5	12
+BPF-1341-099	2026-10-04	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Théo	Magasin	6	18
+BPF-1341-100	2026-10-06	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-1341-101	2026-10-06	Optique Rousseau	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-1341-102	2026-10-11	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	5	4
+BPF-1341-103	2026-10-12	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	40	4
+BPF-1341-104	2026-10-12	Coiffure L'instant	Clavier sans fil	Informatique	Théo	Téléphone	2	40
+BPF-1341-105	2026-10-13	Pressing Moderne	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-1341-106	2026-10-14	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-1341-107	2026-10-14	Pressing Moderne	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-1341-108	2026-10-14	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-1341-109	2026-10-15	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-1341-110	2026-10-16	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-1341-111	2026-10-16	Auto-École Camara	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	3	119
+BPF-1341-112	2026-10-19	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	20	4
+BPF-1341-113	2026-10-20	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Nadia	Téléphone	5	40
+BPF-1341-114	2026-10-21	Pressing Moderne	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-1341-115	2026-10-21	Optique Rousseau	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-1341-116	2026-10-23	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	3	18
+BPF-1341-117	2026-10-23	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Théo	Téléphone	20	7
+BPF-1341-118	2026-10-24	Pressing Moderne	Lingettes nettoyantes	Entretien	Nadia	Téléphone	10	7
+BPF-1341-119	2026-10-26	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-1341-120	2026-10-27	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Hugo	Site web	6	18
+BPF-1341-121	2026-10-29	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Magasin	40	5
+BPF-1341-122	2026-10-30	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Nadia	Téléphone	3	159
+BPF-1341-123	2026-10-31	Coiffure L'instant	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-1341-124	2026-10-31	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-1341-125	2026-11-04	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-1341-126	2026-11-06	Pressing Moderne	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-1341-127	2026-11-08	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-1341-128	2026-11-09	Auto-École Camara	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-1341-129	2026-11-10	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-1341-130	2026-11-12	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Magasin	5	12
+BPF-1341-131	2026-11-12	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	5	4
+BPF-1341-132	2026-11-12	Pressing Moderne	Chaise de bureau	Mobilier	Hugo	Magasin	2	159
+BPF-1341-133	2026-11-13	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	4	12
+BPF-1341-134	2026-11-13	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Téléphone	1	35
+BPF-1341-135	2026-11-14	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-1341-136	2026-11-14	Garage Diallo Auto	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-1341-137	2026-11-19	Auto-École Camara	Écran 24 pouces	Informatique	Hugo	Magasin	5	169
+BPF-1341-138	2026-11-24	Coiffure L'instant	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-1341-139	2026-11-24	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Nadia	Magasin	2	40
+BPF-1341-140	2026-11-26	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-1341-141	2026-11-26	Garage Diallo Auto	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-1341-142	2026-11-26	Auto-École Camara	Cartouche d'encre	Informatique	Nadia	Téléphone	1	35
+BPF-1341-143	2026-11-27	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Mehdi	Site web	10	40
+BPF-1341-144	2026-11-28	Auto-École Camara	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-1341-145	2026-11-29	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Théo	Magasin	3	159
+BPF-1341-146	2026-11-29	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Magasin	5	7
+BPF-1341-147	2026-11-30	Pressing Moderne	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-1341-148	2026-12-01	Auto-École Camara	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-1341-149	2026-12-02	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Mehdi	Magasin	4	159
+BPF-1341-150	2026-12-02	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	10	18
+BPF-1341-151	2026-12-03	Imprimerie Du Stade	Chaise de bureau	Mobilier	Théo	Téléphone	6	159
+BPF-1341-152	2026-12-04	Optique Rousseau	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-1341-153	2026-12-05	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Mehdi	Magasin	8	40
+BPF-1341-154	2026-12-05	Pressing Moderne	Écran 24 pouces	Informatique	Hugo	Site web	2	169
+BPF-1341-155	2026-12-07	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-1341-156	2026-12-08	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-1341-157	2026-12-08	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-1341-158	2026-12-09	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	3	18
+BPF-1341-159	2026-12-09	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-1341-160	2026-12-10	Pressing Moderne	Bureau droit	Mobilier	Mehdi	Site web	3	289
+BPF-1341-161	2026-12-10	Pressing Moderne	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-1341-162	2026-12-11	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Théo	Site web	6	159
+BPF-1341-163	2026-12-11	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Téléphone	5	5
+BPF-1341-164	2026-12-12	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-1341-165	2026-12-12	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Théo	Téléphone	30	7
+BPF-1341-166	2026-12-17	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-1341-167	2026-12-17	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-1341-168	2026-12-18	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Nadia	Téléphone	3	159
+BPF-1341-169	2026-12-19	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-1341-170	2026-12-19	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-1341-171	2026-12-20	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-1341-172	2026-12-21	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	10	12
+BPF-1341-173	2026-12-21	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	5	18
+BPF-1341-174	2026-12-22	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-1341-175	2026-12-23	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	50	4
+BPF-1341-176	2026-12-24	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	1	12
+BPF-1341-177	2026-12-24	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Mehdi	Téléphone	6	35
+BPF-1341-178	2026-12-25	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	4	12
+BPF-1341-179	2026-12-26	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	1	18
+BPF-1341-180	2026-12-27	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-1341-181	2026-12-30	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	2	18
+BPF-1341-182	2026-12-30	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	6	18
+BPF-1341-183	2026-12-31	Pressing Moderne	Chaise de bureau	Mobilier	Théo	Téléphone	3	159

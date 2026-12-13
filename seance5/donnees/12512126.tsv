@@ -1,0 +1,168 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-4723-001	2026-07-02	Taxi Plaine Express	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-4723-002	2026-07-02	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-4723-003	2026-07-05	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-4723-004	2026-07-05	Coiffure L'instant	Ramette papier A4	Papeterie	Théo	Magasin	50	5
+BPF-4723-005	2026-07-06	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-4723-006	2026-07-09	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-4723-007	2026-07-10	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	10	12
+BPF-4723-008	2026-07-10	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Téléphone	20	7
+BPF-4723-009	2026-07-11	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Téléphone	8	35
+BPF-4723-010	2026-07-12	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-4723-011	2026-07-13	Agence Mercier Immobilier	Clavier sans fil	Informatique	Yanis	Site web	1	40
+BPF-4723-012	2026-07-14	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-4723-013	2026-07-14	Taxi Plaine Express	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-4723-014	2026-07-14	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-4723-015	2026-07-15	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Théo	Téléphone	3	119
+BPF-4723-016	2026-07-15	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-4723-017	2026-07-15	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Site web	40	5
+BPF-4723-018	2026-07-17	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	5	12
+BPF-4723-019	2026-07-17	Auto-École Camara	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-4723-020	2026-07-17	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-4723-021	2026-07-17	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-4723-022	2026-07-18	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-4723-023	2026-07-22	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-4723-024	2026-07-22	Taxi Plaine Express	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-4723-025	2026-07-24	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-4723-026	2026-07-24	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-4723-027	2026-07-29	Menuiserie Bouzid	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-4723-028	2026-07-31	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-4723-029	2026-08-01	Coiffure L'instant	Clavier sans fil	Informatique	Yanis	Téléphone	5	40
+BPF-4723-030	2026-08-04	Coiffure L'instant	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-4723-031	2026-08-05	Auto-École Camara	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-4723-032	2026-08-06	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Hugo	Site web	10	12
+BPF-4723-033	2026-08-07	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Hugo	Téléphone	5	169
+BPF-4723-034	2026-08-10	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-4723-035	2026-08-11	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-4723-036	2026-08-11	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	40	4
+BPF-4723-037	2026-08-12	Coiffure L'instant	Clavier sans fil	Informatique	Hugo	Téléphone	1	40
+BPF-4723-038	2026-08-12	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	6	18
+BPF-4723-039	2026-08-13	Crèche Les Petits Pas	Clavier sans fil	Informatique	Théo	Site web	5	40
+BPF-4723-040	2026-08-15	Taxi Plaine Express	Écran 24 pouces	Informatique	Théo	Site web	5	169
+BPF-4723-041	2026-08-19	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-4723-042	2026-08-21	Ferreira Rénovation	Ramette papier A4	Papeterie	Fatou	Magasin	50	5
+BPF-4723-043	2026-08-24	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	20	4
+BPF-4723-044	2026-08-24	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-4723-045	2026-08-26	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-4723-046	2026-08-27	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-4723-047	2026-08-27	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-4723-048	2026-08-28	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-4723-049	2026-08-29	Taxi Plaine Express	Cartouche d'encre	Informatique	Yanis	Téléphone	8	35
+BPF-4723-050	2026-08-31	Coiffure L'instant	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-4723-051	2026-09-03	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-4723-052	2026-09-04	Taxi Plaine Express	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-4723-053	2026-09-04	Taxi Plaine Express	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-4723-054	2026-09-05	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Théo	Site web	2	40
+BPF-4723-055	2026-09-05	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-4723-056	2026-09-07	Agence Mercier Immobilier	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-4723-057	2026-09-10	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-4723-058	2026-09-10	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	10	12
+BPF-4723-059	2026-09-11	Auto-École Camara	Bureau droit	Mobilier	Théo	Site web	2	289
+BPF-4723-060	2026-09-12	Coiffure L'instant	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-4723-061	2026-09-14	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-4723-062	2026-09-14	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Théo	Site web	5	7
+BPF-4723-063	2026-09-14	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Hugo	Magasin	1	35
+BPF-4723-064	2026-09-15	Coiffure L'instant	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-4723-065	2026-09-16	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-4723-066	2026-09-17	Coiffure L'instant	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-4723-067	2026-09-18	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Yanis	Site web	30	7
+BPF-4723-068	2026-09-18	Coiffure L'instant	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-4723-069	2026-09-19	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Magasin	6	159
+BPF-4723-070	2026-09-19	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-4723-071	2026-09-20	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Théo	Magasin	10	18
+BPF-4723-072	2026-09-21	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	50	4
+BPF-4723-073	2026-09-21	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Yanis	Téléphone	8	40
+BPF-4723-074	2026-09-22	Crèche Les Petits Pas	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-4723-075	2026-09-22	Restaurant Le Saint-Do	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-4723-076	2026-09-23	Taxi Plaine Express	Cartouche d'encre	Informatique	Théo	Téléphone	6	35
+BPF-4723-077	2026-09-23	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	10	4
+BPF-4723-078	2026-09-23	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-4723-079	2026-09-24	Agence Mercier Immobilier	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-4723-080	2026-09-24	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-4723-081	2026-09-26	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-4723-082	2026-09-26	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Yanis	Magasin	5	7
+BPF-4723-083	2026-09-29	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Téléphone	4	159
+BPF-4723-084	2026-09-30	Restaurant Le Saint-Do	Bureau droit	Mobilier	Théo	Site web	3	289
+BPF-4723-085	2026-10-01	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-4723-086	2026-10-01	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-4723-087	2026-10-02	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-4723-088	2026-10-04	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-4723-089	2026-10-04	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-4723-090	2026-10-05	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Hugo	Téléphone	5	5
+BPF-4723-091	2026-10-05	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	5	4
+BPF-4723-092	2026-10-07	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-4723-093	2026-10-10	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-4723-094	2026-10-12	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Hugo	Téléphone	20	5
+BPF-4723-095	2026-10-12	Coiffure L'instant	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-4723-096	2026-10-13	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Théo	Site web	20	7
+BPF-4723-097	2026-10-13	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Magasin	6	159
+BPF-4723-098	2026-10-15	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	10	12
+BPF-4723-099	2026-10-17	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-4723-100	2026-10-19	Taxi Plaine Express	Cartouche d'encre	Informatique	Yanis	Magasin	8	35
+BPF-4723-101	2026-10-20	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-4723-102	2026-10-21	Menuiserie Bouzid	Cartouche d'encre	Informatique	Hugo	Magasin	4	35
+BPF-4723-103	2026-10-22	Ferreira Rénovation	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-4723-104	2026-10-23	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-4723-105	2026-10-24	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-4723-106	2026-10-27	Laboratoire Analyses Plus	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-4723-107	2026-10-27	Boulangerie Le Fournil	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-4723-108	2026-10-29	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Téléphone	1	35
+BPF-4723-109	2026-11-01	Taxi Plaine Express	Cartouche d'encre	Informatique	Hugo	Magasin	4	35
+BPF-4723-110	2026-11-01	Agence Mercier Immobilier	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-4723-111	2026-11-01	Laboratoire Analyses Plus	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-4723-112	2026-11-02	Auto-École Camara	Lingettes nettoyantes	Entretien	Yanis	Magasin	5	7
+BPF-4723-113	2026-11-02	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Hugo	Téléphone	5	40
+BPF-4723-114	2026-11-02	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Hugo	Magasin	8	40
+BPF-4723-115	2026-11-03	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-4723-116	2026-11-04	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-4723-117	2026-11-07	Menuiserie Bouzid	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-4723-118	2026-11-10	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	4	12
+BPF-4723-119	2026-11-11	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	10	18
+BPF-4723-120	2026-11-11	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-4723-121	2026-11-11	Menuiserie Bouzid	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-4723-122	2026-11-13	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Hugo	Téléphone	40	5
+BPF-4723-123	2026-11-13	Laboratoire Analyses Plus	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-4723-124	2026-11-14	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Hugo	Téléphone	20	7
+BPF-4723-125	2026-11-15	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Téléphone	4	159
+BPF-4723-126	2026-11-15	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	40	4
+BPF-4723-127	2026-11-16	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-4723-128	2026-11-16	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-4723-129	2026-11-17	Auto-École Camara	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-4723-130	2026-11-18	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-4723-131	2026-11-20	Auto-École Camara	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-4723-132	2026-11-22	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-4723-133	2026-11-22	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-4723-134	2026-11-22	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-4723-135	2026-11-23	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-4723-136	2026-11-24	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Site web	1	35
+BPF-4723-137	2026-11-25	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Magasin	40	5
+BPF-4723-138	2026-11-28	Auto-École Camara	Clavier sans fil	Informatique	Yanis	Téléphone	8	40
+BPF-4723-139	2026-12-02	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-4723-140	2026-12-04	Ferreira Rénovation	Chaise de bureau	Mobilier	Théo	Magasin	2	159
+BPF-4723-141	2026-12-05	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Fatou	Site web	4	18
+BPF-4723-142	2026-12-07	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-4723-143	2026-12-08	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-4723-144	2026-12-09	Agence Mercier Immobilier	Bureau droit	Mobilier	Yanis	Téléphone	3	289
+BPF-4723-145	2026-12-12	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Site web	20	7
+BPF-4723-146	2026-12-13	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	50	4
+BPF-4723-147	2026-12-16	Agence Mercier Immobilier	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-4723-148	2026-12-16	Ferreira Rénovation	Clavier sans fil	Informatique	Théo	Téléphone	8	40
+BPF-4723-149	2026-12-16	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-4723-150	2026-12-17	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-4723-151	2026-12-17	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Site web	4	18
+BPF-4723-152	2026-12-19	Taxi Plaine Express	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-4723-153	2026-12-20	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Théo	Site web	2	40
+BPF-4723-154	2026-12-20	Ferreira Rénovation	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-4723-155	2026-12-22	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	10	4
+BPF-4723-156	2026-12-22	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-4723-157	2026-12-22	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-4723-158	2026-12-24	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-4723-159	2026-12-25	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-4723-160	2026-12-26	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Théo	Site web	2	40
+BPF-4723-161	2026-12-26	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-4723-162	2026-12-28	Auto-École Camara	Cartouche d'encre	Informatique	Théo	Site web	6	35
+BPF-4723-163	2026-12-28	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-4723-164	2026-12-28	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-4723-165	2026-12-29	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	3	12
+BPF-4723-166	2026-12-30	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Site web	8	35
+BPF-4723-167	2026-12-31	Coiffure L'instant	Lingettes nettoyantes	Entretien	Théo	Site web	10	7

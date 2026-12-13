@@ -1,0 +1,169 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3633-001	2026-07-01	Transports Kaya	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3633-002	2026-07-01	Boulangerie Le Fournil	Clavier sans fil	Informatique	Fatou	Site web	10	40
+BPF-3633-003	2026-07-03	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-3633-004	2026-07-06	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Léa	Site web	2	7
+BPF-3633-005	2026-07-07	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-3633-006	2026-07-08	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-3633-007	2026-07-10	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Clara	Téléphone	8	40
+BPF-3633-008	2026-07-11	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-3633-009	2026-07-11	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-3633-010	2026-07-15	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3633-011	2026-07-15	Pressing Moderne	Caisson à tiroirs	Mobilier	Yanis	Site web	4	119
+BPF-3633-012	2026-07-16	Transports Kaya	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-3633-013	2026-07-17	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	5	12
+BPF-3633-014	2026-07-18	Transports Kaya	Stylos (boîte de 50)	Papeterie	Léa	Site web	1	12
+BPF-3633-015	2026-07-19	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-3633-016	2026-07-22	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-3633-017	2026-07-22	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-3633-018	2026-07-24	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Léa	Magasin	3	40
+BPF-3633-019	2026-07-26	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Téléphone	25	5
+BPF-3633-020	2026-07-26	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-3633-021	2026-07-27	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-3633-022	2026-07-29	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-3633-023	2026-07-31	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-3633-024	2026-08-01	Ferreira Rénovation	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-3633-025	2026-08-04	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-3633-026	2026-08-05	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	5	4
+BPF-3633-027	2026-08-06	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-3633-028	2026-08-07	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Léa	Site web	1	35
+BPF-3633-029	2026-08-10	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	10	4
+BPF-3633-030	2026-08-10	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Fatou	Téléphone	3	40
+BPF-3633-031	2026-08-11	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-3633-032	2026-08-11	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Yanis	Site web	50	5
+BPF-3633-033	2026-08-12	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-3633-034	2026-08-14	Boulangerie Le Fournil	Clavier sans fil	Informatique	Yanis	Téléphone	3	40
+BPF-3633-035	2026-08-14	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-3633-036	2026-08-18	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-3633-037	2026-08-20	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	1	18
+BPF-3633-038	2026-08-20	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-3633-039	2026-08-21	Transports Kaya	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-3633-040	2026-08-21	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	1	12
+BPF-3633-041	2026-08-24	Ferreira Rénovation	Bureau droit	Mobilier	Clara	Téléphone	3	289
+BPF-3633-042	2026-08-24	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Yanis	Magasin	6	159
+BPF-3633-043	2026-08-25	Taxi Plaine Express	Écran 24 pouces	Informatique	Yanis	Téléphone	1	169
+BPF-3633-044	2026-08-25	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Yanis	Site web	5	7
+BPF-3633-045	2026-08-25	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-3633-046	2026-08-26	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-3633-047	2026-08-28	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-3633-048	2026-08-31	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-3633-049	2026-09-01	Coiffure L'instant	Ramette papier A4	Papeterie	Yanis	Téléphone	20	5
+BPF-3633-050	2026-09-02	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Yanis	Site web	5	7
+BPF-3633-051	2026-09-02	Pressing Moderne	Ramette papier A4	Papeterie	Yanis	Site web	20	5
+BPF-3633-052	2026-09-04	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-3633-053	2026-09-04	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-3633-054	2026-09-04	Pharmacie De La Basilique	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-3633-055	2026-09-05	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Site web	10	5
+BPF-3633-056	2026-09-05	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Yanis	Site web	3	18
+BPF-3633-057	2026-09-05	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-3633-058	2026-09-06	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-3633-059	2026-09-07	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Magasin	50	5
+BPF-3633-060	2026-09-08	Transports Kaya	Ramette papier A4	Papeterie	Léa	Site web	50	5
+BPF-3633-061	2026-09-09	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-3633-062	2026-09-09	Taxi Plaine Express	Bureau droit	Mobilier	Fatou	Téléphone	3	289
+BPF-3633-063	2026-09-12	Coiffure L'instant	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-3633-064	2026-09-12	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-3633-065	2026-09-13	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	3	12
+BPF-3633-066	2026-09-14	Taxi Plaine Express	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-3633-067	2026-09-15	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-3633-068	2026-09-16	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-3633-069	2026-09-16	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-3633-070	2026-09-17	Taxi Plaine Express	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-3633-071	2026-09-20	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-3633-072	2026-09-21	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-3633-073	2026-09-21	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-3633-074	2026-09-23	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-3633-075	2026-09-24	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	1	12
+BPF-3633-076	2026-09-24	Transports Kaya	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	4	12
+BPF-3633-077	2026-09-25	Coiffure L'instant	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-3633-078	2026-09-25	Pressing Moderne	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-3633-079	2026-09-26	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-3633-080	2026-09-28	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-3633-081	2026-09-29	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Magasin	40	5
+BPF-3633-082	2026-09-29	Transports Kaya	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-3633-083	2026-10-01	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Léa	Magasin	50	5
+BPF-3633-084	2026-10-02	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	1	12
+BPF-3633-085	2026-10-03	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	10	12
+BPF-3633-086	2026-10-05	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-3633-087	2026-10-08	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-3633-088	2026-10-09	Pressing Moderne	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-3633-089	2026-10-10	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-3633-090	2026-10-10	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	5	4
+BPF-3633-091	2026-10-12	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Yanis	Téléphone	1	40
+BPF-3633-092	2026-10-14	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	3	12
+BPF-3633-093	2026-10-15	Ferreira Rénovation	Ramette papier A4	Papeterie	Fatou	Site web	20	5
+BPF-3633-094	2026-10-18	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-3633-095	2026-10-18	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Magasin	25	5
+BPF-3633-096	2026-10-20	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-3633-097	2026-10-20	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-3633-098	2026-10-24	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-3633-099	2026-10-26	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-3633-100	2026-10-29	Coiffure L'instant	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-3633-101	2026-10-30	Transports Kaya	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-3633-102	2026-10-31	Garage Diallo Auto	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-3633-103	2026-10-31	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Magasin	5	5
+BPF-3633-104	2026-11-01	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-3633-105	2026-11-02	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-3633-106	2026-11-04	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-3633-107	2026-11-04	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-3633-108	2026-11-05	Transports Kaya	Ramette papier A4	Papeterie	Léa	Magasin	25	5
+BPF-3633-109	2026-11-05	Ferreira Rénovation	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-3633-110	2026-11-07	Garage Diallo Auto	Écran 24 pouces	Informatique	Yanis	Téléphone	1	169
+BPF-3633-111	2026-11-07	Transports Kaya	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-3633-112	2026-11-07	Pressing Moderne	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-3633-113	2026-11-08	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-3633-114	2026-11-10	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-3633-115	2026-11-10	Transports Kaya	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-3633-116	2026-11-13	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Fatou	Site web	5	5
+BPF-3633-117	2026-11-16	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-3633-118	2026-11-16	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	30	7
+BPF-3633-119	2026-11-17	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-3633-120	2026-11-18	Pharmacie De La Basilique	Clavier sans fil	Informatique	Léa	Site web	1	40
+BPF-3633-121	2026-11-20	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-3633-122	2026-11-21	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	50	4
+BPF-3633-123	2026-11-21	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Yanis	Site web	10	7
+BPF-3633-124	2026-11-22	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-3633-125	2026-11-22	Transports Kaya	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-3633-126	2026-11-23	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-3633-127	2026-11-24	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-3633-128	2026-11-25	Pressing Moderne	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-3633-129	2026-11-26	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Fatou	Magasin	8	40
+BPF-3633-130	2026-11-26	Pressing Moderne	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-3633-131	2026-11-27	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-3633-132	2026-11-29	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Yanis	Magasin	3	40
+BPF-3633-133	2026-11-29	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-3633-134	2026-11-29	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-3633-135	2026-11-30	Pressing Moderne	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-3633-136	2026-11-30	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-3633-137	2026-11-30	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	3	12
+BPF-3633-138	2026-12-02	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-3633-139	2026-12-02	Ferreira Rénovation	Ramette papier A4	Papeterie	Clara	Magasin	25	5
+BPF-3633-140	2026-12-02	Coiffure L'instant	Ramette papier A4	Papeterie	Fatou	Site web	5	5
+BPF-3633-141	2026-12-03	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-3633-142	2026-12-06	Transports Kaya	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-3633-143	2026-12-08	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-3633-144	2026-12-10	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Léa	Téléphone	3	40
+BPF-3633-145	2026-12-11	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Clara	Site web	30	7
+BPF-3633-146	2026-12-12	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	10	18
+BPF-3633-147	2026-12-12	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-3633-148	2026-12-14	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-3633-149	2026-12-15	Transports Kaya	Bureau droit	Mobilier	Yanis	Magasin	1	289
+BPF-3633-150	2026-12-15	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Magasin	2	7
+BPF-3633-151	2026-12-17	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Yanis	Magasin	5	40
+BPF-3633-152	2026-12-17	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-3633-153	2026-12-18	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Fatou	Magasin	5	169
+BPF-3633-154	2026-12-18	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-3633-155	2026-12-18	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-3633-156	2026-12-18	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-3633-157	2026-12-18	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Léa	Site web	4	119
+BPF-3633-158	2026-12-18	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Yanis	Site web	1	12
+BPF-3633-159	2026-12-19	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-3633-160	2026-12-19	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-3633-161	2026-12-19	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Site web	3	169
+BPF-3633-162	2026-12-21	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Site web	1	12
+BPF-3633-163	2026-12-24	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Téléphone	8	40
+BPF-3633-164	2026-12-26	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Site web	1	18
+BPF-3633-165	2026-12-29	Transports Kaya	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-3633-166	2026-12-30	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	40	4
+BPF-3633-167	2026-12-30	Transports Kaya	Lingettes nettoyantes	Entretien	Léa	Site web	2	7
+BPF-3633-168	2026-12-31	Transports Kaya	Clavier sans fil	Informatique	Yanis	Magasin	2	40

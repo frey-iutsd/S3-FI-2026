@@ -1,0 +1,155 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-4880-001	2026-07-01	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	5	18
+BPF-4880-002	2026-07-02	Menuiserie Bouzid	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-4880-003	2026-07-02	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Téléphone	2	169
+BPF-4880-004	2026-07-05	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-4880-005	2026-07-06	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-4880-006	2026-07-06	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Fatou	Site web	2	35
+BPF-4880-007	2026-07-06	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Magasin	6	159
+BPF-4880-008	2026-07-07	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-4880-009	2026-07-10	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	6	18
+BPF-4880-010	2026-07-12	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Site web	3	119
+BPF-4880-011	2026-07-14	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	4	12
+BPF-4880-012	2026-07-14	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-4880-013	2026-07-15	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-4880-014	2026-07-15	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-4880-015	2026-07-17	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Léa	Site web	4	119
+BPF-4880-016	2026-07-17	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Léa	Magasin	2	7
+BPF-4880-017	2026-07-18	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Fatou	Magasin	100	5
+BPF-4880-018	2026-07-19	Optique Rousseau	Chaise de bureau	Mobilier	Mehdi	Téléphone	6	159
+BPF-4880-019	2026-07-20	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-4880-020	2026-07-20	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Théo	Téléphone	100	5
+BPF-4880-021	2026-07-20	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Mehdi	Magasin	5	169
+BPF-4880-022	2026-07-22	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Téléphone	10	5
+BPF-4880-023	2026-07-23	Librairie Folies D'encre	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-4880-024	2026-07-23	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Magasin	6	18
+BPF-4880-025	2026-07-23	Boulangerie Le Fournil	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-4880-026	2026-07-23	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-4880-027	2026-07-24	Garage Diallo Auto	Clavier sans fil	Informatique	Théo	Magasin	8	40
+BPF-4880-028	2026-07-27	Boulangerie Le Fournil	Clavier sans fil	Informatique	Mehdi	Site web	2	40
+BPF-4880-029	2026-07-30	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-4880-030	2026-07-30	Garage Diallo Auto	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-4880-031	2026-07-31	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-4880-032	2026-07-31	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Léa	Magasin	5	7
+BPF-4880-033	2026-08-01	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Magasin	3	159
+BPF-4880-034	2026-08-02	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-4880-035	2026-08-03	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Théo	Téléphone	5	7
+BPF-4880-036	2026-08-04	Bureau D'études Lambert	Ramette papier A4	Papeterie	Léa	Site web	20	5
+BPF-4880-037	2026-08-05	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-4880-038	2026-08-06	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	3	18
+BPF-4880-039	2026-08-07	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-4880-040	2026-08-07	Garage Diallo Auto	Écran 24 pouces	Informatique	Théo	Magasin	2	169
+BPF-4880-041	2026-08-08	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Téléphone	40	5
+BPF-4880-042	2026-08-08	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-4880-043	2026-08-10	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	5	12
+BPF-4880-044	2026-08-10	Optique Rousseau	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-4880-045	2026-08-12	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	20	4
+BPF-4880-046	2026-08-16	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-4880-047	2026-08-17	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-4880-048	2026-08-17	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Léa	Magasin	5	18
+BPF-4880-049	2026-08-17	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Fatou	Site web	1	12
+BPF-4880-050	2026-08-20	Taxi Plaine Express	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-4880-051	2026-08-21	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	5	18
+BPF-4880-052	2026-08-22	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35
+BPF-4880-053	2026-08-23	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	6	18
+BPF-4880-054	2026-08-26	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	1	18
+BPF-4880-055	2026-08-26	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Mehdi	Magasin	2	159
+BPF-4880-056	2026-08-26	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Site web	10	18
+BPF-4880-057	2026-08-30	Menuiserie Bouzid	Écran 24 pouces	Informatique	Mehdi	Téléphone	1	169
+BPF-4880-058	2026-09-02	Coiffure L'instant	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-4880-059	2026-09-03	Librairie Folies D'encre	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-4880-060	2026-09-04	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Magasin	4	119
+BPF-4880-061	2026-09-04	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-4880-062	2026-09-04	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-4880-063	2026-09-05	Librairie Folies D'encre	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-4880-064	2026-09-05	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Téléphone	10	5
+BPF-4880-065	2026-09-05	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-4880-066	2026-09-07	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-4880-067	2026-09-07	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	4	12
+BPF-4880-068	2026-09-08	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Site web	4	119
+BPF-4880-069	2026-09-09	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-4880-070	2026-09-09	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Téléphone	100	5
+BPF-4880-071	2026-09-10	Coiffure L'instant	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-4880-072	2026-09-11	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-4880-073	2026-09-12	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-4880-074	2026-09-14	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-4880-075	2026-09-15	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	5	12
+BPF-4880-076	2026-09-16	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Théo	Site web	2	289
+BPF-4880-077	2026-09-18	Librairie Folies D'encre	Chaise de bureau	Mobilier	Léa	Magasin	4	159
+BPF-4880-078	2026-09-18	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Léa	Magasin	40	5
+BPF-4880-079	2026-09-19	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Théo	Magasin	4	12
+BPF-4880-080	2026-09-19	Menuiserie Bouzid	Ramette papier A4	Papeterie	Théo	Téléphone	50	5
+BPF-4880-081	2026-09-20	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Théo	Magasin	6	159
+BPF-4880-082	2026-09-22	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-4880-083	2026-09-24	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-4880-084	2026-09-26	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-4880-085	2026-09-30	Boulangerie Le Fournil	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-4880-086	2026-10-03	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Mehdi	Site web	2	7
+BPF-4880-087	2026-10-06	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-4880-088	2026-10-07	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-4880-089	2026-10-12	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-4880-090	2026-10-12	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-4880-091	2026-10-14	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Léa	Téléphone	25	5
+BPF-4880-092	2026-10-17	Librairie Folies D'encre	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-4880-093	2026-10-17	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-4880-094	2026-10-17	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Léa	Téléphone	5	5
+BPF-4880-095	2026-10-17	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-4880-096	2026-10-18	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-4880-097	2026-10-26	Taxi Plaine Express	Ramette papier A4	Papeterie	Fatou	Site web	25	5
+BPF-4880-098	2026-10-27	Coiffure L'instant	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-4880-099	2026-10-28	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-4880-100	2026-10-31	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-4880-101	2026-10-31	Librairie Folies D'encre	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-4880-102	2026-11-01	Coiffure L'instant	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-4880-103	2026-11-02	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Théo	Magasin	3	18
+BPF-4880-104	2026-11-03	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Théo	Magasin	5	169
+BPF-4880-105	2026-11-04	Optique Rousseau	Ramette papier A4	Papeterie	Théo	Magasin	40	5
+BPF-4880-106	2026-11-04	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	4	18
+BPF-4880-107	2026-11-05	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-4880-108	2026-11-05	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-4880-109	2026-11-08	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Léa	Magasin	4	12
+BPF-4880-110	2026-11-13	Garage Diallo Auto	Chaise de bureau	Mobilier	Théo	Magasin	6	159
+BPF-4880-111	2026-11-13	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-4880-112	2026-11-13	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	2	18
+BPF-4880-113	2026-11-17	Garage Diallo Auto	Ramette papier A4	Papeterie	Théo	Magasin	40	5
+BPF-4880-114	2026-11-18	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-4880-115	2026-11-20	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-4880-116	2026-11-20	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	6	18
+BPF-4880-117	2026-11-21	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	5	4
+BPF-4880-118	2026-11-26	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	5	4
+BPF-4880-119	2026-12-01	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Théo	Téléphone	5	40
+BPF-4880-120	2026-12-02	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-4880-121	2026-12-03	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-4880-122	2026-12-04	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-4880-123	2026-12-06	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Téléphone	20	7
+BPF-4880-124	2026-12-08	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-4880-125	2026-12-08	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-4880-126	2026-12-08	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-4880-127	2026-12-09	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-4880-128	2026-12-09	Librairie Folies D'encre	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-4880-129	2026-12-10	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-4880-130	2026-12-12	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Théo	Site web	4	18
+BPF-4880-131	2026-12-13	Bureau D'études Lambert	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-4880-132	2026-12-14	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-4880-133	2026-12-14	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-4880-134	2026-12-14	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-4880-135	2026-12-14	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Téléphone	5	5
+BPF-4880-136	2026-12-15	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-4880-137	2026-12-17	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-4880-138	2026-12-17	Optique Rousseau	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-4880-139	2026-12-17	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	10	18
+BPF-4880-140	2026-12-17	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Mehdi	Site web	40	5
+BPF-4880-141	2026-12-18	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Léa	Magasin	6	18
+BPF-4880-142	2026-12-18	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	10	4
+BPF-4880-143	2026-12-20	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Site web	3	159
+BPF-4880-144	2026-12-23	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-4880-145	2026-12-24	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-4880-146	2026-12-26	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-4880-147	2026-12-26	Clinique Vétérinaire Du Canal	Lingettes nettoyantes	Entretien	Théo	Téléphone	30	7
+BPF-4880-148	2026-12-27	Boulangerie Le Fournil	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-4880-149	2026-12-27	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-4880-150	2026-12-28	Menuiserie Bouzid	Écran 24 pouces	Informatique	Mehdi	Magasin	1	169
+BPF-4880-151	2026-12-29	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Théo	Magasin	5	169
+BPF-4880-152	2026-12-29	Agence Mercier Immobilier	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-4880-153	2026-12-29	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	1	12
+BPF-4880-154	2026-12-31	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12

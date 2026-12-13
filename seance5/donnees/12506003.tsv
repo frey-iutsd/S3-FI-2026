@@ -1,0 +1,166 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3008-001	2026-07-01	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-3008-002	2026-07-02	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-3008-003	2026-07-03	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Magasin	5	40
+BPF-3008-004	2026-07-03	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	50	4
+BPF-3008-005	2026-07-06	Auto-École Camara	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-3008-006	2026-07-07	Auto-École Camara	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-3008-007	2026-07-08	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Nadia	Magasin	5	40
+BPF-3008-008	2026-07-10	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Théo	Magasin	5	7
+BPF-3008-009	2026-07-13	Pressing Moderne	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-3008-010	2026-07-17	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-3008-011	2026-07-20	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-3008-012	2026-07-22	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-3008-013	2026-07-24	Garage Diallo Auto	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-3008-014	2026-07-25	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-3008-015	2026-07-28	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Clara	Site web	1	40
+BPF-3008-016	2026-07-29	Garage Diallo Auto	Clavier sans fil	Informatique	Mehdi	Téléphone	3	40
+BPF-3008-017	2026-07-30	Pressing Moderne	Clavier sans fil	Informatique	Clara	Magasin	3	40
+BPF-3008-018	2026-07-30	Pressing Moderne	Cartouche d'encre	Informatique	Clara	Site web	1	35
+BPF-3008-019	2026-07-31	Imprimerie Du Stade	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-3008-020	2026-07-31	Imprimerie Du Stade	Chaise de bureau	Mobilier	Mehdi	Téléphone	3	159
+BPF-3008-021	2026-08-01	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-3008-022	2026-08-02	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-3008-023	2026-08-02	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Théo	Magasin	4	12
+BPF-3008-024	2026-08-04	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Site web	100	5
+BPF-3008-025	2026-08-04	Auto-École Camara	Clavier sans fil	Informatique	Clara	Téléphone	8	40
+BPF-3008-026	2026-08-05	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-3008-027	2026-08-05	Crèche Les Petits Pas	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-3008-028	2026-08-05	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-3008-029	2026-08-06	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Nadia	Téléphone	8	35
+BPF-3008-030	2026-08-06	Garage Diallo Auto	Ramette papier A4	Papeterie	Théo	Magasin	100	5
+BPF-3008-031	2026-08-07	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-3008-032	2026-08-07	Crèche Les Petits Pas	Clavier sans fil	Informatique	Clara	Magasin	3	40
+BPF-3008-033	2026-08-08	Crèche Les Petits Pas	Bureau droit	Mobilier	Nadia	Téléphone	3	289
+BPF-3008-034	2026-08-08	Pressing Moderne	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-3008-035	2026-08-09	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-3008-036	2026-08-13	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Théo	Site web	3	119
+BPF-3008-037	2026-08-15	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Nadia	Site web	5	5
+BPF-3008-038	2026-08-15	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Théo	Magasin	4	119
+BPF-3008-039	2026-08-15	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4
+BPF-3008-040	2026-08-15	Imprimerie Du Stade	Clavier sans fil	Informatique	Théo	Magasin	1	40
+BPF-3008-041	2026-08-16	Auto-École Camara	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-3008-042	2026-08-16	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-3008-043	2026-08-17	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	2	18
+BPF-3008-044	2026-08-19	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-3008-045	2026-08-19	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	20	4
+BPF-3008-046	2026-08-19	Auto-École Camara	Chaise de bureau	Mobilier	Nadia	Téléphone	1	159
+BPF-3008-047	2026-08-22	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Théo	Téléphone	4	119
+BPF-3008-048	2026-08-22	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-3008-049	2026-08-23	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Téléphone	50	5
+BPF-3008-050	2026-08-24	Garage Diallo Auto	Cartouche d'encre	Informatique	Clara	Site web	6	35
+BPF-3008-051	2026-08-29	Pressing Moderne	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-3008-052	2026-08-30	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Clara	Site web	6	35
+BPF-3008-053	2026-08-30	Bureau D'études Lambert	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-3008-054	2026-08-30	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-3008-055	2026-09-01	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Mehdi	Site web	6	159
+BPF-3008-056	2026-09-03	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	8	40
+BPF-3008-057	2026-09-03	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-3008-058	2026-09-05	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	20	4
+BPF-3008-059	2026-09-06	Auto-École Camara	Ramette papier A4	Papeterie	Mehdi	Téléphone	25	5
+BPF-3008-060	2026-09-07	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-3008-061	2026-09-09	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-3008-062	2026-09-11	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-3008-063	2026-09-11	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	10	12
+BPF-3008-064	2026-09-11	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-3008-065	2026-09-13	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	40	4
+BPF-3008-066	2026-09-13	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Nadia	Site web	10	12
+BPF-3008-067	2026-09-14	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-3008-068	2026-09-14	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Théo	Magasin	1	169
+BPF-3008-069	2026-09-15	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-3008-070	2026-09-15	Bureau D'études Lambert	Clavier sans fil	Informatique	Nadia	Magasin	3	40
+BPF-3008-071	2026-09-15	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Théo	Téléphone	5	7
+BPF-3008-072	2026-09-16	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Mehdi	Magasin	4	35
+BPF-3008-073	2026-09-20	Garage Diallo Auto	Ramette papier A4	Papeterie	Nadia	Magasin	5	5
+BPF-3008-074	2026-09-25	Imprimerie Du Stade	Chaise de bureau	Mobilier	Nadia	Magasin	4	159
+BPF-3008-075	2026-09-26	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Mehdi	Magasin	1	40
+BPF-3008-076	2026-09-27	Imprimerie Du Stade	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-3008-077	2026-09-27	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-3008-078	2026-09-28	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	6	18
+BPF-3008-079	2026-09-29	Garage Diallo Auto	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-3008-080	2026-10-01	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	50	4
+BPF-3008-081	2026-10-01	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	50	4
+BPF-3008-082	2026-10-03	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Nadia	Site web	10	18
+BPF-3008-083	2026-10-03	Pressing Moderne	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-3008-084	2026-10-06	Auto-École Camara	Clavier sans fil	Informatique	Nadia	Téléphone	1	40
+BPF-3008-085	2026-10-06	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	20	7
+BPF-3008-086	2026-10-07	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-3008-087	2026-10-07	Garage Diallo Auto	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-3008-088	2026-10-07	Auto-École Camara	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-3008-089	2026-10-10	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-3008-090	2026-10-10	Pressing Moderne	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-3008-091	2026-10-12	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Site web	4	35
+BPF-3008-092	2026-10-13	Auto-École Camara	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-3008-093	2026-10-15	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Site web	10	40
+BPF-3008-094	2026-10-17	Garage Diallo Auto	Cartouche d'encre	Informatique	Mehdi	Téléphone	4	35
+BPF-3008-095	2026-10-17	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-3008-096	2026-10-19	Auto-École Camara	Caisson à tiroirs	Mobilier	Mehdi	Magasin	4	119
+BPF-3008-097	2026-10-20	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Téléphone	10	40
+BPF-3008-098	2026-10-23	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Magasin	1	159
+BPF-3008-099	2026-10-24	Garage Diallo Auto	Clavier sans fil	Informatique	Nadia	Site web	5	40
+BPF-3008-100	2026-10-24	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-3008-101	2026-10-24	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Mehdi	Magasin	2	159
+BPF-3008-102	2026-10-27	Imprimerie Du Stade	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-3008-103	2026-10-27	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-3008-104	2026-10-28	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-3008-105	2026-10-28	Pressing Moderne	Chaise de bureau	Mobilier	Nadia	Téléphone	3	159
+BPF-3008-106	2026-10-30	Imprimerie Du Stade	Clavier sans fil	Informatique	Clara	Site web	3	40
+BPF-3008-107	2026-10-31	Imprimerie Du Stade	Clavier sans fil	Informatique	Mehdi	Magasin	10	40
+BPF-3008-108	2026-11-01	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-3008-109	2026-11-02	Auto-École Camara	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-3008-110	2026-11-03	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-3008-111	2026-11-05	Garage Diallo Auto	Ramette papier A4	Papeterie	Mehdi	Téléphone	20	5
+BPF-3008-112	2026-11-06	Pharmacie De La Basilique	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-3008-113	2026-11-06	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-3008-114	2026-11-09	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Nadia	Téléphone	2	35
+BPF-3008-115	2026-11-12	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Nadia	Téléphone	20	7
+BPF-3008-116	2026-11-15	Imprimerie Du Stade	Clavier sans fil	Informatique	Nadia	Téléphone	2	40
+BPF-3008-117	2026-11-15	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-3008-118	2026-11-16	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Théo	Magasin	10	7
+BPF-3008-119	2026-11-16	Pharmacie De La Basilique	Clavier sans fil	Informatique	Nadia	Magasin	3	40
+BPF-3008-120	2026-11-16	Pressing Moderne	Clavier sans fil	Informatique	Nadia	Téléphone	8	40
+BPF-3008-121	2026-11-16	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-3008-122	2026-11-19	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-3008-123	2026-11-19	Pharmacie De La Basilique	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-3008-124	2026-11-19	Auto-École Camara	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-3008-125	2026-11-20	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Mehdi	Site web	8	40
+BPF-3008-126	2026-11-21	Auto-École Camara	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-3008-127	2026-11-22	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	1	12
+BPF-3008-128	2026-11-23	Librairie Folies D'encre	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-3008-129	2026-11-23	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Théo	Magasin	1	35
+BPF-3008-130	2026-11-23	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-3008-131	2026-11-25	Pressing Moderne	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-3008-132	2026-11-26	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-3008-133	2026-11-28	Garage Diallo Auto	Ramette papier A4	Papeterie	Nadia	Téléphone	5	5
+BPF-3008-134	2026-11-29	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Théo	Magasin	5	7
+BPF-3008-135	2026-11-29	Bureau D'études Lambert	Bureau droit	Mobilier	Théo	Magasin	3	289
+BPF-3008-136	2026-12-01	Garage Diallo Auto	Clavier sans fil	Informatique	Clara	Site web	10	40
+BPF-3008-137	2026-12-04	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Nadia	Magasin	1	40
+BPF-3008-138	2026-12-05	Pressing Moderne	Cartouche d'encre	Informatique	Théo	Site web	1	35
+BPF-3008-139	2026-12-06	Bureau D'études Lambert	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-3008-140	2026-12-06	Imprimerie Du Stade	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-3008-141	2026-12-06	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-3008-142	2026-12-07	Auto-École Camara	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-3008-143	2026-12-09	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	4	12
+BPF-3008-144	2026-12-09	Auto-École Camara	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-3008-145	2026-12-10	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-3008-146	2026-12-12	Imprimerie Du Stade	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-3008-147	2026-12-13	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-3008-148	2026-12-15	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	5	18
+BPF-3008-149	2026-12-15	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Mehdi	Téléphone	5	40
+BPF-3008-150	2026-12-15	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-3008-151	2026-12-17	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-3008-152	2026-12-17	Imprimerie Du Stade	Chaise de bureau	Mobilier	Théo	Magasin	4	159
+BPF-3008-153	2026-12-18	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	50	4
+BPF-3008-154	2026-12-19	Imprimerie Du Stade	Écran 24 pouces	Informatique	Théo	Téléphone	5	169
+BPF-3008-155	2026-12-19	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-3008-156	2026-12-19	Pressing Moderne	Clavier sans fil	Informatique	Mehdi	Téléphone	8	40
+BPF-3008-157	2026-12-22	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Magasin	5	169
+BPF-3008-158	2026-12-23	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Théo	Site web	1	35
+BPF-3008-159	2026-12-23	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-3008-160	2026-12-24	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-3008-161	2026-12-25	Bureau D'études Lambert	Écran 24 pouces	Informatique	Mehdi	Magasin	5	169
+BPF-3008-162	2026-12-26	Auto-École Camara	Cartouche d'encre	Informatique	Théo	Magasin	8	35
+BPF-3008-163	2026-12-30	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-3008-164	2026-12-30	Auto-École Camara	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-3008-165	2026-12-31	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Théo	Téléphone	1	289

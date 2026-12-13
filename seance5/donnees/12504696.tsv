@@ -1,0 +1,156 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3206-001	2026-07-06	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-3206-002	2026-07-07	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Magasin	40	5
+BPF-3206-003	2026-07-07	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-3206-004	2026-07-07	Taxi Plaine Express	Chaise de bureau	Mobilier	Fatou	Site web	6	159
+BPF-3206-005	2026-07-08	Ferreira Rénovation	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-3206-006	2026-07-09	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-3206-007	2026-07-11	Crèche Les Petits Pas	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-3206-008	2026-07-15	Bureau D'études Lambert	Chaise de bureau	Mobilier	Léa	Magasin	4	159
+BPF-3206-009	2026-07-17	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Site web	25	5
+BPF-3206-010	2026-07-19	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Hugo	Site web	1	159
+BPF-3206-011	2026-07-19	Optique Rousseau	Ramette papier A4	Papeterie	Clara	Site web	50	5
+BPF-3206-012	2026-07-20	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Hugo	Magasin	10	40
+BPF-3206-013	2026-07-20	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-3206-014	2026-07-21	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-3206-015	2026-07-22	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	3	18
+BPF-3206-016	2026-07-23	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-3206-017	2026-07-24	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Site web	3	12
+BPF-3206-018	2026-07-26	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-3206-019	2026-07-26	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-3206-020	2026-07-27	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-3206-021	2026-07-27	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Hugo	Site web	6	35
+BPF-3206-022	2026-07-29	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-3206-023	2026-07-30	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-3206-024	2026-08-05	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-3206-025	2026-08-08	Optique Rousseau	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-3206-026	2026-08-10	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	10	18
+BPF-3206-027	2026-08-10	Crèche Les Petits Pas	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-3206-028	2026-08-12	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	40	4
+BPF-3206-029	2026-08-13	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	3	12
+BPF-3206-030	2026-08-14	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-3206-031	2026-08-15	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Hugo	Site web	50	5
+BPF-3206-032	2026-08-15	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Léa	Magasin	5	40
+BPF-3206-033	2026-08-16	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-3206-034	2026-08-16	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-3206-035	2026-08-18	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3206-036	2026-08-21	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-3206-037	2026-08-22	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-3206-038	2026-08-23	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Magasin	2	159
+BPF-3206-039	2026-08-24	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	10	4
+BPF-3206-040	2026-08-26	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-3206-041	2026-08-28	Bureau D'études Lambert	Clavier sans fil	Informatique	Clara	Téléphone	5	40
+BPF-3206-042	2026-08-29	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	6	18
+BPF-3206-043	2026-08-29	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-3206-044	2026-09-01	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-3206-045	2026-09-01	Transports Kaya	Lingettes nettoyantes	Entretien	Hugo	Magasin	30	7
+BPF-3206-046	2026-09-02	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-3206-047	2026-09-03	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Léa	Magasin	20	5
+BPF-3206-048	2026-09-05	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-3206-049	2026-09-05	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Clara	Site web	3	18
+BPF-3206-050	2026-09-11	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3206-051	2026-09-12	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-3206-052	2026-09-12	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-3206-053	2026-09-13	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Hugo	Site web	10	12
+BPF-3206-054	2026-09-14	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Site web	1	35
+BPF-3206-055	2026-09-16	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-3206-056	2026-09-18	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	5	4
+BPF-3206-057	2026-09-18	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Léa	Magasin	3	119
+BPF-3206-058	2026-09-19	Taxi Plaine Express	Écran 24 pouces	Informatique	Hugo	Site web	3	169
+BPF-3206-059	2026-09-19	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Magasin	5	40
+BPF-3206-060	2026-09-22	Hôtel Les Tilleuls	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-3206-061	2026-09-22	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	10	18
+BPF-3206-062	2026-09-23	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-3206-063	2026-09-23	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-3206-064	2026-09-23	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-3206-065	2026-09-24	Taxi Plaine Express	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-3206-066	2026-09-24	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-3206-067	2026-09-25	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-3206-068	2026-09-27	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-3206-069	2026-09-28	Transports Kaya	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-3206-070	2026-09-28	Taxi Plaine Express	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-3206-071	2026-09-28	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-3206-072	2026-09-28	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-3206-073	2026-10-04	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Léa	Magasin	3	18
+BPF-3206-074	2026-10-04	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-3206-075	2026-10-04	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-3206-076	2026-10-07	Ferreira Rénovation	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-3206-077	2026-10-09	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-3206-078	2026-10-11	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	5	4
+BPF-3206-079	2026-10-11	Fleurs Et Compagnie	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-3206-080	2026-10-11	Transports Kaya	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-3206-081	2026-10-15	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-3206-082	2026-10-16	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-3206-083	2026-10-17	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-3206-084	2026-10-17	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-3206-085	2026-10-17	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-3206-086	2026-10-17	Crèche Les Petits Pas	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-3206-087	2026-10-18	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-3206-088	2026-10-18	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-3206-089	2026-10-21	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-3206-090	2026-10-21	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-3206-091	2026-10-21	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-3206-092	2026-10-24	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-3206-093	2026-10-24	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-3206-094	2026-10-27	Taxi Plaine Express	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-3206-095	2026-10-27	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-3206-096	2026-11-01	Optique Rousseau	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-3206-097	2026-11-02	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Clara	Site web	5	5
+BPF-3206-098	2026-11-06	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Clara	Magasin	10	18
+BPF-3206-099	2026-11-07	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3206-100	2026-11-10	Ferreira Rénovation	Chaise de bureau	Mobilier	Hugo	Magasin	2	159
+BPF-3206-101	2026-11-10	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Hugo	Téléphone	4	119
+BPF-3206-102	2026-11-10	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-3206-103	2026-11-11	Transports Kaya	Bureau droit	Mobilier	Fatou	Magasin	2	289
+BPF-3206-104	2026-11-12	Taxi Plaine Express	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-3206-105	2026-11-13	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-3206-106	2026-11-13	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Magasin	3	289
+BPF-3206-107	2026-11-13	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-3206-108	2026-11-15	Transports Kaya	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-3206-109	2026-11-16	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-3206-110	2026-11-19	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	40	4
+BPF-3206-111	2026-11-20	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-3206-112	2026-11-21	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Léa	Magasin	10	12
+BPF-3206-113	2026-11-21	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-3206-114	2026-11-22	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-3206-115	2026-11-25	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-3206-116	2026-11-29	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-3206-117	2026-11-29	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-3206-118	2026-11-30	Laboratoire Analyses Plus	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-3206-119	2026-11-30	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	5	4
+BPF-3206-120	2026-11-30	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Léa	Magasin	2	169
+BPF-3206-121	2026-12-01	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-3206-122	2026-12-01	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-3206-123	2026-12-01	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Léa	Site web	6	159
+BPF-3206-124	2026-12-02	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-3206-125	2026-12-03	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-3206-126	2026-12-04	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-3206-127	2026-12-05	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Hugo	Magasin	3	169
+BPF-3206-128	2026-12-07	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-3206-129	2026-12-07	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-3206-130	2026-12-09	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	10	4
+BPF-3206-131	2026-12-10	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-3206-132	2026-12-12	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-3206-133	2026-12-12	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-3206-134	2026-12-13	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-3206-135	2026-12-14	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-3206-136	2026-12-14	Ferreira Rénovation	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-3206-137	2026-12-16	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-3206-138	2026-12-16	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	5	4
+BPF-3206-139	2026-12-16	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-3206-140	2026-12-17	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-3206-141	2026-12-17	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	3	12
+BPF-3206-142	2026-12-18	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-3206-143	2026-12-19	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-3206-144	2026-12-20	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Hugo	Magasin	8	40
+BPF-3206-145	2026-12-20	Optique Rousseau	Ramette papier A4	Papeterie	Clara	Site web	20	5
+BPF-3206-146	2026-12-23	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-3206-147	2026-12-25	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	10	18
+BPF-3206-148	2026-12-26	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-3206-149	2026-12-27	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Clara	Site web	4	18
+BPF-3206-150	2026-12-28	Optique Rousseau	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-3206-151	2026-12-28	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-3206-152	2026-12-29	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Léa	Magasin	3	119
+BPF-3206-153	2026-12-29	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-3206-154	2026-12-30	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Hugo	Téléphone	25	5
+BPF-3206-155	2026-12-31	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Fatou	Magasin	20	5

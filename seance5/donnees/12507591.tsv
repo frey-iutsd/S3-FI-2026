@@ -1,0 +1,175 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-6534-001	2026-07-01	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	5	18
+BPF-6534-002	2026-07-01	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-6534-003	2026-07-03	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	3	18
+BPF-6534-004	2026-07-03	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-6534-005	2026-07-05	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-6534-006	2026-07-08	Pressing Moderne	Clavier sans fil	Informatique	Mehdi	Magasin	2	40
+BPF-6534-007	2026-07-09	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-6534-008	2026-07-11	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-6534-009	2026-07-11	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-6534-010	2026-07-14	Taxi Plaine Express	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-6534-011	2026-07-15	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-6534-012	2026-07-15	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-6534-013	2026-07-17	Pressing Moderne	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-6534-014	2026-07-18	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-6534-015	2026-07-19	Restaurant Le Saint-Do	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-6534-016	2026-07-20	Pressing Moderne	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-6534-017	2026-07-22	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-6534-018	2026-07-23	Restaurant Le Saint-Do	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6534-019	2026-07-23	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	10	18
+BPF-6534-020	2026-07-23	Pressing Moderne	Ramette papier A4	Papeterie	Mehdi	Magasin	10	5
+BPF-6534-021	2026-07-24	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	2	18
+BPF-6534-022	2026-07-25	Fleurs Et Compagnie	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-6534-023	2026-07-25	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-6534-024	2026-07-26	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-6534-025	2026-07-26	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	4	18
+BPF-6534-026	2026-07-27	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-6534-027	2026-07-28	Librairie Folies D'encre	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-6534-028	2026-07-29	Taxi Plaine Express	Écran 24 pouces	Informatique	Mehdi	Site web	3	169
+BPF-6534-029	2026-07-29	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-6534-030	2026-07-31	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-6534-031	2026-07-31	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Théo	Site web	2	159
+BPF-6534-032	2026-08-02	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	10	18
+BPF-6534-033	2026-08-02	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	40	4
+BPF-6534-034	2026-08-03	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	4	18
+BPF-6534-035	2026-08-03	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-6534-036	2026-08-04	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Téléphone	4	119
+BPF-6534-037	2026-08-04	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-6534-038	2026-08-07	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Clara	Téléphone	10	7
+BPF-6534-039	2026-08-09	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Magasin	4	18
+BPF-6534-040	2026-08-09	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-6534-041	2026-08-09	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	4	18
+BPF-6534-042	2026-08-12	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Nadia	Téléphone	1	169
+BPF-6534-043	2026-08-13	Restaurant Le Saint-Do	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-6534-044	2026-08-14	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-6534-045	2026-08-14	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	4	18
+BPF-6534-046	2026-08-15	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-6534-047	2026-08-16	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	5	18
+BPF-6534-048	2026-08-18	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-6534-049	2026-08-18	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-6534-050	2026-08-19	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	1	12
+BPF-6534-051	2026-08-21	Taxi Plaine Express	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-6534-052	2026-08-27	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-6534-053	2026-08-29	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-6534-054	2026-09-01	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-6534-055	2026-09-02	Taxi Plaine Express	Clavier sans fil	Informatique	Nadia	Magasin	8	40
+BPF-6534-056	2026-09-03	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-6534-057	2026-09-03	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Clara	Site web	5	5
+BPF-6534-058	2026-09-04	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-6534-059	2026-09-05	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Magasin	5	5
+BPF-6534-060	2026-09-05	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-6534-061	2026-09-09	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Nadia	Téléphone	10	18
+BPF-6534-062	2026-09-10	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Nadia	Magasin	100	5
+BPF-6534-063	2026-09-11	Fleurs Et Compagnie	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-6534-064	2026-09-12	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Magasin	10	5
+BPF-6534-065	2026-09-12	Taxi Plaine Express	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-6534-066	2026-09-13	Ferreira Rénovation	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-6534-067	2026-09-14	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Nadia	Magasin	8	35
+BPF-6534-068	2026-09-14	Ferreira Rénovation	Ramette papier A4	Papeterie	Théo	Site web	40	5
+BPF-6534-069	2026-09-14	Ferreira Rénovation	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-6534-070	2026-09-14	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-6534-071	2026-09-15	Taxi Plaine Express	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6534-072	2026-09-16	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Magasin	4	159
+BPF-6534-073	2026-09-16	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-6534-074	2026-09-18	Restaurant Le Saint-Do	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-6534-075	2026-09-19	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-6534-076	2026-09-21	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-6534-077	2026-09-21	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-6534-078	2026-09-22	Librairie Folies D'encre	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-6534-079	2026-09-25	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-6534-080	2026-09-25	Ferreira Rénovation	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-6534-081	2026-09-25	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-6534-082	2026-09-27	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	10	4
+BPF-6534-083	2026-09-28	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-6534-084	2026-09-29	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-6534-085	2026-10-01	Ferreira Rénovation	Clavier sans fil	Informatique	Théo	Téléphone	1	40
+BPF-6534-086	2026-10-03	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-6534-087	2026-10-03	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-6534-088	2026-10-03	Restaurant Le Saint-Do	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-6534-089	2026-10-04	Librairie Folies D'encre	Ramette papier A4	Papeterie	Nadia	Téléphone	40	5
+BPF-6534-090	2026-10-04	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-6534-091	2026-10-04	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Mehdi	Magasin	3	289
+BPF-6534-092	2026-10-06	Ferreira Rénovation	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-6534-093	2026-10-06	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-6534-094	2026-10-08	Librairie Folies D'encre	Cartouche d'encre	Informatique	Théo	Site web	4	35
+BPF-6534-095	2026-10-08	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Théo	Magasin	1	12
+BPF-6534-096	2026-10-10	Pressing Moderne	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-6534-097	2026-10-10	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-6534-098	2026-10-11	Taxi Plaine Express	Ramette papier A4	Papeterie	Mehdi	Site web	20	5
+BPF-6534-099	2026-10-13	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Nadia	Téléphone	5	169
+BPF-6534-100	2026-10-15	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	3	12
+BPF-6534-101	2026-10-18	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-6534-102	2026-10-19	Agence Mercier Immobilier	Clavier sans fil	Informatique	Nadia	Magasin	2	40
+BPF-6534-103	2026-10-19	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Magasin	20	5
+BPF-6534-104	2026-10-20	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-6534-105	2026-10-20	Fleurs Et Compagnie	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-6534-106	2026-10-21	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Clara	Magasin	8	35
+BPF-6534-107	2026-10-21	Fleurs Et Compagnie	Clavier sans fil	Informatique	Clara	Magasin	5	40
+BPF-6534-108	2026-10-23	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-6534-109	2026-10-23	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-6534-110	2026-10-24	Librairie Folies D'encre	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-6534-111	2026-10-24	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	50	4
+BPF-6534-112	2026-10-25	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-6534-113	2026-10-27	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	10	4
+BPF-6534-114	2026-10-29	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Mehdi	Téléphone	1	159
+BPF-6534-115	2026-10-30	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Mehdi	Magasin	2	7
+BPF-6534-116	2026-10-30	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Mehdi	Téléphone	20	5
+BPF-6534-117	2026-10-30	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-6534-118	2026-11-02	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Téléphone	10	5
+BPF-6534-119	2026-11-03	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Mehdi	Magasin	2	119
+BPF-6534-120	2026-11-04	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-6534-121	2026-11-05	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Nadia	Site web	1	35
+BPF-6534-122	2026-11-05	Librairie Folies D'encre	Ramette papier A4	Papeterie	Mehdi	Magasin	20	5
+BPF-6534-123	2026-11-06	Ferreira Rénovation	Clavier sans fil	Informatique	Clara	Téléphone	10	40
+BPF-6534-124	2026-11-06	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Site web	1	119
+BPF-6534-125	2026-11-06	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Magasin	2	18
+BPF-6534-126	2026-11-13	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-6534-127	2026-11-13	Fleurs Et Compagnie	Clavier sans fil	Informatique	Clara	Téléphone	8	40
+BPF-6534-128	2026-11-13	Agence Mercier Immobilier	Clavier sans fil	Informatique	Mehdi	Site web	1	40
+BPF-6534-129	2026-11-15	Fleurs Et Compagnie	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-6534-130	2026-11-16	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-6534-131	2026-11-17	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-6534-132	2026-11-19	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Magasin	5	169
+BPF-6534-133	2026-11-21	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-6534-134	2026-11-21	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-6534-135	2026-11-22	Taxi Plaine Express	Ramette papier A4	Papeterie	Clara	Site web	40	5
+BPF-6534-136	2026-11-23	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-6534-137	2026-11-23	Ferreira Rénovation	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-6534-138	2026-11-24	Pressing Moderne	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-6534-139	2026-11-24	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Nadia	Téléphone	1	289
+BPF-6534-140	2026-11-24	Boulangerie Le Fournil	Clavier sans fil	Informatique	Nadia	Site web	5	40
+BPF-6534-141	2026-11-25	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	50	4
+BPF-6534-142	2026-11-26	Pressing Moderne	Écran 24 pouces	Informatique	Théo	Téléphone	3	169
+BPF-6534-143	2026-11-27	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Site web	4	119
+BPF-6534-144	2026-11-27	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	6	18
+BPF-6534-145	2026-11-28	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-6534-146	2026-11-28	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Théo	Site web	1	35
+BPF-6534-147	2026-11-30	Librairie Folies D'encre	Ramette papier A4	Papeterie	Nadia	Téléphone	20	5
+BPF-6534-148	2026-12-01	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-6534-149	2026-12-02	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	50	4
+BPF-6534-150	2026-12-04	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-6534-151	2026-12-04	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-6534-152	2026-12-04	Pressing Moderne	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-6534-153	2026-12-07	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-6534-154	2026-12-10	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-6534-155	2026-12-12	Agence Mercier Immobilier	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-6534-156	2026-12-13	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-6534-157	2026-12-16	Pressing Moderne	Caisson à tiroirs	Mobilier	Théo	Téléphone	3	119
+BPF-6534-158	2026-12-18	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-6534-159	2026-12-20	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-6534-160	2026-12-20	Pressing Moderne	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-6534-161	2026-12-21	Pressing Moderne	Bureau droit	Mobilier	Nadia	Téléphone	2	289
+BPF-6534-162	2026-12-21	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	40	4
+BPF-6534-163	2026-12-22	Pressing Moderne	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-6534-164	2026-12-22	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	40	4
+BPF-6534-165	2026-12-23	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	6	18
+BPF-6534-166	2026-12-23	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-6534-167	2026-12-24	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-6534-168	2026-12-25	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Magasin	6	18
+BPF-6534-169	2026-12-27	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	4	12
+BPF-6534-170	2026-12-28	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-6534-171	2026-12-29	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-6534-172	2026-12-30	Librairie Folies D'encre	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-6534-173	2026-12-30	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-6534-174	2026-12-31	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Clara	Magasin	1	18

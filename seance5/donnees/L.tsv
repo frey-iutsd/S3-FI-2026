@@ -1,0 +1,165 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8771-001	2026-07-01	Auto-École Camara	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-8771-002	2026-07-04	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-8771-003	2026-07-05	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Mehdi	Magasin	2	40
+BPF-8771-004	2026-07-08	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-8771-005	2026-07-09	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-8771-006	2026-07-09	Taxi Plaine Express	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-8771-007	2026-07-10	Auto-École Camara	Lingettes nettoyantes	Entretien	Nadia	Téléphone	30	7
+BPF-8771-008	2026-07-11	Optique Rousseau	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-8771-009	2026-07-13	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Nadia	Téléphone	1	40
+BPF-8771-010	2026-07-15	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-8771-011	2026-07-16	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-8771-012	2026-07-17	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-8771-013	2026-07-18	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-8771-014	2026-07-23	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-8771-015	2026-07-24	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Nadia	Téléphone	5	7
+BPF-8771-016	2026-07-24	Cabinet Haddad Conseil	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-8771-017	2026-07-27	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-8771-018	2026-07-28	Taxi Plaine Express	Chaise de bureau	Mobilier	Théo	Magasin	4	159
+BPF-8771-019	2026-07-30	Taxi Plaine Express	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-8771-020	2026-07-31	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-8771-021	2026-08-03	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-8771-022	2026-08-05	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-8771-023	2026-08-06	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	10	4
+BPF-8771-024	2026-08-09	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-8771-025	2026-08-11	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-8771-026	2026-08-12	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-8771-027	2026-08-13	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Nadia	Magasin	30	7
+BPF-8771-028	2026-08-15	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Magasin	1	159
+BPF-8771-029	2026-08-15	Transports Kaya	Chaise de bureau	Mobilier	Théo	Magasin	4	159
+BPF-8771-030	2026-08-16	Auto-École Camara	Chaise de bureau	Mobilier	Théo	Téléphone	1	159
+BPF-8771-031	2026-08-17	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-8771-032	2026-08-17	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Yanis	Téléphone	3	40
+BPF-8771-033	2026-08-17	Cabinet Haddad Conseil	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-8771-034	2026-08-17	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Théo	Téléphone	1	35
+BPF-8771-035	2026-08-19	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Site web	3	159
+BPF-8771-036	2026-08-22	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Mehdi	Magasin	30	7
+BPF-8771-037	2026-08-25	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Théo	Magasin	10	12
+BPF-8771-038	2026-08-26	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-8771-039	2026-08-26	Auto-École Camara	Lingettes nettoyantes	Entretien	Théo	Magasin	2	7
+BPF-8771-040	2026-08-29	Taxi Plaine Express	Chaise de bureau	Mobilier	Nadia	Téléphone	2	159
+BPF-8771-041	2026-08-29	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-8771-042	2026-08-30	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-8771-043	2026-08-30	Transports Kaya	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-8771-044	2026-08-30	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-8771-045	2026-08-30	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Nadia	Téléphone	1	159
+BPF-8771-046	2026-08-31	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Nadia	Magasin	1	159
+BPF-8771-047	2026-08-31	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-8771-048	2026-09-02	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Mehdi	Site web	5	7
+BPF-8771-049	2026-09-03	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-8771-050	2026-09-05	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	4	12
+BPF-8771-051	2026-09-07	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Nadia	Magasin	5	7
+BPF-8771-052	2026-09-07	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-8771-053	2026-09-08	Auto-École Camara	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-8771-054	2026-09-10	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-8771-055	2026-09-10	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Yanis	Site web	2	119
+BPF-8771-056	2026-09-10	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Théo	Magasin	10	12
+BPF-8771-057	2026-09-10	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-8771-058	2026-09-11	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-8771-059	2026-09-11	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Nadia	Site web	3	159
+BPF-8771-060	2026-09-13	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Yanis	Site web	3	12
+BPF-8771-061	2026-09-14	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Yanis	Téléphone	4	159
+BPF-8771-062	2026-09-14	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-8771-063	2026-09-15	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	10	12
+BPF-8771-064	2026-09-16	Garage Diallo Auto	Chaise de bureau	Mobilier	Mehdi	Téléphone	1	159
+BPF-8771-065	2026-09-16	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Théo	Site web	6	159
+BPF-8771-066	2026-09-16	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Yanis	Site web	30	7
+BPF-8771-067	2026-09-17	Auto-École Camara	Clavier sans fil	Informatique	Nadia	Site web	3	40
+BPF-8771-068	2026-09-20	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	3	119
+BPF-8771-069	2026-09-20	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	10	18
+BPF-8771-070	2026-09-21	Librairie Folies D'encre	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-8771-071	2026-09-21	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-8771-072	2026-09-21	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-8771-073	2026-09-24	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Théo	Site web	1	119
+BPF-8771-074	2026-09-24	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Yanis	Téléphone	3	119
+BPF-8771-075	2026-09-25	Librairie Folies D'encre	Chaise de bureau	Mobilier	Yanis	Téléphone	4	159
+BPF-8771-076	2026-09-26	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Théo	Téléphone	2	119
+BPF-8771-077	2026-09-28	Cabinet Haddad Conseil	Bureau droit	Mobilier	Théo	Site web	2	289
+BPF-8771-078	2026-09-29	Transports Kaya	Clavier sans fil	Informatique	Théo	Site web	10	40
+BPF-8771-079	2026-09-30	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-8771-080	2026-09-30	Librairie Folies D'encre	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-8771-081	2026-10-02	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Nadia	Magasin	2	159
+BPF-8771-082	2026-10-02	Transports Kaya	Classeurs (lot de 10)	Papeterie	Yanis	Site web	4	18
+BPF-8771-083	2026-10-03	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-8771-084	2026-10-03	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-8771-085	2026-10-06	Auto-École Camara	Caisson à tiroirs	Mobilier	Nadia	Magasin	1	119
+BPF-8771-086	2026-10-07	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Mehdi	Site web	3	159
+BPF-8771-087	2026-10-07	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	10	12
+BPF-8771-088	2026-10-07	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Nadia	Magasin	10	5
+BPF-8771-089	2026-10-09	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	10	12
+BPF-8771-090	2026-10-11	Taxi Plaine Express	Clavier sans fil	Informatique	Yanis	Magasin	8	40
+BPF-8771-091	2026-10-12	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Nadia	Site web	10	40
+BPF-8771-092	2026-10-12	Hôtel Les Tilleuls	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-8771-093	2026-10-13	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-8771-094	2026-10-14	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Mehdi	Téléphone	3	289
+BPF-8771-095	2026-10-14	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	10	12
+BPF-8771-096	2026-10-14	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Théo	Site web	4	119
+BPF-8771-097	2026-10-14	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Théo	Magasin	3	119
+BPF-8771-098	2026-10-15	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-8771-099	2026-10-19	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Yanis	Magasin	4	35
+BPF-8771-100	2026-10-19	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Mehdi	Magasin	3	169
+BPF-8771-101	2026-10-23	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Nadia	Magasin	4	119
+BPF-8771-102	2026-10-25	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Yanis	Téléphone	5	7
+BPF-8771-103	2026-10-25	Hôtel Les Tilleuls	Bureau droit	Mobilier	Nadia	Magasin	1	289
+BPF-8771-104	2026-10-26	Auto-École Camara	Caisson à tiroirs	Mobilier	Nadia	Magasin	3	119
+BPF-8771-105	2026-10-28	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	4	12
+BPF-8771-106	2026-10-30	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-8771-107	2026-10-30	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-8771-108	2026-10-30	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Mehdi	Magasin	5	40
+BPF-8771-109	2026-10-31	Librairie Folies D'encre	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-8771-110	2026-11-02	Taxi Plaine Express	Chaise de bureau	Mobilier	Mehdi	Magasin	3	159
+BPF-8771-111	2026-11-04	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-8771-112	2026-11-04	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Mehdi	Magasin	20	7
+BPF-8771-113	2026-11-05	Auto-École Camara	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-8771-114	2026-11-06	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Théo	Site web	5	7
+BPF-8771-115	2026-11-07	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-8771-116	2026-11-08	Librairie Folies D'encre	Écran 24 pouces	Informatique	Nadia	Site web	1	169
+BPF-8771-117	2026-11-08	Auto-École Camara	Écran 24 pouces	Informatique	Nadia	Téléphone	2	169
+BPF-8771-118	2026-11-08	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Théo	Site web	5	12
+BPF-8771-119	2026-11-08	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-8771-120	2026-11-10	Auto-École Camara	Caisson à tiroirs	Mobilier	Yanis	Magasin	2	119
+BPF-8771-121	2026-11-11	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-8771-122	2026-11-11	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Théo	Magasin	20	5
+BPF-8771-123	2026-11-12	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	10	12
+BPF-8771-124	2026-11-13	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	1	12
+BPF-8771-125	2026-11-15	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Théo	Site web	4	12
+BPF-8771-126	2026-11-17	Garage Diallo Auto	Cartouche d'encre	Informatique	Nadia	Site web	6	35
+BPF-8771-127	2026-11-17	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	2	12
+BPF-8771-128	2026-11-18	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	10	4
+BPF-8771-129	2026-11-18	Auto-École Camara	Caisson à tiroirs	Mobilier	Nadia	Téléphone	2	119
+BPF-8771-130	2026-11-19	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Théo	Magasin	10	12
+BPF-8771-131	2026-11-25	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-8771-132	2026-11-28	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Nadia	Site web	6	18
+BPF-8771-133	2026-12-01	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Théo	Site web	10	12
+BPF-8771-134	2026-12-02	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	40	4
+BPF-8771-135	2026-12-02	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	10	12
+BPF-8771-136	2026-12-02	Auto-École Camara	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-8771-137	2026-12-03	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-8771-138	2026-12-03	Optique Rousseau	Lingettes nettoyantes	Entretien	Mehdi	Magasin	2	7
+BPF-8771-139	2026-12-04	Auto-École Camara	Clavier sans fil	Informatique	Mehdi	Magasin	8	40
+BPF-8771-140	2026-12-04	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-8771-141	2026-12-07	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	2	12
+BPF-8771-142	2026-12-08	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Théo	Téléphone	20	7
+BPF-8771-143	2026-12-08	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-8771-144	2026-12-13	Auto-École Camara	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-8771-145	2026-12-13	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Nadia	Site web	5	18
+BPF-8771-146	2026-12-15	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Yanis	Magasin	2	40
+BPF-8771-147	2026-12-16	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Mehdi	Site web	25	5
+BPF-8771-148	2026-12-17	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-8771-149	2026-12-17	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Magasin	50	5
+BPF-8771-150	2026-12-19	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-8771-151	2026-12-21	Auto-École Camara	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-8771-152	2026-12-21	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-8771-153	2026-12-22	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	5	12
+BPF-8771-154	2026-12-24	Cabinet Haddad Conseil	Lingettes nettoyantes	Entretien	Théo	Téléphone	20	7
+BPF-8771-155	2026-12-25	Transports Kaya	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-8771-156	2026-12-25	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-8771-157	2026-12-25	Garage Diallo Auto	Clavier sans fil	Informatique	Nadia	Site web	2	40
+BPF-8771-158	2026-12-25	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	1	12
+BPF-8771-159	2026-12-25	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Nadia	Site web	2	169
+BPF-8771-160	2026-12-29	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	2	12
+BPF-8771-161	2026-12-29	Librairie Folies D'encre	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	3	12
+BPF-8771-162	2026-12-30	Restaurant Le Saint-Do	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-8771-163	2026-12-30	Clinique Vétérinaire Du Canal	Ramette papier A4	Papeterie	Mehdi	Magasin	50	5
+BPF-8771-164	2026-12-31	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Yanis	Téléphone	10	5

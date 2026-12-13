@@ -1,0 +1,189 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-7769-001	2026-07-01	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Hugo	Téléphone	3	159
+BPF-7769-002	2026-07-02	Coiffure L'instant	Chaise de bureau	Mobilier	Fatou	Magasin	4	159
+BPF-7769-003	2026-07-03	Cabinet Haddad Conseil	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-7769-004	2026-07-03	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-7769-005	2026-07-04	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	3	12
+BPF-7769-006	2026-07-07	Coiffure L'instant	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-7769-007	2026-07-08	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-7769-008	2026-07-08	Transports Kaya	Clavier sans fil	Informatique	Mehdi	Téléphone	2	40
+BPF-7769-009	2026-07-08	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-7769-010	2026-07-10	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	20	4
+BPF-7769-011	2026-07-10	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-7769-012	2026-07-12	Coiffure L'instant	Lingettes nettoyantes	Entretien	Hugo	Téléphone	5	7
+BPF-7769-013	2026-07-12	Cabinet Haddad Conseil	Bureau droit	Mobilier	Mehdi	Site web	3	289
+BPF-7769-014	2026-07-13	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-7769-015	2026-07-14	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Théo	Magasin	1	18
+BPF-7769-016	2026-07-14	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Site web	3	18
+BPF-7769-017	2026-07-16	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-7769-018	2026-07-16	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-7769-019	2026-07-18	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-7769-020	2026-07-18	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-7769-021	2026-07-20	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-7769-022	2026-07-21	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-7769-023	2026-07-21	Taxi Plaine Express	Ramette papier A4	Papeterie	Mehdi	Site web	100	5
+BPF-7769-024	2026-07-25	Taxi Plaine Express	Chaise de bureau	Mobilier	Hugo	Site web	4	159
+BPF-7769-025	2026-07-26	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-7769-026	2026-07-27	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-7769-027	2026-07-27	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-7769-028	2026-07-28	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Hugo	Téléphone	20	7
+BPF-7769-029	2026-07-28	Garage Diallo Auto	Ramette papier A4	Papeterie	Mehdi	Site web	50	5
+BPF-7769-030	2026-07-31	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Théo	Téléphone	2	119
+BPF-7769-031	2026-08-01	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-7769-032	2026-08-02	Garage Diallo Auto	Clavier sans fil	Informatique	Hugo	Téléphone	5	40
+BPF-7769-033	2026-08-03	Taxi Plaine Express	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-7769-034	2026-08-03	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-7769-035	2026-08-06	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-7769-036	2026-08-06	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	10	4
+BPF-7769-037	2026-08-07	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-7769-038	2026-08-07	Restaurant Le Saint-Do	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-7769-039	2026-08-08	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-7769-040	2026-08-08	Bureau D'études Lambert	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-7769-041	2026-08-09	Garage Diallo Auto	Cartouche d'encre	Informatique	Mehdi	Magasin	1	35
+BPF-7769-042	2026-08-09	Pressing Moderne	Cartouche d'encre	Informatique	Théo	Magasin	1	35
+BPF-7769-043	2026-08-10	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-7769-044	2026-08-10	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	10	4
+BPF-7769-045	2026-08-10	Ferreira Rénovation	Ramette papier A4	Papeterie	Théo	Magasin	50	5
+BPF-7769-046	2026-08-11	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-7769-047	2026-08-12	Taxi Plaine Express	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-7769-048	2026-08-12	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-7769-049	2026-08-14	Bureau D'études Lambert	Écran 24 pouces	Informatique	Théo	Site web	2	169
+BPF-7769-050	2026-08-15	Garage Diallo Auto	Chaise de bureau	Mobilier	Théo	Magasin	3	159
+BPF-7769-051	2026-08-16	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Théo	Site web	5	18
+BPF-7769-052	2026-08-17	Cabinet Haddad Conseil	Clavier sans fil	Informatique	Mehdi	Téléphone	8	40
+BPF-7769-053	2026-08-18	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-7769-054	2026-08-19	Bureau D'études Lambert	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-7769-055	2026-08-20	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-7769-056	2026-08-21	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-7769-057	2026-08-21	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-7769-058	2026-08-22	Bureau D'études Lambert	Ramette papier A4	Papeterie	Théo	Site web	100	5
+BPF-7769-059	2026-08-23	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-7769-060	2026-08-24	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	40	4
+BPF-7769-061	2026-08-24	Garage Diallo Auto	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-7769-062	2026-08-25	Bureau D'études Lambert	Cartouche d'encre	Informatique	Mehdi	Site web	4	35
+BPF-7769-063	2026-08-26	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-7769-064	2026-08-27	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-7769-065	2026-08-28	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-7769-066	2026-08-29	Bureau D'études Lambert	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-7769-067	2026-08-30	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-7769-068	2026-08-30	Ferreira Rénovation	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-7769-069	2026-08-30	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Magasin	4	35
+BPF-7769-070	2026-08-31	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4
+BPF-7769-071	2026-08-31	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-7769-072	2026-09-04	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Site web	3	289
+BPF-7769-073	2026-09-06	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Mehdi	Téléphone	5	5
+BPF-7769-074	2026-09-07	Taxi Plaine Express	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-7769-075	2026-09-07	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-7769-076	2026-09-08	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	50	4
+BPF-7769-077	2026-09-09	Garage Diallo Auto	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-7769-078	2026-09-09	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Mehdi	Téléphone	6	159
+BPF-7769-079	2026-09-10	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Théo	Magasin	10	7
+BPF-7769-080	2026-09-13	Transports Kaya	Chaise de bureau	Mobilier	Mehdi	Site web	6	159
+BPF-7769-081	2026-09-13	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-7769-082	2026-09-15	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Téléphone	2	289
+BPF-7769-083	2026-09-15	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-7769-084	2026-09-17	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Théo	Site web	4	35
+BPF-7769-085	2026-09-22	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-7769-086	2026-09-22	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-7769-087	2026-09-24	Épicerie Nguyen Et Fils	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-7769-088	2026-09-25	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-7769-089	2026-09-26	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-7769-090	2026-09-27	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-7769-091	2026-09-27	Coiffure L'instant	Bureau droit	Mobilier	Hugo	Site web	3	289
+BPF-7769-092	2026-09-27	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Théo	Magasin	30	7
+BPF-7769-093	2026-09-29	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-7769-094	2026-09-29	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-7769-095	2026-10-01	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	40	4
+BPF-7769-096	2026-10-02	Bureau D'études Lambert	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-7769-097	2026-10-03	Garage Diallo Auto	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-7769-098	2026-10-03	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	50	4
+BPF-7769-099	2026-10-04	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-7769-100	2026-10-05	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	20	4
+BPF-7769-101	2026-10-05	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	4	119
+BPF-7769-102	2026-10-06	Coiffure L'instant	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-7769-103	2026-10-09	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	10	12
+BPF-7769-104	2026-10-09	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Théo	Magasin	20	7
+BPF-7769-105	2026-10-09	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-7769-106	2026-10-10	Pressing Moderne	Cartouche d'encre	Informatique	Théo	Site web	8	35
+BPF-7769-107	2026-10-11	Agence Mercier Immobilier	Clavier sans fil	Informatique	Théo	Magasin	2	40
+BPF-7769-108	2026-10-13	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-7769-109	2026-10-15	Pressing Moderne	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-7769-110	2026-10-15	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Théo	Magasin	1	119
+BPF-7769-111	2026-10-15	Coiffure L'instant	Ramette papier A4	Papeterie	Hugo	Téléphone	20	5
+BPF-7769-112	2026-10-19	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	6	18
+BPF-7769-113	2026-10-20	Bureau D'études Lambert	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-7769-114	2026-10-20	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Téléphone	4	159
+BPF-7769-115	2026-10-21	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-7769-116	2026-10-21	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-7769-117	2026-10-22	Bureau D'études Lambert	Chaise de bureau	Mobilier	Théo	Site web	1	159
+BPF-7769-118	2026-10-22	Garage Diallo Auto	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-7769-119	2026-10-23	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-7769-120	2026-10-28	Agence Mercier Immobilier	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-7769-121	2026-10-28	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Théo	Site web	8	35
+BPF-7769-122	2026-10-29	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Magasin	3	169
+BPF-7769-123	2026-10-30	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	20	4
+BPF-7769-124	2026-10-30	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-7769-125	2026-10-31	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Théo	Magasin	6	159
+BPF-7769-126	2026-10-31	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Magasin	6	35
+BPF-7769-127	2026-10-31	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	3	12
+BPF-7769-128	2026-11-02	Coiffure L'instant	Caisson à tiroirs	Mobilier	Hugo	Site web	2	119
+BPF-7769-129	2026-11-02	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Site web	4	159
+BPF-7769-130	2026-11-02	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Théo	Téléphone	3	119
+BPF-7769-131	2026-11-03	Coiffure L'instant	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-7769-132	2026-11-04	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Téléphone	3	159
+BPF-7769-133	2026-11-05	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Mehdi	Magasin	6	159
+BPF-7769-134	2026-11-05	Pressing Moderne	Clavier sans fil	Informatique	Théo	Site web	3	40
+BPF-7769-135	2026-11-10	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-7769-136	2026-11-11	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Théo	Site web	5	169
+BPF-7769-137	2026-11-11	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	10	4
+BPF-7769-138	2026-11-11	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-7769-139	2026-11-11	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Théo	Site web	6	35
+BPF-7769-140	2026-11-12	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	1	18
+BPF-7769-141	2026-11-12	Épicerie Nguyen Et Fils	Sacs-poubelle (rouleau)	Entretien	Théo	Site web	50	4
+BPF-7769-142	2026-11-12	Restaurant Le Saint-Do	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-7769-143	2026-11-14	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-7769-144	2026-11-15	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Site web	1	40
+BPF-7769-145	2026-11-15	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-7769-146	2026-11-16	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Magasin	4	35
+BPF-7769-147	2026-11-16	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-7769-148	2026-11-17	Coiffure L'instant	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-7769-149	2026-11-17	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-7769-150	2026-11-18	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-7769-151	2026-11-19	Taxi Plaine Express	Bureau droit	Mobilier	Mehdi	Téléphone	1	289
+BPF-7769-152	2026-11-22	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Mehdi	Site web	20	5
+BPF-7769-153	2026-11-23	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	5	4
+BPF-7769-154	2026-11-23	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	10	4
+BPF-7769-155	2026-11-23	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-7769-156	2026-11-24	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Téléphone	4	35
+BPF-7769-157	2026-11-25	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-7769-158	2026-11-25	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Mehdi	Téléphone	2	169
+BPF-7769-159	2026-11-26	Garage Diallo Auto	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-7769-160	2026-11-26	Cabinet Haddad Conseil	Caisson à tiroirs	Mobilier	Théo	Magasin	4	119
+BPF-7769-161	2026-11-30	Agence Mercier Immobilier	Bureau droit	Mobilier	Mehdi	Site web	3	289
+BPF-7769-162	2026-11-30	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Magasin	1	289
+BPF-7769-163	2026-12-01	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-7769-164	2026-12-04	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-7769-165	2026-12-05	Garage Diallo Auto	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-7769-166	2026-12-05	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	1	18
+BPF-7769-167	2026-12-06	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-7769-168	2026-12-07	Cabinet Haddad Conseil	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-7769-169	2026-12-07	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-7769-170	2026-12-07	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-7769-171	2026-12-10	Coiffure L'instant	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-7769-172	2026-12-13	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-7769-173	2026-12-13	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Hugo	Téléphone	10	7
+BPF-7769-174	2026-12-15	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Théo	Téléphone	10	7
+BPF-7769-175	2026-12-15	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	6	18
+BPF-7769-176	2026-12-16	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	10	4
+BPF-7769-177	2026-12-16	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-7769-178	2026-12-20	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-7769-179	2026-12-21	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	10	4
+BPF-7769-180	2026-12-23	Taxi Plaine Express	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-7769-181	2026-12-25	Ferreira Rénovation	Clavier sans fil	Informatique	Mehdi	Téléphone	10	40
+BPF-7769-182	2026-12-25	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Théo	Site web	2	12
+BPF-7769-183	2026-12-26	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	5	18
+BPF-7769-184	2026-12-27	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Hugo	Magasin	3	40
+BPF-7769-185	2026-12-27	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Magasin	4	35
+BPF-7769-186	2026-12-28	Restaurant Le Saint-Do	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-7769-187	2026-12-29	Ferreira Rénovation	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-7769-188	2026-12-30	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Téléphone	8	35

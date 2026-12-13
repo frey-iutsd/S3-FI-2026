@@ -1,0 +1,162 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-5863-001	2026-07-01	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-5863-002	2026-07-02	Optique Rousseau	Bureau droit	Mobilier	Yanis	Magasin	3	289
+BPF-5863-003	2026-07-02	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-5863-004	2026-07-02	Optique Rousseau	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-5863-005	2026-07-03	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Téléphone	1	119
+BPF-5863-006	2026-07-04	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Yanis	Magasin	10	5
+BPF-5863-007	2026-07-05	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-5863-008	2026-07-06	Crèche Les Petits Pas	Classeurs (lot de 10)	Papeterie	Yanis	Site web	3	18
+BPF-5863-009	2026-07-06	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Hugo	Téléphone	3	159
+BPF-5863-010	2026-07-07	Optique Rousseau	Lingettes nettoyantes	Entretien	Clara	Site web	2	7
+BPF-5863-011	2026-07-08	Transports Kaya	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-5863-012	2026-07-09	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-5863-013	2026-07-09	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-5863-014	2026-07-10	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-5863-015	2026-07-10	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	4	18
+BPF-5863-016	2026-07-11	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Hugo	Téléphone	2	7
+BPF-5863-017	2026-07-12	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-5863-018	2026-07-13	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-5863-019	2026-07-13	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-5863-020	2026-07-15	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Léa	Site web	10	18
+BPF-5863-021	2026-07-15	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-5863-022	2026-07-16	Menuiserie Bouzid	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-5863-023	2026-07-16	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	10	18
+BPF-5863-024	2026-07-17	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Site web	10	12
+BPF-5863-025	2026-07-18	Optique Rousseau	Bureau droit	Mobilier	Léa	Magasin	2	289
+BPF-5863-026	2026-07-18	Transports Kaya	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-5863-027	2026-07-19	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-5863-028	2026-07-20	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-5863-029	2026-07-21	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-5863-030	2026-07-23	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-5863-031	2026-07-23	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	50	4
+BPF-5863-032	2026-07-24	Transports Kaya	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-5863-033	2026-07-24	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-5863-034	2026-07-25	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-5863-035	2026-07-26	Transports Kaya	Lingettes nettoyantes	Entretien	Yanis	Site web	2	7
+BPF-5863-036	2026-07-26	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-5863-037	2026-07-26	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-5863-038	2026-07-27	Pharmacie De La Basilique	Clavier sans fil	Informatique	Clara	Téléphone	1	40
+BPF-5863-039	2026-07-29	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Magasin	2	18
+BPF-5863-040	2026-07-30	Transports Kaya	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-5863-041	2026-07-30	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	5	4
+BPF-5863-042	2026-07-31	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	3	12
+BPF-5863-043	2026-08-01	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Téléphone	4	159
+BPF-5863-044	2026-08-01	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Téléphone	1	35
+BPF-5863-045	2026-08-02	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Hugo	Téléphone	2	119
+BPF-5863-046	2026-08-02	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	5	18
+BPF-5863-047	2026-08-03	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-5863-048	2026-08-04	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Clara	Téléphone	10	40
+BPF-5863-049	2026-08-05	Crèche Les Petits Pas	Chaise de bureau	Mobilier	Hugo	Magasin	3	159
+BPF-5863-050	2026-08-05	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-5863-051	2026-08-06	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-5863-052	2026-08-09	Librairie Folies D'encre	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-5863-053	2026-08-11	Transports Kaya	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-5863-054	2026-08-13	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-5863-055	2026-08-14	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Magasin	1	18
+BPF-5863-056	2026-08-14	Optique Rousseau	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-5863-057	2026-08-15	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Magasin	1	159
+BPF-5863-058	2026-08-17	Transports Kaya	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-5863-059	2026-08-18	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Clara	Site web	10	18
+BPF-5863-060	2026-08-22	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-5863-061	2026-08-25	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Clara	Téléphone	5	5
+BPF-5863-062	2026-08-27	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Léa	Téléphone	6	35
+BPF-5863-063	2026-08-28	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Téléphone	5	40
+BPF-5863-064	2026-08-30	Transports Kaya	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-5863-065	2026-08-31	Crèche Les Petits Pas	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-5863-066	2026-09-01	Menuiserie Bouzid	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-5863-067	2026-09-05	Taxi Plaine Express	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-5863-068	2026-09-07	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Site web	5	18
+BPF-5863-069	2026-09-07	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Clara	Téléphone	20	7
+BPF-5863-070	2026-09-08	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Léa	Magasin	6	18
+BPF-5863-071	2026-09-11	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-5863-072	2026-09-11	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Yanis	Magasin	2	289
+BPF-5863-073	2026-09-12	Coiffure L'instant	Écran 24 pouces	Informatique	Hugo	Magasin	1	169
+BPF-5863-074	2026-09-12	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	3	12
+BPF-5863-075	2026-09-12	Menuiserie Bouzid	Ramette papier A4	Papeterie	Hugo	Site web	25	5
+BPF-5863-076	2026-09-13	Coiffure L'instant	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-5863-077	2026-09-13	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Hugo	Site web	3	12
+BPF-5863-078	2026-09-15	Taxi Plaine Express	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-5863-079	2026-09-15	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	10	4
+BPF-5863-080	2026-09-16	Optique Rousseau	Chaise de bureau	Mobilier	Léa	Magasin	4	159
+BPF-5863-081	2026-09-16	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Hugo	Téléphone	3	119
+BPF-5863-082	2026-09-17	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-5863-083	2026-09-17	Pressing Moderne	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-5863-084	2026-09-20	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-5863-085	2026-09-23	Optique Rousseau	Chaise de bureau	Mobilier	Clara	Site web	1	159
+BPF-5863-086	2026-09-24	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Hugo	Site web	2	35
+BPF-5863-087	2026-09-29	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Téléphone	30	7
+BPF-5863-088	2026-09-29	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-5863-089	2026-09-29	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-5863-090	2026-10-02	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	5	18
+BPF-5863-091	2026-10-03	Coiffure L'instant	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-5863-092	2026-10-06	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Yanis	Site web	4	119
+BPF-5863-093	2026-10-08	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	4	18
+BPF-5863-094	2026-10-09	Taxi Plaine Express	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-5863-095	2026-10-13	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-5863-096	2026-10-14	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	10	4
+BPF-5863-097	2026-10-15	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Hugo	Site web	5	5
+BPF-5863-098	2026-10-16	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Téléphone	1	40
+BPF-5863-099	2026-10-16	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-5863-100	2026-10-18	Librairie Folies D'encre	Ramette papier A4	Papeterie	Clara	Magasin	100	5
+BPF-5863-101	2026-10-18	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-5863-102	2026-10-19	Optique Rousseau	Cartouche d'encre	Informatique	Clara	Téléphone	8	35
+BPF-5863-103	2026-10-19	Optique Rousseau	Ramette papier A4	Papeterie	Clara	Site web	25	5
+BPF-5863-104	2026-10-19	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Yanis	Site web	3	12
+BPF-5863-105	2026-10-20	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	10	4
+BPF-5863-106	2026-10-20	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-5863-107	2026-10-21	Transports Kaya	Clavier sans fil	Informatique	Clara	Magasin	1	40
+BPF-5863-108	2026-10-22	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Magasin	10	18
+BPF-5863-109	2026-10-24	Transports Kaya	Clavier sans fil	Informatique	Hugo	Site web	5	40
+BPF-5863-110	2026-10-25	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Clara	Magasin	10	18
+BPF-5863-111	2026-10-25	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-5863-112	2026-10-25	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Hugo	Téléphone	6	35
+BPF-5863-113	2026-10-26	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Site web	4	119
+BPF-5863-114	2026-10-26	Optique Rousseau	Chaise de bureau	Mobilier	Yanis	Site web	2	159
+BPF-5863-115	2026-10-28	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	4	18
+BPF-5863-116	2026-10-28	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Magasin	25	5
+BPF-5863-117	2026-11-01	Pressing Moderne	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-5863-118	2026-11-01	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Léa	Site web	4	35
+BPF-5863-119	2026-11-01	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-5863-120	2026-11-02	Optique Rousseau	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-5863-121	2026-11-03	Transports Kaya	Ramette papier A4	Papeterie	Yanis	Site web	10	5
+BPF-5863-122	2026-11-03	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Léa	Magasin	25	5
+BPF-5863-123	2026-11-04	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Yanis	Magasin	2	35
+BPF-5863-124	2026-11-07	Transports Kaya	Chaise de bureau	Mobilier	Léa	Site web	4	159
+BPF-5863-125	2026-11-12	Librairie Folies D'encre	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	40	4
+BPF-5863-126	2026-11-12	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	5	18
+BPF-5863-127	2026-11-13	Librairie Folies D'encre	Chaise de bureau	Mobilier	Léa	Magasin	3	159
+BPF-5863-128	2026-11-16	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Léa	Magasin	100	5
+BPF-5863-129	2026-11-17	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	20	4
+BPF-5863-130	2026-11-17	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	10	18
+BPF-5863-131	2026-11-20	Boulangerie Le Fournil	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-5863-132	2026-11-21	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Yanis	Téléphone	4	119
+BPF-5863-133	2026-11-23	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-5863-134	2026-11-24	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	5	18
+BPF-5863-135	2026-11-24	Crèche Les Petits Pas	Ramette papier A4	Papeterie	Yanis	Site web	50	5
+BPF-5863-136	2026-11-25	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	3	12
+BPF-5863-137	2026-11-27	Crèche Les Petits Pas	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	4	12
+BPF-5863-138	2026-11-30	Crèche Les Petits Pas	Écran 24 pouces	Informatique	Yanis	Site web	2	169
+BPF-5863-139	2026-12-02	Crèche Les Petits Pas	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	10	4
+BPF-5863-140	2026-12-02	Taxi Plaine Express	Clavier sans fil	Informatique	Hugo	Magasin	1	40
+BPF-5863-141	2026-12-05	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-5863-142	2026-12-06	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-5863-143	2026-12-06	Crèche Les Petits Pas	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-5863-144	2026-12-07	Optique Rousseau	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-5863-145	2026-12-07	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-5863-146	2026-12-07	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-5863-147	2026-12-08	Optique Rousseau	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-5863-148	2026-12-09	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-5863-149	2026-12-09	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-5863-150	2026-12-11	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Yanis	Magasin	4	159
+BPF-5863-151	2026-12-17	Pressing Moderne	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-5863-152	2026-12-17	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Téléphone	2	169
+BPF-5863-153	2026-12-18	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-5863-154	2026-12-18	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	4	18
+BPF-5863-155	2026-12-18	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Magasin	4	119
+BPF-5863-156	2026-12-19	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-5863-157	2026-12-21	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-5863-158	2026-12-24	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-5863-159	2026-12-26	Menuiserie Bouzid	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-5863-160	2026-12-27	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-5863-161	2026-12-29	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Magasin	3	169

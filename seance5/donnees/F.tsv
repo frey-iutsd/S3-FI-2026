@@ -1,0 +1,151 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-2542-001	2026-07-01	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Yanis	Téléphone	10	5
+BPF-2542-002	2026-07-01	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	6	18
+BPF-2542-003	2026-07-02	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-2542-004	2026-07-02	Taxi Plaine Express	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-2542-005	2026-07-04	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Mehdi	Site web	1	35
+BPF-2542-006	2026-07-04	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	2	18
+BPF-2542-007	2026-07-06	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-2542-008	2026-07-07	Menuiserie Bouzid	Ramette papier A4	Papeterie	Fatou	Magasin	50	5
+BPF-2542-009	2026-07-12	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-2542-010	2026-07-15	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Yanis	Site web	3	18
+BPF-2542-011	2026-07-15	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	3	12
+BPF-2542-012	2026-07-18	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-2542-013	2026-07-18	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-2542-014	2026-07-19	Taxi Plaine Express	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-2542-015	2026-07-20	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	5	12
+BPF-2542-016	2026-07-22	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-2542-017	2026-07-22	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-2542-018	2026-07-22	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Fatou	Téléphone	3	119
+BPF-2542-019	2026-07-22	Laboratoire Analyses Plus	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2542-020	2026-07-24	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-2542-021	2026-07-24	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-2542-022	2026-07-26	Coiffure L'instant	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-2542-023	2026-07-28	Laboratoire Analyses Plus	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-2542-024	2026-07-28	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Clara	Téléphone	1	40
+BPF-2542-025	2026-07-30	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-2542-026	2026-08-02	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	10	4
+BPF-2542-027	2026-08-04	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-2542-028	2026-08-06	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-2542-029	2026-08-07	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	1	18
+BPF-2542-030	2026-08-09	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Yanis	Téléphone	2	169
+BPF-2542-031	2026-08-09	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-2542-032	2026-08-12	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Magasin	3	289
+BPF-2542-033	2026-08-12	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-2542-034	2026-08-13	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-2542-035	2026-08-16	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-2542-036	2026-08-16	Ferreira Rénovation	Clavier sans fil	Informatique	Yanis	Site web	2	40
+BPF-2542-037	2026-08-19	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Yanis	Téléphone	3	169
+BPF-2542-038	2026-08-22	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Clara	Téléphone	1	119
+BPF-2542-039	2026-08-23	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-2542-040	2026-08-23	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-2542-041	2026-08-23	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Yanis	Magasin	2	35
+BPF-2542-042	2026-08-24	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Yanis	Magasin	5	7
+BPF-2542-043	2026-08-25	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	4	18
+BPF-2542-044	2026-08-30	Taxi Plaine Express	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-2542-045	2026-08-30	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-2542-046	2026-08-30	Coiffure L'instant	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-2542-047	2026-08-31	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-2542-048	2026-09-01	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-2542-049	2026-09-02	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Mehdi	Site web	30	7
+BPF-2542-050	2026-09-04	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Fatou	Site web	1	18
+BPF-2542-051	2026-09-05	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-2542-052	2026-09-07	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Mehdi	Site web	2	119
+BPF-2542-053	2026-09-08	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-2542-054	2026-09-10	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Mehdi	Site web	2	7
+BPF-2542-055	2026-09-11	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-2542-056	2026-09-11	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-2542-057	2026-09-14	Hôtel Les Tilleuls	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-2542-058	2026-09-15	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-2542-059	2026-09-18	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	3	18
+BPF-2542-060	2026-09-20	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Clara	Magasin	1	35
+BPF-2542-061	2026-09-21	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Clara	Magasin	2	119
+BPF-2542-062	2026-09-21	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-2542-063	2026-09-23	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	5	4
+BPF-2542-064	2026-09-24	Coiffure L'instant	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-2542-065	2026-09-25	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Clara	Magasin	1	35
+BPF-2542-066	2026-09-25	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-2542-067	2026-09-25	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-2542-068	2026-09-27	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-2542-069	2026-09-30	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-2542-070	2026-10-01	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-2542-071	2026-10-02	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Yanis	Téléphone	1	169
+BPF-2542-072	2026-10-04	Coiffure L'instant	Caisson à tiroirs	Mobilier	Clara	Magasin	1	119
+BPF-2542-073	2026-10-05	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	5	12
+BPF-2542-074	2026-10-05	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Yanis	Téléphone	4	159
+BPF-2542-075	2026-10-07	Coiffure L'instant	Ramette papier A4	Papeterie	Mehdi	Téléphone	100	5
+BPF-2542-076	2026-10-07	Coiffure L'instant	Lingettes nettoyantes	Entretien	Clara	Site web	5	7
+BPF-2542-077	2026-10-09	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-2542-078	2026-10-09	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Clara	Magasin	5	12
+BPF-2542-079	2026-10-10	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	6	18
+BPF-2542-080	2026-10-11	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	20	4
+BPF-2542-081	2026-10-12	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	3	18
+BPF-2542-082	2026-10-13	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Site web	3	12
+BPF-2542-083	2026-10-13	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Fatou	Magasin	3	119
+BPF-2542-084	2026-10-13	Coiffure L'instant	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-2542-085	2026-10-18	Coiffure L'instant	Écran 24 pouces	Informatique	Mehdi	Magasin	5	169
+BPF-2542-086	2026-10-21	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Yanis	Magasin	3	119
+BPF-2542-087	2026-10-22	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	4	18
+BPF-2542-088	2026-10-22	Optique Rousseau	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-2542-089	2026-10-24	Ferreira Rénovation	Ramette papier A4	Papeterie	Mehdi	Magasin	10	5
+BPF-2542-090	2026-10-26	Optique Rousseau	Caisson à tiroirs	Mobilier	Yanis	Site web	1	119
+BPF-2542-091	2026-10-29	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Mehdi	Site web	2	18
+BPF-2542-092	2026-10-29	Menuiserie Bouzid	Bureau droit	Mobilier	Mehdi	Téléphone	2	289
+BPF-2542-093	2026-10-30	Bureau D'études Lambert	Ramette papier A4	Papeterie	Mehdi	Téléphone	50	5
+BPF-2542-094	2026-10-30	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Clara	Magasin	6	18
+BPF-2542-095	2026-10-30	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-2542-096	2026-10-31	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	3	12
+BPF-2542-097	2026-11-02	Menuiserie Bouzid	Écran 24 pouces	Informatique	Mehdi	Site web	1	169
+BPF-2542-098	2026-11-04	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Magasin	8	35
+BPF-2542-099	2026-11-04	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-2542-100	2026-11-04	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Site web	4	35
+BPF-2542-101	2026-11-05	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Yanis	Site web	4	18
+BPF-2542-102	2026-11-06	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Yanis	Téléphone	5	169
+BPF-2542-103	2026-11-08	Pressing Moderne	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-2542-104	2026-11-11	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-2542-105	2026-11-12	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Mehdi	Téléphone	8	40
+BPF-2542-106	2026-11-12	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-2542-107	2026-11-12	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-2542-108	2026-11-13	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-2542-109	2026-11-13	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-2542-110	2026-11-14	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-2542-111	2026-11-15	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2542-112	2026-11-16	Coiffure L'instant	Caisson à tiroirs	Mobilier	Clara	Magasin	4	119
+BPF-2542-113	2026-11-17	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Clara	Magasin	20	5
+BPF-2542-114	2026-11-17	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	5	18
+BPF-2542-115	2026-11-18	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Magasin	1	35
+BPF-2542-116	2026-11-21	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Clara	Magasin	1	18
+BPF-2542-117	2026-11-21	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-2542-118	2026-11-22	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	10	12
+BPF-2542-119	2026-11-23	Laboratoire Analyses Plus	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	3	18
+BPF-2542-120	2026-11-23	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-2542-121	2026-11-24	Pressing Moderne	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	4	119
+BPF-2542-122	2026-11-24	Taxi Plaine Express	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-2542-123	2026-11-24	Coiffure L'instant	Écran 24 pouces	Informatique	Mehdi	Téléphone	2	169
+BPF-2542-124	2026-11-27	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Yanis	Magasin	4	119
+BPF-2542-125	2026-11-27	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	20	4
+BPF-2542-126	2026-11-28	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-2542-127	2026-11-28	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	5	12
+BPF-2542-128	2026-11-29	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Fatou	Téléphone	2	119
+BPF-2542-129	2026-11-29	Boulangerie Le Fournil	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-2542-130	2026-11-30	Taxi Plaine Express	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-2542-131	2026-12-03	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Yanis	Site web	4	12
+BPF-2542-132	2026-12-10	Coiffure L'instant	Cartouche d'encre	Informatique	Clara	Site web	6	35
+BPF-2542-133	2026-12-13	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-2542-134	2026-12-14	Optique Rousseau	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-2542-135	2026-12-15	Coiffure L'instant	Cartouche d'encre	Informatique	Yanis	Magasin	2	35
+BPF-2542-136	2026-12-16	Ferreira Rénovation	Écran 24 pouces	Informatique	Yanis	Site web	3	169
+BPF-2542-137	2026-12-18	Pressing Moderne	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-2542-138	2026-12-19	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Fatou	Magasin	3	169
+BPF-2542-139	2026-12-19	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	6	18
+BPF-2542-140	2026-12-20	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Téléphone	3	159
+BPF-2542-141	2026-12-21	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-2542-142	2026-12-23	Hôtel Les Tilleuls	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-2542-143	2026-12-24	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Fatou	Site web	40	5
+BPF-2542-144	2026-12-26	Taxi Plaine Express	Clavier sans fil	Informatique	Yanis	Magasin	8	40
+BPF-2542-145	2026-12-26	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-2542-146	2026-12-28	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Clara	Magasin	2	159
+BPF-2542-147	2026-12-29	Taxi Plaine Express	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-2542-148	2026-12-31	Laboratoire Analyses Plus	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-2542-149	2026-12-31	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-2542-150	2026-12-31	Pressing Moderne	Écran 24 pouces	Informatique	Clara	Magasin	1	169

@@ -1,0 +1,171 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-5367-001	2026-07-02	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Site web	50	5
+BPF-5367-002	2026-07-04	Pressing Moderne	Lingettes nettoyantes	Entretien	Léa	Site web	20	7
+BPF-5367-003	2026-07-05	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Téléphone	3	159
+BPF-5367-004	2026-07-06	Imprimerie Du Stade	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-5367-005	2026-07-07	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	10	4
+BPF-5367-006	2026-07-07	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	4	12
+BPF-5367-007	2026-07-07	Librairie Folies D'encre	Lingettes nettoyantes	Entretien	Léa	Téléphone	2	7
+BPF-5367-008	2026-07-07	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	4	12
+BPF-5367-009	2026-07-07	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Site web	6	35
+BPF-5367-010	2026-07-11	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Léa	Téléphone	3	169
+BPF-5367-011	2026-07-11	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Léa	Site web	4	12
+BPF-5367-012	2026-07-19	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Fatou	Site web	10	18
+BPF-5367-013	2026-07-20	Pharmacie De La Basilique	Bureau droit	Mobilier	Léa	Magasin	1	289
+BPF-5367-014	2026-07-20	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Site web	40	5
+BPF-5367-015	2026-07-20	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Léa	Téléphone	6	159
+BPF-5367-016	2026-07-20	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-5367-017	2026-07-21	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	1	12
+BPF-5367-018	2026-07-23	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-5367-019	2026-07-24	Ferreira Rénovation	Ramette papier A4	Papeterie	Clara	Téléphone	5	5
+BPF-5367-020	2026-07-27	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-5367-021	2026-07-27	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-5367-022	2026-07-28	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Site web	50	5
+BPF-5367-023	2026-07-28	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	50	4
+BPF-5367-024	2026-07-29	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	2	12
+BPF-5367-025	2026-07-29	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-5367-026	2026-08-02	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Site web	1	35
+BPF-5367-027	2026-08-03	Pressing Moderne	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-5367-028	2026-08-03	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	10	4
+BPF-5367-029	2026-08-04	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Nadia	Site web	3	12
+BPF-5367-030	2026-08-05	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-5367-031	2026-08-05	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Léa	Magasin	5	18
+BPF-5367-032	2026-08-06	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Magasin	2	119
+BPF-5367-033	2026-08-06	Coiffure L'instant	Lingettes nettoyantes	Entretien	Léa	Magasin	30	7
+BPF-5367-034	2026-08-07	Coiffure L'instant	Lingettes nettoyantes	Entretien	Clara	Magasin	2	7
+BPF-5367-035	2026-08-08	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Fatou	Site web	2	18
+BPF-5367-036	2026-08-09	Imprimerie Du Stade	Clavier sans fil	Informatique	Léa	Site web	3	40
+BPF-5367-037	2026-08-09	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-5367-038	2026-08-10	Optique Rousseau	Clavier sans fil	Informatique	Fatou	Site web	8	40
+BPF-5367-039	2026-08-11	Pharmacie De La Basilique	Bureau droit	Mobilier	Nadia	Magasin	2	289
+BPF-5367-040	2026-08-12	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	1	18
+BPF-5367-041	2026-08-14	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-5367-042	2026-08-15	Menuiserie Bouzid	Chaise de bureau	Mobilier	Nadia	Site web	2	159
+BPF-5367-043	2026-08-17	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	10	4
+BPF-5367-044	2026-08-18	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-5367-045	2026-08-18	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-5367-046	2026-08-22	Menuiserie Bouzid	Ramette papier A4	Papeterie	Clara	Site web	100	5
+BPF-5367-047	2026-08-22	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Nadia	Téléphone	1	119
+BPF-5367-048	2026-08-23	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Léa	Magasin	4	12
+BPF-5367-049	2026-08-24	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-5367-050	2026-08-25	Pressing Moderne	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-5367-051	2026-08-25	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Léa	Site web	5	12
+BPF-5367-052	2026-08-26	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	1	12
+BPF-5367-053	2026-08-28	Librairie Folies D'encre	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-5367-054	2026-08-28	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-5367-055	2026-08-28	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-5367-056	2026-08-29	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-5367-057	2026-08-29	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-5367-058	2026-08-30	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-5367-059	2026-08-31	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Site web	3	119
+BPF-5367-060	2026-08-31	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	10	4
+BPF-5367-061	2026-09-02	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Léa	Site web	1	18
+BPF-5367-062	2026-09-02	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Nadia	Site web	10	12
+BPF-5367-063	2026-09-04	Coiffure L'instant	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-5367-064	2026-09-04	Ferreira Rénovation	Ramette papier A4	Papeterie	Clara	Site web	50	5
+BPF-5367-065	2026-09-05	Agence Mercier Immobilier	Bureau droit	Mobilier	Nadia	Magasin	3	289
+BPF-5367-066	2026-09-07	Coiffure L'instant	Ramette papier A4	Papeterie	Fatou	Téléphone	100	5
+BPF-5367-067	2026-09-08	Coiffure L'instant	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-5367-068	2026-09-09	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Fatou	Magasin	3	169
+BPF-5367-069	2026-09-10	Pressing Moderne	Écran 24 pouces	Informatique	Nadia	Site web	5	169
+BPF-5367-070	2026-09-11	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	50	4
+BPF-5367-071	2026-09-15	Imprimerie Du Stade	Cartouche d'encre	Informatique	Nadia	Téléphone	6	35
+BPF-5367-072	2026-09-16	Imprimerie Du Stade	Écran 24 pouces	Informatique	Fatou	Téléphone	2	169
+BPF-5367-073	2026-09-18	Pharmacie De La Basilique	Clavier sans fil	Informatique	Léa	Magasin	3	40
+BPF-5367-074	2026-09-18	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Léa	Site web	20	5
+BPF-5367-075	2026-09-18	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	40	4
+BPF-5367-076	2026-09-19	Optique Rousseau	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-5367-077	2026-09-20	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-5367-078	2026-09-22	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-5367-079	2026-09-23	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-5367-080	2026-09-25	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Téléphone	4	12
+BPF-5367-081	2026-09-27	Librairie Folies D'encre	Cartouche d'encre	Informatique	Nadia	Site web	2	35
+BPF-5367-082	2026-09-29	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-5367-083	2026-09-30	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-5367-084	2026-10-01	Coiffure L'instant	Cartouche d'encre	Informatique	Léa	Magasin	2	35
+BPF-5367-085	2026-10-01	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-5367-086	2026-10-05	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-5367-087	2026-10-05	Pressing Moderne	Clavier sans fil	Informatique	Léa	Site web	2	40
+BPF-5367-088	2026-10-05	Boulangerie Le Fournil	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-5367-089	2026-10-07	Pressing Moderne	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-5367-090	2026-10-08	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Clara	Site web	4	18
+BPF-5367-091	2026-10-08	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	50	4
+BPF-5367-092	2026-10-09	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Léa	Site web	1	159
+BPF-5367-093	2026-10-10	Coiffure L'instant	Ramette papier A4	Papeterie	Fatou	Site web	50	5
+BPF-5367-094	2026-10-12	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	50	4
+BPF-5367-095	2026-10-13	Coiffure L'instant	Ramette papier A4	Papeterie	Clara	Téléphone	10	5
+BPF-5367-096	2026-10-14	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Léa	Téléphone	2	119
+BPF-5367-097	2026-10-16	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Site web	2	169
+BPF-5367-098	2026-10-16	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	20	4
+BPF-5367-099	2026-10-17	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Léa	Magasin	3	159
+BPF-5367-100	2026-10-18	Coiffure L'instant	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-5367-101	2026-10-19	Coiffure L'instant	Chaise de bureau	Mobilier	Léa	Magasin	3	159
+BPF-5367-102	2026-10-20	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Clara	Site web	3	169
+BPF-5367-103	2026-10-20	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	1	12
+BPF-5367-104	2026-10-21	Pressing Moderne	Écran 24 pouces	Informatique	Fatou	Site web	5	169
+BPF-5367-105	2026-10-21	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-5367-106	2026-10-22	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Léa	Magasin	2	7
+BPF-5367-107	2026-10-24	Ferreira Rénovation	Chaise de bureau	Mobilier	Léa	Téléphone	1	159
+BPF-5367-108	2026-10-25	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Léa	Magasin	10	18
+BPF-5367-109	2026-10-26	Librairie Folies D'encre	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	2	18
+BPF-5367-110	2026-10-26	Ferreira Rénovation	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	20	4
+BPF-5367-111	2026-10-29	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-5367-112	2026-10-31	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Nadia	Site web	10	5
+BPF-5367-113	2026-10-31	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-5367-114	2026-11-01	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	3	12
+BPF-5367-115	2026-11-02	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-5367-116	2026-11-03	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-5367-117	2026-11-05	Pressing Moderne	Caisson à tiroirs	Mobilier	Léa	Magasin	1	119
+BPF-5367-118	2026-11-05	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Léa	Site web	40	4
+BPF-5367-119	2026-11-07	Coiffure L'instant	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-5367-120	2026-11-07	Coiffure L'instant	Caisson à tiroirs	Mobilier	Léa	Site web	3	119
+BPF-5367-121	2026-11-08	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-5367-122	2026-11-10	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-5367-123	2026-11-11	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Nadia	Site web	5	18
+BPF-5367-124	2026-11-11	Ferreira Rénovation	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-5367-125	2026-11-11	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Nadia	Site web	2	7
+BPF-5367-126	2026-11-13	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-5367-127	2026-11-14	Optique Rousseau	Écran 24 pouces	Informatique	Léa	Téléphone	2	169
+BPF-5367-128	2026-11-15	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-5367-129	2026-11-18	Pressing Moderne	Lingettes nettoyantes	Entretien	Léa	Téléphone	2	7
+BPF-5367-130	2026-11-18	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-5367-131	2026-11-18	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Léa	Magasin	20	4
+BPF-5367-132	2026-11-19	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Clara	Téléphone	5	169
+BPF-5367-133	2026-11-21	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Nadia	Téléphone	40	4
+BPF-5367-134	2026-11-21	Imprimerie Du Stade	Cartouche d'encre	Informatique	Nadia	Magasin	6	35
+BPF-5367-135	2026-11-23	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Site web	20	5
+BPF-5367-136	2026-11-23	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-5367-137	2026-11-26	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-5367-138	2026-11-27	Optique Rousseau	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-5367-139	2026-11-27	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-5367-140	2026-11-29	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-5367-141	2026-11-29	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-5367-142	2026-11-29	Coiffure L'instant	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-5367-143	2026-11-30	Optique Rousseau	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-5367-144	2026-12-01	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Site web	10	7
+BPF-5367-145	2026-12-01	Agence Mercier Immobilier	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-5367-146	2026-12-01	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Nadia	Site web	1	12
+BPF-5367-147	2026-12-02	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Téléphone	3	159
+BPF-5367-148	2026-12-03	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Fatou	Site web	1	12
+BPF-5367-149	2026-12-06	Librairie Folies D'encre	Caisson à tiroirs	Mobilier	Fatou	Site web	2	119
+BPF-5367-150	2026-12-06	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Magasin	4	119
+BPF-5367-151	2026-12-08	Pharmacie De La Basilique	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-5367-152	2026-12-08	Pharmacie De La Basilique	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-5367-153	2026-12-10	Pressing Moderne	Ramette papier A4	Papeterie	Léa	Téléphone	20	5
+BPF-5367-154	2026-12-11	Librairie Folies D'encre	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-5367-155	2026-12-11	Coiffure L'instant	Lingettes nettoyantes	Entretien	Léa	Magasin	30	7
+BPF-5367-156	2026-12-12	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Clara	Magasin	50	5
+BPF-5367-157	2026-12-12	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Nadia	Magasin	2	169
+BPF-5367-158	2026-12-12	Imprimerie Du Stade	Écran 24 pouces	Informatique	Clara	Téléphone	3	169
+BPF-5367-159	2026-12-13	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-5367-160	2026-12-16	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Clara	Site web	1	169
+BPF-5367-161	2026-12-18	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-5367-162	2026-12-18	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Nadia	Site web	10	7
+BPF-5367-163	2026-12-19	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-5367-164	2026-12-22	Pressing Moderne	Écran 24 pouces	Informatique	Nadia	Magasin	3	169
+BPF-5367-165	2026-12-23	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Fatou	Téléphone	2	40
+BPF-5367-166	2026-12-24	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Léa	Site web	10	18
+BPF-5367-167	2026-12-25	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Site web	1	12
+BPF-5367-168	2026-12-30	Imprimerie Du Stade	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-5367-169	2026-12-31	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Léa	Site web	2	12
+BPF-5367-170	2026-12-31	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Nadia	Site web	4	35

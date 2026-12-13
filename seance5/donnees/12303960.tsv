@@ -1,0 +1,183 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-3586-001	2026-07-01	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-3586-002	2026-07-02	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Magasin	2	40
+BPF-3586-003	2026-07-03	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-3586-004	2026-07-03	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-3586-005	2026-07-03	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-3586-006	2026-07-04	Coiffure L'instant	Clavier sans fil	Informatique	Théo	Magasin	5	40
+BPF-3586-007	2026-07-05	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-3586-008	2026-07-07	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Clara	Magasin	3	169
+BPF-3586-009	2026-07-07	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-3586-010	2026-07-08	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-3586-011	2026-07-08	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-3586-012	2026-07-09	Ferreira Rénovation	Bureau droit	Mobilier	Théo	Site web	3	289
+BPF-3586-013	2026-07-09	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-3586-014	2026-07-09	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Téléphone	3	40
+BPF-3586-015	2026-07-11	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	2	12
+BPF-3586-016	2026-07-12	Ferreira Rénovation	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-3586-017	2026-07-15	Coiffure L'instant	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	50	4
+BPF-3586-018	2026-07-15	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Fatou	Site web	1	289
+BPF-3586-019	2026-07-15	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Théo	Téléphone	20	4
+BPF-3586-020	2026-07-17	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-3586-021	2026-07-18	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Fatou	Téléphone	25	5
+BPF-3586-022	2026-07-18	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Clara	Site web	6	159
+BPF-3586-023	2026-07-21	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-3586-024	2026-07-22	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Magasin	5	18
+BPF-3586-025	2026-07-24	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Clara	Téléphone	6	159
+BPF-3586-026	2026-07-26	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Téléphone	8	40
+BPF-3586-027	2026-07-27	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	4	18
+BPF-3586-028	2026-07-28	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-3586-029	2026-08-01	Auto-École Camara	Ramette papier A4	Papeterie	Clara	Téléphone	25	5
+BPF-3586-030	2026-08-02	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	5	12
+BPF-3586-031	2026-08-04	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-3586-032	2026-08-05	Cabinet Haddad Conseil	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-3586-033	2026-08-09	Cabinet Haddad Conseil	Cartouche d'encre	Informatique	Hugo	Magasin	8	35
+BPF-3586-034	2026-08-11	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Hugo	Site web	1	119
+BPF-3586-035	2026-08-12	Taxi Plaine Express	Ramette papier A4	Papeterie	Clara	Site web	5	5
+BPF-3586-036	2026-08-12	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-3586-037	2026-08-13	Ferreira Rénovation	Chaise de bureau	Mobilier	Clara	Magasin	6	159
+BPF-3586-038	2026-08-13	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Site web	3	159
+BPF-3586-039	2026-08-15	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Hugo	Téléphone	2	7
+BPF-3586-040	2026-08-15	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-3586-041	2026-08-17	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Fatou	Site web	4	159
+BPF-3586-042	2026-08-19	Ferreira Rénovation	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-3586-043	2026-08-19	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Hugo	Téléphone	50	5
+BPF-3586-044	2026-08-20	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-3586-045	2026-08-20	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-3586-046	2026-08-20	Taxi Plaine Express	Écran 24 pouces	Informatique	Théo	Téléphone	1	169
+BPF-3586-047	2026-08-21	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-3586-048	2026-08-26	Fleurs Et Compagnie	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-3586-049	2026-08-27	Pressing Moderne	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-3586-050	2026-08-28	Taxi Plaine Express	Écran 24 pouces	Informatique	Fatou	Site web	1	169
+BPF-3586-051	2026-08-28	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-3586-052	2026-08-30	Pharmacie De La Basilique	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-3586-053	2026-08-31	Ferreira Rénovation	Bureau droit	Mobilier	Théo	Téléphone	2	289
+BPF-3586-054	2026-09-02	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-3586-055	2026-09-02	Taxi Plaine Express	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-3586-056	2026-09-03	Auto-École Camara	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-3586-057	2026-09-03	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-3586-058	2026-09-04	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Magasin	2	40
+BPF-3586-059	2026-09-05	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Théo	Magasin	3	18
+BPF-3586-060	2026-09-06	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Hugo	Magasin	5	18
+BPF-3586-061	2026-09-07	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-3586-062	2026-09-08	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-3586-063	2026-09-09	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Site web	2	40
+BPF-3586-064	2026-09-09	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-3586-065	2026-09-09	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Hugo	Site web	2	18
+BPF-3586-066	2026-09-09	Pressing Moderne	Chaise de bureau	Mobilier	Théo	Magasin	2	159
+BPF-3586-067	2026-09-10	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Théo	Magasin	3	18
+BPF-3586-068	2026-09-11	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	2	12
+BPF-3586-069	2026-09-11	Pressing Moderne	Lingettes nettoyantes	Entretien	Théo	Magasin	10	7
+BPF-3586-070	2026-09-13	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-3586-071	2026-09-15	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-3586-072	2026-09-15	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Hugo	Site web	2	159
+BPF-3586-073	2026-09-19	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-3586-074	2026-09-20	Cabinet Haddad Conseil	Classeurs (lot de 10)	Papeterie	Théo	Magasin	3	18
+BPF-3586-075	2026-09-21	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	4	18
+BPF-3586-076	2026-09-22	Taxi Plaine Express	Écran 24 pouces	Informatique	Hugo	Téléphone	1	169
+BPF-3586-077	2026-09-23	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Théo	Téléphone	4	159
+BPF-3586-078	2026-09-23	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Théo	Site web	4	18
+BPF-3586-079	2026-09-27	Fleurs Et Compagnie	Bureau droit	Mobilier	Clara	Magasin	2	289
+BPF-3586-080	2026-09-27	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-3586-081	2026-09-27	Garage Diallo Auto	Bureau droit	Mobilier	Théo	Téléphone	3	289
+BPF-3586-082	2026-09-29	Garage Diallo Auto	Clavier sans fil	Informatique	Théo	Site web	1	40
+BPF-3586-083	2026-09-29	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Téléphone	1	159
+BPF-3586-084	2026-09-29	Pressing Moderne	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-3586-085	2026-09-30	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Hugo	Site web	4	18
+BPF-3586-086	2026-10-02	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-3586-087	2026-10-02	Garage Diallo Auto	Bureau droit	Mobilier	Théo	Magasin	1	289
+BPF-3586-088	2026-10-03	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Théo	Site web	5	12
+BPF-3586-089	2026-10-03	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Théo	Téléphone	8	35
+BPF-3586-090	2026-10-03	Ferreira Rénovation	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-3586-091	2026-10-04	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-3586-092	2026-10-05	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	10	12
+BPF-3586-093	2026-10-06	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-3586-094	2026-10-07	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-3586-095	2026-10-07	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-3586-096	2026-10-07	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	4	18
+BPF-3586-097	2026-10-08	Ferreira Rénovation	Cartouche d'encre	Informatique	Hugo	Site web	6	35
+BPF-3586-098	2026-10-08	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Magasin	30	7
+BPF-3586-099	2026-10-10	Coiffure L'instant	Caisson à tiroirs	Mobilier	Hugo	Site web	3	119
+BPF-3586-100	2026-10-10	Bureau D'études Lambert	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-3586-101	2026-10-11	Pressing Moderne	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-3586-102	2026-10-12	Garage Diallo Auto	Cartouche d'encre	Informatique	Hugo	Magasin	4	35
+BPF-3586-103	2026-10-13	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Hugo	Téléphone	30	7
+BPF-3586-104	2026-10-14	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-3586-105	2026-10-16	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Hugo	Magasin	30	7
+BPF-3586-106	2026-10-16	Pressing Moderne	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-3586-107	2026-10-17	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	1	12
+BPF-3586-108	2026-10-17	Taxi Plaine Express	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-3586-109	2026-10-17	Bureau D'études Lambert	Chaise de bureau	Mobilier	Fatou	Site web	3	159
+BPF-3586-110	2026-10-17	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Théo	Site web	4	159
+BPF-3586-111	2026-10-17	Coiffure L'instant	Caisson à tiroirs	Mobilier	Fatou	Téléphone	1	119
+BPF-3586-112	2026-10-18	Taxi Plaine Express	Ramette papier A4	Papeterie	Fatou	Site web	40	5
+BPF-3586-113	2026-10-18	Garage Diallo Auto	Chaise de bureau	Mobilier	Hugo	Site web	1	159
+BPF-3586-114	2026-10-20	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-3586-115	2026-10-22	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Fatou	Magasin	5	7
+BPF-3586-116	2026-10-23	Coiffure L'instant	Stylos (boîte de 50)	Papeterie	Fatou	Site web	1	12
+BPF-3586-117	2026-10-25	Pressing Moderne	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-3586-118	2026-10-26	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Magasin	2	289
+BPF-3586-119	2026-10-27	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-3586-120	2026-10-27	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-3586-121	2026-10-28	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	1	12
+BPF-3586-122	2026-10-28	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Hugo	Magasin	3	119
+BPF-3586-123	2026-10-28	Fleurs Et Compagnie	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	2	18
+BPF-3586-124	2026-10-29	Auto-École Camara	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-3586-125	2026-10-29	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Théo	Site web	2	7
+BPF-3586-126	2026-10-31	Pressing Moderne	Bureau droit	Mobilier	Théo	Site web	1	289
+BPF-3586-127	2026-10-31	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	3	18
+BPF-3586-128	2026-11-01	Cabinet Haddad Conseil	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	5	4
+BPF-3586-129	2026-11-02	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	1	18
+BPF-3586-130	2026-11-04	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Magasin	5	18
+BPF-3586-131	2026-11-04	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Hugo	Téléphone	3	18
+BPF-3586-132	2026-11-04	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	1	18
+BPF-3586-133	2026-11-05	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Hugo	Magasin	1	40
+BPF-3586-134	2026-11-06	Cabinet Haddad Conseil	Écran 24 pouces	Informatique	Théo	Téléphone	5	169
+BPF-3586-135	2026-11-07	Auto-École Camara	Lingettes nettoyantes	Entretien	Fatou	Magasin	20	7
+BPF-3586-136	2026-11-07	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	4	12
+BPF-3586-137	2026-11-08	Ferreira Rénovation	Clavier sans fil	Informatique	Hugo	Magasin	3	40
+BPF-3586-138	2026-11-09	Coiffure L'instant	Classeurs (lot de 10)	Papeterie	Hugo	Site web	2	18
+BPF-3586-139	2026-11-10	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-3586-140	2026-11-11	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-3586-141	2026-11-12	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Magasin	50	5
+BPF-3586-142	2026-11-13	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Téléphone	25	5
+BPF-3586-143	2026-11-15	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-3586-144	2026-11-17	Pressing Moderne	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-3586-145	2026-11-17	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Hugo	Site web	3	12
+BPF-3586-146	2026-11-17	Restaurant Le Saint-Do	Bureau droit	Mobilier	Théo	Téléphone	1	289
+BPF-3586-147	2026-11-22	Garage Diallo Auto	Clavier sans fil	Informatique	Théo	Magasin	10	40
+BPF-3586-148	2026-11-23	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Fatou	Magasin	30	7
+BPF-3586-149	2026-11-23	Ferreira Rénovation	Chaise de bureau	Mobilier	Théo	Magasin	2	159
+BPF-3586-150	2026-11-24	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Magasin	1	159
+BPF-3586-151	2026-11-25	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Magasin	20	5
+BPF-3586-152	2026-11-25	Garage Diallo Auto	Ramette papier A4	Papeterie	Hugo	Site web	10	5
+BPF-3586-153	2026-11-27	Garage Diallo Auto	Cartouche d'encre	Informatique	Théo	Site web	2	35
+BPF-3586-154	2026-11-29	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-3586-155	2026-11-30	Fleurs Et Compagnie	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-3586-156	2026-12-01	Taxi Plaine Express	Chaise de bureau	Mobilier	Théo	Magasin	1	159
+BPF-3586-157	2026-12-04	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	5	18
+BPF-3586-158	2026-12-04	Ferreira Rénovation	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-3586-159	2026-12-05	Pressing Moderne	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-3586-160	2026-12-06	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-3586-161	2026-12-07	Coiffure L'instant	Clavier sans fil	Informatique	Hugo	Téléphone	8	40
+BPF-3586-162	2026-12-11	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-3586-163	2026-12-11	Taxi Plaine Express	Clavier sans fil	Informatique	Théo	Téléphone	8	40
+BPF-3586-164	2026-12-11	Cabinet Haddad Conseil	Ramette papier A4	Papeterie	Fatou	Magasin	5	5
+BPF-3586-165	2026-12-14	Coiffure L'instant	Chaise de bureau	Mobilier	Théo	Téléphone	2	159
+BPF-3586-166	2026-12-16	Coiffure L'instant	Clavier sans fil	Informatique	Fatou	Magasin	10	40
+BPF-3586-167	2026-12-16	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Hugo	Téléphone	3	169
+BPF-3586-168	2026-12-17	Bureau D'études Lambert	Clavier sans fil	Informatique	Fatou	Magasin	2	40
+BPF-3586-169	2026-12-18	Restaurant Le Saint-Do	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-3586-170	2026-12-19	Pharmacie De La Basilique	Clavier sans fil	Informatique	Fatou	Site web	1	40
+BPF-3586-171	2026-12-19	Garage Diallo Auto	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-3586-172	2026-12-20	Coiffure L'instant	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-3586-173	2026-12-20	Cabinet Haddad Conseil	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-3586-174	2026-12-20	Garage Diallo Auto	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-3586-175	2026-12-21	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Théo	Téléphone	6	18
+BPF-3586-176	2026-12-22	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	5	18
+BPF-3586-177	2026-12-23	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	2	12
+BPF-3586-178	2026-12-25	Auto-École Camara	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	4	18
+BPF-3586-179	2026-12-28	Ferreira Rénovation	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-3586-180	2026-12-28	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-3586-181	2026-12-29	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-3586-182	2026-12-31	Ferreira Rénovation	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	2	18

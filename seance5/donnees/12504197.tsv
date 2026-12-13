@@ -1,0 +1,166 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8324-001	2026-07-01	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-8324-002	2026-07-04	Optique Rousseau	Bureau droit	Mobilier	Mehdi	Site web	2	289
+BPF-8324-003	2026-07-05	Menuiserie Bouzid	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-8324-004	2026-07-07	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Mehdi	Site web	8	35
+BPF-8324-005	2026-07-07	Menuiserie Bouzid	Clavier sans fil	Informatique	Hugo	Téléphone	5	40
+BPF-8324-006	2026-07-07	Transports Kaya	Écran 24 pouces	Informatique	Mehdi	Téléphone	3	169
+BPF-8324-007	2026-07-10	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Mehdi	Site web	50	5
+BPF-8324-008	2026-07-11	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-8324-009	2026-07-12	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Hugo	Magasin	5	7
+BPF-8324-010	2026-07-13	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Fatou	Téléphone	10	5
+BPF-8324-011	2026-07-14	Laboratoire Analyses Plus	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-8324-012	2026-07-14	Transports Kaya	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	3	18
+BPF-8324-013	2026-07-16	Laboratoire Analyses Plus	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-8324-014	2026-07-16	Laboratoire Analyses Plus	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-8324-015	2026-07-18	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Mehdi	Téléphone	3	289
+BPF-8324-016	2026-07-19	Transports Kaya	Bureau droit	Mobilier	Clara	Téléphone	3	289
+BPF-8324-017	2026-07-20	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Hugo	Site web	20	7
+BPF-8324-018	2026-07-21	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-8324-019	2026-07-22	Taxi Plaine Express	Chaise de bureau	Mobilier	Clara	Magasin	4	159
+BPF-8324-020	2026-07-23	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Mehdi	Magasin	5	7
+BPF-8324-021	2026-07-24	Optique Rousseau	Clavier sans fil	Informatique	Mehdi	Site web	2	40
+BPF-8324-022	2026-07-26	Optique Rousseau	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-8324-023	2026-07-28	Laboratoire Analyses Plus	Lingettes nettoyantes	Entretien	Mehdi	Site web	20	7
+BPF-8324-024	2026-07-29	Taxi Plaine Express	Écran 24 pouces	Informatique	Hugo	Site web	1	169
+BPF-8324-025	2026-07-30	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Hugo	Site web	3	12
+BPF-8324-026	2026-08-01	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Fatou	Site web	4	159
+BPF-8324-027	2026-08-01	Cabinet Haddad Conseil	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	2	12
+BPF-8324-028	2026-08-02	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	40	4
+BPF-8324-029	2026-08-03	Transports Kaya	Chaise de bureau	Mobilier	Mehdi	Magasin	1	159
+BPF-8324-030	2026-08-05	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Hugo	Téléphone	2	169
+BPF-8324-031	2026-08-07	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Hugo	Magasin	1	35
+BPF-8324-032	2026-08-08	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Site web	3	159
+BPF-8324-033	2026-08-09	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-8324-034	2026-08-11	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-8324-035	2026-08-12	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Hugo	Site web	2	12
+BPF-8324-036	2026-08-14	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-8324-037	2026-08-15	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-8324-038	2026-08-16	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-8324-039	2026-08-19	Taxi Plaine Express	Ramette papier A4	Papeterie	Clara	Téléphone	40	5
+BPF-8324-040	2026-08-20	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	5	12
+BPF-8324-041	2026-08-23	Optique Rousseau	Caisson à tiroirs	Mobilier	Clara	Téléphone	3	119
+BPF-8324-042	2026-08-24	Fleurs Et Compagnie	Caisson à tiroirs	Mobilier	Mehdi	Site web	4	119
+BPF-8324-043	2026-08-27	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Magasin	6	159
+BPF-8324-044	2026-08-28	Taxi Plaine Express	Ramette papier A4	Papeterie	Clara	Téléphone	40	5
+BPF-8324-045	2026-08-30	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	5	7
+BPF-8324-046	2026-09-02	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	10	12
+BPF-8324-047	2026-09-02	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-8324-048	2026-09-03	Taxi Plaine Express	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	20	4
+BPF-8324-049	2026-09-05	Optique Rousseau	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-8324-050	2026-09-05	Transports Kaya	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	3	12
+BPF-8324-051	2026-09-07	Optique Rousseau	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-8324-052	2026-09-08	Bureau D'études Lambert	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-8324-053	2026-09-10	Pharmacie De La Basilique	Clavier sans fil	Informatique	Mehdi	Site web	10	40
+BPF-8324-054	2026-09-12	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Hugo	Magasin	20	7
+BPF-8324-055	2026-09-12	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-8324-056	2026-09-13	Optique Rousseau	Cartouche d'encre	Informatique	Clara	Site web	8	35
+BPF-8324-057	2026-09-14	Optique Rousseau	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-8324-058	2026-09-14	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-8324-059	2026-09-15	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Mehdi	Magasin	1	119
+BPF-8324-060	2026-09-16	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Site web	6	18
+BPF-8324-061	2026-09-16	Transports Kaya	Chaise de bureau	Mobilier	Clara	Téléphone	2	159
+BPF-8324-062	2026-09-17	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Hugo	Téléphone	4	119
+BPF-8324-063	2026-09-17	Laboratoire Analyses Plus	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-8324-064	2026-09-18	Optique Rousseau	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-8324-065	2026-09-18	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Clara	Magasin	40	5
+BPF-8324-066	2026-09-19	Taxi Plaine Express	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-8324-067	2026-09-20	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Magasin	4	35
+BPF-8324-068	2026-09-21	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-8324-069	2026-09-22	Menuiserie Bouzid	Ramette papier A4	Papeterie	Fatou	Magasin	100	5
+BPF-8324-070	2026-09-23	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Mehdi	Site web	3	159
+BPF-8324-071	2026-09-23	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Fatou	Téléphone	4	35
+BPF-8324-072	2026-09-23	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Hugo	Site web	5	7
+BPF-8324-073	2026-09-25	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Hugo	Magasin	4	119
+BPF-8324-074	2026-09-25	Optique Rousseau	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-8324-075	2026-09-25	Menuiserie Bouzid	Ramette papier A4	Papeterie	Clara	Site web	10	5
+BPF-8324-076	2026-09-27	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-8324-077	2026-09-28	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Fatou	Site web	3	159
+BPF-8324-078	2026-09-29	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Mehdi	Site web	10	5
+BPF-8324-079	2026-10-02	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Fatou	Site web	4	119
+BPF-8324-080	2026-10-04	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Clara	Téléphone	6	35
+BPF-8324-081	2026-10-06	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Mehdi	Site web	1	119
+BPF-8324-082	2026-10-08	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Fatou	Magasin	2	119
+BPF-8324-083	2026-10-10	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	3	12
+BPF-8324-084	2026-10-11	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-8324-085	2026-10-11	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	10	4
+BPF-8324-086	2026-10-11	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Clara	Magasin	4	35
+BPF-8324-087	2026-10-12	Fleurs Et Compagnie	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-8324-088	2026-10-13	Optique Rousseau	Bureau droit	Mobilier	Fatou	Site web	3	289
+BPF-8324-089	2026-10-14	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Hugo	Magasin	2	119
+BPF-8324-090	2026-10-15	Bureau D'études Lambert	Écran 24 pouces	Informatique	Clara	Téléphone	1	169
+BPF-8324-091	2026-10-17	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-8324-092	2026-10-18	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Clara	Téléphone	3	159
+BPF-8324-093	2026-10-20	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	10	18
+BPF-8324-094	2026-10-20	Menuiserie Bouzid	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-8324-095	2026-10-20	Taxi Plaine Express	Écran 24 pouces	Informatique	Hugo	Site web	2	169
+BPF-8324-096	2026-10-21	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	5	4
+BPF-8324-097	2026-10-21	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-8324-098	2026-10-22	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	40	4
+BPF-8324-099	2026-10-22	Optique Rousseau	Lingettes nettoyantes	Entretien	Mehdi	Site web	5	7
+BPF-8324-100	2026-10-24	Taxi Plaine Express	Cartouche d'encre	Informatique	Mehdi	Site web	6	35
+BPF-8324-101	2026-10-25	Transports Kaya	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-8324-102	2026-10-25	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Téléphone	10	5
+BPF-8324-103	2026-10-25	Bureau D'études Lambert	Écran 24 pouces	Informatique	Mehdi	Magasin	3	169
+BPF-8324-104	2026-10-25	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-8324-105	2026-10-26	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Mehdi	Site web	50	4
+BPF-8324-106	2026-10-27	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	10	4
+BPF-8324-107	2026-10-27	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-8324-108	2026-10-28	Transports Kaya	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-8324-109	2026-10-28	Laboratoire Analyses Plus	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-8324-110	2026-10-30	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-8324-111	2026-10-30	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-8324-112	2026-10-31	Hôtel Les Tilleuls	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-8324-113	2026-10-31	Menuiserie Bouzid	Bureau droit	Mobilier	Hugo	Site web	1	289
+BPF-8324-114	2026-11-01	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Mehdi	Téléphone	8	35
+BPF-8324-115	2026-11-02	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-8324-116	2026-11-03	Fleurs Et Compagnie	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-8324-117	2026-11-04	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Fatou	Téléphone	6	159
+BPF-8324-118	2026-11-04	Fleurs Et Compagnie	Ramette papier A4	Papeterie	Hugo	Site web	25	5
+BPF-8324-119	2026-11-04	Transports Kaya	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-8324-120	2026-11-05	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Mehdi	Téléphone	10	5
+BPF-8324-121	2026-11-05	Fleurs Et Compagnie	Stylos (boîte de 50)	Papeterie	Hugo	Site web	1	12
+BPF-8324-122	2026-11-05	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Fatou	Téléphone	6	35
+BPF-8324-123	2026-11-09	Transports Kaya	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-8324-124	2026-11-09	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Fatou	Téléphone	50	5
+BPF-8324-125	2026-11-09	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	20	4
+BPF-8324-126	2026-11-10	Taxi Plaine Express	Ramette papier A4	Papeterie	Hugo	Magasin	50	5
+BPF-8324-127	2026-11-12	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Hugo	Magasin	2	159
+BPF-8324-128	2026-11-13	Taxi Plaine Express	Chaise de bureau	Mobilier	Mehdi	Site web	3	159
+BPF-8324-129	2026-11-13	Pharmacie De La Basilique	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-8324-130	2026-11-13	Transports Kaya	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-8324-131	2026-11-13	Menuiserie Bouzid	Écran 24 pouces	Informatique	Mehdi	Site web	2	169
+BPF-8324-132	2026-11-14	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-8324-133	2026-11-14	Hôtel Les Tilleuls	Ramette papier A4	Papeterie	Mehdi	Téléphone	40	5
+BPF-8324-134	2026-11-18	Laboratoire Analyses Plus	Ramette papier A4	Papeterie	Clara	Téléphone	40	5
+BPF-8324-135	2026-11-19	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-8324-136	2026-11-20	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Hugo	Site web	4	12
+BPF-8324-137	2026-11-21	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-8324-138	2026-11-22	Taxi Plaine Express	Chaise de bureau	Mobilier	Hugo	Magasin	1	159
+BPF-8324-139	2026-11-22	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Hugo	Magasin	10	7
+BPF-8324-140	2026-11-23	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	30	7
+BPF-8324-141	2026-11-23	Laboratoire Analyses Plus	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	20	4
+BPF-8324-142	2026-11-24	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-8324-143	2026-11-25	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Magasin	20	5
+BPF-8324-144	2026-11-27	Bureau D'études Lambert	Ramette papier A4	Papeterie	Mehdi	Site web	50	5
+BPF-8324-145	2026-11-28	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	2	12
+BPF-8324-146	2026-11-28	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-8324-147	2026-11-29	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Hugo	Site web	3	159
+BPF-8324-148	2026-11-29	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Mehdi	Téléphone	8	35
+BPF-8324-149	2026-11-30	Transports Kaya	Stylos (boîte de 50)	Papeterie	Mehdi	Magasin	3	12
+BPF-8324-150	2026-11-30	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Mehdi	Site web	5	169
+BPF-8324-151	2026-11-30	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Hugo	Site web	4	159
+BPF-8324-152	2026-12-04	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Mehdi	Site web	10	7
+BPF-8324-153	2026-12-04	Optique Rousseau	Clavier sans fil	Informatique	Clara	Site web	3	40
+BPF-8324-154	2026-12-07	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Téléphone	1	159
+BPF-8324-155	2026-12-09	Taxi Plaine Express	Ramette papier A4	Papeterie	Hugo	Site web	5	5
+BPF-8324-156	2026-12-11	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Mehdi	Téléphone	40	4
+BPF-8324-157	2026-12-13	Taxi Plaine Express	Ramette papier A4	Papeterie	Clara	Magasin	10	5
+BPF-8324-158	2026-12-16	Fleurs Et Compagnie	Clavier sans fil	Informatique	Hugo	Site web	10	40
+BPF-8324-159	2026-12-17	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	40	4
+BPF-8324-160	2026-12-17	Transports Kaya	Ramette papier A4	Papeterie	Fatou	Magasin	100	5
+BPF-8324-161	2026-12-24	Optique Rousseau	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	5	4
+BPF-8324-162	2026-12-24	Hôtel Les Tilleuls	Bureau droit	Mobilier	Clara	Téléphone	2	289
+BPF-8324-163	2026-12-30	Cabinet Haddad Conseil	Chaise de bureau	Mobilier	Mehdi	Site web	1	159
+BPF-8324-164	2026-12-30	Transports Kaya	Clavier sans fil	Informatique	Hugo	Magasin	5	40
+BPF-8324-165	2026-12-31	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Fatou	Site web	1	35

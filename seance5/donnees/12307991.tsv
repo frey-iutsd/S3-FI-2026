@@ -1,0 +1,153 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-8365-001	2026-07-01	Garage Diallo Auto	Chaise de bureau	Mobilier	Mehdi	Magasin	6	159
+BPF-8365-002	2026-07-01	Garage Diallo Auto	Stylos (boîte de 50)	Papeterie	Yanis	Site web	2	12
+BPF-8365-003	2026-07-01	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Hugo	Téléphone	6	159
+BPF-8365-004	2026-07-02	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Yanis	Téléphone	5	7
+BPF-8365-005	2026-07-02	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Mehdi	Magasin	5	169
+BPF-8365-006	2026-07-05	Imprimerie Du Stade	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-8365-007	2026-07-06	Transports Kaya	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-8365-008	2026-07-07	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	50	4
+BPF-8365-009	2026-07-08	Imprimerie Du Stade	Cartouche d'encre	Informatique	Hugo	Magasin	2	35
+BPF-8365-010	2026-07-09	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-8365-011	2026-07-09	Garage Diallo Auto	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-8365-012	2026-07-10	Hôtel Les Tilleuls	Classeurs (lot de 10)	Papeterie	Hugo	Site web	6	18
+BPF-8365-013	2026-07-10	Restaurant Le Saint-Do	Ramette papier A4	Papeterie	Mehdi	Téléphone	50	5
+BPF-8365-014	2026-07-11	Hôtel Les Tilleuls	Bureau droit	Mobilier	Hugo	Site web	2	289
+BPF-8365-015	2026-07-12	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Mehdi	Site web	2	159
+BPF-8365-016	2026-07-15	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	4	12
+BPF-8365-017	2026-07-16	Pressing Moderne	Bureau droit	Mobilier	Hugo	Téléphone	3	289
+BPF-8365-018	2026-07-17	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	4	12
+BPF-8365-019	2026-07-17	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Hugo	Site web	10	7
+BPF-8365-020	2026-07-18	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	20	4
+BPF-8365-021	2026-07-18	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Mehdi	Magasin	5	7
+BPF-8365-022	2026-07-19	Imprimerie Du Stade	Écran 24 pouces	Informatique	Mehdi	Magasin	5	169
+BPF-8365-023	2026-07-19	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Hugo	Site web	3	169
+BPF-8365-024	2026-07-20	Garage Diallo Auto	Clavier sans fil	Informatique	Yanis	Téléphone	1	40
+BPF-8365-025	2026-07-21	Transports Kaya	Bureau droit	Mobilier	Yanis	Site web	1	289
+BPF-8365-026	2026-07-22	Agence Mercier Immobilier	Clavier sans fil	Informatique	Fatou	Site web	2	40
+BPF-8365-027	2026-07-26	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Téléphone	1	169
+BPF-8365-028	2026-07-26	Pressing Moderne	Cartouche d'encre	Informatique	Mehdi	Téléphone	2	35
+BPF-8365-029	2026-07-27	Imprimerie Du Stade	Clavier sans fil	Informatique	Yanis	Téléphone	10	40
+BPF-8365-030	2026-07-28	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Hugo	Site web	4	35
+BPF-8365-031	2026-07-29	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	10	12
+BPF-8365-032	2026-08-01	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Mehdi	Téléphone	10	7
+BPF-8365-033	2026-08-01	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Mehdi	Site web	5	7
+BPF-8365-034	2026-08-04	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	2	119
+BPF-8365-035	2026-08-04	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Yanis	Site web	4	12
+BPF-8365-036	2026-08-05	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	10	4
+BPF-8365-037	2026-08-05	Transports Kaya	Chaise de bureau	Mobilier	Fatou	Site web	3	159
+BPF-8365-038	2026-08-11	Imprimerie Du Stade	Bureau droit	Mobilier	Hugo	Téléphone	1	289
+BPF-8365-039	2026-08-11	Bureau D'études Lambert	Cartouche d'encre	Informatique	Hugo	Site web	1	35
+BPF-8365-040	2026-08-11	Garage Diallo Auto	Cartouche d'encre	Informatique	Mehdi	Magasin	6	35
+BPF-8365-041	2026-08-15	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Hugo	Magasin	1	12
+BPF-8365-042	2026-08-17	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Yanis	Site web	25	5
+BPF-8365-043	2026-08-17	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Hugo	Site web	8	35
+BPF-8365-044	2026-08-19	Coiffure L'instant	Caisson à tiroirs	Mobilier	Hugo	Site web	4	119
+BPF-8365-045	2026-08-19	Optique Rousseau	Chaise de bureau	Mobilier	Hugo	Site web	6	159
+BPF-8365-046	2026-08-22	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Hugo	Téléphone	2	159
+BPF-8365-047	2026-08-22	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-8365-048	2026-08-24	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-8365-049	2026-08-26	Ferreira Rénovation	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-8365-050	2026-08-30	Transports Kaya	Classeurs (lot de 10)	Papeterie	Yanis	Site web	3	18
+BPF-8365-051	2026-08-30	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Mehdi	Magasin	2	35
+BPF-8365-052	2026-08-31	Garage Diallo Auto	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	10	18
+BPF-8365-053	2026-09-01	Transports Kaya	Clavier sans fil	Informatique	Hugo	Téléphone	2	40
+BPF-8365-054	2026-09-04	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	4	18
+BPF-8365-055	2026-09-07	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Fatou	Téléphone	1	35
+BPF-8365-056	2026-09-07	Transports Kaya	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-8365-057	2026-09-08	Transports Kaya	Caisson à tiroirs	Mobilier	Hugo	Téléphone	1	119
+BPF-8365-058	2026-09-10	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	50	4
+BPF-8365-059	2026-09-10	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	5	4
+BPF-8365-060	2026-09-11	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	50	4
+BPF-8365-061	2026-09-11	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Téléphone	8	35
+BPF-8365-062	2026-09-12	Pressing Moderne	Écran 24 pouces	Informatique	Hugo	Magasin	2	169
+BPF-8365-063	2026-09-12	Transports Kaya	Ramette papier A4	Papeterie	Hugo	Magasin	5	5
+BPF-8365-064	2026-09-13	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-8365-065	2026-09-14	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-8365-066	2026-09-18	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Yanis	Site web	4	35
+BPF-8365-067	2026-09-19	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Hugo	Magasin	1	35
+BPF-8365-068	2026-09-21	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Yanis	Site web	100	5
+BPF-8365-069	2026-09-27	Optique Rousseau	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-8365-070	2026-09-28	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	5	4
+BPF-8365-071	2026-09-28	Ferreira Rénovation	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-8365-072	2026-09-29	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Yanis	Téléphone	6	159
+BPF-8365-073	2026-09-30	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	10	18
+BPF-8365-074	2026-09-30	Transports Kaya	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-8365-075	2026-09-30	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-8365-076	2026-10-01	Bureau D'études Lambert	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-8365-077	2026-10-01	Bureau D'études Lambert	Chaise de bureau	Mobilier	Hugo	Magasin	4	159
+BPF-8365-078	2026-10-01	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Yanis	Magasin	6	18
+BPF-8365-079	2026-10-01	Garage Diallo Auto	Chaise de bureau	Mobilier	Mehdi	Téléphone	1	159
+BPF-8365-080	2026-10-07	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-8365-081	2026-10-08	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Fatou	Téléphone	4	119
+BPF-8365-082	2026-10-09	Imprimerie Du Stade	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-8365-083	2026-10-09	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-8365-084	2026-10-10	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Mehdi	Site web	2	12
+BPF-8365-085	2026-10-13	Ferreira Rénovation	Ramette papier A4	Papeterie	Mehdi	Site web	40	5
+BPF-8365-086	2026-10-14	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Yanis	Magasin	10	7
+BPF-8365-087	2026-10-15	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Site web	1	289
+BPF-8365-088	2026-10-17	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	4	12
+BPF-8365-089	2026-10-18	Ferreira Rénovation	Ramette papier A4	Papeterie	Hugo	Site web	25	5
+BPF-8365-090	2026-10-20	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Hugo	Magasin	1	119
+BPF-8365-091	2026-10-21	Transports Kaya	Chaise de bureau	Mobilier	Hugo	Magasin	4	159
+BPF-8365-092	2026-10-21	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-8365-093	2026-10-21	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Hugo	Téléphone	2	35
+BPF-8365-094	2026-10-23	Pressing Moderne	Clavier sans fil	Informatique	Fatou	Site web	5	40
+BPF-8365-095	2026-10-24	Bureau D'études Lambert	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-8365-096	2026-10-24	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	2	12
+BPF-8365-097	2026-10-24	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	1	12
+BPF-8365-098	2026-10-25	Transports Kaya	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-8365-099	2026-10-26	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Yanis	Magasin	20	4
+BPF-8365-100	2026-10-29	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Mehdi	Magasin	10	7
+BPF-8365-101	2026-10-30	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	1	18
+BPF-8365-102	2026-11-01	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Téléphone	6	18
+BPF-8365-103	2026-11-01	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	10	4
+BPF-8365-104	2026-11-01	Imprimerie Du Stade	Cartouche d'encre	Informatique	Mehdi	Magasin	8	35
+BPF-8365-105	2026-11-01	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Site web	4	12
+BPF-8365-106	2026-11-02	Transports Kaya	Cartouche d'encre	Informatique	Mehdi	Téléphone	1	35
+BPF-8365-107	2026-11-02	Transports Kaya	Bureau droit	Mobilier	Mehdi	Magasin	2	289
+BPF-8365-108	2026-11-02	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Hugo	Téléphone	10	4
+BPF-8365-109	2026-11-03	Bureau D'études Lambert	Cartouche d'encre	Informatique	Yanis	Téléphone	4	35
+BPF-8365-110	2026-11-04	Bureau D'études Lambert	Chaise de bureau	Mobilier	Mehdi	Téléphone	3	159
+BPF-8365-111	2026-11-09	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Mehdi	Magasin	2	159
+BPF-8365-112	2026-11-10	Transports Kaya	Ramette papier A4	Papeterie	Yanis	Téléphone	20	5
+BPF-8365-113	2026-11-11	Pressing Moderne	Clavier sans fil	Informatique	Hugo	Site web	1	40
+BPF-8365-114	2026-11-11	Traiteur Saveurs D'asie	Bureau droit	Mobilier	Mehdi	Magasin	1	289
+BPF-8365-115	2026-11-14	Transports Kaya	Stylos (boîte de 50)	Papeterie	Yanis	Site web	5	12
+BPF-8365-116	2026-11-15	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Mehdi	Téléphone	2	159
+BPF-8365-117	2026-11-15	Transports Kaya	Classeurs (lot de 10)	Papeterie	Mehdi	Magasin	4	18
+BPF-8365-118	2026-11-16	Coiffure L'instant	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-8365-119	2026-11-16	Optique Rousseau	Cartouche d'encre	Informatique	Hugo	Téléphone	4	35
+BPF-8365-120	2026-11-18	Pressing Moderne	Cartouche d'encre	Informatique	Yanis	Site web	1	35
+BPF-8365-121	2026-11-19	Pressing Moderne	Caisson à tiroirs	Mobilier	Mehdi	Téléphone	1	119
+BPF-8365-122	2026-11-20	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Yanis	Site web	50	4
+BPF-8365-123	2026-11-20	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Mehdi	Site web	3	119
+BPF-8365-124	2026-11-21	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-8365-125	2026-11-21	Transports Kaya	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-8365-126	2026-11-23	Bureau D'études Lambert	Chaise de bureau	Mobilier	Mehdi	Téléphone	1	159
+BPF-8365-127	2026-11-27	Garage Diallo Auto	Clavier sans fil	Informatique	Yanis	Magasin	8	40
+BPF-8365-128	2026-11-29	Optique Rousseau	Chaise de bureau	Mobilier	Fatou	Téléphone	2	159
+BPF-8365-129	2026-12-01	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Hugo	Site web	6	35
+BPF-8365-130	2026-12-02	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Hugo	Site web	20	4
+BPF-8365-131	2026-12-04	Imprimerie Du Stade	Cartouche d'encre	Informatique	Mehdi	Téléphone	4	35
+BPF-8365-132	2026-12-06	Imprimerie Du Stade	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-8365-133	2026-12-07	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Fatou	Magasin	3	159
+BPF-8365-134	2026-12-07	Transports Kaya	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-8365-135	2026-12-08	Garage Diallo Auto	Clavier sans fil	Informatique	Fatou	Téléphone	1	40
+BPF-8365-136	2026-12-09	Restaurant Le Saint-Do	Classeurs (lot de 10)	Papeterie	Hugo	Site web	3	18
+BPF-8365-137	2026-12-09	Pressing Moderne	Classeurs (lot de 10)	Papeterie	Mehdi	Téléphone	10	18
+BPF-8365-138	2026-12-10	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Mehdi	Site web	2	35
+BPF-8365-139	2026-12-11	Bureau D'études Lambert	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-8365-140	2026-12-11	Pressing Moderne	Ramette papier A4	Papeterie	Fatou	Magasin	10	5
+BPF-8365-141	2026-12-12	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Mehdi	Téléphone	10	12
+BPF-8365-142	2026-12-14	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Hugo	Magasin	10	4
+BPF-8365-143	2026-12-16	Garage Diallo Auto	Caisson à tiroirs	Mobilier	Yanis	Téléphone	2	119
+BPF-8365-144	2026-12-19	Imprimerie Du Stade	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	20	4
+BPF-8365-145	2026-12-22	Bureau D'études Lambert	Écran 24 pouces	Informatique	Fatou	Magasin	1	169
+BPF-8365-146	2026-12-23	Optique Rousseau	Classeurs (lot de 10)	Papeterie	Fatou	Site web	2	18
+BPF-8365-147	2026-12-24	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Hugo	Téléphone	10	12
+BPF-8365-148	2026-12-24	Bureau D'études Lambert	Clavier sans fil	Informatique	Mehdi	Magasin	1	40
+BPF-8365-149	2026-12-24	Transports Kaya	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	40	4
+BPF-8365-150	2026-12-24	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Mehdi	Site web	3	119
+BPF-8365-151	2026-12-28	Garage Diallo Auto	Sacs-poubelle (rouleau)	Entretien	Mehdi	Magasin	40	4
+BPF-8365-152	2026-12-30	Imprimerie Du Stade	Écran 24 pouces	Informatique	Yanis	Site web	3	169

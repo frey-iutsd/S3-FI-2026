@@ -1,0 +1,182 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-1118-001	2026-07-03	Imprimerie Du Stade	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-1118-002	2026-07-06	Ferreira Rénovation	Cartouche d'encre	Informatique	Clara	Magasin	8	35
+BPF-1118-003	2026-07-06	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Yanis	Magasin	30	7
+BPF-1118-004	2026-07-07	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-1118-005	2026-07-13	Épicerie Nguyen Et Fils	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-1118-006	2026-07-13	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Clara	Magasin	1	159
+BPF-1118-007	2026-07-14	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Magasin	2	169
+BPF-1118-008	2026-07-17	Menuiserie Bouzid	Clavier sans fil	Informatique	Léa	Site web	8	40
+BPF-1118-009	2026-07-18	Ferreira Rénovation	Ramette papier A4	Papeterie	Yanis	Magasin	25	5
+BPF-1118-010	2026-07-19	Imprimerie Du Stade	Cartouche d'encre	Informatique	Fatou	Magasin	6	35
+BPF-1118-011	2026-07-19	Épicerie Nguyen Et Fils	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-1118-012	2026-07-20	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	2	12
+BPF-1118-013	2026-07-21	Ferreira Rénovation	Cartouche d'encre	Informatique	Fatou	Magasin	4	35
+BPF-1118-014	2026-07-22	Fleurs Et Compagnie	Clavier sans fil	Informatique	Yanis	Site web	8	40
+BPF-1118-015	2026-07-25	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Site web	2	12
+BPF-1118-016	2026-07-26	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-1118-017	2026-07-27	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-1118-018	2026-07-28	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1118-019	2026-07-28	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Yanis	Téléphone	4	119
+BPF-1118-020	2026-07-30	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Yanis	Site web	4	12
+BPF-1118-021	2026-08-01	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Site web	1	169
+BPF-1118-022	2026-08-02	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1118-023	2026-08-02	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-1118-024	2026-08-03	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Clara	Site web	1	12
+BPF-1118-025	2026-08-04	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	3	12
+BPF-1118-026	2026-08-07	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Site web	2	40
+BPF-1118-027	2026-08-07	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Léa	Site web	1	12
+BPF-1118-028	2026-08-08	Imprimerie Du Stade	Écran 24 pouces	Informatique	Clara	Site web	3	169
+BPF-1118-029	2026-08-10	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Fatou	Magasin	100	5
+BPF-1118-030	2026-08-11	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	3	18
+BPF-1118-031	2026-08-12	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Léa	Téléphone	10	7
+BPF-1118-032	2026-08-13	Imprimerie Du Stade	Cartouche d'encre	Informatique	Yanis	Magasin	1	35
+BPF-1118-033	2026-08-13	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-1118-034	2026-08-13	Pharmacie De La Basilique	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-1118-035	2026-08-13	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Site web	2	289
+BPF-1118-036	2026-08-14	Bureau D'études Lambert	Cartouche d'encre	Informatique	Yanis	Téléphone	2	35
+BPF-1118-037	2026-08-15	Imprimerie Du Stade	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-1118-038	2026-08-18	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-1118-039	2026-08-19	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-1118-040	2026-08-19	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-1118-041	2026-08-19	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Yanis	Magasin	2	7
+BPF-1118-042	2026-08-23	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	2	12
+BPF-1118-043	2026-08-23	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-1118-044	2026-08-24	Menuiserie Bouzid	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-1118-045	2026-08-27	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-1118-046	2026-08-28	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Léa	Site web	10	5
+BPF-1118-047	2026-08-29	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Fatou	Site web	5	7
+BPF-1118-048	2026-08-31	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Site web	5	169
+BPF-1118-049	2026-09-01	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-1118-050	2026-09-02	Hôtel Les Tilleuls	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4
+BPF-1118-051	2026-09-02	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Fatou	Téléphone	2	35
+BPF-1118-052	2026-09-02	Fleurs Et Compagnie	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-1118-053	2026-09-05	Bureau D'études Lambert	Cartouche d'encre	Informatique	Léa	Site web	8	35
+BPF-1118-054	2026-09-05	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Léa	Magasin	1	12
+BPF-1118-055	2026-09-06	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Fatou	Site web	30	7
+BPF-1118-056	2026-09-07	Hôtel Les Tilleuls	Bureau droit	Mobilier	Fatou	Téléphone	1	289
+BPF-1118-057	2026-09-07	Fleurs Et Compagnie	Clavier sans fil	Informatique	Yanis	Site web	10	40
+BPF-1118-058	2026-09-08	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Fatou	Site web	1	35
+BPF-1118-059	2026-09-08	Épicerie Nguyen Et Fils	Écran 24 pouces	Informatique	Léa	Site web	5	169
+BPF-1118-060	2026-09-10	Menuiserie Bouzid	Cartouche d'encre	Informatique	Léa	Site web	2	35
+BPF-1118-061	2026-09-11	Imprimerie Du Stade	Stylos (boîte de 50)	Papeterie	Fatou	Téléphone	3	12
+BPF-1118-062	2026-09-11	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Fatou	Téléphone	10	7
+BPF-1118-063	2026-09-12	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Léa	Magasin	6	159
+BPF-1118-064	2026-09-14	Bureau D'études Lambert	Classeurs (lot de 10)	Papeterie	Fatou	Magasin	10	18
+BPF-1118-065	2026-09-15	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Fatou	Site web	10	12
+BPF-1118-066	2026-09-16	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-1118-067	2026-09-16	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Clara	Site web	2	12
+BPF-1118-068	2026-09-21	Imprimerie Du Stade	Cartouche d'encre	Informatique	Léa	Téléphone	4	35
+BPF-1118-069	2026-09-21	Traiteur Saveurs D'asie	Chaise de bureau	Mobilier	Yanis	Magasin	2	159
+BPF-1118-070	2026-09-23	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Clara	Magasin	20	7
+BPF-1118-071	2026-09-23	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Fatou	Magasin	1	119
+BPF-1118-072	2026-09-27	Hôtel Les Tilleuls	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-1118-073	2026-09-28	Pharmacie De La Basilique	Clavier sans fil	Informatique	Léa	Téléphone	2	40
+BPF-1118-074	2026-09-28	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-1118-075	2026-09-30	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Fatou	Site web	3	12
+BPF-1118-076	2026-10-01	Boulangerie Le Fournil	Clavier sans fil	Informatique	Clara	Téléphone	2	40
+BPF-1118-077	2026-10-02	Menuiserie Bouzid	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-1118-078	2026-10-03	Traiteur Saveurs D'asie	Clavier sans fil	Informatique	Clara	Magasin	3	40
+BPF-1118-079	2026-10-04	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Fatou	Magasin	10	7
+BPF-1118-080	2026-10-04	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	4	12
+BPF-1118-081	2026-10-04	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Léa	Téléphone	4	119
+BPF-1118-082	2026-10-04	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Fatou	Site web	2	7
+BPF-1118-083	2026-10-06	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-1118-084	2026-10-06	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Léa	Site web	20	7
+BPF-1118-085	2026-10-07	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Léa	Site web	5	18
+BPF-1118-086	2026-10-07	Boulangerie Le Fournil	Clavier sans fil	Informatique	Léa	Site web	8	40
+BPF-1118-087	2026-10-07	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-1118-088	2026-10-08	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-1118-089	2026-10-08	Fleurs Et Compagnie	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	50	4
+BPF-1118-090	2026-10-09	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Fatou	Site web	2	159
+BPF-1118-091	2026-10-09	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Yanis	Magasin	8	40
+BPF-1118-092	2026-10-09	Hôtel Les Tilleuls	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-1118-093	2026-10-09	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-1118-094	2026-10-09	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-1118-095	2026-10-09	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-1118-096	2026-10-10	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Yanis	Magasin	8	35
+BPF-1118-097	2026-10-10	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	4	12
+BPF-1118-098	2026-10-12	Hôtel Les Tilleuls	Lingettes nettoyantes	Entretien	Léa	Téléphone	20	7
+BPF-1118-099	2026-10-13	Traiteur Saveurs D'asie	Lingettes nettoyantes	Entretien	Léa	Site web	30	7
+BPF-1118-100	2026-10-13	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Yanis	Téléphone	10	4
+BPF-1118-101	2026-10-14	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Yanis	Téléphone	20	7
+BPF-1118-102	2026-10-14	Ferreira Rénovation	Clavier sans fil	Informatique	Léa	Site web	1	40
+BPF-1118-103	2026-10-14	Bureau D'études Lambert	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-1118-104	2026-10-15	Ferreira Rénovation	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-1118-105	2026-10-17	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	10	4
+BPF-1118-106	2026-10-17	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	40	4
+BPF-1118-107	2026-10-18	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Magasin	3	169
+BPF-1118-108	2026-10-19	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	10	12
+BPF-1118-109	2026-10-21	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-1118-110	2026-10-22	Fleurs Et Compagnie	Lingettes nettoyantes	Entretien	Fatou	Site web	10	7
+BPF-1118-111	2026-10-23	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Fatou	Site web	3	12
+BPF-1118-112	2026-10-24	Ferreira Rénovation	Écran 24 pouces	Informatique	Léa	Site web	3	169
+BPF-1118-113	2026-10-24	Boulangerie Le Fournil	Bureau droit	Mobilier	Fatou	Magasin	1	289
+BPF-1118-114	2026-10-24	Bureau D'études Lambert	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-1118-115	2026-10-25	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-1118-116	2026-10-26	Traiteur Saveurs D'asie	Classeurs (lot de 10)	Papeterie	Léa	Magasin	5	18
+BPF-1118-117	2026-10-27	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Yanis	Magasin	5	169
+BPF-1118-118	2026-10-27	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-1118-119	2026-10-28	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Yanis	Téléphone	10	7
+BPF-1118-120	2026-10-28	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Fatou	Téléphone	40	4
+BPF-1118-121	2026-10-28	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1118-122	2026-10-29	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1118-123	2026-11-01	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Yanis	Téléphone	1	289
+BPF-1118-124	2026-11-04	Agence Mercier Immobilier	Sacs-poubelle (rouleau)	Entretien	Clara	Téléphone	40	4
+BPF-1118-125	2026-11-04	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Clara	Magasin	10	12
+BPF-1118-126	2026-11-04	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Clara	Magasin	2	7
+BPF-1118-127	2026-11-05	Bureau D'études Lambert	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	2	12
+BPF-1118-128	2026-11-05	Menuiserie Bouzid	Caisson à tiroirs	Mobilier	Yanis	Téléphone	1	119
+BPF-1118-129	2026-11-07	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Fatou	Magasin	2	7
+BPF-1118-130	2026-11-08	Ferreira Rénovation	Ramette papier A4	Papeterie	Léa	Magasin	25	5
+BPF-1118-131	2026-11-09	Restaurant Le Saint-Do	Caisson à tiroirs	Mobilier	Clara	Site web	1	119
+BPF-1118-132	2026-11-09	Pharmacie De La Basilique	Ramette papier A4	Papeterie	Léa	Site web	5	5
+BPF-1118-133	2026-11-10	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Léa	Site web	3	12
+BPF-1118-134	2026-11-12	Bureau D'études Lambert	Sacs-poubelle (rouleau)	Entretien	Clara	Magasin	10	4
+BPF-1118-135	2026-11-13	Ferreira Rénovation	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-1118-136	2026-11-13	Agence Mercier Immobilier	Ramette papier A4	Papeterie	Clara	Magasin	50	5
+BPF-1118-137	2026-11-13	Bureau D'études Lambert	Écran 24 pouces	Informatique	Yanis	Magasin	2	169
+BPF-1118-138	2026-11-14	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Yanis	Téléphone	6	18
+BPF-1118-139	2026-11-17	Fleurs Et Compagnie	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-1118-140	2026-11-18	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Fatou	Site web	3	12
+BPF-1118-141	2026-11-18	Imprimerie Du Stade	Écran 24 pouces	Informatique	Yanis	Magasin	1	169
+BPF-1118-142	2026-11-20	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Yanis	Magasin	2	7
+BPF-1118-143	2026-11-22	Restaurant Le Saint-Do	Chaise de bureau	Mobilier	Yanis	Téléphone	1	159
+BPF-1118-144	2026-11-23	Imprimerie Du Stade	Classeurs (lot de 10)	Papeterie	Léa	Magasin	2	18
+BPF-1118-145	2026-11-25	Ferreira Rénovation	Caisson à tiroirs	Mobilier	Fatou	Site web	1	119
+BPF-1118-146	2026-11-25	Fleurs Et Compagnie	Écran 24 pouces	Informatique	Yanis	Site web	1	169
+BPF-1118-147	2026-11-26	Hôtel Les Tilleuls	Stylos (boîte de 50)	Papeterie	Yanis	Téléphone	5	12
+BPF-1118-148	2026-11-26	Ferreira Rénovation	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-1118-149	2026-11-27	Ferreira Rénovation	Bureau droit	Mobilier	Yanis	Téléphone	3	289
+BPF-1118-150	2026-11-27	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Yanis	Téléphone	2	159
+BPF-1118-151	2026-11-28	Ferreira Rénovation	Chaise de bureau	Mobilier	Léa	Site web	2	159
+BPF-1118-152	2026-11-28	Menuiserie Bouzid	Bureau droit	Mobilier	Yanis	Téléphone	2	289
+BPF-1118-153	2026-11-28	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1118-154	2026-11-30	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Fatou	Site web	20	4
+BPF-1118-155	2026-11-30	Fleurs Et Compagnie	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-1118-156	2026-11-30	Ferreira Rénovation	Lingettes nettoyantes	Entretien	Léa	Téléphone	20	7
+BPF-1118-157	2026-12-01	Restaurant Le Saint-Do	Bureau droit	Mobilier	Yanis	Site web	2	289
+BPF-1118-158	2026-12-01	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Yanis	Magasin	4	12
+BPF-1118-159	2026-12-01	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Fatou	Site web	1	159
+BPF-1118-160	2026-12-02	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Fatou	Site web	3	169
+BPF-1118-161	2026-12-02	Ferreira Rénovation	Stylos (boîte de 50)	Papeterie	Fatou	Magasin	5	12
+BPF-1118-162	2026-12-05	Imprimerie Du Stade	Lingettes nettoyantes	Entretien	Clara	Magasin	10	7
+BPF-1118-163	2026-12-05	Bureau D'études Lambert	Lingettes nettoyantes	Entretien	Fatou	Téléphone	2	7
+BPF-1118-164	2026-12-05	Hôtel Les Tilleuls	Chaise de bureau	Mobilier	Clara	Magasin	6	159
+BPF-1118-165	2026-12-06	Hôtel Les Tilleuls	Cartouche d'encre	Informatique	Yanis	Site web	1	35
+BPF-1118-166	2026-12-13	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Site web	2	289
+BPF-1118-167	2026-12-16	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Magasin	2	169
+BPF-1118-168	2026-12-17	Imprimerie Du Stade	Bureau droit	Mobilier	Clara	Site web	1	289
+BPF-1118-169	2026-12-17	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Clara	Site web	4	12
+BPF-1118-170	2026-12-18	Traiteur Saveurs D'asie	Écran 24 pouces	Informatique	Clara	Site web	5	169
+BPF-1118-171	2026-12-21	Menuiserie Bouzid	Chaise de bureau	Mobilier	Yanis	Magasin	1	159
+BPF-1118-172	2026-12-21	Boulangerie Le Fournil	Clavier sans fil	Informatique	Yanis	Magasin	8	40
+BPF-1118-173	2026-12-22	Bureau D'études Lambert	Cartouche d'encre	Informatique	Clara	Téléphone	2	35
+BPF-1118-174	2026-12-28	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Fatou	Magasin	2	35
+BPF-1118-175	2026-12-28	Restaurant Le Saint-Do	Clavier sans fil	Informatique	Clara	Magasin	5	40
+BPF-1118-176	2026-12-28	Imprimerie Du Stade	Écran 24 pouces	Informatique	Clara	Magasin	5	169
+BPF-1118-177	2026-12-29	Traiteur Saveurs D'asie	Cartouche d'encre	Informatique	Clara	Site web	4	35
+BPF-1118-178	2026-12-30	Ferreira Rénovation	Écran 24 pouces	Informatique	Fatou	Site web	2	169
+BPF-1118-179	2026-12-30	Imprimerie Du Stade	Ramette papier A4	Papeterie	Yanis	Magasin	20	5
+BPF-1118-180	2026-12-31	Agence Mercier Immobilier	Bureau droit	Mobilier	Fatou	Téléphone	2	289
+BPF-1118-181	2026-12-31	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Fatou	Magasin	20	4

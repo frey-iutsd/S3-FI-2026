@@ -1,0 +1,155 @@
+N° commande	Date	Client	Produit	Catégorie	Commercial	Canal	Quantité	Prix unitaire
+BPF-7615-001	2026-07-04	Menuiserie Bouzid	Clavier sans fil	Informatique	Nadia	Site web	5	40
+BPF-7615-002	2026-07-06	Menuiserie Bouzid	Bureau droit	Mobilier	Nadia	Site web	2	289
+BPF-7615-003	2026-07-06	Boulangerie Le Fournil	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-7615-004	2026-07-07	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Théo	Magasin	2	119
+BPF-7615-005	2026-07-08	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Léa	Téléphone	2	7
+BPF-7615-006	2026-07-08	Agence Mercier Immobilier	Clavier sans fil	Informatique	Léa	Téléphone	10	40
+BPF-7615-007	2026-07-09	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	2	12
+BPF-7615-008	2026-07-10	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	5	18
+BPF-7615-009	2026-07-18	Clinique Vétérinaire Du Canal	Cartouche d'encre	Informatique	Théo	Magasin	2	35
+BPF-7615-010	2026-07-22	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Théo	Magasin	10	7
+BPF-7615-011	2026-07-24	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Léa	Téléphone	3	18
+BPF-7615-012	2026-07-25	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Clara	Site web	20	7
+BPF-7615-013	2026-07-25	Clinique Vétérinaire Du Canal	Caisson à tiroirs	Mobilier	Nadia	Téléphone	3	119
+BPF-7615-014	2026-07-26	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Clara	Magasin	1	12
+BPF-7615-015	2026-07-29	Boulangerie Le Fournil	Sacs-poubelle (rouleau)	Entretien	Léa	Téléphone	50	4
+BPF-7615-016	2026-07-31	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Léa	Magasin	2	12
+BPF-7615-017	2026-07-31	Imprimerie Du Stade	Caisson à tiroirs	Mobilier	Clara	Site web	4	119
+BPF-7615-018	2026-08-01	Menuiserie Bouzid	Chaise de bureau	Mobilier	Clara	Téléphone	6	159
+BPF-7615-019	2026-08-04	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-7615-020	2026-08-07	Pressing Moderne	Bureau droit	Mobilier	Clara	Téléphone	1	289
+BPF-7615-021	2026-08-07	Laboratoire Analyses Plus	Caisson à tiroirs	Mobilier	Théo	Téléphone	1	119
+BPF-7615-022	2026-08-08	Agence Mercier Immobilier	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-7615-023	2026-08-09	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Léa	Téléphone	1	289
+BPF-7615-024	2026-08-09	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-7615-025	2026-08-12	Agence Mercier Immobilier	Clavier sans fil	Informatique	Clara	Téléphone	3	40
+BPF-7615-026	2026-08-14	Laboratoire Analyses Plus	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-7615-027	2026-08-14	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Magasin	10	18
+BPF-7615-028	2026-08-14	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Théo	Magasin	2	12
+BPF-7615-029	2026-08-14	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	1	12
+BPF-7615-030	2026-08-16	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Léa	Magasin	3	40
+BPF-7615-031	2026-08-16	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Clara	Site web	3	169
+BPF-7615-032	2026-08-19	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-7615-033	2026-08-19	Pressing Moderne	Écran 24 pouces	Informatique	Léa	Téléphone	1	169
+BPF-7615-034	2026-08-20	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Téléphone	5	7
+BPF-7615-035	2026-08-20	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Clara	Téléphone	4	35
+BPF-7615-036	2026-08-21	Pressing Moderne	Clavier sans fil	Informatique	Léa	Téléphone	1	40
+BPF-7615-037	2026-08-21	Imprimerie Du Stade	Cartouche d'encre	Informatique	Nadia	Téléphone	4	35
+BPF-7615-038	2026-08-22	Épicerie Nguyen Et Fils	Bureau droit	Mobilier	Léa	Site web	3	289
+BPF-7615-039	2026-08-22	Taxi Plaine Express	Cartouche d'encre	Informatique	Théo	Magasin	8	35
+BPF-7615-040	2026-08-22	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Léa	Magasin	4	12
+BPF-7615-041	2026-08-24	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Léa	Téléphone	3	119
+BPF-7615-042	2026-08-24	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Clara	Site web	4	12
+BPF-7615-043	2026-08-24	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Nadia	Site web	3	18
+BPF-7615-044	2026-08-25	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Nadia	Magasin	5	12
+BPF-7615-045	2026-08-25	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Magasin	2	12
+BPF-7615-046	2026-08-29	Menuiserie Bouzid	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-7615-047	2026-08-29	Pressing Moderne	Bureau droit	Mobilier	Théo	Magasin	2	289
+BPF-7615-048	2026-08-30	Taxi Plaine Express	Chaise de bureau	Mobilier	Clara	Site web	2	159
+BPF-7615-049	2026-08-30	Boulangerie Le Fournil	Stylos (boîte de 50)	Papeterie	Théo	Site web	10	12
+BPF-7615-050	2026-09-03	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	3	18
+BPF-7615-051	2026-09-05	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Clara	Site web	5	40
+BPF-7615-052	2026-09-06	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Magasin	3	169
+BPF-7615-053	2026-09-07	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Léa	Magasin	2	119
+BPF-7615-054	2026-09-09	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-7615-055	2026-09-09	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-7615-056	2026-09-10	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Léa	Téléphone	5	169
+BPF-7615-057	2026-09-10	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	4	18
+BPF-7615-058	2026-09-15	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	3	18
+BPF-7615-059	2026-09-20	Traiteur Saveurs D'asie	Stylos (boîte de 50)	Papeterie	Clara	Magasin	10	12
+BPF-7615-060	2026-09-21	Pressing Moderne	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-7615-061	2026-09-22	Agence Mercier Immobilier	Cartouche d'encre	Informatique	Théo	Site web	8	35
+BPF-7615-062	2026-09-24	Pressing Moderne	Sacs-poubelle (rouleau)	Entretien	Théo	Magasin	5	4
+BPF-7615-063	2026-09-24	Pressing Moderne	Lingettes nettoyantes	Entretien	Théo	Site web	10	7
+BPF-7615-064	2026-09-25	Pressing Moderne	Lingettes nettoyantes	Entretien	Clara	Téléphone	20	7
+BPF-7615-065	2026-09-25	Agence Mercier Immobilier	Caisson à tiroirs	Mobilier	Nadia	Site web	2	119
+BPF-7615-066	2026-09-26	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-7615-067	2026-09-27	Restaurant Le Saint-Do	Lingettes nettoyantes	Entretien	Léa	Téléphone	30	7
+BPF-7615-068	2026-10-02	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-7615-069	2026-10-03	Agence Mercier Immobilier	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	10	12
+BPF-7615-070	2026-10-04	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Théo	Téléphone	2	35
+BPF-7615-071	2026-10-05	Restaurant Le Saint-Do	Sacs-poubelle (rouleau)	Entretien	Nadia	Magasin	5	4
+BPF-7615-072	2026-10-08	Agence Mercier Immobilier	Lingettes nettoyantes	Entretien	Léa	Magasin	20	7
+BPF-7615-073	2026-10-10	Traiteur Saveurs D'asie	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	20	4
+BPF-7615-074	2026-10-14	Menuiserie Bouzid	Classeurs (lot de 10)	Papeterie	Théo	Site web	10	18
+BPF-7615-075	2026-10-14	Restaurant Le Saint-Do	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-7615-076	2026-10-15	Pressing Moderne	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-7615-077	2026-10-17	Pressing Moderne	Clavier sans fil	Informatique	Théo	Téléphone	8	40
+BPF-7615-078	2026-10-18	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-7615-079	2026-10-18	Épicerie Nguyen Et Fils	Cartouche d'encre	Informatique	Clara	Site web	2	35
+BPF-7615-080	2026-10-19	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Clara	Site web	4	12
+BPF-7615-081	2026-10-20	Boulangerie Le Fournil	Chaise de bureau	Mobilier	Nadia	Magasin	6	159
+BPF-7615-082	2026-10-22	Clinique Vétérinaire Du Canal	Classeurs (lot de 10)	Papeterie	Théo	Magasin	2	18
+BPF-7615-083	2026-10-22	Laboratoire Analyses Plus	Clavier sans fil	Informatique	Léa	Magasin	2	40
+BPF-7615-084	2026-10-23	Pharmacie De La Basilique	Stylos (boîte de 50)	Papeterie	Clara	Site web	10	12
+BPF-7615-085	2026-10-23	Taxi Plaine Express	Lingettes nettoyantes	Entretien	Nadia	Magasin	30	7
+BPF-7615-086	2026-10-25	Boulangerie Le Fournil	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	2	18
+BPF-7615-087	2026-10-27	Épicerie Nguyen Et Fils	Stylos (boîte de 50)	Papeterie	Léa	Magasin	3	12
+BPF-7615-088	2026-10-29	Épicerie Nguyen Et Fils	Ramette papier A4	Papeterie	Léa	Magasin	20	5
+BPF-7615-089	2026-10-30	Pressing Moderne	Cartouche d'encre	Informatique	Clara	Magasin	6	35
+BPF-7615-090	2026-10-31	Taxi Plaine Express	Écran 24 pouces	Informatique	Clara	Site web	2	169
+BPF-7615-091	2026-11-01	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Clara	Magasin	5	7
+BPF-7615-092	2026-11-02	Agence Mercier Immobilier	Écran 24 pouces	Informatique	Clara	Magasin	1	169
+BPF-7615-093	2026-11-02	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Téléphone	3	159
+BPF-7615-094	2026-11-02	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Léa	Téléphone	5	7
+BPF-7615-095	2026-11-05	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Théo	Site web	1	12
+BPF-7615-096	2026-11-06	Pressing Moderne	Caisson à tiroirs	Mobilier	Théo	Site web	2	119
+BPF-7615-097	2026-11-07	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Léa	Magasin	1	169
+BPF-7615-098	2026-11-07	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Léa	Site web	4	18
+BPF-7615-099	2026-11-07	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	4	12
+BPF-7615-100	2026-11-09	Taxi Plaine Express	Bureau droit	Mobilier	Léa	Site web	1	289
+BPF-7615-101	2026-11-09	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Magasin	4	35
+BPF-7615-102	2026-11-10	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Clara	Téléphone	2	18
+BPF-7615-103	2026-11-10	Imprimerie Du Stade	Chaise de bureau	Mobilier	Clara	Site web	3	159
+BPF-7615-104	2026-11-10	Restaurant Le Saint-Do	Écran 24 pouces	Informatique	Léa	Magasin	5	169
+BPF-7615-105	2026-11-11	Pharmacie De La Basilique	Caisson à tiroirs	Mobilier	Clara	Téléphone	2	119
+BPF-7615-106	2026-11-11	Agence Mercier Immobilier	Chaise de bureau	Mobilier	Léa	Magasin	2	159
+BPF-7615-107	2026-11-11	Clinique Vétérinaire Du Canal	Chaise de bureau	Mobilier	Léa	Téléphone	1	159
+BPF-7615-108	2026-11-12	Boulangerie Le Fournil	Caisson à tiroirs	Mobilier	Léa	Site web	3	119
+BPF-7615-109	2026-11-13	Pharmacie De La Basilique	Bureau droit	Mobilier	Clara	Site web	3	289
+BPF-7615-110	2026-11-13	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Clara	Magasin	3	119
+BPF-7615-111	2026-11-13	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Théo	Site web	6	18
+BPF-7615-112	2026-11-14	Imprimerie Du Stade	Ramette papier A4	Papeterie	Léa	Magasin	5	5
+BPF-7615-113	2026-11-15	Pharmacie De La Basilique	Bureau droit	Mobilier	Léa	Téléphone	2	289
+BPF-7615-114	2026-11-16	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Léa	Téléphone	8	35
+BPF-7615-115	2026-11-16	Pharmacie De La Basilique	Lingettes nettoyantes	Entretien	Clara	Site web	10	7
+BPF-7615-116	2026-11-17	Taxi Plaine Express	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	10	12
+BPF-7615-117	2026-11-19	Pressing Moderne	Chaise de bureau	Mobilier	Clara	Site web	6	159
+BPF-7615-118	2026-11-21	Boulangerie Le Fournil	Ramette papier A4	Papeterie	Léa	Téléphone	10	5
+BPF-7615-119	2026-11-21	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Nadia	Magasin	2	35
+BPF-7615-120	2026-11-21	Restaurant Le Saint-Do	Cartouche d'encre	Informatique	Théo	Téléphone	6	35
+BPF-7615-121	2026-11-23	Traiteur Saveurs D'asie	Ramette papier A4	Papeterie	Clara	Site web	25	5
+BPF-7615-122	2026-11-26	Laboratoire Analyses Plus	Stylos (boîte de 50)	Papeterie	Clara	Téléphone	3	12
+BPF-7615-123	2026-11-27	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Léa	Téléphone	3	12
+BPF-7615-124	2026-11-27	Agence Mercier Immobilier	Bureau droit	Mobilier	Clara	Magasin	1	289
+BPF-7615-125	2026-11-27	Clinique Vétérinaire Du Canal	Clavier sans fil	Informatique	Léa	Magasin	3	40
+BPF-7615-126	2026-11-27	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Théo	Site web	5	12
+BPF-7615-127	2026-11-28	Clinique Vétérinaire Du Canal	Écran 24 pouces	Informatique	Nadia	Site web	3	169
+BPF-7615-128	2026-11-28	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Théo	Téléphone	4	12
+BPF-7615-129	2026-11-30	Traiteur Saveurs D'asie	Caisson à tiroirs	Mobilier	Clara	Site web	2	119
+BPF-7615-130	2026-12-01	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Léa	Site web	10	18
+BPF-7615-131	2026-12-02	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Théo	Magasin	10	18
+BPF-7615-132	2026-12-04	Menuiserie Bouzid	Lingettes nettoyantes	Entretien	Clara	Site web	2	7
+BPF-7615-133	2026-12-04	Agence Mercier Immobilier	Classeurs (lot de 10)	Papeterie	Nadia	Magasin	4	18
+BPF-7615-134	2026-12-06	Boulangerie Le Fournil	Cartouche d'encre	Informatique	Clara	Magasin	2	35
+BPF-7615-135	2026-12-08	Taxi Plaine Express	Classeurs (lot de 10)	Papeterie	Léa	Site web	3	18
+BPF-7615-136	2026-12-09	Pressing Moderne	Stylos (boîte de 50)	Papeterie	Nadia	Site web	2	12
+BPF-7615-137	2026-12-10	Restaurant Le Saint-Do	Stylos (boîte de 50)	Papeterie	Clara	Site web	5	12
+BPF-7615-138	2026-12-11	Clinique Vétérinaire Du Canal	Bureau droit	Mobilier	Nadia	Site web	1	289
+BPF-7615-139	2026-12-14	Épicerie Nguyen Et Fils	Classeurs (lot de 10)	Papeterie	Clara	Magasin	4	18
+BPF-7615-140	2026-12-17	Épicerie Nguyen Et Fils	Clavier sans fil	Informatique	Clara	Magasin	5	40
+BPF-7615-141	2026-12-17	Taxi Plaine Express	Caisson à tiroirs	Mobilier	Clara	Site web	3	119
+BPF-7615-142	2026-12-19	Pharmacie De La Basilique	Classeurs (lot de 10)	Papeterie	Théo	Magasin	1	18
+BPF-7615-143	2026-12-19	Boulangerie Le Fournil	Lingettes nettoyantes	Entretien	Nadia	Magasin	30	7
+BPF-7615-144	2026-12-19	Menuiserie Bouzid	Ramette papier A4	Papeterie	Léa	Site web	100	5
+BPF-7615-145	2026-12-20	Pharmacie De La Basilique	Cartouche d'encre	Informatique	Léa	Téléphone	2	35
+BPF-7615-146	2026-12-21	Clinique Vétérinaire Du Canal	Sacs-poubelle (rouleau)	Entretien	Nadia	Site web	5	4
+BPF-7615-147	2026-12-23	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	10	4
+BPF-7615-148	2026-12-27	Pharmacie De La Basilique	Chaise de bureau	Mobilier	Léa	Téléphone	2	159
+BPF-7615-149	2026-12-27	Menuiserie Bouzid	Sacs-poubelle (rouleau)	Entretien	Clara	Site web	20	4
+BPF-7615-150	2026-12-28	Clinique Vétérinaire Du Canal	Stylos (boîte de 50)	Papeterie	Théo	Magasin	1	12
+BPF-7615-151	2026-12-29	Taxi Plaine Express	Ramette papier A4	Papeterie	Théo	Site web	10	5
+BPF-7615-152	2026-12-31	Pharmacie De La Basilique	Écran 24 pouces	Informatique	Nadia	Magasin	1	169
+BPF-7615-153	2026-12-31	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Théo	Téléphone	2	169
+BPF-7615-154	2026-12-31	Boulangerie Le Fournil	Écran 24 pouces	Informatique	Théo	Magasin	1	169
