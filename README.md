@@ -12,3 +12,4 @@ Le classeur à remettre est distribué par le devoir Teams de la séance : trava
 | [3](seance3/) | mer. 2 déc. 2026 | Importer et nettoyer des données — votre fichier : [`seance3/donnees/<votre numéro>.tsv`](seance3/donnees/) |
 | [4](seance4/) | mer. 9 déc. 2026 | Tableaux croisés dynamiques (séance notée) — votre fichier : [`seance4/donnees/<votre numéro>.tsv`](seance4/donnees/) |
 | [5](seance5/) | mer. 16 déc. 2026 | Graphiques et tableau de bord (séance notée) — votre fichier : [`seance5/donnees/<votre numéro>.tsv`](seance5/donnees/) |
+| [Examen blanc](examen-blanc/) | publié le 16 déc. 2026 | À faire chez soi, sur papier, en 1 heure, puis regarder le corrigé (`examen-blanc-corrige.pdf`). Examen : mer. 6 janvier 2027 |
